@@ -1155,6 +1155,25 @@
                 ]
             },
             {
+                "id": "jujuy-top-1023",
+                "name": "Top FM 102.3",
+                "image": "https://cdn.jsdelivr.net/gh/kredensir/Radios-ar/jujuy/valles/1023-logo-top.webp",
+                "city": "San Salvador de Jujuy",
+                "province": "Jujuy",
+                "stream": "http://streaming.radiosenlinea.com.ar:8582",
+                "categories": [
+                    "musica",
+                    "comunidad"
+                ],
+                "links": [
+                    {
+                        "type": "facebook",
+                        "name": "Tropico 97.7",
+                        "url": "https://facebook.com/RadiooTooP"
+                    }
+                ]
+            },
+            {
                 "id": "jujuy-tropico-977",
                 "name": "Tropico FM 97.7",
                 "image": "https://cdn.jsdelivr.net/gh/kredensir/Radios-ar/jujuy/valles/977-logo-tropico.webp",
