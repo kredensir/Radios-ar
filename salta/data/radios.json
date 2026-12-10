@@ -59,6 +59,34 @@
                 ]
             },
             {
+                "id": "salta-la-cacharpaya-online",
+                "name": "La Cacharpaya Online",
+                "image": "https://lacacharpaya.com.ar/imagenes/logo1.png",
+                "city": "Ciudad de Salta",
+                "province": "Salta",
+                "stream": "https://streaming01.shockmedia.com.ar:10813/stream?icy=http",
+                "categories": [
+                    "comunidad",
+                    "folklore"
+                ],
+                "links": [
+                    {
+                        "type": "official_web",
+                        "url": "https://lacacharpaya.com.ar/"
+                    },
+                    {
+                        "type": "facebook",
+                        "name": "La Cacharpaya Ok",
+                        "url": "https://www.facebook.com/lacacharpayaok"
+                    },
+                    {
+                        "type": "youtube",
+                        "name": "La Cacharpaya Ok",
+                        "url": "https://www.youtube.com/channel/UCceMf3FquCDjFUwpGH8ZyJw"
+                    }
+                ]
+            },
+            {
                 "id": "salta-d-sports-salta-fm-981",
                 "name": "D Sports Salta FM 98.1",
                 "web": "https://dsportsradiosalta.com.ar/",
@@ -263,6 +291,29 @@
                 ]
             },
             {
+                "id": "salta-fm-de-la-mujer-955",
+                "name": "FM de la Mujer 95.5",
+                "image": "https://cdn.jsdelivr.net/gh/kredensir/Radios-ar/salta/lerma/955-logo-fm-de-la-mujer.webp",
+                "city": "Ciudad de Salta",
+                "province": "Salta",
+                "stream": "https://emisora.radiosplay.com.ar/8052/;",
+                "categories": [
+                    "comunidad",
+                    "musica"
+                ],
+                "links": [
+                    {
+                        "type": "official_web",
+                        "url": "https://fmdelamujer.com.ar/"
+                    },
+                    {
+                        "type": "facebook",
+                        "name": "Radio de la Mujer",
+                        "url": "https://www.facebook.com/61559691917648#"
+                    }
+                ]
+            },
+            {
                 "id": "salta-fm-la-cigarra-887",
                 "name": "FM La Cigarra 88.7",
                 "web": "https://fmlacigarra.com.ar/",
@@ -273,6 +324,25 @@
                 "categories": [
                     "comunidad",
                     "noticias"
+                ]
+            },
+            {
+                "id": "salta-folcklorica-online",
+                "name": "Folcklórica Online",
+                "image": "https://cdn.jsdelivr.net/gh/kredensir/Radios-ar/salta/lerma/online-logo-folcklorica.webp",
+                "city": "Ciudad de Salta",
+                "province": "Salta",
+                "stream": "https://stream.radioinfo.ar/p/8050",
+                "categories": [
+                    "folklore",
+                    "musica"
+                ],
+                "links": [
+                    {
+                        "type": "facebook",
+                        "name": "Radio Folcklorica",
+                        "url": "https://www.facebook.com/radiofolcklorica"
+                    }
                 ]
             },
             {
@@ -324,6 +394,28 @@
                 ]
             },
             {
+                "id": "salta-fm-popular-971",
+                "name": "FM Popular 97.1",
+                "image": "https://www.fmpopularsalta.com.ar/img/logo.jpg?v=3",
+                "city": "Ciudad de Salta",
+                "province": "Salta",
+                "stream": "https://emisora.radiosplay.com.ar/8194/stream",
+                "categories": [
+                    "comunidad"
+                ],
+                "links": [
+                    {
+                        "type": "official_web",
+                        "url": "https://www.fmpopularsalta.com.ar/"
+                    },
+                    {
+                        "type": "facebook",
+                        "name": "FM Popular SALTA",
+                        "url": "https://www.facebook.com/100063766950964"
+                    }
+                ]
+            },
+            {
                 "id": "salta-salta-840-am",
                 "name": "Salta AM 840",
                 "web": "http://www.radiosalta.com/",
@@ -367,7 +459,7 @@
                 "image": "https://static.mytuner.mobi/media/tvos_radios/424/radio-sophia-995-fm.7b2e3a1e.jpg",
                 "city": "Ciudad de Salta",
                 "province": "Salta",
-                "stream": "https://cdn.instream.audio/:9136/stream",
+                "stream": "https://emisora.radiosplay.com.ar/8052/;",
                 "categories": [
                     "musica"
                 ]

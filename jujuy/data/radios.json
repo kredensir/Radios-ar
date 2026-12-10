@@ -314,6 +314,24 @@
                 ]
             },
             {
+                "id": "jujuy-crazy-901",
+                "name": "Crazy FM 90.1",
+                "image": "https://cdn.jsdelivr.net/gh/kredensir/Radios-ar/jujuy/quebrada/901-logo-crazy.webp",
+                "city": "Humahuaca",
+                "province": "Jujuy",
+                "stream": "https://server7.hostradios.com/8178/stream",
+                "categories": [
+                    "comunidad",
+                    "noticias"
+                ],
+                "links": [
+                    {
+                        "type": "official_web",
+                        "url": "radiocrazy.com.ar"
+                    }
+                ]
+            },
+            {
                 "id": "jujuy-m-1055",
                 "name": "M FM 105.5",
                 "image": "https://cdn.jsdelivr.net/gh/kredensir/Radios-ar/jujuy/quebrada/1055-logo-m.webp",
