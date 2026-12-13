@@ -263,6 +263,24 @@
                 ]
             },
             {
+                "id": "jujuy-uno-1019-2",
+                "name": "Uno FM 101.9",
+                "image": "https://cdn.jsdelivr.net/gh/kredensir/Radios-ar/jujuy/puna/1019-logo-uno.webp",
+                "city": "La Quiaca",
+                "province": "Jujuy",
+                "stream": "https://streaming01.radiosenlinea.com.ar:10595/stream",
+                "categories": [
+                    "tropical",
+                    "comunidad"
+                ],
+                "links": [
+                    {
+                        "type": "official_web",
+                        "url": "onlineradio.ar/radiounolaquiaca/"
+                    }
+                ]
+            },
+            {
                 "id": "jujuy-catalina-947",
                 "name": "Catalina FM 94.7",
                 "image": "https://cdn.jsdelivr.net/gh/kredensir/Radios-ar/jujuy/puna/947-logo-catalina.webp",
