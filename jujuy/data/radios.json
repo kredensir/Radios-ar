@@ -1372,8 +1372,19 @@
                 ]
             },
             {
+                "id": "jujuy-fistera-online",
+                "name": "Fiestera Online",
+                "image": "https://cdn.jsdelivr.net/gh/kredensir/Radios-ar/jujuy/valles/online-logo-fiestera.webp",
+                "city": "San Salvador de Jujuy",
+                "province": "Jujuy",
+                "stream": "https://stream.djroquesalazar.com.ar/8974/stream",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
                 "id": "jujuy-invasiondj-online",
-                "name": "InvasionDJ Online",
+                "name": "Invasion AmericaDJ Online",
                 "image": "https://cdn.jsdelivr.net/gh/kredensir/Radios-ar/jujuy/valles/online-logo-invasion.webp",
                 "city": "San Salvador de Jujuy",
                 "province": "Jujuy",
@@ -1583,6 +1594,17 @@
                 "city": "San Salvador de Jujuy",
                 "province": "Jujuy",
                 "stream": "https://radio.enlaotrapuerta.com.ar/listen/radiolaquebrada/quebrada",
+                "categories": [
+                    "folklore"
+                ]
+            },
+            {
+                "id": "jujuy-folklore-online",
+                "name": "Folklore Online",
+                "image": "https://cdn.jsdelivr.net/gh/kredensir/Radios-ar/jujuy/valles/online-logo-folklore.webp",
+                "city": "San Salvador de Jujuy",
+                "province": "Jujuy",
+                "stream": "https://stream.zeno.fm/u553bt50p48uv",
                 "categories": [
                     "folklore"
                 ]
@@ -2026,6 +2048,28 @@
                 ]
             },
             {
+                "id": "jujuy-bajando-cana-1015",
+                "name": "Bajando Caña FM 101.5",
+                "image": "https://cdn.jsdelivr.net/gh/kredensir/Radios-ar/jujuy/yungas/1015-logo-bajando-cana.webp",
+                "city": "Libertador General San Martín",
+                "province": "Jujuy",
+                "stream": "https://autodj.nvradios.com/radio/8284/radio.mp3",
+                "categories": [
+                    "comunidad"
+                ],
+                "links": [
+                    {
+                        "type": "official_web",
+                        "url": "https://fmbajando.nvradios.com/app/"
+                    },
+                    {
+                        "type": "youtube",
+                        "name": "Radio FM bajando Caña",
+                        "url": "https://www.youtube.com/@RadioFMbajandoCa%C3%B1a"
+                    }
+                ]
+            },
+            {
                 "id": "jujuy-del-valle-991",
                 "name": "Del Valle FM 99.1",
                 "image": "https://cdn.jsdelivr.net/gh/kredensir/Radios-ar/jujuy/yungas/991-logo-del-valle.webp",
@@ -2236,6 +2280,17 @@
                 "stream": "https://streaming5.locucionar.com/proxy/santaclara1061?mp=/stream",
                 "categories": [
                     "noticias"
+                ]
+            },
+            {
+                "id": "jujuy-Virgen-Del-Valle-93.9",
+                "name": "Virgen Del Valle 93.9",
+                "image": "https://cdn.jsdelivr.net/gh/kredensir/Radios-ar/jujuy/yungas/939-logo-virgen-del-valle.webp",
+                "city": "Yuto",
+                "province": "Jujuy",
+                "stream": "https://stream.djroquesalazar.com.ar/8974/stream",
+                "categories": [
+                    "musica"
                 ]
             },
             {
