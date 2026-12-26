@@ -21,13 +21,15 @@ from tools.common import (
     PROVINCES,
     REPO_ROOT,
     build_catalog_index,
+    clean_station_name,
     clean_text,
     data_files,
-    duplicate_reason,
     load_catalog,
+    name_duplicate_reason,
     name_key,
     normalize_text,
     resolve_province,
+    stream_duplicate_reason,
     stream_key,
     unique_id,
 )
@@ -143,7 +145,7 @@ def _merge_candidates(raw_candidates: list[dict]) -> list[dict]:
         if not stream.startswith(("http://", "https://")):
             continue
         key = stream_key(stream)
-        name = clean_text(original.get("name"))
+        name = clean_station_name(original.get("name"))
         if not key or not name:
             continue
 
@@ -200,6 +202,9 @@ def _merge_candidates(raw_candidates: list[dict]) -> list[dict]:
 def _candidate_sort_key(candidate: dict) -> tuple:
     return (
         0 if candidate.get("province_dir") else 1,
+        0 if clean_text(candidate.get("image")).startswith("https://") else 1,
+        0 if candidate.get("categories") else 1,
+        0 if clean_text(candidate.get("stream")).startswith("https://") else 1,
         _source_rank(candidate.get("source")),
         -int(candidate.get("clicks") or 0),
         -int(candidate.get("votes") or 0),
@@ -220,7 +225,7 @@ def _select_candidates(
     accepted: list[dict] = []
     duplicates: list[dict] = []
     for candidate in sorted(merged, key=_candidate_sort_key):
-        reason = duplicate_reason(candidate, work_index)
+        reason = stream_duplicate_reason(candidate, work_index)
         if reason:
             duplicates.append(
                 {
@@ -233,16 +238,24 @@ def _select_candidates(
                 }
             )
             continue
+        # Mismo nombre pero otro stream: puede ser la misma emisora con otra
+        # URL o una radio homónima distinta. No se descarta: se marca para
+        # revisión y `apply` la omite salvo --include-name-duplicates.
+        name_reason = name_duplicate_reason(candidate, work_index)
+        if name_reason:
+            candidate["possible_duplicate"] = name_reason
+        else:
+            candidate.pop("possible_duplicate", None)
         accepted.append(candidate)
         work_index["streams"].add(stream_key(candidate.get("stream")))
-        candidate_name_key = name_key(candidate.get("name", ""))
-        if candidate_name_key:
+        candidate_name = clean_text(candidate.get("name", ""))
+        if candidate_name:
             province_dir = candidate.get("province_dir") or ""
             if province_dir:
                 work_index["names_by_dir"].setdefault(province_dir, []).append(
-                    candidate_name_key
+                    candidate_name
                 )
-            work_index["names_global"].append(candidate_name_key)
+            work_index["names_global"].append(candidate_name)
     return accepted, duplicates
 
 
@@ -286,15 +299,26 @@ def _discover_report(doc: dict) -> str:
         "",
         f"- Candidatas crudas de las fuentes: {stats['raw_candidates']}",
         f"- Fusionadas por URL de stream: {stats['merged_candidates']}",
-        f"- Descartadas por duplicado: {stats['duplicates_removed']}",
-        f"- Elegibles: {stats['eligible']}",
+        f"- Descartadas por duplicado de stream: {stats['duplicates_removed']}",
+        f"- Elegibles (tras dedupe de stream): {stats['eligible']}",
+        f"- Descartadas sin imagen (`--require-image`): {stats.get('filtered_no_image', 0)}",
+        f"- Descartadas sin categorías (`--require-categories`): {stats.get('filtered_no_categories', 0)}",
+        f"- Sin provincia excluidas del límite: {stats.get('excluded_without_province', 0)}",
         f"- Fuera del límite (`--max-candidates`): {stats['limited_out']}",
         f"- Evaluadas (verificación de stream): {stats['evaluated']}",
         f"- Verificadas OK: {stats['verified']}",
         f"- Con error de verificación: {stats['failed']}",
-        f"- Sin provincia reconocida: {stats['without_province']}",
+        f"- Posibles duplicadas por nombre con stream distinto (entre las evaluadas): {stats.get('possible_duplicates', 0)}",
+        f"- Sin provincia reconocida entre las evaluadas: {stats.get('without_province', 0)}",
         "",
     ]
+    if stats.get("excluded_without_province"):
+        lines.insert(-1, "")
+        lines.insert(
+            -1,
+            "Las candidatas sin provincia no consumen `--max-candidates`; usar "
+            "`--include-without-province` para verificarlas.",
+        )
 
     by_source = stats.get("raw_by_source") or {}
     if by_source:
@@ -326,8 +350,8 @@ def _discover_report(doc: dict) -> str:
     lines += [f"## Candidatas verificadas ({len(verified)})", ""]
     if verified:
         lines += [
-            "| # | Nombre | Provincia | Ciudad | Fuentes | Categorías | Stream | Codec | Bitrate |",
-            "|---:|---|---|---|---|---|---|---|---|",
+            "| # | Nombre | Provincia | Ciudad | Logo | Fuentes | Categorías | Nota | Stream | Codec | Bitrate |",
+            "|---:|---|---|---|---|---|---|---|---|---|---|",
         ]
         for index, candidate in enumerate(verified, 1):
             verification = candidate["verification"]
@@ -348,8 +372,10 @@ def _discover_report(doc: dict) -> str:
                 _md(candidate.get("name")),
                 _md(province_text),
                 _md(candidate.get("city") or "—"),
+                "sí" if clean_text(candidate.get("image")).startswith("https://") else "—",
                 _md(", ".join(candidate.get("sources") or []) or "—"),
                 _md(", ".join(candidate.get("categories") or []) or "—"),
+                "⚠ posible duplicada" if candidate.get("possible_duplicate") else "—",
                 _md(stream_text),
                 _md(verification.get("codec") or "—"),
                 _md(bitrate),
@@ -381,8 +407,41 @@ def _discover_report(doc: dict) -> str:
         lines.append("Todas las candidatas evaluadas respondieron OK.")
     lines.append("")
 
+    possible = [c for c in candidates if c.get("possible_duplicate")]
+    lines += [
+        f"## Posibles duplicadas por nombre con stream distinto ({len(possible)})",
+        "",
+        "No se descartan automáticamente: `apply` las omite salvo que se pase "
+        "`--include-name-duplicates`.",
+        "",
+    ]
+    if possible:
+        shown = possible[:100]
+        lines += [
+            "| Nombre | Provincia | Verificación | Stream | Motivo |",
+            "|---|---|---|---|---|",
+        ]
+        for candidate in shown:
+            verification = candidate.get("verification") or {}
+            status = "OK" if verification.get("ok") else (
+                (verification.get("error") or "error")
+            )
+            fields = [
+                _md(candidate.get("name")),
+                _md(candidate.get("province_dir") or candidate.get("raw_province") or "—"),
+                _md(status),
+                _md(candidate.get("stream") or "—"),
+                _md(candidate.get("possible_duplicate") or "—"),
+            ]
+            lines.append("| " + " | ".join(fields) + " |")
+        if len(possible) > len(shown):
+            lines += ["", f"… y {len(possible) - len(shown)} más en `candidates.json`."]
+    else:
+        lines.append("Sin posibles duplicadas por nombre.")
+    lines.append("")
+
     duplicates = doc.get("duplicates") or []
-    lines += [f"## Duplicados descartados ({len(duplicates)})", ""]
+    lines += [f"## Duplicados descartados por stream ({len(duplicates)})", ""]
     if duplicates:
         shown = duplicates[:100]
         lines += [
@@ -401,7 +460,7 @@ def _discover_report(doc: dict) -> str:
         if len(duplicates) > len(shown):
             lines += ["", f"… y {len(duplicates) - len(shown)} duplicados más en `candidates.json`."]
     else:
-        lines.append("Sin duplicados.")
+        lines.append("Sin duplicados de stream.")
     lines.append("")
     return "\n".join(lines)
 
@@ -429,12 +488,45 @@ def cmd_discover(args: argparse.Namespace) -> int:
         f"(duplicadas descartadas: {len(duplicates)})"
     )
 
+    filtered_no_image = 0
+    filtered_no_categories = 0
+    pool: list[dict] = []
+    for candidate in accepted:
+        if args.require_image and not clean_text(candidate.get("image")).startswith("https://"):
+            filtered_no_image += 1
+            continue
+        if args.require_categories and not candidate.get("categories"):
+            filtered_no_categories += 1
+            continue
+        pool.append(candidate)
+
+    excluded_without_province = 0
+    if not args.include_without_province:
+        with_province = [c for c in pool if c.get("province_dir")]
+        excluded_without_province = len(pool) - len(with_province)
+        pool = with_province
+
+    # Las posibles duplicadas van al final: si el límite recorta, primero se
+    # verifican las candidatas sin conflicto de nombre.
+    pool.sort(
+        key=lambda candidate: (
+            1 if candidate.get("possible_duplicate") else 0,
+            _candidate_sort_key(candidate),
+        )
+    )
+
+    print(
+        f"[discover] verificables: {len(pool)} "
+        f"(sin imagen: {filtered_no_image}, sin categorías: {filtered_no_categories}, "
+        f"sin provincia excluidas: {excluded_without_province})"
+    )
+
     limited_out = 0
-    if args.max_candidates and args.max_candidates > 0 and len(accepted) > args.max_candidates:
-        limited_out = len(accepted) - args.max_candidates
-        selected = accepted[: args.max_candidates]
+    if args.max_candidates and args.max_candidates > 0 and len(pool) > args.max_candidates:
+        limited_out = len(pool) - args.max_candidates
+        selected = pool[: args.max_candidates]
     else:
-        selected = accepted
+        selected = pool
 
     print(f"[discover] verificando {len(selected)} candidatas...")
     results = verify_many(
@@ -453,15 +545,26 @@ def cmd_discover(args: argparse.Namespace) -> int:
         "merged_candidates": len(merged),
         "duplicates_removed": len(duplicates),
         "eligible": len(accepted),
+        "filtered_no_image": filtered_no_image,
+        "filtered_no_categories": filtered_no_categories,
+        "excluded_without_province": excluded_without_province,
         "limited_out": limited_out,
         "evaluated": len(selected),
         "verified": verified_count,
         "failed": len(selected) - verified_count,
+        "possible_duplicates": sum(1 for c in selected if c.get("possible_duplicate")),
         "without_province": sum(1 for c in selected if not c.get("province_dir")),
         "raw_by_source": dict(sorted(by_source.items())),
     }
     doc = {
         "generated_at": _iso_now(),
+        "filters": {
+            "max_candidates": args.max_candidates,
+            "sources": only or [],
+            "require_image": bool(args.require_image),
+            "require_categories": bool(args.require_categories),
+            "include_without_province": bool(args.include_without_province),
+        },
         "stats": stats,
         "candidates": selected,
         "duplicates": duplicates,
@@ -821,7 +924,7 @@ def cmd_apply(args: argparse.Namespace) -> int:
         if not isinstance(original, dict):
             skipped.append({"name": "", "reason": "candidata inválida"})
             continue
-        name = clean_text(original.get("name"))
+        name = clean_station_name(original.get("name"))
         verification = original.get("verification") or {}
         is_verified = bool(verification.get("ok")) or original.get("verified") is True
 
@@ -871,15 +974,38 @@ def cmd_apply(args: argparse.Namespace) -> int:
             skipped.append({"name": name, "reason": "stream inválido"})
             continue
 
+        image = clean_text(original.get("image"))
+        if not image.startswith("https://"):
+            image = ""
+        if args.require_image and not image:
+            skipped.append({"name": name, "reason": "sin imagen"})
+            continue
+        categories = _normalize_candidate_categories(original.get("categories"))
+        if args.require_categories and not categories:
+            skipped.append({"name": name, "reason": "sin categorías"})
+            continue
+
         duplicate_probe = {
             "name": name,
             "stream": stream or chosen_stream,
             "resolved_url": chosen_stream,
             "province_dir": province_dir,
         }
-        reason = duplicate_reason(duplicate_probe, index)
-        if reason:
-            skipped.append({"name": name, "reason": f"duplicada: {reason}"})
+        stream_reason = stream_duplicate_reason(duplicate_probe, index)
+        if stream_reason:
+            skipped.append({"name": name, "reason": f"duplicada: {stream_reason}"})
+            continue
+        name_reason = name_duplicate_reason(duplicate_probe, index)
+        if name_reason and not args.include_name_duplicates:
+            skipped.append(
+                {
+                    "name": name,
+                    "reason": (
+                        f"posible duplicada: {name_reason} "
+                        "(usar --include-name-duplicates para incluirla)"
+                    ),
+                }
+            )
             continue
 
         zones = get_zones(province_dir)
@@ -908,13 +1034,9 @@ def cmd_apply(args: argparse.Namespace) -> int:
         city = clean_text(original.get("city")) or (
             "CABA" if province_dir == "caba" else province_name
         )
-        image = clean_text(original.get("image"))
-        if not image.startswith("https://"):
-            image = ""
         web = clean_text(original.get("web"))
         if not web.startswith(("http://", "https://")):
             web = ""
-        categories = _normalize_candidate_categories(original.get("categories"))
 
         new_id = unique_id(province_dir, name, index["ids"])
         item = {
@@ -933,10 +1055,9 @@ def cmd_apply(args: argparse.Namespace) -> int:
         if stream:
             index["streams"].add(stream_key(stream))
         index["streams"].add(stream_key(chosen_stream))
-        candidate_name_key = name_key(name)
-        if candidate_name_key:
-            index["names_by_dir"].setdefault(province_dir, []).append(candidate_name_key)
-            index["names_global"].append(candidate_name_key)
+        if name:
+            index["names_by_dir"].setdefault(province_dir, []).append(name)
+            index["names_global"].append(name)
 
         added.append(
             {
@@ -1038,6 +1159,21 @@ def _build_parser() -> argparse.ArgumentParser:
         default=6,
         help="Timeout por stream en segundos (default: 6).",
     )
+    discover.add_argument(
+        "--require-image",
+        action="store_true",
+        help="Descarta candidatas sin imagen https válida antes de verificar.",
+    )
+    discover.add_argument(
+        "--require-categories",
+        action="store_true",
+        help="Descarta candidatas sin categorías reconocidas antes de verificar.",
+    )
+    discover.add_argument(
+        "--include-without-province",
+        action="store_true",
+        help="Incluye candidatas sin provincia en la verificación (por defecto se excluyen del límite).",
+    )
 
     check = subparsers.add_parser(
         "check", help="Chequea la salud de los streams del catálogo actual."
@@ -1109,6 +1245,24 @@ def _build_parser() -> argparse.ArgumentParser:
         "--default-province-dir",
         default="",
         help="Carpeta destino para candidatas sin provincia (ej. caba).",
+    )
+    apply_parser.add_argument(
+        "--require-image",
+        action="store_true",
+        help="Omite candidatas sin imagen https válida.",
+    )
+    apply_parser.add_argument(
+        "--require-categories",
+        action="store_true",
+        help="Omite candidatas sin categorías reconocidas.",
+    )
+    apply_parser.add_argument(
+        "--include-name-duplicates",
+        action="store_true",
+        help=(
+            "Incluye candidatas con nombre similar pero stream distinto "
+            "(por defecto se omiten como posibles duplicadas)."
+        ),
     )
     return parser
 

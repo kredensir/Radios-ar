@@ -24,7 +24,8 @@ La única fuente con dependencias opcionales es `radios_argentinas`
 
 ```bash
 # 1. Descubrir, deduplicar y verificar candidatas
-python -m tools.run discover --out-dir candidates --max-candidates 200
+python -m tools.run discover --out-dir candidates --max-candidates 200 \
+  --require-image --require-categories
 
 # 2. Revisar candidates/report.md y candidates/candidates.json
 #    (candidatas verificadas, fallidas, duplicados y errores de fuentes)
@@ -33,7 +34,8 @@ python -m tools.run discover --out-dir candidates --max-candidates 200
 python -m tools.run apply candidates/candidates.json --dry-run
 
 # 4. Aplicar sólo las verificadas OK
-python -m tools.run apply candidates/candidates.json --only-verified
+python -m tools.run apply candidates/candidates.json --only-verified \
+  --require-image --require-categories
 
 # 5. Revisar el diff y commitear / abrir PR
 git diff
@@ -64,6 +66,9 @@ verifica los streams.
 | `--config` | `tools/sources.json` | Ruta alternativa de configuración. |
 | `--workers` | `16` | Hilos de verificación. |
 | `--timeout` | `6` | Timeout por stream en segundos. |
+| `--require-image` | desactivado | Descarta candidatas sin imagen `https://` válida antes de verificar. |
+| `--require-categories` | desactivado | Descarta candidatas sin categorías reconocidas antes de verificar. |
+| `--include-without-province` | desactivado | Incluye candidatas sin provincia en la verificación (por defecto se excluyen del límite). |
 
 Detalles:
 
@@ -72,14 +77,33 @@ Detalles:
   `radio_browser > gist_tsv > myradioenvivo > generic_html > radios_argentinas`.
   Se conserva la candidata de mayor prioridad y se completan huecos (imagen,
   provincia, ciudad, web, categorías, fuentes) con las demás.
-- **Deduplicación** contra el catálogo y contra la propia tanda: URL de stream
-  ya existente o nombre similar (`name_key`, coincidencia exacta o contenida
-  con límite de palabras) en la misma provincia; si la candidata no tiene
-  provincia se compara contra todo el catálogo. Los descartes quedan en
-  `duplicates` y en el reporte.
-- **Orden y límite**: primero candidatas con provincia reconocida, luego
-  prioridad de fuente, clicks/votes de Radio-Browser y nombre. El límite se
-  aplica después de deduplicar.
+- **Limpieza de nombres**: `clean_station_name` quita metadatos pegados por las
+  fuentes (país, `(AAC Stream)`, eslóganes o ubicación tras ` - `, códigos de
+  llamada/frecuencia) sin tocar el nombre si no hay sufijos claros. Se aplica
+  al fusionar y al aplicar, y es idempotente.
+- **Deduplicación**: la identidad principal es la **URL de stream**
+  normalizada (`stream_key`). Si un stream ya existe en el catálogo o en la
+  tanda, la candidata se descarta (`duplicates`, sección "Duplicados
+  descartados por stream").
+- **Mismo nombre con otro stream**: no se descarta en silencio. Se marca
+  `possible_duplicate` (sección "Posibles duplicadas por nombre con stream
+  distinto" del reporte) porque puede ser la misma emisora con otra URL o una
+  radio homónima distinta. Se verifica y se ordena al final (si el límite
+  recorta, primero van las candidatas sin conflicto), pero `apply` la omite
+  salvo `--include-name-duplicates`.
+- La comparación de nombres usa `name_key` (exacto o contenido con límite de
+  palabras), variedades sin frecuencia (`FM 99.9`, `AM 750`, `LRA7`, etc.) y
+  typos de una letra en marcas de una palabra (`Radio Disney` vs
+  `Disnep FM 94.3`). Si ambas declaran frecuencias explícitas distintas no se
+  marcan como posibles duplicadas (permite repetidoras como las de Radio
+  UNER). En `buenosaires` también se compara contra `caba` y viceversa (AMBA);
+  si la candidata no tiene provincia se compara contra todo el catálogo.
+- **Sin provincia**: por defecto las candidatas sin `province_dir` no se
+  verifican ni consumen `--max-candidates` (se cuentan en el resumen). Usar
+  `--include-without-province` para incluirlas.
+- **Orden y límite**: primero candidatas con provincia, imagen `https://`,
+  categorías y stream `https://`; luego prioridad de fuente, clicks/votes de
+  Radio-Browser y nombre. El límite se aplica después de deduplicar y filtrar.
 - **Verificación**: adjunta `verification` (ok, status, error, content_type,
   codec, bitrate, icy, final_url, checked_url, elapsed_ms), `verified` y
   `resolved_url`. Las candidatas con error también se guardan en
@@ -87,8 +111,9 @@ Detalles:
 - **`resolved_url`** sólo difiere de `stream` cuando se resolvió un `.pls` o
   `.m3u`. Si un `.m3u8` o un stream redirige por HTTP a una URL con token
   temporal, se conserva la URL original de la fuente.
-- `report.md` incluye resumen, candidatas verificadas, candidatas con error y
-  duplicados descartados.
+- `report.md` incluye resumen, candidatas verificadas (con nota si son posibles
+  duplicadas), candidatas con error, posibles duplicadas por nombre con stream
+  distinto y duplicados descartados por stream.
 
 ## `check`
 
@@ -123,10 +148,17 @@ Inserta candidatas desde un JSON (normalmente `candidates.json`) en el
 | `--province` | todas | Limita la aplicación a una provincia. |
 | `--zone` | automático | Zona destino. Si se omite: si el archivo tiene una sola zona, usa esa; si tiene varias, usa `"Otras"`. |
 | `--default-province-dir` | — | Carpeta destino para candidatas sin provincia (por ejemplo `caba`). |
+| `--require-image` | desactivado | Omite candidatas sin imagen `https://` válida. |
+| `--require-categories` | desactivado | Omite candidatas sin categorías reconocidas. |
+| `--include-name-duplicates` | desactivado | Incluye candidatas con nombre similar a una existente pero stream distinto. |
 
 Reglas de aplicación:
 
-- Revalida duplicados (stream y nombre) contra el catálogo del momento.
+- Revalida duplicados contra el catálogo del momento: descarta streams ya
+  existentes y, por defecto, omite las candidatas con nombre similar pero
+  stream distinto (incluyendo AMBA y nombres sin frecuencia) como posibles
+  duplicadas; usar `--include-name-duplicates` para forzarlas. Aplica la misma
+  limpieza de nombre que `discover`.
 - `id`: `<carpeta>-<slug-del-nombre>`, con sufijo `-2`, `-3`, … si ya existe.
 - Campos del ítem: `id`, `name`, `image`, `city`, `province`, `stream`,
   `categories` y `web` sólo si es una URL `http(s)://`.
@@ -246,10 +278,12 @@ que las categorías de las candidatas son las mismas que entiende la app:
 ## Workflows
 
 - `.github/workflows/radios-crawl.yml`: corre los lunes 06:17 UTC o a mano
-  (`max_candidates`, `sources`, `dry_run`). Ejecuta `discover`, aplica las
-  verificadas con `apply --only-verified` y, si hubo cambios reales en
-  `*/data/radios.json`, abre/actualiza un PR desde la rama `radios/crawl` con
-  el catálogo modificado, `candidates/candidates.json` y `candidates/report.md`.
+  (`max_candidates`, `sources`, `dry_run`). Ejecuta `discover` con
+  `--require-image --require-categories`, aplica las verificadas con
+  `apply --only-verified --require-image --require-categories` y, si hubo
+  cambios reales en `*/data/radios.json`, abre/actualiza un PR desde la rama
+  `radios/crawl` con el catálogo modificado, `candidates/candidates.json` y
+  `candidates/report.md`.
   Si no hay radios nuevas (o con `dry_run`), no abre PR: el reporte queda en el
   step summary y como artifact. **No mergea nunca solo**: el merge del PR es la
   aprobación humana. Requiere que el repo permita crear PRs con `GITHUB_TOKEN`
@@ -266,9 +300,13 @@ que las categorías de las candidatas son las mismas que entiende la app:
 - `myradioenvivo` no aporta provincia/ciudad en el listado y el detalle no se
   scrapea; revisar antes de aplicar con `--default-province-dir`.
 - Los metadatos de Radio-Browser (nombres, `state`, favicons) pueden ser
-  imprecisos; el PR se revisa antes de mergear.
-- Candidatas sin logo quedan con `image: ""` y muchas sin categorías; la app
-  muestra su placeholder y no las lista en filtros temáticos.
+  imprecisos; la limpieza de nombres es heurística y el PR se revisa antes de
+  mergear.
+- Sin `--require-image` / `--require-categories` las candidatas sin logo quedan
+  con `image: ""` y sin categorías; la app muestra su placeholder y no las
+  lista en filtros temáticos. El workflow de crawl usa ambos filtros para
+  mantener la consistencia del catálogo (todos los ítems existentes tienen
+  imagen y categorías).
 - `check` también revisa ítems `type: "tv"` (sus `stream`/`stream_N` son HLS).
 - En Windows, `prefer_ipv4()` evita timeouts por resolución IPv6 lenta.
 

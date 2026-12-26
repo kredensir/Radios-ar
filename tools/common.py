@@ -6,6 +6,7 @@ import html
 import json
 import re
 import unicodedata
+from functools import lru_cache
 from pathlib import Path
 from urllib.parse import urlsplit, urlunsplit
 
@@ -123,6 +124,13 @@ PROVINCES: dict[str, tuple[str, list[str]]] = {
 
 CABA_CITY = "CABA"
 
+# Buenos Aires (provincia) y CABA comparten el área metropolitana: una radio
+# de AMBA no debería quedar duplicada en las dos carpetas.
+AMBA_NEIGHBORS: dict[str, tuple[str, ...]] = {
+    "buenosaires": ("buenosaires", "caba"),
+    "caba": ("caba", "buenosaires"),
+}
+
 
 def clean_text(value: object) -> str:
     if value is None:
@@ -229,6 +237,217 @@ def names_match(a: str, b: str) -> bool:
     return False
 
 
+_FREQUENCY_TEXT_RE = re.compile(
+    r"(?i)(?<![a-z0-9])(?:"
+    r"(?:fm|am|mhz|khz)\s*\d{1,4}(?:[.,]\d{1,2})?"
+    r"|\d{1,4}(?:[.,]\d{1,2})?\s*(?:mhz|khz|fm|am)"
+    r")(?![a-z0-9]|\.[a-z])"
+)
+_CALLSIGN_RE = re.compile(
+    r"(?i)(?<![a-z0-9])(?:lr[a-z]|lu|lv|lt|lq)\s*\d{1,4}(?![a-z0-9])"
+)
+_FREQ_BAND_FIRST_RE = re.compile(
+    r"(?i)(?<![a-z0-9])(fm|am)\s*(\d{1,4}(?:[.,]\d{1,2})?)(?![a-z0-9]|\.[a-z])"
+)
+_FREQ_BAND_LAST_RE = re.compile(
+    r"(?i)(?<![a-z0-9])(\d{1,4}(?:[.,]\d{1,2})?)\s*(mhz|khz|fm|am)(?![a-z0-9]|\.[a-z])"
+)
+_FREQ_DECIMAL_RE = re.compile(r"(?<!\d)(\d{1,3}[.,]\d{1,2})(?!\d)")
+
+
+@lru_cache(maxsize=1)
+def _province_terms() -> tuple[str, ...]:
+    terms = {"argentina"}
+    for slug, (province_name, aliases) in PROVINCES.items():
+        terms.add(normalize_text(province_name))
+        terms.add(slug)
+        terms.update(normalize_text(alias) for alias in aliases)
+    return tuple(sorted(terms, key=len, reverse=True))
+
+
+def _is_frequency_meta(segment: str) -> bool:
+    text = normalize_text(segment)
+    return bool(_FREQUENCY_TEXT_RE.search(text) or _CALLSIGN_RE.search(text))
+
+
+def _is_location_meta(segment: str) -> bool:
+    text = normalize_text(segment)
+    for term in _province_terms():
+        if re.search(rf"(?<![a-z0-9]){re.escape(term)}(?![a-z0-9])", text):
+            return True
+    return False
+
+
+def clean_station_name(value: object) -> str:
+    """Limpia metadatos pegados al nombre por las fuentes (país, eslóganes).
+
+    Es una limpieza conservadora: no toca el nombre a menos que haya sufijos
+    claramente descriptivos (frecuencia, llamada, país/provincia) o que el
+    nombre sea muy largo con un guion separador.
+    """
+    text = clean_text(value)
+    if not text:
+        return ""
+    text = text.replace("–", "-").replace("—", "-")
+    text = re.sub(r"\s*\(argentina\)\s*", " ", text, flags=re.IGNORECASE)
+    text = re.sub(
+        r"\s*\((?:aac(?:\s+stream)?|mp3|ogg|opus|hls|stream|en vivo)\)\s*$",
+        "",
+        text,
+        flags=re.IGNORECASE,
+    )
+    text = re.sub(r"\s*,\s*argentina\s*$", "", text, flags=re.IGNORECASE)
+    segments = [
+        segment.strip()
+        for segment in re.split(r"\s+-\s+", text)
+        if segment.strip()
+    ]
+    if len(segments) > 1:
+        head = segments[0]
+        head_key = name_key(head)
+        head_ok = (
+            len(re.findall(r"[A-Za-zÁÉÍÓÚÜÑáéíóúüñ]", head)) >= 2
+            and head_key not in {"radio", "fm", "am", "la", "el"}
+        )
+        if head_ok:
+            freq_index = next(
+                (
+                    index
+                    for index, segment in enumerate(segments)
+                    if index > 0 and _is_frequency_meta(segment)
+                ),
+                None,
+            )
+            head_has_frequency = _is_frequency_meta(segments[0]) or bool(
+                frequency_tokens(segments[0])
+            )
+            if freq_index is not None:
+                # Conserva identificadores previos a la frecuencia, p. ej.
+                # "Radio Universidad - UNLP - AM 1390" -> "Radio Universidad - UNLP".
+                text = " - ".join(segments[:freq_index])
+            elif (
+                len(text) > 35
+                or head_has_frequency
+                or any(_is_location_meta(segment) for segment in segments[1:])
+            ):
+                text = head
+    text = clean_text(text)
+    return re.sub(r"[\s,;:\-]+$", "", text)
+
+
+def _frequency_token(band: str, raw: str) -> str:
+    try:
+        value = float(raw.replace(",", "."))
+    except ValueError:
+        return ""
+    band = band.lower()
+    if band in ("", "fm", "mhz"):
+        return f"{value:g}" if 76.0 <= value <= 108.0 else ""
+    if band in ("am", "khz"):
+        return f"{value:g}" if 530.0 <= value <= 1710.0 else ""
+    return ""
+
+
+def frequency_tokens(name: object) -> frozenset[str]:
+    """Extrae frecuencias explícitas (FM 99.9, AM 750, 91.3) de un nombre."""
+    text = normalize_text(name)
+    tokens: set[str] = set()
+
+    def add(band: str, raw: str) -> None:
+        token = _frequency_token(band, raw)
+        if token:
+            tokens.add(token)
+
+    for match in _FREQ_BAND_FIRST_RE.finditer(text):
+        add(match.group(1), match.group(2))
+    for match in _FREQ_BAND_LAST_RE.finditer(text):
+        add(match.group(2), match.group(1))
+    for match in _FREQ_DECIMAL_RE.finditer(text):
+        add("", match.group(1))
+    return frozenset(tokens)
+
+
+def _strip_frequency_for_key(name: str) -> str:
+    text = normalize_text(name)
+
+    def repl_band_first(match: re.Match[str]) -> str:
+        return " " if _frequency_token(match.group(1), match.group(2)) else match.group(0)
+
+    def repl_band_last(match: re.Match[str]) -> str:
+        return " " if _frequency_token(match.group(2), match.group(1)) else match.group(0)
+
+    def repl_decimal(match: re.Match[str]) -> str:
+        return " " if _frequency_token("", match.group(1)) else match.group(0)
+
+    text = _FREQ_BAND_FIRST_RE.sub(repl_band_first, text)
+    text = _FREQ_BAND_LAST_RE.sub(repl_band_last, text)
+    text = _FREQ_DECIMAL_RE.sub(repl_decimal, text)
+    text = _CALLSIGN_RE.sub(" ", text)
+    text = re.sub(r"[^a-z0-9]+", " ", text).strip()
+    return re.sub(r"\s+", " ", text)
+
+
+@lru_cache(maxsize=None)
+def _name_traits(name: str) -> tuple[str, frozenset[str], frozenset[str]]:
+    raw_key = name_key(name)
+    base = _strip_frequency_for_key(name)
+    brands: set[str] = set()
+    if base:
+        brands.add(base)
+        simplified = re.sub(r"^(?:(?:radio|fm|am)\s+)+", "", base).strip()
+        simplified = re.sub(r"\s+(?:online|en vivo)$", "", simplified).strip()
+        if len(simplified) >= 3:
+            brands.add(simplified)
+    return raw_key, frozenset(brands), frequency_tokens(name)
+
+
+_GENERIC_BRAND_KEYS = {
+    "radio",
+    "fm",
+    "am",
+    "online",
+    "en vivo",
+    "radio online",
+    "radio fm",
+    "radio am",
+}
+
+
+def _brands_match(a: str, b: str) -> bool:
+    if not a or not b:
+        return False
+    if a == b:
+        return len(a) >= 3 and a not in _GENERIC_BRAND_KEYS
+    # Typo de una sola letra en una marca de una sola palabra (p. ej.
+    # "Disney" vs "Disnep"): misma longitud y una única sustitución.
+    if (
+        len(a) == len(b) >= 5
+        and " " not in a
+        and a not in _GENERIC_BRAND_KEYS
+        and b not in _GENERIC_BRAND_KEYS
+    ):
+        return sum(left != right for left, right in zip(a, b)) <= 1
+    return False
+
+
+def _names_duplicate(candidate_name: str, existing_name: str) -> bool:
+    cand_raw, cand_brands, cand_freqs = _name_traits(candidate_name)
+    existing_raw, existing_brands, existing_freqs = _name_traits(existing_name)
+    if not cand_raw or not existing_raw:
+        return False
+    # Dos frecuencias explícitas distintas son emisoras distintas (p. ej.
+    # las distintas repetidoras de Radio UNER en Entre Ríos).
+    if cand_freqs and existing_freqs and cand_freqs.isdisjoint(existing_freqs):
+        return False
+    if names_match(cand_raw, existing_raw):
+        return True
+    for brand in cand_brands:
+        for existing_brand in existing_brands:
+            if _brands_match(brand, existing_brand):
+                return True
+    return False
+
+
 def data_files(root: Path = REPO_ROOT) -> list[Path]:
     return sorted(root.glob("*/data/radios.json"))
 
@@ -272,10 +491,10 @@ def build_catalog_index(entries: list[dict]) -> dict:
                 sk = stream_key(value)
                 if sk:
                     streams.add(sk)
-        nk = name_key(item.get("name", ""))
-        if nk:
-            names_by_dir.setdefault(entry["province_dir"], []).append(nk)
-            names_global.append(nk)
+        name = clean_text(item.get("name", ""))
+        if name:
+            names_by_dir.setdefault(entry["province_dir"], []).append(name)
+            names_global.append(name)
     return {
         "streams": streams,
         "names_by_dir": names_by_dir,
@@ -284,24 +503,37 @@ def build_catalog_index(entries: list[dict]) -> dict:
     }
 
 
-def duplicate_reason(candidate: dict, index: dict) -> str | None:
+def stream_duplicate_reason(candidate: dict, index: dict) -> str | None:
     for key in ("stream", "resolved_url"):
         value = candidate.get(key)
         if value and stream_key(value) in index["streams"]:
             return "stream ya existe en el catálogo"
-    nk = name_key(candidate.get("name", ""))
-    if not nk:
+    return None
+
+
+def name_duplicate_reason(candidate: dict, index: dict) -> str | None:
+    candidate_name = clean_text(candidate.get("name", ""))
+    if not candidate_name:
         return None
     province_dir = candidate.get("province_dir") or ""
     if province_dir:
-        for existing in index["names_by_dir"].get(province_dir, []):
-            if names_match(nk, existing):
-                return f"nombre similar ya existe en {province_dir}"
+        for scope_dir in AMBA_NEIGHBORS.get(province_dir, (province_dir,)):
+            for existing in index["names_by_dir"].get(scope_dir, []):
+                if _names_duplicate(candidate_name, existing):
+                    if scope_dir != province_dir:
+                        return f"nombre similar a «{existing}» en {scope_dir} (AMBA)"
+                    return f"nombre similar a «{existing}» en {province_dir}"
     else:
         for existing in index["names_global"]:
-            if names_match(nk, existing):
-                return "nombre similar ya existe en el catálogo"
+            if _names_duplicate(candidate_name, existing):
+                return f"nombre similar a «{existing}» en el catálogo"
     return None
+
+
+def duplicate_reason(candidate: dict, index: dict) -> str | None:
+    return stream_duplicate_reason(candidate, index) or name_duplicate_reason(
+        candidate, index
+    )
 
 
 def unique_id(province_dir: str, name: str, existing_ids: set[str]) -> str:

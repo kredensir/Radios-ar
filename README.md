@@ -20,10 +20,12 @@ con caché de ~24 h).
 ## Uso rápido del pipeline
 
 ```bash
-python -m tools.run discover --out-dir candidates --max-candidates 200
+python -m tools.run discover --out-dir candidates --max-candidates 200 \
+  --require-image --require-categories
 # revisar candidates/report.md
 python -m tools.run apply candidates/candidates.json --dry-run
-python -m tools.run apply candidates/candidates.json --only-verified
+python -m tools.run apply candidates/candidates.json --only-verified \
+  --require-image --require-categories
 ```
 
 El núcleo no requiere dependencias externas (Python 3.10+). La fuente opcional

@@ -46,7 +46,7 @@ jobs:
           MAX_CANDIDATES: ${{ inputs.max_candidates || '100' }}
           SOURCES: ${{ inputs.sources || '' }}
         run: |
-          args=(--out-dir candidates --max-candidates "$MAX_CANDIDATES" --workers 24 --timeout 6)
+          args=(--out-dir candidates --max-candidates "$MAX_CANDIDATES" --workers 24 --timeout 6 --require-image --require-categories)
           if [ -n "$SOURCES" ]; then
             args+=(--sources "$SOURCES")
           fi
@@ -54,7 +54,7 @@ jobs:
 
       - name: Aplicar candidatas verificadas al catálogo
         if: ${{ inputs.dry_run != true }}
-        run: python -m tools.run apply candidates/candidates.json --only-verified
+        run: python -m tools.run apply candidates/candidates.json --only-verified --require-image --require-categories
 
       - name: Detectar cambios en el catálogo
         id: changes
@@ -100,7 +100,8 @@ jobs:
 
             - Reporte completo: `candidates/report.md`
             - Datos de candidatas (incluye fallidas y duplicados): `candidates/candidates.json`
-            - Catálogo modificado: `*/data/radios.json` (sólo candidatas verificadas OK y con provincia reconocida)
+            - Catálogo modificado: `*/data/radios.json` (sólo candidatas verificadas OK, con provincia reconocida, imagen https y categorías)
+            - Las candidatas con nombre similar a una radio existente pero stream distinto quedan en `candidates/report.md` como "posibles duplicadas" y no se aplican automáticamente.
 
             ### Cómo revisar
 
