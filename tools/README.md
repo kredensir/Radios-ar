@@ -85,10 +85,15 @@ Detalles:
   fuentes (país, `(AAC Stream)`, eslóganes o ubicación tras ` - `, códigos de
   llamada/frecuencia) sin tocar el nombre si no hay sufijos claros. Se aplica
   al fusionar y al aplicar, y es idempotente.
-- **Deduplicación**: la identidad principal es la **URL de stream**
-  normalizada (`stream_key`). Si un stream ya existe en el catálogo o en la
-  tanda, la candidata se descarta (`duplicates`, sección "Duplicados
-  descartados por stream").
+- **Deduplicación por provincia**: la identidad principal es la **URL de
+  stream** normalizada (`stream_key`). Si un stream ya existe en el catálogo
+  de la misma provincia o en la tanda, la candidata se descarta (`duplicates`,
+  sección "Duplicados descartados por stream"). Si el mismo stream aparece en
+  otra provincia distinta, se acepta: una misma radio puede replicarse para la
+  app dedicada a esa provincia. `buenosaires` y `caba` comparten alcance AMBA
+  (se tratan como la misma área), por lo que un stream existente en una de las
+  dos se descarta en la otra. Las candidatas sin provincia se comparan contra
+  todo el catálogo.
 - **Mismo nombre con otro stream**: no se descarta en silencio. Se marca
   `possible_duplicate` (sección "Posibles duplicadas por nombre con stream
   distinto" del reporte) porque puede ser la misma emisora con otra URL o una
@@ -100,8 +105,10 @@ Detalles:
   typos de una letra en marcas de una palabra (`Radio Disney` vs
   `Disnep FM 94.3`). Si ambas declaran frecuencias explícitas distintas no se
   marcan como posibles duplicadas (permite repetidoras como las de Radio
-  UNER). En `buenosaires` también se compara contra `caba` y viceversa (AMBA);
-  si la candidata no tiene provincia se compara contra todo el catálogo.
+  UNER). La comparación también es por provincia: en `buenosaires` se compara
+  contra `caba` y viceversa (AMBA), pero el mismo nombre en otra provincia no
+  se marca como posible duplicada. Si la candidata no tiene provincia se
+  compara contra todo el catálogo.
 - **Sin provincia**: por defecto las candidatas sin `province_dir` no se
   verifican ni consumen `--max-candidates` (se cuentan en el resumen). Usar
   `--include-without-province` para incluirlas.
@@ -159,10 +166,12 @@ Inserta candidatas desde un JSON (normalmente `candidates.json`) en el
 Reglas de aplicación:
 
 - Revalida duplicados contra el catálogo del momento: descarta streams ya
-  existentes y, por defecto, omite las candidatas con nombre similar pero
-  stream distinto (incluyendo AMBA y nombres sin frecuencia) como posibles
-  duplicadas; usar `--include-name-duplicates` para forzarlas. Aplica la misma
-  limpieza de nombre que `discover`.
+  existentes en la misma provincia (o en AMBA para `caba`/`buenosaires`) y
+  permite replicar el mismo stream en otras provincias. Por defecto omite las
+  candidatas con nombre similar pero stream distinto dentro de la misma
+  provincia/AMBA (incluyendo nombres sin frecuencia) como posibles duplicadas;
+  usar `--include-name-duplicates` para forzarlas. Aplica la misma limpieza de
+  nombre que `discover`.
 - `id`: `<carpeta>-<slug-del-nombre>`, con sufijo `-2`, `-3`, … si ya existe.
 - Campos del ítem: `id`, `name`, `image`, `city`, `province`, `stream`,
   `categories` y `web` sólo si es una URL `http(s)://`.

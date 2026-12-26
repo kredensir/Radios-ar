@@ -484,11 +484,13 @@ def load_catalog(root: Path = REPO_ROOT) -> list[dict]:
 
 def build_catalog_index(entries: list[dict]) -> dict:
     streams: set[str] = set()
+    streams_by_dir: dict[str, set[str]] = {}
     names_by_dir: dict[str, list[str]] = {}
     names_global: list[str] = []
     ids: set[str] = set()
     for entry in entries:
         item = entry["item"]
+        province_dir = entry.get("province_dir") or ""
         if item.get("id"):
             ids.add(str(item["id"]))
         for key, value in item.items():
@@ -496,12 +498,15 @@ def build_catalog_index(entries: list[dict]) -> dict:
                 sk = stream_key(value)
                 if sk:
                     streams.add(sk)
+                    if province_dir:
+                        streams_by_dir.setdefault(province_dir, set()).add(sk)
         name = clean_text(item.get("name", ""))
         if name:
-            names_by_dir.setdefault(entry["province_dir"], []).append(name)
+            names_by_dir.setdefault(province_dir, []).append(name)
             names_global.append(name)
     return {
         "streams": streams,
+        "streams_by_dir": streams_by_dir,
         "names_by_dir": names_by_dir,
         "names_global": names_global,
         "ids": ids,
@@ -509,10 +514,31 @@ def build_catalog_index(entries: list[dict]) -> dict:
 
 
 def stream_duplicate_reason(candidate: dict, index: dict) -> str | None:
+    candidate_dir = clean_text(candidate.get("province_dir"))
+    by_dir = index.get("streams_by_dir")
     for key in ("stream", "resolved_url"):
         value = candidate.get(key)
-        if value and stream_key(value) in index["streams"]:
-            return "stream ya existe en el catálogo"
+        if not value:
+            continue
+        sk = stream_key(value)
+        if not sk:
+            continue
+        if by_dir is None:
+            if sk in index.get("streams", set()):
+                return "stream ya existe en el catálogo"
+            continue
+        if not candidate_dir:
+            # Sin provincia no se puede acotar el alcance: se compara global.
+            if sk in index.get("streams", set()):
+                return "stream ya existe en el catálogo"
+            continue
+        for scope_dir in AMBA_NEIGHBORS.get(candidate_dir, (candidate_dir,)):
+            if sk in by_dir.get(scope_dir, set()):
+                if scope_dir != candidate_dir:
+                    return (
+                        f"stream ya existe en el catálogo de {scope_dir} (AMBA)"
+                    )
+                return f"stream ya existe en el catálogo de {scope_dir}"
     return None
 
 

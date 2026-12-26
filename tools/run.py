@@ -225,6 +225,9 @@ def _select_candidates(
     base = build_catalog_index(catalog_entries)
     work_index = {
         "streams": set(base["streams"]),
+        "streams_by_dir": {
+            key: set(value) for key, value in base["streams_by_dir"].items()
+        },
         "names_by_dir": {key: list(value) for key, value in base["names_by_dir"].items()},
         "names_global": list(base["names_global"]),
         "ids": set(base["ids"]),
@@ -254,7 +257,14 @@ def _select_candidates(
         else:
             candidate.pop("possible_duplicate", None)
         accepted.append(candidate)
-        work_index["streams"].add(stream_key(candidate.get("stream")))
+        stream_str = stream_key(candidate.get("stream"))
+        if stream_str:
+            work_index["streams"].add(stream_str)
+            candidate_dir = candidate.get("province_dir") or ""
+            if candidate_dir:
+                work_index["streams_by_dir"].setdefault(candidate_dir, set()).add(
+                    stream_str
+                )
         candidate_name = clean_text(candidate.get("name", ""))
         if candidate_name:
             province_dir = candidate.get("province_dir") or ""
@@ -908,6 +918,9 @@ def cmd_apply(args: argparse.Namespace) -> int:
     base_index = build_catalog_index(load_catalog())
     index = {
         "streams": set(base_index["streams"]),
+        "streams_by_dir": {
+            key: set(value) for key, value in base_index["streams_by_dir"].items()
+        },
         "names_by_dir": {
             key: list(value) for key, value in base_index["names_by_dir"].items()
         },
@@ -1065,9 +1078,12 @@ def cmd_apply(args: argparse.Namespace) -> int:
             item["web"] = web
         zone_obj["items"].append(item)
 
-        if stream:
-            index["streams"].add(stream_key(stream))
-        index["streams"].add(stream_key(chosen_stream))
+        for stream_value in (stream, chosen_stream):
+            sk = stream_key(stream_value)
+            if not sk:
+                continue
+            index["streams"].add(sk)
+            index["streams_by_dir"].setdefault(province_dir, set()).add(sk)
         if name:
             index["names_by_dir"].setdefault(province_dir, []).append(name)
             index["names_global"].append(name)
