@@ -1,0 +1,34 @@
+{
+  "radio_browser": {
+    "enabled": true,
+    "countries": ["AR"],
+    "limit": 10000,
+    "timeout": 30
+  },
+  "gist_tsv": {
+    "enabled": true,
+    "url": "https://gist.githubusercontent.com/camammoli/21ce6e3ba07486bcd16a28cda967f0d9/raw/radios_argentinas_mammoli.txt",
+    "timeout": 25
+  },
+  "myradioenvivo": {
+    "enabled": true,
+    "max_pages": 3,
+    "delay": 0.4,
+    "timeout": 20
+  },
+  "generic_html": {
+    "enabled": true,
+    "timeout": 20,
+    "sites": []
+  },
+  "radios_argentinas": {
+    "enabled": false,
+    "limit_radios": 50,
+    "limit_provinces": 0,
+    "max_pages": 20,
+    "timeout": 40,
+    "settle_delay": 2.0,
+    "concurrency": 2,
+    "headless": true
+  }
+}

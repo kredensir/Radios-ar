@@ -1,0 +1,1130 @@
+"""CLI principal de Radios-ar: discover, check y apply.
+
+Ejemplos:
+    python -m tools.run discover --out-dir candidates --max-candidates 200
+    python -m tools.run check --out-dir health --province caba
+    python -m tools.run apply candidates/candidates.json --dry-run
+"""
+
+from __future__ import annotations
+
+import argparse
+import json
+import re
+import sys
+from collections import Counter
+from datetime import datetime, timezone
+from pathlib import Path
+
+from tools.common import (
+    CATEGORY_STEMS,
+    PROVINCES,
+    REPO_ROOT,
+    build_catalog_index,
+    clean_text,
+    data_files,
+    duplicate_reason,
+    load_catalog,
+    name_key,
+    normalize_text,
+    resolve_province,
+    stream_key,
+    unique_id,
+)
+from tools.net import prefer_ipv4
+from tools.sources import DEFAULT_SOURCES, collect_candidates, load_config
+from tools.verify import verify_many
+
+
+# ---------------------------------------------------------------------------
+# utilidades generales
+# ---------------------------------------------------------------------------
+
+
+def _iso_now() -> str:
+    return datetime.now(timezone.utc).isoformat(timespec="seconds")
+
+
+def _write_json(path: Path, data: object) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    with open(path, "w", encoding="utf-8", newline="\n") as handle:
+        json.dump(data, handle, ensure_ascii=False, indent=2)
+        handle.write("\n")
+
+
+def _md(value: object) -> str:
+    text = "" if value is None else str(value)
+    return text.replace("|", "\\|").replace("\n", " ").strip()
+
+
+def _progress(label: str):
+    state = {"ok": 0}
+
+    def callback(done: int, total: int, _url: str, result: dict) -> None:
+        if result.get("ok"):
+            state["ok"] += 1
+        if done == total or done % 25 == 0:
+            print(f"[{label}] verificadas {done}/{total} (ok={state['ok']})")
+
+    return callback
+
+
+def _valid_province_dirs() -> set[str]:
+    return {path.parent.parent.name for path in data_files()}
+
+
+def _resolve_province_filter(value: str) -> str | None:
+    """Resuelve un slug de carpeta o nombre de provincia a la carpeta del catálogo."""
+    raw = clean_text(value)
+    if not raw:
+        return None
+    valid = _valid_province_dirs()
+    compact = re.sub(r"[^a-z0-9]+", "", normalize_text(raw))
+    for directory in valid:
+        if compact == directory:
+            return directory
+    slug, _province = resolve_province(raw)
+    if slug in valid:
+        return slug
+    return None
+
+
+def _source_rank(source: object) -> int:
+    name = clean_text(source).lower()
+    if name.startswith(("radio-browser", "radio_browser")):
+        return 0
+    if name.startswith("gist"):
+        return 1
+    if name.startswith("myradioenvivo"):
+        return 2
+    if name.startswith("generic"):
+        return 3
+    if name.startswith("radios-argentinas"):
+        return 4
+    return 5
+
+
+def _parse_sources(value: str | None) -> list[str] | None:
+    if not value:
+        return None
+    names = [part.strip() for part in value.split(",") if part.strip()]
+    if not names:
+        return None
+    unknown = [name for name in names if name not in DEFAULT_SOURCES]
+    if unknown:
+        raise ValueError(
+            f"fuente desconocida: {', '.join(unknown)} "
+            f"(válidas: {', '.join(DEFAULT_SOURCES)})"
+        )
+    return names
+
+
+# ---------------------------------------------------------------------------
+# discover
+# ---------------------------------------------------------------------------
+
+
+def _merge_candidates(raw_candidates: list[dict]) -> list[dict]:
+    """Fusiona candidatas que comparten URL de stream.
+
+    Gana la fuente de mayor prioridad (Radio-Browser > gist > myradioenvivo >
+    generic_html > radios_argentinas) y se completan los huecos con el resto.
+    """
+    ordered = sorted(
+        enumerate(raw_candidates),
+        key=lambda pair: (_source_rank(pair[1].get("source")), pair[0]),
+    )
+    merged: dict[str, dict] = {}
+    order: list[str] = []
+    for _index, original in ordered:
+        if not isinstance(original, dict):
+            continue
+        stream = clean_text(original.get("stream"))
+        if not stream.startswith(("http://", "https://")):
+            continue
+        key = stream_key(stream)
+        name = clean_text(original.get("name"))
+        if not key or not name:
+            continue
+
+        candidate = dict(original)
+        candidate["stream"] = stream
+        candidate["name"] = name
+        candidate["image"] = clean_text(original.get("image"))
+        candidate["city"] = clean_text(original.get("city"))
+        candidate["province"] = clean_text(original.get("province"))
+        candidate["raw_province"] = clean_text(original.get("raw_province"))
+        candidate["province_dir"] = clean_text(original.get("province_dir"))
+        candidate["web"] = clean_text(original.get("web"))
+        categories = list(original.get("categories") or [])
+        candidate["categories"] = list(dict.fromkeys(categories))
+        raw_sources = original.get("sources") or (
+            [original["source"]] if original.get("source") else []
+        )
+        candidate["sources"] = list(
+            dict.fromkeys(clean_text(source) for source in raw_sources if clean_text(source))
+        )
+        candidate["source"] = clean_text(original.get("source"))
+        candidate["source_id"] = clean_text(original.get("source_id"))
+        candidate["clicks"] = int(original.get("clicks") or 0)
+        candidate["votes"] = int(original.get("votes") or 0)
+
+        existing = merged.get(key)
+        if existing is None:
+            merged[key] = candidate
+            order.append(key)
+            continue
+
+        for field in (
+            "image",
+            "city",
+            "province",
+            "raw_province",
+            "province_dir",
+            "web",
+            "source_id",
+        ):
+            if not existing.get(field) and candidate.get(field):
+                existing[field] = candidate[field]
+        for category in candidate["categories"]:
+            if category not in existing["categories"]:
+                existing["categories"].append(category)
+        for source in candidate["sources"]:
+            if source not in existing["sources"]:
+                existing["sources"].append(source)
+        existing["clicks"] = max(existing["clicks"], candidate["clicks"])
+        existing["votes"] = max(existing["votes"], candidate["votes"])
+    return [merged[key] for key in order]
+
+
+def _candidate_sort_key(candidate: dict) -> tuple:
+    return (
+        0 if candidate.get("province_dir") else 1,
+        _source_rank(candidate.get("source")),
+        -int(candidate.get("clicks") or 0),
+        -int(candidate.get("votes") or 0),
+        name_key(candidate.get("name", "")),
+    )
+
+
+def _select_candidates(
+    merged: list[dict], catalog_entries: list[dict]
+) -> tuple[list[dict], list[dict]]:
+    base = build_catalog_index(catalog_entries)
+    work_index = {
+        "streams": set(base["streams"]),
+        "names_by_dir": {key: list(value) for key, value in base["names_by_dir"].items()},
+        "names_global": list(base["names_global"]),
+        "ids": set(base["ids"]),
+    }
+    accepted: list[dict] = []
+    duplicates: list[dict] = []
+    for candidate in sorted(merged, key=_candidate_sort_key):
+        reason = duplicate_reason(candidate, work_index)
+        if reason:
+            duplicates.append(
+                {
+                    "name": candidate.get("name", ""),
+                    "stream": candidate.get("stream", ""),
+                    "province_dir": candidate.get("province_dir", ""),
+                    "province": candidate.get("province", ""),
+                    "sources": candidate.get("sources", []),
+                    "reason": reason,
+                }
+            )
+            continue
+        accepted.append(candidate)
+        work_index["streams"].add(stream_key(candidate.get("stream")))
+        candidate_name_key = name_key(candidate.get("name", ""))
+        if candidate_name_key:
+            province_dir = candidate.get("province_dir") or ""
+            if province_dir:
+                work_index["names_by_dir"].setdefault(province_dir, []).append(
+                    candidate_name_key
+                )
+            work_index["names_global"].append(candidate_name_key)
+    return accepted, duplicates
+
+
+def _attach_verification(candidate: dict, result: dict | None) -> None:
+    if result is None:
+        result = {
+            "ok": False,
+            "status": None,
+            "error": "sin resultado de verificación",
+            "content_type": "",
+            "codec": "",
+            "bitrate": None,
+            "icy": False,
+            "icy_name": "",
+            "final_url": candidate.get("stream", ""),
+            "elapsed_ms": None,
+            "checked_url": candidate.get("stream", ""),
+        }
+    candidate["verification"] = result
+    stream = candidate.get("stream", "")
+    if result.get("ok"):
+        candidate["verified"] = True
+        # `checked_url` sólo cambia cuando se resolvió un .pls/.m3u; para
+        # redirects HTTP normales (que pueden llevar tokens temporales) se
+        # conserva la URL original de la fuente.
+        candidate["resolved_url"] = result.get("checked_url") or stream
+    else:
+        candidate["verified"] = False
+        candidate["resolved_url"] = ""
+
+
+def _discover_report(doc: dict) -> str:
+    stats = doc["stats"]
+    candidates = doc["candidates"]
+    lines: list[str] = [
+        "# Candidatas Radios-ar",
+        "",
+        f"Generado: {doc['generated_at']}",
+        "",
+        "## Resumen",
+        "",
+        f"- Candidatas crudas de las fuentes: {stats['raw_candidates']}",
+        f"- Fusionadas por URL de stream: {stats['merged_candidates']}",
+        f"- Descartadas por duplicado: {stats['duplicates_removed']}",
+        f"- Elegibles: {stats['eligible']}",
+        f"- Fuera del límite (`--max-candidates`): {stats['limited_out']}",
+        f"- Evaluadas (verificación de stream): {stats['evaluated']}",
+        f"- Verificadas OK: {stats['verified']}",
+        f"- Con error de verificación: {stats['failed']}",
+        f"- Sin provincia reconocida: {stats['without_province']}",
+        "",
+    ]
+
+    by_source = stats.get("raw_by_source") or {}
+    if by_source:
+        lines += [
+            "### Candidatas crudas por fuente",
+            "",
+            "| Fuente | Candidatas |",
+            "|---|---:|",
+        ]
+        for source, count in by_source.items():
+            lines.append(f"| {_md(source)} | {count} |")
+        lines.append("")
+
+    errors = doc.get("source_errors") or []
+    if errors:
+        lines += [
+            "## Errores de fuentes",
+            "",
+            "| Fuente | Error |",
+            "|---|---|",
+        ]
+        for error in errors:
+            lines.append(f"| {_md(error.get('source'))} | {_md(error.get('error'))} |")
+        lines.append("")
+
+    verified = [c for c in candidates if (c.get("verification") or {}).get("ok")]
+    failed = [c for c in candidates if not (c.get("verification") or {}).get("ok")]
+
+    lines += [f"## Candidatas verificadas ({len(verified)})", ""]
+    if verified:
+        lines += [
+            "| # | Nombre | Provincia | Ciudad | Fuentes | Categorías | Stream | Codec | Bitrate |",
+            "|---:|---|---|---|---|---|---|---|---|",
+        ]
+        for index, candidate in enumerate(verified, 1):
+            verification = candidate["verification"]
+            bitrate = (
+                f"{verification['bitrate']} kbps"
+                if verification.get("bitrate")
+                else "—"
+            )
+            stream_text = candidate.get("stream", "")
+            resolved = candidate.get("resolved_url") or ""
+            if resolved and stream_key(resolved) != stream_key(stream_text):
+                stream_text = f"{stream_text} → {resolved}"
+            province_text = candidate.get("province_dir") or "—"
+            if candidate.get("province"):
+                province_text = f"{province_text} ({candidate['province']})"
+            fields = [
+                str(index),
+                _md(candidate.get("name")),
+                _md(province_text),
+                _md(candidate.get("city") or "—"),
+                _md(", ".join(candidate.get("sources") or []) or "—"),
+                _md(", ".join(candidate.get("categories") or []) or "—"),
+                _md(stream_text),
+                _md(verification.get("codec") or "—"),
+                _md(bitrate),
+            ]
+            lines.append("| " + " | ".join(fields) + " |")
+    else:
+        lines.append("Sin candidatas verificadas.")
+    lines.append("")
+
+    lines += [f"## Candidatas con error ({len(failed)})", ""]
+    if failed:
+        lines += [
+            "| # | Nombre | Provincia | Fuentes | Stream | Error | HTTP |",
+            "|---:|---|---|---|---|---|---|",
+        ]
+        for index, candidate in enumerate(failed, 1):
+            verification = candidate.get("verification") or {}
+            fields = [
+                str(index),
+                _md(candidate.get("name")),
+                _md(candidate.get("province_dir") or candidate.get("raw_province") or "—"),
+                _md(", ".join(candidate.get("sources") or []) or "—"),
+                _md(candidate.get("stream")),
+                _md(verification.get("error") or "error desconocido"),
+                _md(verification.get("status") if verification.get("status") is not None else "—"),
+            ]
+            lines.append("| " + " | ".join(fields) + " |")
+    else:
+        lines.append("Todas las candidatas evaluadas respondieron OK.")
+    lines.append("")
+
+    duplicates = doc.get("duplicates") or []
+    lines += [f"## Duplicados descartados ({len(duplicates)})", ""]
+    if duplicates:
+        shown = duplicates[:100]
+        lines += [
+            "| Nombre | Provincia | Fuentes | Stream | Motivo |",
+            "|---|---|---|---|---|",
+        ]
+        for duplicate in shown:
+            fields = [
+                _md(duplicate.get("name") or "—"),
+                _md(duplicate.get("province_dir") or duplicate.get("province") or "—"),
+                _md(", ".join(duplicate.get("sources") or []) or "—"),
+                _md(duplicate.get("stream") or "—"),
+                _md(duplicate.get("reason") or "—"),
+            ]
+            lines.append("| " + " | ".join(fields) + " |")
+        if len(duplicates) > len(shown):
+            lines += ["", f"… y {len(duplicates) - len(shown)} duplicados más en `candidates.json`."]
+    else:
+        lines.append("Sin duplicados.")
+    lines.append("")
+    return "\n".join(lines)
+
+
+def cmd_discover(args: argparse.Namespace) -> int:
+    prefer_ipv4()
+    try:
+        only = _parse_sources(args.sources)
+    except ValueError as exc:
+        print(f"[discover] {exc}", file=sys.stderr)
+        return 2
+
+    config = load_config(args.config) if args.config else load_config()
+    raw_candidates, source_errors = collect_candidates(config, only)
+    raw_candidates = [c for c in raw_candidates if isinstance(c, dict)]
+    print(f"[discover] candidatas crudas: {len(raw_candidates)}")
+
+    merged = _merge_candidates(raw_candidates)
+    print(f"[discover] fusionadas por stream: {len(merged)}")
+
+    catalog_entries = load_catalog()
+    accepted, duplicates = _select_candidates(merged, catalog_entries)
+    print(
+        f"[discover] elegibles: {len(accepted)} "
+        f"(duplicadas descartadas: {len(duplicates)})"
+    )
+
+    limited_out = 0
+    if args.max_candidates and args.max_candidates > 0 and len(accepted) > args.max_candidates:
+        limited_out = len(accepted) - args.max_candidates
+        selected = accepted[: args.max_candidates]
+    else:
+        selected = accepted
+
+    print(f"[discover] verificando {len(selected)} candidatas...")
+    results = verify_many(
+        [candidate.get("stream", "") for candidate in selected],
+        timeout=args.timeout,
+        workers=args.workers,
+        progress=_progress("discover"),
+    )
+    for candidate in selected:
+        _attach_verification(candidate, results.get(candidate.get("stream", "")))
+
+    verified_count = sum(1 for c in selected if c.get("verified"))
+    by_source = Counter(c.get("source", "desconocida") for c in raw_candidates)
+    stats = {
+        "raw_candidates": len(raw_candidates),
+        "merged_candidates": len(merged),
+        "duplicates_removed": len(duplicates),
+        "eligible": len(accepted),
+        "limited_out": limited_out,
+        "evaluated": len(selected),
+        "verified": verified_count,
+        "failed": len(selected) - verified_count,
+        "without_province": sum(1 for c in selected if not c.get("province_dir")),
+        "raw_by_source": dict(sorted(by_source.items())),
+    }
+    doc = {
+        "generated_at": _iso_now(),
+        "stats": stats,
+        "candidates": selected,
+        "duplicates": duplicates,
+        "source_errors": source_errors,
+    }
+
+    out_dir = Path(args.out_dir)
+    out_dir.mkdir(parents=True, exist_ok=True)
+    candidates_path = out_dir / "candidates.json"
+    report_path = out_dir / "report.md"
+    _write_json(candidates_path, doc)
+    report_path.write_text(_discover_report(doc), encoding="utf-8", newline="\n")
+
+    print(
+        f"[discover] OK {verified_count}/{len(selected)}; "
+        f"reporte: {report_path}; datos: {candidates_path}"
+    )
+    return 0
+
+
+# ---------------------------------------------------------------------------
+# check
+# ---------------------------------------------------------------------------
+
+
+def _stream_fields(item: dict) -> list[str]:
+    fields = []
+    for key, value in item.items():
+        if not isinstance(key, str) or not isinstance(value, str) or not value.strip():
+            continue
+        if key == "stream":
+            fields.append(key)
+        elif key.startswith("stream_") and key[7:].isdigit():
+            fields.append(key)
+    fields.sort(key=lambda name: (0, 0) if name == "stream" else (1, int(name[7:])))
+    return fields
+
+
+def _health_report(doc: dict) -> str:
+    stats = doc["stats"]
+    filters = doc.get("filters") or {}
+    province_filter = filters.get("province") or "todas"
+    lines: list[str] = [
+        "# Reporte de salud — Radios-ar",
+        "",
+        f"Generado: {doc['generated_at']}",
+        f"Filtros: provincia={province_filter}, límite={filters.get('limit') or 'sin límite'}, "
+        f"offset={filters.get('offset') or 0}",
+        "",
+        "## Resumen",
+        "",
+        f"- Radios revisadas: {stats['entries']}",
+        f"- Streams únicos revisados: {stats['streams_unique']}",
+        f"- Streams OK: {stats['streams_ok']}",
+        f"- Streams con error: {stats['streams_failed']}",
+        f"- Radios con todos sus streams OK: {stats['entries_ok']}",
+        f"- Radios con algún error: {stats['entries_with_failures']}",
+        f"- Radios sin stream declarado: {stats['entries_without_streams']}",
+        "",
+        "## Por provincia",
+        "",
+        "| Carpeta | Radios | OK | Con error | Streams con error |",
+        "|---|---:|---:|---:|---:|",
+    ]
+    for row in doc.get("by_province") or []:
+        lines.append(
+            "| "
+            + " | ".join(
+                [
+                    _md(row["province_dir"] or "—"),
+                    str(row["entries"]),
+                    str(row["entries_ok"]),
+                    str(row["entries_with_failures"]),
+                    str(row["streams_failed"]),
+                ]
+            )
+            + " |"
+        )
+    lines += ["", "## Streams con error", ""]
+    failures = doc.get("failures") or []
+    if failures:
+        lines += [
+            "| Provincia | Zona | Radio | Campo | URL | Error | HTTP |",
+            "|---|---|---|---|---|---|---|",
+        ]
+        for failure in failures:
+            fields = [
+                _md(failure.get("province_dir") or "—"),
+                _md(failure.get("zone") or "—"),
+                _md(failure.get("name") or "—"),
+                _md(failure.get("field") or "—"),
+                _md(failure.get("url") or "—"),
+                _md(failure.get("error") or "error desconocido"),
+                _md(failure.get("status") if failure.get("status") is not None else "—"),
+            ]
+            lines.append("| " + " | ".join(fields) + " |")
+    else:
+        lines.append("Sin errores detectados.")
+    lines.append("")
+    return "\n".join(lines)
+
+
+def cmd_check(args: argparse.Namespace) -> int:
+    prefer_ipv4()
+    entries = load_catalog()
+    province_dir: str | None = None
+    if args.province:
+        province_dir = _resolve_province_filter(args.province)
+        if province_dir is None:
+            print(
+                f"[check] provincia desconocida: {args.province}. "
+                f"Opciones: {', '.join(sorted(_valid_province_dirs()))}",
+                file=sys.stderr,
+            )
+            return 2
+        entries = [entry for entry in entries if entry["province_dir"] == province_dir]
+
+    offset = max(0, args.offset or 0)
+    if offset:
+        entries = entries[offset:]
+    limit = args.limit or 0
+    if limit > 0:
+        entries = entries[:limit]
+
+    urls: list[str] = []
+    for entry in entries:
+        item = entry["item"]
+        for field in _stream_fields(item):
+            urls.append(item[field])
+    unique_urls = list(dict.fromkeys(urls))
+
+    print(
+        f"[check] revisando {len(entries)} radios y {len(unique_urls)} streams únicos..."
+    )
+    results = verify_many(
+        unique_urls,
+        timeout=args.timeout,
+        workers=args.workers,
+        progress=_progress("check"),
+    )
+
+    entry_results: list[dict] = []
+    failures: list[dict] = []
+    by_province: dict[str, dict] = {}
+    entries_ok = 0
+    entries_with_failures = 0
+    entries_without_streams = 0
+
+    for entry in entries:
+        item = entry["item"]
+        fields = _stream_fields(item)
+        base = {
+            "province_dir": entry["province_dir"],
+            "zone": entry.get("zone", ""),
+            "id": item.get("id", ""),
+            "name": item.get("name", ""),
+        }
+        row = by_province.setdefault(
+            entry["province_dir"],
+            {
+                "province_dir": entry["province_dir"],
+                "entries": 0,
+                "entries_ok": 0,
+                "entries_with_failures": 0,
+                "streams_failed": 0,
+            },
+        )
+        row["entries"] += 1
+
+        if not fields:
+            entries_without_streams += 1
+            entries_with_failures += 1
+            row["entries_with_failures"] += 1
+            entry_results.append({**base, "ok": False, "streams": []})
+            failures.append(
+                {
+                    **base,
+                    "field": "",
+                    "url": "",
+                    "status": None,
+                    "error": "sin stream declarado",
+                }
+            )
+            continue
+
+        streams_output: list[dict] = []
+        entry_ok = True
+        for field in fields:
+            url = item[field]
+            result = results.get(url) or {
+                "ok": False,
+                "status": None,
+                "error": "sin resultado de verificación",
+                "content_type": "",
+                "codec": "",
+                "bitrate": None,
+                "icy": False,
+                "icy_name": "",
+                "final_url": url,
+                "elapsed_ms": None,
+                "checked_url": url,
+            }
+            streams_output.append({"field": field, "url": url, **result})
+            if not result.get("ok"):
+                entry_ok = False
+                row["streams_failed"] += 1
+                failures.append(
+                    {
+                        **base,
+                        "field": field,
+                        "url": url,
+                        "status": result.get("status"),
+                        "error": result.get("error"),
+                        "content_type": result.get("content_type", ""),
+                    }
+                )
+
+        entry_results.append({**base, "ok": entry_ok, "streams": streams_output})
+        if entry_ok:
+            entries_ok += 1
+            row["entries_ok"] += 1
+        else:
+            entries_with_failures += 1
+            row["entries_with_failures"] += 1
+
+    streams_ok = sum(1 for result in results.values() if result.get("ok"))
+    stats = {
+        "entries": len(entries),
+        "streams_unique": len(unique_urls),
+        "streams_ok": streams_ok,
+        "streams_failed": len(unique_urls) - streams_ok,
+        "entries_ok": entries_ok,
+        "entries_with_failures": entries_with_failures,
+        "entries_without_streams": entries_without_streams,
+    }
+    doc = {
+        "generated_at": _iso_now(),
+        "filters": {
+            "province": province_dir or "",
+            "limit": limit,
+            "offset": offset,
+        },
+        "stats": stats,
+        "by_province": [by_province[key] for key in sorted(by_province)],
+        "failures": failures,
+        "entries": entry_results,
+    }
+
+    out_dir = Path(args.out_dir)
+    out_dir.mkdir(parents=True, exist_ok=True)
+    health_path = out_dir / "health.json"
+    report_path = out_dir / "health-report.md"
+    _write_json(health_path, doc)
+    report_path.write_text(_health_report(doc), encoding="utf-8", newline="\n")
+
+    print(
+        f"[check] streams OK {streams_ok}/{len(unique_urls)}; "
+        f"radios con error: {entries_with_failures}/{len(entries)}; "
+        f"reporte: {report_path}"
+    )
+    if args.fail_on_error and (stats["streams_failed"] or entries_without_streams):
+        return 1
+    return 0
+
+
+# ---------------------------------------------------------------------------
+# apply
+# ---------------------------------------------------------------------------
+
+
+def _write_catalog_json(path: Path, zones: list[dict]) -> None:
+    # El repo guarda LF en git (ver core.autocrlf/.gitattributes); escribimos LF
+    # para que el diff sólo muestre las radios nuevas.
+    with open(path, "w", encoding="utf-8", newline="\n") as handle:
+        json.dump(zones, handle, ensure_ascii=False, indent=4)
+
+
+def _normalize_candidate_categories(raw: object) -> list[str]:
+    categories: list[str] = []
+    if not isinstance(raw, list):
+        return categories
+    for value in raw:
+        category = clean_text(value).lower()
+        if category in CATEGORY_STEMS and category not in categories:
+            categories.append(category)
+    return categories
+
+
+def cmd_apply(args: argparse.Namespace) -> int:
+    input_path = Path(args.input)
+    try:
+        data = json.loads(input_path.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError) as exc:
+        print(f"[apply] no se pudo leer {input_path}: {exc}", file=sys.stderr)
+        return 2
+    raw_candidates = data if isinstance(data, list) else data.get("candidates")
+    if not isinstance(raw_candidates, list):
+        print(
+            f"[apply] {input_path} no contiene una lista de candidatas",
+            file=sys.stderr,
+        )
+        return 2
+
+    valid_dirs = _valid_province_dirs()
+    only_province: str | None = None
+    if args.province:
+        only_province = _resolve_province_filter(args.province)
+        if only_province is None:
+            print(
+                f"[apply] provincia desconocida: {args.province}. "
+                f"Opciones: {', '.join(sorted(valid_dirs))}",
+                file=sys.stderr,
+            )
+            return 2
+
+    default_province_dir: str | None = None
+    if args.default_province_dir:
+        default_province_dir = _resolve_province_filter(args.default_province_dir)
+        if default_province_dir is None:
+            print(
+                f"[apply] provincia por defecto desconocida: {args.default_province_dir}",
+                file=sys.stderr,
+            )
+            return 2
+
+    only_verified = bool(args.only_verified) or not bool(args.include_unverified)
+
+    base_index = build_catalog_index(load_catalog())
+    index = {
+        "streams": set(base_index["streams"]),
+        "names_by_dir": {
+            key: list(value) for key, value in base_index["names_by_dir"].items()
+        },
+        "names_global": list(base_index["names_global"]),
+        "ids": set(base_index["ids"]),
+    }
+    province_zones: dict[str, list[dict]] = {}
+    province_paths: dict[str, Path] = {}
+
+    def get_zones(province_dir: str) -> list[dict]:
+        if province_dir not in province_zones:
+            path = REPO_ROOT / province_dir / "data" / "radios.json"
+            zones: list[dict] = []
+            if path.exists():
+                loaded = json.loads(path.read_text(encoding="utf-8"))
+                if isinstance(loaded, list):
+                    zones = loaded
+            province_zones[province_dir] = zones
+            province_paths[province_dir] = path
+        return province_zones[province_dir]
+
+    added: list[dict] = []
+    skipped: list[dict] = []
+    filtered_out = 0
+
+    for original in raw_candidates:
+        if not isinstance(original, dict):
+            skipped.append({"name": "", "reason": "candidata inválida"})
+            continue
+        name = clean_text(original.get("name"))
+        verification = original.get("verification") or {}
+        is_verified = bool(verification.get("ok")) or original.get("verified") is True
+
+        province_dir = clean_text(original.get("province_dir"))
+        if province_dir not in valid_dirs:
+            slug, _province = resolve_province(
+                province_dir
+                or original.get("raw_province")
+                or original.get("province")
+                or ""
+            )
+            province_dir = slug if slug in valid_dirs else ""
+        if not province_dir and default_province_dir:
+            province_dir = default_province_dir
+
+        if only_province and province_dir != only_province:
+            if province_dir:
+                filtered_out += 1
+            else:
+                skipped.append(
+                    {"name": name, "reason": "sin provincia reconocida"}
+                )
+            continue
+        if not province_dir:
+            skipped.append({"name": name, "reason": "sin provincia reconocida"})
+            continue
+        if not name:
+            skipped.append({"name": name, "reason": "sin nombre"})
+            continue
+        if only_verified and not is_verified:
+            skipped.append(
+                {
+                    "name": name,
+                    "reason": "no verificada (usar --include-unverified para incluirla)",
+                }
+            )
+            continue
+
+        stream = clean_text(original.get("stream"))
+        resolved = clean_text(original.get("resolved_url")) if is_verified else ""
+        if is_verified and not resolved:
+            resolved = clean_text(verification.get("checked_url")) or stream
+        chosen_stream = (
+            resolved if resolved.startswith(("http://", "https://")) else stream
+        )
+        if not chosen_stream.startswith(("http://", "https://")):
+            skipped.append({"name": name, "reason": "stream inválido"})
+            continue
+
+        duplicate_probe = {
+            "name": name,
+            "stream": stream or chosen_stream,
+            "resolved_url": chosen_stream,
+            "province_dir": province_dir,
+        }
+        reason = duplicate_reason(duplicate_probe, index)
+        if reason:
+            skipped.append({"name": name, "reason": f"duplicada: {reason}"})
+            continue
+
+        zones = get_zones(province_dir)
+        if args.zone:
+            zone_name = clean_text(args.zone) or "Otras"
+        elif len(zones) == 1 and clean_text(zones[0].get("zone")):
+            zone_name = clean_text(zones[0].get("zone"))
+        else:
+            zone_name = "Otras"
+        zone_obj = next(
+            (
+                zone
+                for zone in zones
+                if isinstance(zone, dict) and clean_text(zone.get("zone")) == zone_name
+            ),
+            None,
+        )
+        if zone_obj is None:
+            zone_obj = {"zone": zone_name, "items": []}
+            zones.append(zone_obj)
+        if not isinstance(zone_obj.get("items"), list):
+            zone_obj["items"] = []
+
+        province_name = PROVINCES.get(province_dir, (clean_text(original.get("province")), []))[0]
+        province_name = province_name or clean_text(original.get("province")) or province_dir
+        city = clean_text(original.get("city")) or (
+            "CABA" if province_dir == "caba" else province_name
+        )
+        image = clean_text(original.get("image"))
+        if not image.startswith("https://"):
+            image = ""
+        web = clean_text(original.get("web"))
+        if not web.startswith(("http://", "https://")):
+            web = ""
+        categories = _normalize_candidate_categories(original.get("categories"))
+
+        new_id = unique_id(province_dir, name, index["ids"])
+        item = {
+            "id": new_id,
+            "name": name,
+            "image": image,
+            "city": city,
+            "province": province_name,
+            "stream": chosen_stream,
+            "categories": categories,
+        }
+        if web:
+            item["web"] = web
+        zone_obj["items"].append(item)
+
+        if stream:
+            index["streams"].add(stream_key(stream))
+        index["streams"].add(stream_key(chosen_stream))
+        candidate_name_key = name_key(name)
+        if candidate_name_key:
+            index["names_by_dir"].setdefault(province_dir, []).append(candidate_name_key)
+            index["names_global"].append(candidate_name_key)
+
+        added.append(
+            {
+                "province_dir": province_dir,
+                "zone": zone_name,
+                "id": new_id,
+                "name": name,
+                "stream": chosen_stream,
+                "sources": original.get("sources") or [],
+            }
+        )
+
+    modified_files: list[tuple[Path, int]] = []
+    if not args.dry_run:
+        for province_dir, zones in province_zones.items():
+            count = sum(
+                1 for entry in added if entry["province_dir"] == province_dir
+            )
+            if count:
+                path = province_paths[province_dir]
+                _write_catalog_json(path, zones)
+                modified_files.append((path, count))
+
+    mode = "SIMULACIÓN (sin escribir)" if args.dry_run else "APLICADO"
+    print(
+        f"[apply] {mode}: agregadas={len(added)} omitidas={len(skipped)} "
+        f"fuera_de_filtro={filtered_out}"
+    )
+    if modified_files:
+        for path, count in modified_files:
+            try:
+                shown = path.relative_to(REPO_ROOT)
+            except ValueError:
+                shown = path
+            print(f"[apply] {shown}: +{count}")
+    if args.dry_run and added:
+        print("[apply] se agregarían:")
+        for entry in added:
+            print(
+                f"  + [{entry['province_dir']}/{entry['zone']}] "
+                f"{entry['name']} -> {entry['stream']}"
+            )
+    elif added:
+        for entry in added:
+            print(
+                f"  + [{entry['province_dir']}/{entry['zone']}] "
+                f"{entry['name']} ({entry['id']})"
+            )
+    if skipped:
+        reasons = Counter(entry["reason"] for entry in skipped)
+        for reason, count in reasons.most_common():
+            print(f"[apply] omitidas ({count}): {reason}")
+    return 0
+
+
+# ---------------------------------------------------------------------------
+# argparse
+# ---------------------------------------------------------------------------
+
+
+def _build_parser() -> argparse.ArgumentParser:
+    parser = argparse.ArgumentParser(
+        prog="python -m tools.run",
+        description="Descubrimiento, verificación y aplicación de radios para Radios-ar.",
+    )
+    subparsers = parser.add_subparsers(dest="command", required=True)
+
+    discover = subparsers.add_parser(
+        "discover",
+        help="Ejecuta las fuentes, deduplica contra el catálogo y verifica candidatas.",
+    )
+    discover.add_argument(
+        "--out-dir",
+        default="candidates",
+        help="Carpeta de salida para candidates.json y report.md (default: candidates).",
+    )
+    discover.add_argument(
+        "--max-candidates",
+        type=int,
+        default=200,
+        help="Máximo de candidatas a verificar; 0 = sin límite (default: 200).",
+    )
+    discover.add_argument(
+        "--sources",
+        default="",
+        help="Fuentes separadas por coma (default: todas las habilitadas en sources.json).",
+    )
+    discover.add_argument(
+        "--config",
+        default="",
+        help="Ruta alternativa a sources.json.",
+    )
+    discover.add_argument(
+        "--workers", type=int, default=16, help="Hilos de verificación (default: 16)."
+    )
+    discover.add_argument(
+        "--timeout",
+        type=float,
+        default=6,
+        help="Timeout por stream en segundos (default: 6).",
+    )
+
+    check = subparsers.add_parser(
+        "check", help="Chequea la salud de los streams del catálogo actual."
+    )
+    check.add_argument(
+        "--out-dir",
+        default="health",
+        help="Carpeta de salida para health.json y health-report.md (default: health).",
+    )
+    check.add_argument(
+        "--province",
+        default="",
+        help="Filtra por carpeta (caba, cordoba, ...) o nombre de provincia.",
+    )
+    check.add_argument(
+        "--limit", type=int, default=0, help="Máximo de radios a revisar; 0 = todas."
+    )
+    check.add_argument(
+        "--offset", type=int, default=0, help="Desplazamiento inicial sobre las radios."
+    )
+    check.add_argument(
+        "--workers", type=int, default=16, help="Hilos de verificación (default: 16)."
+    )
+    check.add_argument(
+        "--timeout",
+        type=float,
+        default=6,
+        help="Timeout por stream en segundos (default: 6).",
+    )
+    check.add_argument(
+        "--fail-on-error",
+        action="store_true",
+        help="Devuelve código 1 si hay streams caídos o radios sin stream.",
+    )
+
+    apply_parser = subparsers.add_parser(
+        "apply", help="Inserta candidatas verificadas en */data/radios.json."
+    )
+    apply_parser.add_argument(
+        "input",
+        help="Ruta a candidates.json (o un JSON con una lista de candidatas).",
+    )
+    apply_parser.add_argument(
+        "--zone",
+        default="",
+        help='Zona destino; si se omite, usa la única zona existente o "Otras".',
+    )
+    apply_parser.add_argument(
+        "--dry-run",
+        action="store_true",
+        help="Muestra qué se agregaría sin modificar archivos.",
+    )
+    apply_parser.add_argument(
+        "--only-verified",
+        action="store_true",
+        help="Solo aplica candidatas verificadas OK (comportamiento por defecto).",
+    )
+    apply_parser.add_argument(
+        "--include-unverified",
+        action="store_true",
+        help="Incluye también candidatas con verificación fallida.",
+    )
+    apply_parser.add_argument(
+        "--province",
+        default="",
+        help="Limita la aplicación a una provincia (carpeta o nombre).",
+    )
+    apply_parser.add_argument(
+        "--default-province-dir",
+        default="",
+        help="Carpeta destino para candidatas sin provincia (ej. caba).",
+    )
+    return parser
+
+
+def main(argv: list[str] | None = None) -> int:
+    parser = _build_parser()
+    args = parser.parse_args(argv)
+    if args.command == "discover":
+        return cmd_discover(args)
+    if args.command == "check":
+        return cmd_check(args)
+    if args.command == "apply":
+        return cmd_apply(args)
+    parser.error(f"comando desconocido: {args.command}")
+    return 2
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

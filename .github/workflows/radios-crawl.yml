@@ -1,0 +1,125 @@
+name: Radios crawl
+
+on:
+  schedule:
+    # Lunes 06:17 UTC
+    - cron: "17 6 * * 1"
+  workflow_dispatch:
+    inputs:
+      max_candidates:
+        description: "Máximo de candidatas a verificar"
+        required: false
+        default: "100"
+      sources:
+        description: "Fuentes separadas por coma (vacío = todas las habilitadas)"
+        required: false
+        default: ""
+      dry_run:
+        description: "Solo generar reporte, sin aplicar al catálogo"
+        required: false
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: radios-crawl
+  cancel-in-progress: false
+
+jobs:
+  crawl:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Descubrir y verificar candidatas
+        env:
+          MAX_CANDIDATES: ${{ inputs.max_candidates || '100' }}
+          SOURCES: ${{ inputs.sources || '' }}
+        run: |
+          args=(--out-dir candidates --max-candidates "$MAX_CANDIDATES" --workers 24 --timeout 6)
+          if [ -n "$SOURCES" ]; then
+            args+=(--sources "$SOURCES")
+          fi
+          python -m tools.run discover "${args[@]}"
+
+      - name: Aplicar candidatas verificadas al catálogo
+        if: ${{ inputs.dry_run != true }}
+        run: python -m tools.run apply candidates/candidates.json --only-verified
+
+      - name: Detectar cambios en el catálogo
+        id: changes
+        if: ${{ inputs.dry_run != true }}
+        run: |
+          if git diff --name-only | grep -qE '(^|/)data/radios\.json$'; then
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Publicar resumen del run
+        if: always()
+        run: |
+          if [ -f candidates/report.md ]; then
+            {
+              echo "## Radios crawl"
+              echo
+              echo "Commit base: \`${GITHUB_SHA::7}\`"
+              echo
+              cat candidates/report.md
+            } >> "$GITHUB_STEP_SUMMARY"
+          fi
+
+      - name: Abrir Pull Request para revisión
+        if: ${{ success() && steps.changes.outputs.changed == 'true' && hashFiles('candidates/candidates.json') != '' }}
+        uses: peter-evans/create-pull-request@v6
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+          branch: radios/crawl
+          delete-branch: true
+          add-paths: |
+            */data/radios.json
+            candidates/candidates.json
+            candidates/report.md
+          commit-message: "chore(radios): candidatas verificadas del crawl automático"
+          title: "chore(radios): candidatas verificadas del crawl automático"
+          body: |
+            ## Resumen
+
+            Este PR fue generado automáticamente por el workflow **Radios crawl**.
+            No se mergea solo: requiere revisión humana.
+
+            - Reporte completo: `candidates/report.md`
+            - Datos de candidatas (incluye fallidas y duplicados): `candidates/candidates.json`
+            - Catálogo modificado: `*/data/radios.json` (sólo candidatas verificadas OK y con provincia reconocida)
+
+            ### Cómo revisar
+
+            1. Leer `candidates/report.md` (secciones "Candidatas verificadas" y "Duplicados descartados").
+            2. Revisar el diff de `*/data/radios.json`. Si una candidata no convence, quitarla del JSON o cerrar el PR.
+            3. Mergear para publicar. jsDelivr puede tardar hasta ~24 h en reflejar los cambios.
+
+            Para probar localmente:
+
+            ```bash
+            python -m tools.run discover --out-dir candidates --max-candidates 100
+            python -m tools.run apply candidates/candidates.json --only-verified --dry-run
+            ```
+
+      - name: Subir reporte como artefacto
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: radios-crawl-report
+          path: candidates/
+          if-no-files-found: warn
+          retention-days: 30

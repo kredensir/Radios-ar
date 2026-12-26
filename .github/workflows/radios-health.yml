@@ -1,0 +1,75 @@
+name: Radios health
+
+on:
+  schedule:
+    # Martes 06:43 UTC
+    - cron: "43 6 * * 2"
+  workflow_dispatch:
+    inputs:
+      province:
+        description: "Filtra por provincia (carpeta o nombre, ej. caba o Córdoba)"
+        required: false
+        default: ""
+      limit:
+        description: "Máximo de radios a revisar (0 = todas)"
+        required: false
+        default: "0"
+      fail_on_error:
+        description: "Marcar el workflow como fallido si hay streams caídos"
+        required: false
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: radios-health
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Chequear salud de streams
+        env:
+          PROVINCE: ${{ inputs.province || '' }}
+          LIMIT: ${{ inputs.limit || '0' }}
+          FAIL_ON_ERROR: ${{ inputs.fail_on_error }}
+        run: |
+          args=(--out-dir health --workers 24 --timeout 6)
+          if [ -n "$PROVINCE" ]; then
+            args+=(--province "$PROVINCE")
+          fi
+          if [ -n "$LIMIT" ] && [ "$LIMIT" != "0" ]; then
+            args+=(--limit "$LIMIT")
+          fi
+          if [ "$FAIL_ON_ERROR" = "true" ]; then
+            args+=(--fail-on-error)
+          fi
+          python -m tools.run check "${args[@]}"
+
+      - name: Publicar resumen
+        if: always()
+        run: |
+          if [ -f health/health-report.md ]; then
+            cat health/health-report.md >> "$GITHUB_STEP_SUMMARY"
+          fi
+
+      - name: Subir artefactos
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: health-report
+          path: health/
+          if-no-files-found: warn
+          retention-days: 30
