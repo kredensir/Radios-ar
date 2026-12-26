@@ -74,7 +74,12 @@ CATEGORY_STEMS: dict[str, list[str]] = {
         "local",
     ],
     "cultura": ["cultur", "arte", "teatro", "museo", "literat"],
+    # Categoría provisional para radios sin géneros reconocidos; no se asigna
+    # automáticamente por stems, sino como fallback al fusionar/aplicar.
+    "otros": [],
 }
+
+FALLBACK_CATEGORY = "otros"
 
 # slug de carpeta -> (nombre de provincia para el JSON, aliases normalizados)
 PROVINCES: dict[str, tuple[str, list[str]]] = {

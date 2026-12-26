@@ -18,6 +18,7 @@ from pathlib import Path
 
 from tools.common import (
     CATEGORY_STEMS,
+    FALLBACK_CATEGORY,
     PROVINCES,
     REPO_ROOT,
     build_catalog_index,
@@ -199,6 +200,9 @@ def _merge_candidates(raw_candidates: list[dict]) -> list[dict]:
                 existing["sources"].append(source)
         existing["clicks"] = max(existing["clicks"], candidate["clicks"])
         existing["votes"] = max(existing["votes"], candidate["votes"])
+    for candidate in merged.values():
+        if not candidate["categories"]:
+            candidate["categories"] = [FALLBACK_CATEGORY]
     return [merged[key] for key in order]
 
 
@@ -306,6 +310,7 @@ def _discover_report(doc: dict) -> str:
         f"- Elegibles (tras dedupe de stream): {stats['eligible']}",
         f"- Descartadas sin imagen (`--require-image`): {stats.get('filtered_no_image', 0)}",
         f"- Descartadas sin categorías (`--require-categories`): {stats.get('filtered_no_categories', 0)}",
+        f"- Con categoría provisional `{FALLBACK_CATEGORY}` (entre las evaluadas): {stats.get('fallback_categories', 0)}",
         f"- Sin provincia excluidas del límite: {stats.get('excluded_without_province', 0)}",
         f"- Fuera del límite (`--max-candidates`): {stats['limited_out']}",
         f"- Evaluadas (verificación de stream): {stats['evaluated']}",
@@ -556,6 +561,11 @@ def cmd_discover(args: argparse.Namespace) -> int:
         "verified": verified_count,
         "failed": len(selected) - verified_count,
         "possible_duplicates": sum(1 for c in selected if c.get("possible_duplicate")),
+        "fallback_categories": sum(
+            1
+            for c in selected
+            if c.get("categories") == [FALLBACK_CATEGORY]
+        ),
         "without_province": sum(1 for c in selected if not c.get("province_dir")),
         "raw_by_source": dict(sorted(by_source.items())),
     }
@@ -848,12 +858,12 @@ def _write_catalog_json(path: Path, zones: list[dict]) -> None:
 def _normalize_candidate_categories(raw: object) -> list[str]:
     categories: list[str] = []
     if not isinstance(raw, list):
-        return categories
+        return [FALLBACK_CATEGORY]
     for value in raw:
         category = clean_text(value).lower()
         if category in CATEGORY_STEMS and category not in categories:
             categories.append(category)
-    return categories
+    return categories or [FALLBACK_CATEGORY]
 
 
 def cmd_apply(args: argparse.Namespace) -> int:

@@ -67,7 +67,7 @@ verifica los streams.
 | `--workers` | `16` | Hilos de verificación. |
 | `--timeout` | `6` | Timeout por stream en segundos. |
 | `--require-image` | desactivado | Descarta candidatas sin imagen `https://` válida antes de verificar. |
-| `--require-categories` | desactivado | Descarta candidatas sin categorías reconocidas antes de verificar. |
+| `--require-categories` | desactivado | Exige categoría; las candidatas sin géneros reconocidos reciben el fallback `otros`. |
 | `--include-without-province` | desactivado | Incluye candidatas sin provincia en la verificación (por defecto se excluyen del límite). |
 
 Detalles:
@@ -77,6 +77,10 @@ Detalles:
   `radio_browser > gist_tsv > myradioenvivo > generic_html > radoxo > radios_argentinas`.
   Se conserva la candidata de mayor prioridad y se completan huecos (imagen,
   provincia, ciudad, web, categorías, fuentes) con las demás.
+- **Categoría provisional**: si después de fusionar todas las fuentes una
+  candidata sigue sin categorías reconocidas, se le asigna `otros` (en vez de
+  descartarla). El reporte muestra cuántas candidatas evaluadas quedaron con
+  esa categoría para recategorizarlas manualmente.
 - **Limpieza de nombres**: `clean_station_name` quita metadatos pegados por las
   fuentes (país, `(AAC Stream)`, eslóganes o ubicación tras ` - `, códigos de
   llamada/frecuencia) sin tocar el nombre si no hay sufijos claros. Se aplica
@@ -149,7 +153,7 @@ Inserta candidatas desde un JSON (normalmente `candidates.json`) en el
 | `--zone` | automático | Zona destino. Si se omite: si el archivo tiene una sola zona, usa esa; si tiene varias, usa `"Otras"`. |
 | `--default-province-dir` | — | Carpeta destino para candidatas sin provincia (por ejemplo `caba`). |
 | `--require-image` | desactivado | Omite candidatas sin imagen `https://` válida. |
-| `--require-categories` | desactivado | Omite candidatas sin categorías reconocidas. |
+| `--require-categories` | desactivado | Exige categoría; si no hay reconocidas se guarda el fallback `otros`. |
 | `--include-name-duplicates` | desactivado | Incluye candidatas con nombre similar a una existente pero stream distinto. |
 
 Reglas de aplicación:
@@ -170,7 +174,8 @@ Reglas de aplicación:
   placeholder).
 - `categories`: sólo categorías conocidas por Argento (`CATEGORY_STEMS`:
   `noticias`, `deportes`, `musica`, `folklore`, `tropical`, `religion`,
-  `comunidad`, `cultura`).
+  `comunidad`, `cultura`) más el fallback provisional `otros` cuando ninguna
+  categoría es reconocida.
 - `stream`: usa `resolved_url` si está verificada; si no, `stream`.
 - Escribe el JSON con indentación de 4 espacios y saltos LF; con
   `core.autocrlf` el diff de Git queda limitado a las radios nuevas.
@@ -295,6 +300,13 @@ que las categorías de las candidatas son las mismas que entiende la app:
 `noticias`, `deportes`, `musica`, `folklore`, `tropical`, `religion`,
 `comunidad`, `cultura`.
 
+Además existe la categoría provisional `otros` (`FALLBACK_CATEGORY`). No se
+asigna por stems: sólo se usa si, después de fusionar todas las fuentes, la
+candidata no tiene ninguna categoría reconocida. Así las radios sin géneros no
+se pierden y aparecen en el PR/reporte con `categories: ["otros"]` para que se
+puedan recategorizar manualmente. En el JSON se guarda en minúsculas, igual que
+el resto de las categorías.
+
 ## Workflows
 
 - `.github/workflows/radios-crawl.yml`: corre los lunes 06:17 UTC o a mano
@@ -322,11 +334,11 @@ que las categorías de las candidatas son las mismas que entiende la app:
 - Los metadatos de Radio-Browser (nombres, `state`, favicons) pueden ser
   imprecisos; la limpieza de nombres es heurística y el PR se revisa antes de
   mergear.
-- Sin `--require-image` / `--require-categories` las candidatas sin logo quedan
-  con `image: ""` y sin categorías; la app muestra su placeholder y no las
-  lista en filtros temáticos. El workflow de crawl usa ambos filtros para
-  mantener la consistencia del catálogo (todos los ítems existentes tienen
-  imagen y categorías).
+- Sin `--require-image` las candidatas sin logo quedan con `image: ""` y la
+  app muestra su placeholder. Las radios sin géneros reconocidos se guardan con
+  `categories: ["otros"]` para recategorizarlas manualmente, por lo que
+  `--require-categories` ya no las descarta. El workflow de crawl sigue usando
+  `--require-image` para mantener la consistencia de logos del catálogo.
 - `check` también revisa ítems `type: "tv"` (sus `stream`/`stream_N` son HLS).
 - En Windows, `prefer_ipv4()` evita timeouts por resolución IPv6 lenta.
 
