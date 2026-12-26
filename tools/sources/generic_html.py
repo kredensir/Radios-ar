@@ -74,6 +74,7 @@ def _site_entries(site: dict, html_text: str, page_url: str) -> list[dict]:
     if not default_city and province_dir:
         default_city = province_city(province_dir)
     default_categories = map_categories(site.get("categories", ""))
+    country_code = clean_text(site.get("country") or site.get("country_code")).upper()
 
     entries: list[dict] = []
     seen: set[str] = set()
@@ -100,6 +101,7 @@ def _site_entries(site: dict, html_text: str, page_url: str) -> list[dict]:
                 "source": f"generic:{name_default}",
                 "sources": [f"generic:{name_default}"],
                 "source_id": key,
+                "country_code": country_code,
                 "clicks": 0,
                 "votes": 0,
             }

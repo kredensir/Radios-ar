@@ -79,6 +79,7 @@ def _parse(item: dict) -> dict | None:
         "source": "radio-browser",
         "sources": ["radio-browser"],
         "source_id": clean_text(item.get("stationuuid")),
+        "country_code": clean_text(item.get("countrycode")).upper(),
         "clicks": int(clicks),
         "votes": int(votes),
     }

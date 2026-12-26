@@ -68,7 +68,7 @@ verifica los streams.
 | `--timeout` | `6` | Timeout por stream en segundos. |
 | `--require-image` | desactivado | Descarta candidatas sin imagen `https://` válida antes de verificar. |
 | `--require-categories` | desactivado | Exige categoría; las candidatas sin géneros reconocidos reciben el fallback `otros`. |
-| `--include-without-province` | desactivado | Incluye candidatas sin provincia en la verificación (por defecto se excluyen del límite). |
+| `--include-without-province` | desactivado | Incluye candidatas sin provincia no argentinas en la verificación (las argentinas se asignan a `buenosaires`). |
 
 Detalles:
 
@@ -92,8 +92,10 @@ Detalles:
   otra provincia distinta, se acepta: una misma radio puede replicarse para la
   app dedicada a esa provincia. `buenosaires` y `caba` comparten alcance AMBA
   (se tratan como la misma área), por lo que un stream existente en una de las
-  dos se descarta en la otra. Las candidatas sin provincia se comparan contra
-  todo el catálogo.
+  dos se descarta en la otra. Las candidatas argentinas sin provincia se
+  asignan a `buenosaires` antes del dedupe, por lo que se comparan contra
+  `buenosaires`/`caba` (AMBA); las candidatas sin provincia no argentinas se
+  comparan contra todo el catálogo.
 - **Mismo nombre con otro stream**: no se descarta en silencio. Se marca
   `possible_duplicate` (sección "Posibles duplicadas por nombre con stream
   distinto" del reporte) porque puede ser la misma emisora con otra URL o una
@@ -107,11 +109,14 @@ Detalles:
   marcan como posibles duplicadas (permite repetidoras como las de Radio
   UNER). La comparación también es por provincia: en `buenosaires` se compara
   contra `caba` y viceversa (AMBA), pero el mismo nombre en otra provincia no
-  se marca como posible duplicada. Si la candidata no tiene provincia se
-  compara contra todo el catálogo.
-- **Sin provincia**: por defecto las candidatas sin `province_dir` no se
-  verifican ni consumen `--max-candidates` (se cuentan en el resumen). Usar
-  `--include-without-province` para incluirlas.
+  se marca como posible duplicada. Si la candidata no tiene provincia y no es
+  argentina, se compara contra todo el catálogo.
+- **Sin provincia**: las candidatas argentinas sin `province_dir` se asignan
+  automáticamente a `buenosaires` (con `province_fallback: true`) para no
+  perderlas; el reporte muestra cuántas quedaron así. Si una fuente informa un
+  país distinto de Argentina, la candidata no se asigna y, por defecto, no se
+  verifica ni consume `--max-candidates` (se cuenta en el resumen); usar
+  `--include-without-province` para incluirla.
 - **Orden y límite**: primero candidatas con provincia, imagen `https://`,
   categorías y stream `https://`; luego prioridad de fuente, clicks/votes de
   Radio-Browser y nombre. El límite se aplica después de deduplicar y filtrar.
@@ -158,7 +163,7 @@ Inserta candidatas desde un JSON (normalmente `candidates.json`) en el
 | `--include-unverified` | — | Incluye también candidatas con verificación fallida. |
 | `--province` | todas | Limita la aplicación a una provincia. |
 | `--zone` | automático | Zona destino. Si se omite: si el archivo tiene una sola zona, usa esa; si tiene varias, usa `"Otras"`. |
-| `--default-province-dir` | — | Carpeta destino para candidatas sin provincia (por ejemplo `caba`). |
+| `--default-province-dir` | `buenosaires` (argentinas) | Carpeta destino para candidatas sin provincia; si se indica, reemplaza el fallback `buenosaires`. |
 | `--require-image` | desactivado | Omite candidatas sin imagen `https://` válida. |
 | `--require-categories` | desactivado | Exige categoría; si no hay reconocidas se guarda el fallback `otros`. |
 | `--include-name-duplicates` | desactivado | Incluye candidatas con nombre similar a una existente pero stream distinto. |
@@ -172,6 +177,8 @@ Reglas de aplicación:
   provincia/AMBA (incluyendo nombres sin frecuencia) como posibles duplicadas;
   usar `--include-name-duplicates` para forzarlas. Aplica la misma limpieza de
   nombre que `discover`.
+- Si una candidata argentina no tiene provincia reconocida, se aplica en
+  `buenosaires` (salvo que se pase `--default-province-dir`).
 - `id`: `<carpeta>-<slug-del-nombre>`, con sufijo `-2`, `-3`, … si ya existe.
 - Campos del ítem: `id`, `name`, `image`, `city`, `province`, `stream`,
   `categories` y `web` sólo si es una URL `http(s)://`.

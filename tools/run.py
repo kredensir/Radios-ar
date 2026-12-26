@@ -18,9 +18,11 @@ from pathlib import Path
 
 from tools.common import (
     CATEGORY_STEMS,
+    DEFAULT_PROVINCE_DIR,
     FALLBACK_CATEGORY,
     PROVINCES,
     REPO_ROOT,
+    assign_default_province,
     build_catalog_index,
     clean_station_name,
     clean_text,
@@ -203,6 +205,7 @@ def _merge_candidates(raw_candidates: list[dict]) -> list[dict]:
     for candidate in merged.values():
         if not candidate["categories"]:
             candidate["categories"] = [FALLBACK_CATEGORY]
+        assign_default_province(candidate)
     return [merged[key] for key in order]
 
 
@@ -321,6 +324,7 @@ def _discover_report(doc: dict) -> str:
         f"- Descartadas sin imagen (`--require-image`): {stats.get('filtered_no_image', 0)}",
         f"- Descartadas sin categorías (`--require-categories`): {stats.get('filtered_no_categories', 0)}",
         f"- Con categoría provisional `{FALLBACK_CATEGORY}` (entre las evaluadas): {stats.get('fallback_categories', 0)}",
+        f"- Con provincia asignada por defecto `{DEFAULT_PROVINCE_DIR}` (entre las evaluadas): {stats.get('fallback_province', 0)}",
         f"- Sin provincia excluidas del límite: {stats.get('excluded_without_province', 0)}",
         f"- Fuera del límite (`--max-candidates`): {stats['limited_out']}",
         f"- Evaluadas (verificación de stream): {stats['evaluated']}",
@@ -575,6 +579,9 @@ def cmd_discover(args: argparse.Namespace) -> int:
             1
             for c in selected
             if c.get("categories") == [FALLBACK_CATEGORY]
+        ),
+        "fallback_province": sum(
+            1 for c in selected if c.get("province_fallback")
         ),
         "without_province": sum(1 for c in selected if not c.get("province_dir")),
         "raw_by_source": dict(sorted(by_source.items())),
@@ -965,6 +972,10 @@ def cmd_apply(args: argparse.Namespace) -> int:
             province_dir = slug if slug in valid_dirs else ""
         if not province_dir and default_province_dir:
             province_dir = default_province_dir
+        elif not province_dir:
+            original["province_dir"] = ""
+            if assign_default_province(original):
+                province_dir = original["province_dir"]
 
         if only_province and province_dir != only_province:
             if province_dir:
@@ -1201,7 +1212,7 @@ def _build_parser() -> argparse.ArgumentParser:
     discover.add_argument(
         "--include-without-province",
         action="store_true",
-        help="Incluye candidatas sin provincia en la verificación (por defecto se excluyen del límite).",
+        help="Incluye candidatas sin provincia no argentinas en la verificación (las argentinas se asignan a buenosaires).",
     )
 
     check = subparsers.add_parser(
@@ -1273,7 +1284,7 @@ def _build_parser() -> argparse.ArgumentParser:
     apply_parser.add_argument(
         "--default-province-dir",
         default="",
-        help="Carpeta destino para candidatas sin provincia (ej. caba).",
+        help="Carpeta destino para candidatas sin provincia (por defecto: buenosaires para candidatas argentinas).",
     )
     apply_parser.add_argument(
         "--require-image",

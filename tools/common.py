@@ -81,6 +81,11 @@ CATEGORY_STEMS: dict[str, list[str]] = {
 
 FALLBACK_CATEGORY = "otros"
 
+# Las candidatas argentinas sin provincia se guardan en Buenos Aires para no
+# perderlas; quedan marcadas con `province_fallback` para revisión manual.
+DEFAULT_PROVINCE_DIR = "buenosaires"
+ARGENTINA_COUNTRY_CODES = {"ar", "arg", "argentina"}
+
 # slug de carpeta -> (nombre de provincia para el JSON, aliases normalizados)
 PROVINCES: dict[str, tuple[str, list[str]]] = {
     "buenosaires": (
@@ -204,6 +209,36 @@ def province_city(slug: str | None) -> str:
     if slug == "caba":
         return CABA_CITY
     return ""
+
+
+def is_argentina_candidate(candidate: dict) -> bool:
+    """Indica si la candidata es argentina.
+
+    Si la fuente informa país, se respeta ese valor. Si no lo informa, se
+    asume Argentina porque todas las fuentes del pipeline apuntan a radios
+    argentinas (Radio-Browser consulta `countrycode=AR`, y gist, myradioenvivo,
+    radoxo y radios_argentinas son directorios argentinos).
+    """
+    code = clean_text(
+        candidate.get("country_code")
+        or candidate.get("countrycode")
+        or candidate.get("country")
+    ).lower()
+    if not code:
+        return True
+    return code in ARGENTINA_COUNTRY_CODES
+
+
+def assign_default_province(candidate: dict) -> bool:
+    """Asigna Buenos Aires a una candidata argentina sin provincia válida."""
+    if clean_text(candidate.get("province_dir")) in PROVINCES:
+        return False
+    if not is_argentina_candidate(candidate):
+        return False
+    candidate["province_dir"] = DEFAULT_PROVINCE_DIR
+    candidate["province"] = PROVINCES[DEFAULT_PROVINCE_DIR][0]
+    candidate["province_fallback"] = True
+    return True
 
 
 def stream_key(url: object) -> str:
