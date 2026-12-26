@@ -47,6 +47,11 @@ SOFTWARE.
   stream. Los contenidos pertenecen a sus titulares.
 - **Gist de `camammoli`**: listado TSV público de radios argentinas con su
   provincia; ver la licencia MIT de `camammoli/radio` arriba.
+- **Radoxo** (<https://radoxo.com/argentina>): directorio público de radios;
+  se consultan sólo páginas HTML de listado por provincia, con pausa entre
+  requests, para descubrir nombres, streams, logos, géneros y ubicación. Los
+  datos, logos y marcas pertenecen a Radoxo y a sus respectivos titulares; se
+  atenderán pedidos de corrección o eliminación.
 
 Las emisoras, sus streams y sus logos son propiedad de sus respectivos dueños;
 este repositorio sólo mantiene un índice de referencia.

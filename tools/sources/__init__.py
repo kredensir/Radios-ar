@@ -14,6 +14,7 @@ DEFAULT_SOURCES = [
     "gist_tsv",
     "myradioenvivo",
     "generic_html",
+    "radoxo",
     "radios_argentinas",
 ]
 

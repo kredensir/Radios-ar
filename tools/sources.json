@@ -21,6 +21,14 @@
     "timeout": 20,
     "sites": []
   },
+  "radoxo": {
+    "enabled": true,
+    "base_url": "https://radoxo.com/argentina",
+    "provinces": [],
+    "max_pages": 0,
+    "delay": 1.0,
+    "timeout": 25
+  },
   "radios_argentinas": {
     "enabled": false,
     "limit_radios": 50,
