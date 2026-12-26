@@ -100,8 +100,10 @@ Detalles:
   `possible_duplicate` (sección "Posibles duplicadas por nombre con stream
   distinto" del reporte) porque puede ser la misma emisora con otra URL o una
   radio homónima distinta. Se verifica y se ordena al final (si el límite
-  recorta, primero van las candidatas sin conflicto), pero `apply` la omite
-  salvo `--include-name-duplicates`.
+  recorta, primero van las candidatas sin conflicto). Con `apply
+  --update-streams` se fusiona como stream alternativo de la radio existente
+  (ver más abajo); sin esa opción `apply` la omite salvo
+  `--include-name-duplicates`.
 - La comparación de nombres usa `name_key` (exacto o contenido con límite de
   palabras), variedades sin frecuencia (`FM 99.9`, `AM 750`, `LRA7`, etc.) y
   typos de una letra en marcas de una palabra (`Radio Disney` vs
@@ -120,6 +122,10 @@ Detalles:
 - **Orden y límite**: primero candidatas con provincia, imagen `https://`,
   categorías y stream `https://`; luego prioridad de fuente, clicks/votes de
   Radio-Browser y nombre. El límite se aplica después de deduplicar y filtrar.
+  Si hay posibles duplicadas por nombre (candidatas a actualizar el stream de
+  una radio existente), se reserva hasta un 25% de `--max-candidates` para
+  verificarlas; el resto se completa con candidatas nuevas y, si faltan, con
+  más posibles duplicadas.
 - **Verificación**: adjunta `verification` (ok, status, error, content_type,
   codec, bitrate, icy, final_url, checked_url, elapsed_ms), `verified` y
   `resolved_url`. Las candidatas con error también se guardan en
@@ -145,10 +151,19 @@ Revisa la salud de los streams del catálogo actual (`stream` y `stream_2` a
 | `--workers` | `16` | Hilos de verificación. |
 | `--timeout` | `6` | Timeout por stream en segundos. |
 | `--fail-on-error` | desactivado | Devuelve código 1 si hay streams caídos o radios sin stream. |
+| `--fix-stream-order` | desactivado | Reordena los campos `stream*` de cada radio para dejar primero los que funcionan y conservar los caídos como alternativos (`stream_2`…). Escribe `*/data/radios.json`. |
+| `--dry-run` | desactivado | Con `--fix-stream-order`, calcula y reporta los reordenamientos sin escribir el catálogo. |
 
-`health.json` contiene `stats`, `by_province`, `failures` y el detalle por
-radio. `health-report.md` tiene el resumen, la tabla por provincia y la lista
-de streams con error.
+`health.json` contiene `stats`, `by_province`, `failures`, `promoted` y el
+detalle por radio. `health-report.md` tiene el resumen, la tabla por provincia,
+la lista de streams con error y los streams reordenados/promovidos.
+
+Con `--fix-stream-order`, si el `stream` principal falla pero un alternativo
+(`stream_2`…) funciona, se promueve el primero que funcione a `stream` y se
+reubican los demás: primero todos los que responden OK (en su orden original) y
+después los caídos (también en su orden original), conservando la URL vieja
+hasta el máximo de 7 campos (`stream` + `stream_2`..`stream_7`). Si el stream
+principal ya funciona, no se cambia nada.
 
 ## `apply`
 
@@ -166,7 +181,9 @@ Inserta candidatas desde un JSON (normalmente `candidates.json`) en el
 | `--default-province-dir` | `buenosaires` (argentinas) | Carpeta destino para candidatas sin provincia; si se indica, reemplaza el fallback `buenosaires`. |
 | `--require-image` | desactivado | Omite candidatas sin imagen `https://` válida. |
 | `--require-categories` | desactivado | Exige categoría; si no hay reconocidas se guarda el fallback `otros`. |
-| `--include-name-duplicates` | desactivado | Incluye candidatas con nombre similar a una existente pero stream distinto. |
+| `--include-name-duplicates` | desactivado | Incluye candidatas con nombre similar a una existente pero stream distinto como radios nuevas. |
+| `--update-streams` | desactivado | Fusiona candidatas verificadas con nombre similar en la radio existente: agrega el stream nuevo como alternativo y deja primero los que funcionan, conservando la URL anterior. |
+| `--timeout` | `6` | Timeout (segundos) al reverificar los streams existentes cuando se usa `--update-streams`. |
 
 Reglas de aplicación:
 
@@ -177,6 +194,18 @@ Reglas de aplicación:
   provincia/AMBA (incluyendo nombres sin frecuencia) como posibles duplicadas;
   usar `--include-name-duplicates` para forzarlas. Aplica la misma limpieza de
   nombre que `discover`.
+- Con `--update-streams`, una candidata verificada con nombre similar a una
+  radio existente en la misma provincia/AMBA no crea un ítem nuevo: se fusiona
+  en esa radio (si el emparejamiento es único; si hay varias radios parecidas
+  se omite como ambigua). Se reverifican los streams actuales de la radio y se
+  reordenan los campos `stream`, `stream_2`…: primero los que funcionan (en su
+  orden original, agregando el nuevo al final de ese grupo si corresponde) y
+  después los caídos, conservando la URL anterior como respaldo hasta el máximo
+  de 7 campos. Si el stream principal viejo falla y el nuevo funciona, el nuevo
+  pasa a ser `stream` y el viejo queda como `stream_2`; si el viejo sigue
+  funcionando, se mantiene primero y el nuevo se agrega como alternativo. No se
+  actualiza con streams no verificados ni se modifican `id`, `name`, `image`,
+  `city`, `province` ni `categories`.
 - Si una candidata argentina no tiene provincia reconocida, se aplica en
   `buenosaires` (salvo que se pase `--default-province-dir`).
 - `id`: `<carpeta>-<slug-del-nombre>`, con sufijo `-2`, `-3`, … si ya existe.
@@ -353,18 +382,23 @@ el resto de las categorías.
 - `.github/workflows/radios-crawl.yml`: corre los lunes 06:17 UTC o a mano
   (`max_candidates`, `sources`, `dry_run`). Ejecuta `discover` con
   `--require-image --require-categories`, aplica las verificadas con
-  `apply --only-verified --require-image --require-categories` y, si hubo
-  cambios reales en `*/data/radios.json`, abre/actualiza un PR desde la rama
-  `radios/crawl` con el catálogo modificado, `candidates/candidates.json` y
-  `candidates/report.md`.
-  Si no hay radios nuevas (o con `dry_run`), no abre PR: el reporte queda en el
-  step summary y como artifact. **No mergea nunca solo**: el merge del PR es la
-  aprobación humana. Requiere que el repo permita crear PRs con `GITHUB_TOKEN`
-  (Settings → Actions → General → Workflow permissions: "Read and write
-  permissions" y "Allow GitHub Actions to create and approve pull requests").
+  `apply --only-verified --require-image --require-categories --update-streams`
+  y, si hubo cambios reales en `*/data/radios.json` (radios nuevas o streams
+  actualizados), abre/actualiza un PR desde la rama `radios/crawl` con el
+  catálogo modificado, `candidates/candidates.json` y `candidates/report.md`.
+  Si no hay radios nuevas ni actualizaciones (o con `dry_run`), no abre PR: el
+  reporte queda en el step summary y como artifact. **No mergea nunca solo**: el
+  merge del PR es la aprobación humana. Requiere que el repo permita crear PRs
+  con `GITHUB_TOKEN` (Settings → Actions → General → Workflow permissions:
+  "Read and write permissions" y "Allow GitHub Actions to create and approve
+  pull requests").
 - `.github/workflows/radios-health.yml`: corre los martes 06:43 UTC o a mano
-  (`province`, `limit`, `fail_on_error`). Ejecuta `check`, publica el reporte
-  en el step summary y sube `health/` como artifact; no commitea nada.
+  (`province`, `limit`, `fail_on_error`). Ejecuta `check --fix-stream-order`,
+  publica el reporte en el step summary, sube `health/` como artifact y, si
+  reordenó streams en `*/data/radios.json`, abre/actualiza un PR desde la rama
+  `radios/health` para revisión humana (sin merge automático). `health/` sigue
+  ignorado por Git: el reporte y el JSON del chequeo quedan como artifact y en
+  el resumen del run.
 
 ## Limitaciones conocidas
 
@@ -381,6 +415,10 @@ el resto de las categorías.
   `--require-categories` ya no las descarta. El workflow de crawl sigue usando
   `--require-image` para mantener la consistencia de logos del catálogo.
 - `check` también revisa ítems `type: "tv"` (sus `stream`/`stream_N` son HLS).
+- Cuando se conserva una URL vieja como respaldo caído (`stream_2`, etc.),
+  `check` la sigue reportando como stream con error aunque el principal
+  funcione; el campo se mantiene para conservar el historial y porque puede
+  volver a responder.
 - En Windows, `prefer_ipv4()` evita timeouts por resolución IPv6 lenta.
 
 ## Atribución

@@ -21,7 +21,8 @@ on:
         default: false
 
 permissions:
-  contents: read
+  contents: write
+  pull-requests: write
 
 concurrency:
   group: radios-health
@@ -46,7 +47,7 @@ jobs:
           LIMIT: ${{ inputs.limit || '0' }}
           FAIL_ON_ERROR: ${{ inputs.fail_on_error }}
         run: |
-          args=(--out-dir health --workers 24 --timeout 6)
+          args=(--out-dir health --workers 24 --timeout 6 --fix-stream-order)
           if [ -n "$PROVINCE" ]; then
             args+=(--province "$PROVINCE")
           fi
@@ -58,12 +59,49 @@ jobs:
           fi
           python -m tools.run check "${args[@]}"
 
+      - name: Detectar cambios en el catálogo
+        id: changes
+        if: always()
+        run: |
+          if git diff --name-only | grep -qE '(^|/)data/radios\.json$'; then
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          fi
+
       - name: Publicar resumen
         if: always()
         run: |
           if [ -f health/health-report.md ]; then
             cat health/health-report.md >> "$GITHUB_STEP_SUMMARY"
           fi
+
+      - name: Abrir Pull Request para revisión
+        if: ${{ always() && steps.changes.outputs.changed == 'true' && hashFiles('health/health.json') != '' }}
+        uses: peter-evans/create-pull-request@v6
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+          branch: radios/health
+          delete-branch: true
+          add-paths: |
+            */data/radios.json
+          commit-message: "chore(radios): promover streams alternativos activos"
+          title: "chore(radios): promover streams alternativos activos"
+          body: |
+            ## Resumen
+
+            Este PR fue generado automáticamente por el workflow **Radios health**.
+            No se mergea solo: requiere revisión humana.
+
+            - Detectó radios con el stream principal caído y algún alternativo funcionando.
+            - Reordenó los campos `stream*` para dejar primero los que funcionan y conservar los caídos como respaldo.
+            - Reporte completo y detalle del chequeo: resumen del run y artefacto `health-report` (`health/health-report.md` y `health/health.json`).
+
+            ### Cómo revisar
+
+            1. Leer `health/health-report.md`, sección "Streams reordenados/promovidos".
+            2. Revisar el diff de `*/data/radios.json`.
+            3. Mergear para publicar. jsDelivr puede tardar hasta ~24 h en reflejar los cambios.
 
       - name: Subir artefactos
         if: always()

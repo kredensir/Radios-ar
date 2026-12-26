@@ -81,6 +81,10 @@ CATEGORY_STEMS: dict[str, list[str]] = {
 
 FALLBACK_CATEGORY = "otros"
 
+# El catálogo admite el stream principal más hasta seis alternativos
+# (`stream`, `stream_2` … `stream_7`).
+MAX_STREAMS = 7
+
 # Las candidatas argentinas sin provincia se guardan en Buenos Aires para no
 # perderlas; quedan marcadas con `province_fallback` para revisión manual.
 DEFAULT_PROVINCE_DIR = "buenosaires"
@@ -488,11 +492,12 @@ def _names_duplicate(candidate_name: str, existing_name: str) -> bool:
     return False
 
 
-def data_files(root: Path = REPO_ROOT) -> list[Path]:
-    return sorted(root.glob("*/data/radios.json"))
+def data_files(root: Path | None = None) -> list[Path]:
+    base = root or REPO_ROOT
+    return sorted(base.glob("*/data/radios.json"))
 
 
-def load_catalog(root: Path = REPO_ROOT) -> list[dict]:
+def load_catalog(root: Path | None = None, include_refs: bool = False) -> list[dict]:
     entries: list[dict] = []
     for path in data_files(root):
         province_dir = path.parent.parent.name
@@ -507,13 +512,18 @@ def load_catalog(root: Path = REPO_ROOT) -> list[dict]:
                 continue
             for item in zone.get("items") or []:
                 if isinstance(item, dict):
-                    entries.append(
-                        {
-                            "province_dir": province_dir,
-                            "zone": zone.get("zone", ""),
-                            "item": item,
-                        }
-                    )
+                    entry = {
+                        "province_dir": province_dir,
+                        "zone": zone.get("zone", ""),
+                        "item": item,
+                    }
+                    if include_refs:
+                        # Referencias para modificar el catálogo en memoria
+                        # (usado por check --fix-stream-order).
+                        entry["zone_obj"] = zone
+                        entry["zones_obj"] = zones
+                        entry["path"] = path
+                    entries.append(entry)
     return entries
 
 
@@ -546,6 +556,108 @@ def build_catalog_index(entries: list[dict]) -> dict:
         "names_global": names_global,
         "ids": ids,
     }
+
+
+def stream_field_index(key: object) -> int | None:
+    """Devuelve la posición de un campo de stream (`stream` = 0, `stream_2` = 1)."""
+    if not isinstance(key, str):
+        return None
+    if key == "stream":
+        return 0
+    if key.startswith("stream_"):
+        suffix = key[7:]
+        if suffix.isdigit() and int(suffix) >= 2:
+            return int(suffix) - 1
+    return None
+
+
+def item_stream_fields(item: dict) -> list[str]:
+    fields = [
+        (stream_field_index(key), key)
+        for key in item
+        if stream_field_index(key) is not None
+    ]
+    fields.sort(key=lambda pair: pair[0])
+    return [key for _index, key in fields]
+
+
+def item_stream_urls(item: dict) -> list[str]:
+    return [clean_text(item[field]) for field in item_stream_fields(item)]
+
+
+def set_item_streams(item: dict, urls: list[str]) -> list[str]:
+    """Reescribe los campos `stream*` en orden, sin duplicados y hasta 7.
+
+    Conserva el resto de las claves y la posición del primer campo de stream
+    dentro del objeto para que el diff del JSON sea mínimo.
+    """
+    unique: list[str] = []
+    seen: set[str] = set()
+    for url in urls:
+        text = clean_text(url)
+        key = stream_key(text)
+        if not text or not key or key in seen:
+            continue
+        seen.add(key)
+        unique.append(text)
+        if len(unique) >= MAX_STREAMS:
+            break
+
+    new_fields: list[tuple[str, str]] = [
+        ("stream" if index == 0 else f"stream_{index + 1}", url)
+        for index, url in enumerate(unique)
+    ]
+    rebuilt: dict = {}
+    placed = False
+    for key, value in item.items():
+        if stream_field_index(key) is not None:
+            if not placed:
+                for field_name, field_value in new_fields:
+                    rebuilt[field_name] = field_value
+                placed = True
+            continue
+        rebuilt[key] = value
+    if not placed:
+        final: dict = {}
+        inserted = False
+        for key, value in rebuilt.items():
+            final[key] = value
+            if key == "province":
+                for field_name, field_value in new_fields:
+                    final[field_name] = field_value
+                inserted = True
+        if not inserted:
+            for field_name, field_value in new_fields:
+                final[field_name] = field_value
+        rebuilt = final
+    item.clear()
+    item.update(rebuilt)
+    return [field_name for field_name, _value in new_fields]
+
+
+def matching_catalog_entries(candidate: dict, entries: list[dict]) -> list[dict]:
+    """Entradas del catálogo con nombre similar al de la candidata.
+
+    Respeta el alcance provincial/AMBA usado por `name_duplicate_reason`.
+    """
+    candidate_name = clean_text(candidate.get("name", ""))
+    if not candidate_name:
+        return []
+    province_dir = clean_text(candidate.get("province_dir"))
+    scopes = (
+        set(AMBA_NEIGHBORS.get(province_dir, (province_dir,)))
+        if province_dir
+        else None
+    )
+    matches: list[dict] = []
+    for entry in entries:
+        entry_dir = entry.get("province_dir") or ""
+        if scopes is not None and entry_dir not in scopes:
+            continue
+        existing_name = clean_text(entry.get("item", {}).get("name", ""))
+        if _names_duplicate(candidate_name, existing_name):
+            matches.append(entry)
+    return matches
 
 
 def stream_duplicate_reason(candidate: dict, index: dict) -> str | None:
