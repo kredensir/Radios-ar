@@ -14,9 +14,8 @@ con caché de ~24 h).
 - `tools/`: pipeline en Python para descubrir radios candidatas, verificar
   streams y aplicarlas al catálogo sin editar a mano. Ver
   [`tools/README.md`](tools/README.md).
-- `.github/workflows/`: crawl semanal que abre un PR para revisión humana
-  (altas y streams alternativos para radios existentes) y health-check semanal
-  que promueve streams alternativos activos también mediante PR.
+- `.github/workflows/`: crawl semanal que abre un PR para revisión humana y
+  health-check semanal de los streams publicados.
 
 ## Uso rápido del pipeline
 

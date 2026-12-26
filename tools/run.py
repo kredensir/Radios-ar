@@ -27,22 +27,18 @@ from tools.common import (
     clean_station_name,
     clean_text,
     data_files,
-    item_stream_fields,
-    item_stream_urls,
     load_catalog,
-    matching_catalog_entries,
     name_duplicate_reason,
     name_key,
     normalize_text,
     resolve_province,
-    set_item_streams,
     stream_duplicate_reason,
     stream_key,
     unique_id,
 )
 from tools.net import prefer_ipv4
 from tools.sources import DEFAULT_SOURCES, collect_candidates, load_config
-from tools.verify import probe, verify_many
+from tools.verify import verify_many
 
 
 # ---------------------------------------------------------------------------
@@ -439,9 +435,7 @@ def _discover_report(doc: dict) -> str:
     lines += [
         f"## Posibles duplicadas por nombre con stream distinto ({len(possible)})",
         "",
-        "No se descartan automáticamente: `apply --update-streams` las fusiona "
-        "como stream alternativo de la radio existente (promoviendo primero el "
-        "que funcione); sin esa opción `apply` las omite salvo que se pase "
+        "No se descartan automáticamente: `apply` las omite salvo que se pase "
         "`--include-name-duplicates`.",
         "",
     ]
@@ -553,21 +547,8 @@ def cmd_discover(args: argparse.Namespace) -> int:
 
     limited_out = 0
     if args.max_candidates and args.max_candidates > 0 and len(pool) > args.max_candidates:
-        regular = [c for c in pool if not c.get("possible_duplicate")]
-        updates = [c for c in pool if c.get("possible_duplicate")]
-        # Reserva hasta 25% del límite para posibles duplicadas por nombre:
-        # suelen ser radios existentes con un stream nuevo que conviene
-        # actualizar aunque haya muchas candidatas nuevas.
-        update_quota = min(len(updates), max(1, args.max_candidates // 4))
-        regular_quota = args.max_candidates - update_quota
-        selected = regular[:regular_quota] + updates[:update_quota]
-        if len(selected) < args.max_candidates:
-            remaining = args.max_candidates - len(selected)
-            selected += updates[update_quota : update_quota + remaining]
-            remaining = args.max_candidates - len(selected)
-            if remaining > 0:
-                selected += regular[regular_quota : regular_quota + remaining]
-        limited_out = len(pool) - len(selected)
+        limited_out = len(pool) - args.max_candidates
+        selected = pool[: args.max_candidates]
     else:
         selected = pool
 
@@ -642,11 +623,16 @@ def cmd_discover(args: argparse.Namespace) -> int:
 
 
 def _stream_fields(item: dict) -> list[str]:
-    return [
-        field
-        for field in item_stream_fields(item)
-        if isinstance(item.get(field), str) and item[field].strip()
-    ]
+    fields = []
+    for key, value in item.items():
+        if not isinstance(key, str) or not isinstance(value, str) or not value.strip():
+            continue
+        if key == "stream":
+            fields.append(key)
+        elif key.startswith("stream_") and key[7:].isdigit():
+            fields.append(key)
+    fields.sort(key=lambda name: (0, 0) if name == "stream" else (1, int(name[7:])))
+    return fields
 
 
 def _health_report(doc: dict) -> str:
@@ -669,7 +655,6 @@ def _health_report(doc: dict) -> str:
         f"- Radios con todos sus streams OK: {stats['entries_ok']}",
         f"- Radios con algún error: {stats['entries_with_failures']}",
         f"- Radios sin stream declarado: {stats['entries_without_streams']}",
-        f"- Streams reordenados/promovidos: {stats.get('streams_promoted', 0)}",
         "",
         "## Por provincia",
         "",
@@ -710,30 +695,13 @@ def _health_report(doc: dict) -> str:
             lines.append("| " + " | ".join(fields) + " |")
     else:
         lines.append("Sin errores detectados.")
-    lines += ["", "## Streams reordenados/promovidos", ""]
-    promoted = doc.get("promoted") or []
-    if promoted:
-        lines += [
-            "| Provincia | Radio | Stream anterior | Stream ahora principal |",
-            "|---|---|---|---|",
-        ]
-        for change in promoted:
-            fields = [
-                _md(change.get("province_dir") or "—"),
-                _md(change.get("name") or "—"),
-                _md(change.get("old_primary") or "—"),
-                _md(change.get("new_primary") or "—"),
-            ]
-            lines.append("| " + " | ".join(fields) + " |")
-    else:
-        lines.append("Sin reordenamientos.")
     lines.append("")
     return "\n".join(lines)
 
 
 def cmd_check(args: argparse.Namespace) -> int:
     prefer_ipv4()
-    entries = load_catalog(include_refs=True)
+    entries = load_catalog()
     province_dir: str | None = None
     if args.province:
         province_dir = _resolve_province_filter(args.province)
@@ -772,8 +740,6 @@ def cmd_check(args: argparse.Namespace) -> int:
 
     entry_results: list[dict] = []
     failures: list[dict] = []
-    promoted: list[dict] = []
-    modified_provinces: dict[str, tuple[Path, list[dict]]] = {}
     by_province: dict[str, dict] = {}
     entries_ok = 0
     entries_with_failures = 0
@@ -782,31 +748,6 @@ def cmd_check(args: argparse.Namespace) -> int:
     for entry in entries:
         item = entry["item"]
         fields = _stream_fields(item)
-        if fields and args.fix_stream_order:
-            urls = [item[field] for field in fields]
-            working = [url for url in urls if (results.get(url) or {}).get("ok")]
-            failing = [url for url in urls if not (results.get(url) or {}).get("ok")]
-            ordered = working + failing
-            if [stream_key(url) for url in ordered] != [stream_key(url) for url in urls]:
-                old_streams = list(urls)
-                set_item_streams(item, ordered)
-                fields = _stream_fields(item)
-                promoted.append(
-                    {
-                        "province_dir": entry["province_dir"],
-                        "zone": entry.get("zone", ""),
-                        "id": item.get("id", ""),
-                        "name": item.get("name", ""),
-                        "old_primary": old_streams[0],
-                        "new_primary": item.get("stream", ""),
-                        "old_streams": old_streams,
-                        "new_streams": item_stream_urls(item),
-                    }
-                )
-                path = entry.get("path")
-                zones_obj = entry.get("zones_obj")
-                if path is not None and zones_obj is not None:
-                    modified_provinces[entry["province_dir"]] = (path, zones_obj)
         base = {
             "province_dir": entry["province_dir"],
             "zone": entry.get("zone", ""),
@@ -881,10 +822,6 @@ def cmd_check(args: argparse.Namespace) -> int:
             entries_with_failures += 1
             row["entries_with_failures"] += 1
 
-    if args.fix_stream_order and not args.dry_run:
-        for _province, (path, zones_obj) in modified_provinces.items():
-            _write_catalog_json(path, zones_obj)
-
     streams_ok = sum(1 for result in results.values() if result.get("ok"))
     stats = {
         "entries": len(entries),
@@ -894,7 +831,6 @@ def cmd_check(args: argparse.Namespace) -> int:
         "entries_ok": entries_ok,
         "entries_with_failures": entries_with_failures,
         "entries_without_streams": entries_without_streams,
-        "streams_promoted": len(promoted),
     }
     doc = {
         "generated_at": _iso_now(),
@@ -902,13 +838,10 @@ def cmd_check(args: argparse.Namespace) -> int:
             "province": province_dir or "",
             "limit": limit,
             "offset": offset,
-            "fix_stream_order": bool(args.fix_stream_order),
-            "dry_run": bool(args.dry_run),
         },
         "stats": stats,
         "by_province": [by_province[key] for key in sorted(by_province)],
         "failures": failures,
-        "promoted": promoted,
         "entries": entry_results,
     }
 
@@ -924,9 +857,6 @@ def cmd_check(args: argparse.Namespace) -> int:
         f"radios con error: {entries_with_failures}/{len(entries)}; "
         f"reporte: {report_path}"
     )
-    if promoted:
-        action = "se promoverían" if args.dry_run else "promovidos"
-        print(f"[check] streams {action}: {len(promoted)}")
     if args.fail_on_error and (stats["streams_failed"] or entries_without_streams):
         return 1
     return 0
@@ -994,8 +924,7 @@ def cmd_apply(args: argparse.Namespace) -> int:
 
     only_verified = bool(args.only_verified) or not bool(args.include_unverified)
 
-    catalog_entries = load_catalog(include_refs=True)
-    base_index = build_catalog_index(catalog_entries)
+    base_index = build_catalog_index(load_catalog())
     index = {
         "streams": set(base_index["streams"]),
         "streams_by_dir": {
@@ -1007,14 +936,8 @@ def cmd_apply(args: argparse.Namespace) -> int:
         "names_global": list(base_index["names_global"]),
         "ids": set(base_index["ids"]),
     }
-    working_entries = list(catalog_entries)
     province_zones: dict[str, list[dict]] = {}
     province_paths: dict[str, Path] = {}
-    for entry in catalog_entries:
-        pdir = entry["province_dir"]
-        if pdir not in province_zones:
-            province_zones[pdir] = entry["zones_obj"]
-            province_paths[pdir] = entry["path"]
 
     def get_zones(province_dir: str) -> list[dict]:
         if province_dir not in province_zones:
@@ -1028,19 +951,7 @@ def cmd_apply(args: argparse.Namespace) -> int:
             province_paths[province_dir] = path
         return province_zones[province_dir]
 
-    probe_cache: dict[str, bool] = {}
-
-    def stream_works(url: str) -> bool:
-        key = stream_key(url)
-        if not key:
-            return False
-        if key not in probe_cache:
-            result = probe(url, timeout=getattr(args, "timeout", 6))
-            probe_cache[key] = bool(result.get("ok"))
-        return probe_cache[key]
-
     added: list[dict] = []
-    updated: list[dict] = []
     skipped: list[dict] = []
     filtered_out = 0
 
@@ -1102,116 +1013,6 @@ def cmd_apply(args: argparse.Namespace) -> int:
             skipped.append({"name": name, "reason": "stream inválido"})
             continue
 
-        duplicate_probe = {
-            "name": name,
-            "stream": stream or chosen_stream,
-            "resolved_url": chosen_stream,
-            "province_dir": province_dir,
-        }
-        stream_reason = stream_duplicate_reason(duplicate_probe, index)
-        if stream_reason:
-            skipped.append({"name": name, "reason": f"duplicada: {stream_reason}"})
-            continue
-
-        if args.update_streams:
-            matches = matching_catalog_entries(
-                {"name": name, "province_dir": province_dir}, working_entries
-            )
-            if len(matches) > 1:
-                skipped.append(
-                    {
-                        "name": name,
-                        "reason": (
-                            f"posible duplicada ambigua: {len(matches)} radios "
-                            "existentes con nombre similar"
-                        ),
-                    }
-                )
-                continue
-            if matches:
-                existing_entry = matches[0]
-                existing_item = existing_entry["item"]
-                if not is_verified:
-                    skipped.append(
-                        {
-                            "name": name,
-                            "reason": (
-                                "no verificada (no se actualiza un stream sin verificar)"
-                            ),
-                        }
-                    )
-                    continue
-                if only_province and existing_entry["province_dir"] != only_province:
-                    skipped.append(
-                        {
-                            "name": name,
-                            "reason": "radio existente fuera de la provincia filtrada",
-                        }
-                    )
-                    continue
-                old_urls = [url for url in item_stream_urls(existing_item) if url]
-                old_keys = {stream_key(url) for url in old_urls if stream_key(url)}
-                chosen_key = stream_key(chosen_stream)
-                if chosen_key in old_keys:
-                    skipped.append(
-                        {
-                            "name": name,
-                            "reason": "stream ya existe en la radio existente",
-                        }
-                    )
-                    continue
-
-                ordered_pairs: list[tuple[str, bool]] = []
-                seen_old: set[str] = set()
-                for url in old_urls:
-                    key = stream_key(url)
-                    if not key or key in seen_old:
-                        continue
-                    seen_old.add(key)
-                    ordered_pairs.append((url, stream_works(url)))
-                ordered_pairs.append((chosen_stream, True))
-                # Los streams que funcionan van primero; los caídos quedan al
-                # final como respaldo, conservando la URL anterior.
-                ordered_urls = [
-                    url
-                    for url, _working in sorted(
-                        ordered_pairs, key=lambda pair: 0 if pair[1] else 1
-                    )
-                ]
-                set_item_streams(existing_item, ordered_urls)
-                new_urls = [url for url in item_stream_urls(existing_item) if url]
-                if new_urls == old_urls:
-                    skipped.append(
-                        {
-                            "name": name,
-                            "reason": "stream ya presente o sin cambios",
-                        }
-                    )
-                    continue
-                probe_cache[chosen_key] = True
-
-                for stream_value in (stream, chosen_stream):
-                    sk = stream_key(stream_value)
-                    if not sk:
-                        continue
-                    index["streams"].add(sk)
-                    index["streams_by_dir"].setdefault(
-                        existing_entry["province_dir"], set()
-                    ).add(sk)
-                updated.append(
-                    {
-                        "province_dir": existing_entry["province_dir"],
-                        "zone": existing_entry.get("zone", ""),
-                        "id": existing_item.get("id", ""),
-                        "name": existing_item.get("name", ""),
-                        "old_streams": old_urls,
-                        "new_streams": new_urls,
-                        "stream_added": chosen_stream,
-                        "sources": original.get("sources") or [],
-                    }
-                )
-                continue
-
         image = clean_text(original.get("image"))
         if not image.startswith("https://"):
             image = ""
@@ -1223,6 +1024,16 @@ def cmd_apply(args: argparse.Namespace) -> int:
             skipped.append({"name": name, "reason": "sin categorías"})
             continue
 
+        duplicate_probe = {
+            "name": name,
+            "stream": stream or chosen_stream,
+            "resolved_url": chosen_stream,
+            "province_dir": province_dir,
+        }
+        stream_reason = stream_duplicate_reason(duplicate_probe, index)
+        if stream_reason:
+            skipped.append({"name": name, "reason": f"duplicada: {stream_reason}"})
+            continue
         name_reason = name_duplicate_reason(duplicate_probe, index)
         if name_reason and not args.include_name_duplicates:
             skipped.append(
@@ -1279,15 +1090,6 @@ def cmd_apply(args: argparse.Namespace) -> int:
         if web:
             item["web"] = web
         zone_obj["items"].append(item)
-        working_entries.append(
-            {
-                "province_dir": province_dir,
-                "zone": zone_name,
-                "item": item,
-                "zone_obj": zone_obj,
-                "zones_obj": zones,
-            }
-        )
 
         for stream_value in (stream, chosen_stream):
             sk = stream_key(stream_value)
@@ -1310,34 +1112,29 @@ def cmd_apply(args: argparse.Namespace) -> int:
             }
         )
 
-    modified_files: list[tuple[Path, int, int]] = []
+    modified_files: list[tuple[Path, int]] = []
     if not args.dry_run:
         for province_dir, zones in province_zones.items():
-            added_count = sum(
+            count = sum(
                 1 for entry in added if entry["province_dir"] == province_dir
             )
-            updated_count = sum(
-                1 for entry in updated if entry["province_dir"] == province_dir
-            )
-            if added_count or updated_count:
+            if count:
                 path = province_paths[province_dir]
                 _write_catalog_json(path, zones)
-                modified_files.append((path, added_count, updated_count))
+                modified_files.append((path, count))
 
     mode = "SIMULACIÓN (sin escribir)" if args.dry_run else "APLICADO"
     print(
-        f"[apply] {mode}: agregadas={len(added)} actualizadas={len(updated)} "
-        f"omitidas={len(skipped)} fuera_de_filtro={filtered_out}"
+        f"[apply] {mode}: agregadas={len(added)} omitidas={len(skipped)} "
+        f"fuera_de_filtro={filtered_out}"
     )
     if modified_files:
-        for path, added_count, updated_count in modified_files:
+        for path, count in modified_files:
             try:
                 shown = path.relative_to(REPO_ROOT)
             except ValueError:
                 shown = path
-            print(
-                f"[apply] {shown}: +{added_count} ~{updated_count}"
-            )
+            print(f"[apply] {shown}: +{count}")
     if args.dry_run and added:
         print("[apply] se agregarían:")
         for entry in added:
@@ -1350,20 +1147,6 @@ def cmd_apply(args: argparse.Namespace) -> int:
             print(
                 f"  + [{entry['province_dir']}/{entry['zone']}] "
                 f"{entry['name']} ({entry['id']})"
-            )
-    if updated:
-        title = (
-            "[apply] se actualizarían streams:"
-            if args.dry_run
-            else "[apply] streams actualizados:"
-        )
-        print(title)
-        for entry in updated:
-            print(
-                f"  ~ [{entry['province_dir']}/{entry['zone']}] "
-                f"{entry['name']} ({entry['id']}): "
-                f"{' | '.join(entry['old_streams']) or '—'} -> "
-                f"{' | '.join(entry['new_streams'])}"
             )
     if skipped:
         reasons = Counter(entry["reason"] for entry in skipped)
@@ -1467,19 +1250,6 @@ def _build_parser() -> argparse.ArgumentParser:
         action="store_true",
         help="Devuelve código 1 si hay streams caídos o radios sin stream.",
     )
-    check.add_argument(
-        "--fix-stream-order",
-        action="store_true",
-        help=(
-            "Reordena los campos stream* para dejar primero los que funcionan "
-            "y conservar los caídos como alternativos."
-        ),
-    )
-    check.add_argument(
-        "--dry-run",
-        action="store_true",
-        help="Con --fix-stream-order, muestra los cambios sin escribir el catálogo.",
-    )
 
     apply_parser = subparsers.add_parser(
         "apply", help="Inserta candidatas verificadas en */data/radios.json."
@@ -1532,26 +1302,8 @@ def _build_parser() -> argparse.ArgumentParser:
         "--include-name-duplicates",
         action="store_true",
         help=(
-            "Incluye candidatas con nombre similar pero stream distinto como "
-            "radios nuevas (por defecto se omiten como posibles duplicadas)."
-        ),
-    )
-    apply_parser.add_argument(
-        "--update-streams",
-        action="store_true",
-        help=(
-            "Fusiona candidatas verificadas con nombre similar en una radio "
-            "existente: agrega el stream como alternativo y deja primero los "
-            "que funcionan, conservando la URL anterior."
-        ),
-    )
-    apply_parser.add_argument(
-        "--timeout",
-        type=float,
-        default=6,
-        help=(
-            "Timeout al reverificar los streams existentes al actualizar "
-            "(default: 6)."
+            "Incluye candidatas con nombre similar pero stream distinto "
+            "(por defecto se omiten como posibles duplicadas)."
         ),
     )
     return parser
