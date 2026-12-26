@@ -704,5 +704,200 @@
                 ]
             }
         ]
+    },
+    {
+        "zone": "Otras",
+        "items": [
+            {
+                "id": "cordoba-cadena-3-cordoba",
+                "name": "Cadena 3 Cordoba",
+                "image": "https://www.cadena3.com/img/logo.png",
+                "city": "Córdoba",
+                "province": "Córdoba",
+                "stream": "https://liveradio.mediainbox.net/radio3.mp3",
+                "categories": [
+                    "noticias",
+                    "musica",
+                    "folklore"
+                ],
+                "web": "https://www.cadena3.com/radio-en-vivo/cadena-3"
+            },
+            {
+                "id": "cordoba-cosquin-rock-95-5",
+                "name": "Cosquín Rock 95.5",
+                "image": "https://thumbs.apolomedia.com/2-30-14-VNV9UV1726675713.mp3.jpg?889234",
+                "city": "Córdoba",
+                "province": "Córdoba",
+                "stream": "https://playerservices.streamtheworld.com/api/livestream-redirect/cosquinrock.mp3",
+                "categories": [
+                    "musica"
+                ],
+                "web": "https://cosquinrock.net/cosquin-rock-radio/"
+            },
+            {
+                "id": "cordoba-fm-galaxia-88-7",
+                "name": "FM Galaxia 88.7",
+                "image": "https://vps-2333016-x.dattaweb.com/static/uploads/fm_galaxia_88.7_cadena_3_san_francisco/album_art.1688512362.png",
+                "city": "Córdoba",
+                "province": "Córdoba",
+                "stream": "https://vps-2333016-x.dattaweb.com/listen/fm_galaxia_88.7_cadena_3_san_francisco/radio.mp3",
+                "categories": [
+                    "noticias",
+                    "comunidad"
+                ],
+                "web": "https://www.lavozdesanjusto.com.ar/"
+            },
+            {
+                "id": "cordoba-radio-utn-frc-fm-94-3",
+                "name": "Radio UTN FRC FM 94.3",
+                "image": "https://www.frc.utn.edu.ar/radio/pub/image/logoRadio.gif",
+                "city": "Córdoba",
+                "province": "Córdoba",
+                "stream": "https://01.solumedia.com.ar:8200/stream",
+                "categories": [
+                    "musica",
+                    "folklore",
+                    "comunidad"
+                ],
+                "web": "https://www.frc.utn.edu.ar/radio/"
+            },
+            {
+                "id": "cordoba-vip-radio",
+                "name": "VIP Radio",
+                "image": "https://www.vipradio.com.ar/img/apple-touch-icon.png",
+                "city": "Córdoba",
+                "province": "Córdoba",
+                "stream": "https://server6.hostradios.com:7232/;?1741613055764",
+                "categories": [
+                    "musica"
+                ],
+                "web": "https://www.vipradio.com.ar/"
+            },
+            {
+                "id": "cordoba-lv16",
+                "name": "LV16",
+                "image": "https://www.lv16.com.ar/archivos/autor/t/31.png",
+                "city": "Córdoba",
+                "province": "Córdoba",
+                "stream": "https://server6.hostradios.com/8552/stream/;",
+                "categories": [
+                    "noticias",
+                    "comunidad"
+                ],
+                "web": "https://www.lv16.com/"
+            },
+            {
+                "id": "cordoba-dale-fm-93-1",
+                "name": "Dale FM 93.1",
+                "image": "https://dale.fm/wp-content/uploads/2023/11/logo-completo.png",
+                "city": "Córdoba",
+                "province": "Córdoba",
+                "stream": "https://streaming01.shockmedia.com.ar:10891/;",
+                "categories": [
+                    "musica",
+                    "tropical"
+                ],
+                "web": "https://dalefm.ar/"
+            },
+            {
+                "id": "cordoba-naranjofm",
+                "name": "NaranjoFM",
+                "image": "https://naranjofm.com.ar/wp-content/uploads/2020/02/cropped-favicon-192x192.png",
+                "city": "Córdoba",
+                "province": "Córdoba",
+                "stream": "https://radio02.ferozo.com/proxy/ra02001228?mp=/stream",
+                "categories": [
+                    "musica"
+                ],
+                "web": "https://naranjofm.com.ar/"
+            },
+            {
+                "id": "cordoba-frecuencia-97",
+                "name": "Frecuencia 97",
+                "image": "https://frecuencia97.com.ar/favicon.ico",
+                "city": "Córdoba",
+                "province": "Córdoba",
+                "stream": "https://frecuencia97.com.ar/stream",
+                "categories": [
+                    "noticias",
+                    "musica"
+                ],
+                "web": "https://frecuencia97.com.ar/"
+            },
+            {
+                "id": "cordoba-achala",
+                "name": "Achala",
+                "image": "https://vocesresonantes.neocities.org/images/radio/achala.png",
+                "city": "Córdoba",
+                "province": "Córdoba",
+                "stream": "https://streaming2.mundoradio.com.ar/9134/stream",
+                "categories": [
+                    "comunidad"
+                ],
+                "web": "https://achalafm.blogspot.com/"
+            },
+            {
+                "id": "cordoba-elite-fm-101-5",
+                "name": "Elite FM 101.5",
+                "image": "https://www.elitefm.com.ar/img/ausp/guia_pagina_radio.jpg",
+                "city": "Córdoba",
+                "province": "Córdoba",
+                "stream": "https://radios.solumedia.com/6314/stream",
+                "categories": [
+                    "musica"
+                ],
+                "web": "https://www.elitefm.com.ar/"
+            },
+            {
+                "id": "cordoba-fm-cordoba",
+                "name": "FM Córdoba",
+                "image": "https://myradioenvivo.ar/public/uploads/radio_img/cadena-3/list_45.jpg",
+                "city": "Córdoba",
+                "province": "Córdoba",
+                "stream": "https://liveradio.mediainbox.net/fmcordoba.mp3",
+                "categories": [
+                    "noticias",
+                    "comunidad"
+                ],
+                "web": "https://www.fmcordoba.com/"
+            },
+            {
+                "id": "cordoba-alegria-fm-99-7",
+                "name": "Alegría FM 99.7",
+                "image": "https://cadenaalegria.com.ar///favicon.ico",
+                "city": "Córdoba",
+                "province": "Córdoba",
+                "stream": "http://radio.solumedia.com.ar:8004/;",
+                "categories": [
+                    "tropical",
+                    "musica"
+                ],
+                "web": "https://cadenaalegria.com.ar/"
+            },
+            {
+                "id": "cordoba-radio-nacional-cordoba",
+                "name": "Radio Nacional Córdoba",
+                "image": "https://external-content.duckduckgo.com/ip3/www.radionacional.com.ar.ico",
+                "city": "Córdoba",
+                "province": "Córdoba",
+                "stream": "http://sa.mp3.icecast.magma.edge-access.net:7200/sc_rad7",
+                "categories": [
+                    "noticias"
+                ],
+                "web": "https://www.radionacional.com.ar/category/lra-7-cordoba/"
+            },
+            {
+                "id": "cordoba-90-radio-fm-90-1",
+                "name": "90 Radio (FM 90.1)",
+                "image": "https://www.noventaradio.com/assets/img/logo.png",
+                "city": "Córdoba",
+                "province": "Córdoba",
+                "stream": "http://sonicpanel.hostradios.com:8108/;",
+                "categories": [
+                    "musica"
+                ],
+                "web": "https://www.noventaradio.com/"
+            }
+        ]
     }
 ]

@@ -1938,5 +1938,85 @@
                 ]
             }
         ]
+    },
+    {
+        "zone": "Otras",
+        "items": [
+            {
+                "id": "caba-fm-la-boca-90-1-buenos-aires",
+                "name": "FM La Boca 90.1 Buenos Aires",
+                "image": "https://www.fmlaboca.com.ar/favicon.ico",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://s24.myradiostream.com/:14984/listen.mp3?nocache=1674464727",
+                "categories": [
+                    "musica",
+                    "noticias",
+                    "comunidad"
+                ],
+                "web": "https://www.fmlaboca.com.ar/"
+            },
+            {
+                "id": "caba-la-nacion-mas-musica-104-9",
+                "name": "La Nacion Mas Musica 104.9",
+                "image": "https://myradioenvivo.ar/public/uploads/radio_img/la-nacion-104-9/list_45.jpg",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://stream.radio.co/s2ed3bec0a/listen",
+                "categories": [
+                    "musica"
+                ],
+                "web": "https://www.lanacionmusica.com.ar/"
+            },
+            {
+                "id": "caba-cienradios-amo-la-musica",
+                "name": "Cienradios - Amo la música",
+                "image": "https://ar.cienradios.com/pf/resources/ar/logos/favicon.ico?",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://27373.live.streamtheworld.com/AMOLAMUSICA_PYTAAC.aac?",
+                "categories": [
+                    "musica"
+                ],
+                "web": "https://ar.cienradios.com/"
+            },
+            {
+                "id": "caba-radio-ingenieria-online",
+                "name": "Radio Ingenieria Online",
+                "image": "https://lh3.googleusercontent.com/pw/AP1GczNU7Y6o2rrqrx1y1uhPliP86813dCG4KzrfkodZ38UYWEK99MD4p6PwOY8kId2LTAH_XyC7m2QylPlqcMGPzjirTTWoHlLeKtAg-yuRvC2OfFahel0OlEU2wQDPGL5q68yVymBp85otP1ZcZjXoDiht=w512-h512-s-no-gm?authuser=0",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://genexservicios.com:2000/stream/radioingenieria?1791143753645",
+                "categories": [
+                    "musica"
+                ],
+                "web": "https://radioingenieriaonline.com.ar/"
+            },
+            {
+                "id": "caba-radio-led-led-fm",
+                "name": "Radio LED (LED.FM)",
+                "image": "https://led.fm/templates/ja_magz_ii/favicon.ico",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://live-ar1.cdnrad.com/hls/radio-1797/live.m3u8",
+                "categories": [
+                    "noticias",
+                    "comunidad"
+                ],
+                "web": "https://led.fm/"
+            },
+            {
+                "id": "caba-concepto-fm-95-5-mhz",
+                "name": "Concepto FM 95.5 MHz",
+                "image": "https://www.conceptofm.com.ar/nuevaweb/wp-content/uploads/2022/06/logo.png",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "http://radios.solumedia.com:6002/stream",
+                "categories": [
+                    "noticias"
+                ],
+                "web": "http://www.conceptofm.com.ar/"
+            }
+        ]
     }
 ]

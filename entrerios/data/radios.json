@@ -283,5 +283,86 @@
                 ]
             }
         ]
+    },
+    {
+        "zone": "Otras",
+        "items": [
+            {
+                "id": "entrerios-radio-uner-fm-91-3",
+                "name": "Radio UNER FM 91.3",
+                "image": "https://medios.uner.edu.ar/wp-content/uploads/2021/03/radio-uruguay.png",
+                "city": "Entre Ríos",
+                "province": "Entre Ríos",
+                "stream": "https://fm.uner.edu.ar/cedelu",
+                "categories": [
+                    "comunidad"
+                ],
+                "web": "https://medios.uner.edu.ar/radios/"
+            },
+            {
+                "id": "entrerios-radio-forra",
+                "name": "Radio Forra",
+                "image": "https://radioforra.com.ar/favicon.ico",
+                "city": "Entre Ríos",
+                "province": "Entre Ríos",
+                "stream": "https://streaming01.shockmedia.com.ar/8470/stream",
+                "categories": [
+                    "musica"
+                ],
+                "web": "https://radioforra.com.ar/"
+            },
+            {
+                "id": "entrerios-emisora-del-este-98-9-fm-y-98-1-fm",
+                "name": "Emisora del Este 98.9 FM y 98.1 FM",
+                "image": "https://play-lh.googleusercontent.com/P_K9fzMJA0-vkOhC4_1DEa75SXyDfV6GVTl6W5Ey6MHnzcXf_2Shi7s7lIhyARsBrQ=w240-h480-rw",
+                "city": "Entre Ríos",
+                "province": "Entre Ríos",
+                "stream": "https://streaming.radiosenlinea.com.ar/8008/;",
+                "categories": [
+                    "tropical",
+                    "folklore",
+                    "comunidad",
+                    "musica"
+                ],
+                "web": "https://www.emisoradelestefm.com.ar/"
+            },
+            {
+                "id": "entrerios-lgg-radio",
+                "name": "LGG RADIO",
+                "image": "https://cdn-profiles.tunein.com/s366316/images/logod.png?t=639326436490000000",
+                "city": "Entre Ríos",
+                "province": "Entre Ríos",
+                "stream": "https://usa14.fastcast4u.com/proxy/leo148?mp=/1",
+                "categories": [
+                    "folklore",
+                    "musica"
+                ],
+                "web": "https://leonardogabrielgarcia.musica.ar/"
+            },
+            {
+                "id": "entrerios-radio-uner-fm-100-3",
+                "name": "Radio UNER FM 100.3",
+                "image": "https://medios.uner.edu.ar/wp-content/uploads/2021/03/radio-parana.png",
+                "city": "Entre Ríos",
+                "province": "Entre Ríos",
+                "stream": "https://fm.uner.edu.ar/parana",
+                "categories": [
+                    "comunidad"
+                ],
+                "web": "https://medios.uner.edu.ar/radios/"
+            },
+            {
+                "id": "entrerios-radio-uner-fm-97-3",
+                "name": "Radio UNER FM 97.3",
+                "image": "https://medios.uner.edu.ar/wp-content/uploads/2021/03/radio-concordia.png",
+                "city": "Entre Ríos",
+                "province": "Entre Ríos",
+                "stream": "https://fm.uner.edu.ar/concordia",
+                "categories": [
+                    "comunidad"
+                ],
+                "web": "https://medios.uner.edu.ar/radios/"
+            }
+        ]
     }
 ]

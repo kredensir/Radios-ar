@@ -683,5 +683,34 @@
                 ]
             }
         ]
+    },
+    {
+        "zone": "Otras",
+        "items": [
+            {
+                "id": "salta-level-rock-fm",
+                "name": "Level Rock FM",
+                "image": "https://tuportalradio.com.ar/images/icono.png",
+                "city": "Salta",
+                "province": "Salta",
+                "stream": "https://streaming2.locucionar.com/proxy/levelrock?mp=/stream",
+                "categories": [
+                    "musica"
+                ],
+                "web": "https://www.levelrock.com.ar/"
+            },
+            {
+                "id": "salta-aries-fm-91-1",
+                "name": "Aries FM 91.1",
+                "image": "https://ariesfmsalta.com.ar/es/wp-content/uploads/2021/04/logo_mic.png",
+                "city": "Salta",
+                "province": "Salta",
+                "stream": "https://streaming3.locucionar.com/proxy/ariesonline?mp=/stream",
+                "categories": [
+                    "tropical"
+                ],
+                "web": "https://ariesfmsalta.com.ar/es/"
+            }
+        ]
     }
 ]

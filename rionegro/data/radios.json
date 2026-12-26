@@ -404,5 +404,39 @@
     {
         "zone": "Línea Sur",
         "items": []
+    },
+    {
+        "zone": "Otras",
+        "items": [
+            {
+                "id": "rionegro-radio-lider-allen",
+                "name": "Radio Lider Allen",
+                "image": "https://cdn.instant.audio/images/logos/radioarg-com/lider-allen.png",
+                "city": "Río Negro",
+                "province": "Río Negro",
+                "stream": "https://server.laradio.online/proxy/martin_chavarria?mp=/stream",
+                "categories": [
+                    "noticias",
+                    "comunidad",
+                    "musica"
+                ],
+                "web": "http://radioliderallen.com.ar/"
+            },
+            {
+                "id": "rionegro-radio-seis-103-1-fm",
+                "name": "radio seis 103.1 FM",
+                "image": "https://www.bariloche2000.com/__export/1733951162000/sites/bariloche2000/arte/radio6.png",
+                "city": "Río Negro",
+                "province": "Río Negro",
+                "stream": "http://janus.shoutca.st:9149/stream",
+                "categories": [
+                    "deportes",
+                    "comunidad",
+                    "noticias",
+                    "musica"
+                ],
+                "web": "https://www.bariloche2000.com/radio-seis/"
+            }
+        ]
     }
 ]

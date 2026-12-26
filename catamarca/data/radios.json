@@ -267,5 +267,22 @@
     {
         "zone": "Las Sierras y Humedales",
         "items": []
+    },
+    {
+        "zone": "Otras",
+        "items": [
+            {
+                "id": "catamarca-100-7-universidad",
+                "name": "100.7 Universidad",
+                "image": "https://pbs.twimg.com/profile_images/1314213001549901829/BGK3fU0k.jpg",
+                "city": "Catamarca",
+                "province": "Catamarca",
+                "stream": "https://vps-c0159cbc.vps.ovh.ca/6256/;",
+                "categories": [
+                    "comunidad"
+                ],
+                "web": "https://radio.unca.edu.ar/"
+            }
+        ]
     }
 ]

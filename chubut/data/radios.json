@@ -288,6 +288,20 @@
                 "categories": [
                     "noticias"
                 ]
+            },
+            {
+                "id": "chubut-radio-3-andina-am-1200",
+                "name": "Radio 3 Andina AM 1200",
+                "image": "https://radio3cadenapatagonia.com.ar/wp-content/uploads/2023/02/LOGO-R3-1.png",
+                "city": "Chubut",
+                "province": "Chubut",
+                "stream": "https://radio01.ferozo.com/proxy/ra01000982?mp=/stream",
+                "categories": [
+                    "deportes",
+                    "musica",
+                    "noticias"
+                ],
+                "web": "https://radio3cadenapatagonia.com.ar/"
             }
         ]
     }

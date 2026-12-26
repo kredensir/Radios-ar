@@ -515,6 +515,31 @@
                 "categories": [
                     "musica"
                 ]
+            },
+            {
+                "id": "neuquen-fm-che-junin-de-los-andes",
+                "name": "Fm Che Junín de los Andes",
+                "image": "https://enlatierra.com.ar/wp-content/uploads/2024/05/logo-che.png",
+                "city": "Neuquén",
+                "province": "Neuquén",
+                "stream": "https://server.streamcasthd.com/8102/stream",
+                "categories": [
+                    "comunidad",
+                    "noticias"
+                ],
+                "web": "https://www.fmchecomunitaria.com.ar/"
+            },
+            {
+                "id": "neuquen-radio-6-canciones-son-amores",
+                "name": "Radio 6: Canciones Son Amores",
+                "image": "https://www.eduneu.eu/logo_radio_amen.png",
+                "city": "Neuquén",
+                "province": "Neuquén",
+                "stream": "https://radio.eduneu.eu:8050/radio.mp3",
+                "categories": [
+                    "musica"
+                ],
+                "web": "https://radio.eduneu.eu/public/colegioamen"
             }
         ]
     }
