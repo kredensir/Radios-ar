@@ -187,6 +187,89 @@
                 "categories": [
                     "musica"
                 ]
+            },
+            {
+                "id": "santacruz-la-radio-de-la-gente-lu12-am-680-rio-gallegos",
+                "name": "La Radio de la Gente LU12 AM 680 Rio Gallegos",
+                "image": "",
+                "city": "Santa Cruz",
+                "province": "Santa Cruz",
+                "stream": "https://sa.mp3.icecast.magma.edge-access.net/LOA_LaOpinionAustral",
+                "categories": [
+                    "noticias",
+                    "musica"
+                ],
+                "web": "https://lu12.com.ar/"
+            },
+            {
+                "id": "santacruz-lra-18-radio-nacional-rio-turbio",
+                "name": "LRA 18 Radio Nacional Río Turbio",
+                "image": "https://admin.auto-messenger.ru/storage/city_radio/10689/24188/conversions/NevDI7Lon5YK0sp2aX87ZwjRZr3NXN-metabmFjaW9uYWwtcmlvLXR1cmJpby5qcGc=--lg.webp",
+                "city": "Santa Cruz",
+                "province": "Santa Cruz",
+                "stream": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad18",
+                "categories": [],
+                "web": "https://radioarg.net/nacional-rio-turbio"
+            },
+            {
+                "id": "santacruz-frecuencia-patagonia-fm-99-3",
+                "name": "Frecuencia Patagonia FM 99.3",
+                "image": "",
+                "city": "Santa Cruz",
+                "province": "Santa Cruz",
+                "stream": "http://server.laradio.online:9188/live",
+                "categories": [],
+                "web": "http://vocesyapuntes.com/radio/"
+            },
+            {
+                "id": "santacruz-lra-56-radio-nacional-perito-moreno",
+                "name": "LRA 56 Radio Nacional Perito Moreno",
+                "image": "https://admin.auto-messenger.ru/storage/city_radio/10686/24055/conversions/hvJbr2D2ESUp870TR4GdCPa3awtxT6-metabmFjaW9uYWwtcGVyaXRvLW1vcmVuby1hbTg2MC5wbmc=--lg.webp",
+                "city": "Santa Cruz",
+                "province": "Santa Cruz",
+                "stream": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad34",
+                "categories": [],
+                "web": "https://radioarg.net/nacional-perito-moreno"
+            },
+            {
+                "id": "santacruz-lu23-radio-nacional-calafate",
+                "name": "LU23 Radio Nacional Calafate",
+                "image": "https://admin.auto-messenger.ru/storage/city_radio/10640/57052/conversions/xSpAdc87KIjHIkq4nLAsUV8mv1dYrX-metabmF0aW9uYWxjYWxhZmF0ZS5qcGc=--lg.webp",
+                "city": "Santa Cruz",
+                "province": "Santa Cruz",
+                "stream": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad49",
+                "categories": [],
+                "web": "https://radioarg.net/nacional-calafate"
+            },
+            {
+                "id": "santacruz-lra-59-radio-nacional-gobernador-gregores",
+                "name": "LRA 59 Radio Nacional Gobernador Gregores",
+                "image": "https://admin.auto-messenger.ru/storage/city_radio/10685/23783/conversions/lMXCoLhR7yvSDmyJV4P1Ddz8nXggWu-metabmFjaW9uYWwtZ29iZXJuYWRvci1ncmVnb3Jlcy1hbTcyMC5wbmc=--lg.webp",
+                "city": "Santa Cruz",
+                "province": "Santa Cruz",
+                "stream": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad59",
+                "categories": [],
+                "web": "https://radioarg.net/nacional-gobernador-gregores"
+            },
+            {
+                "id": "santacruz-nacional-perito-moreno-lra56-am860",
+                "name": "Nacional Perito Moreno - LRA56 AM860",
+                "image": "",
+                "city": "Santa Cruz",
+                "province": "Santa Cruz",
+                "stream": "http://sa.mp3.icecast.magma.edge-access.net:7200/sc_rad34",
+                "categories": [],
+                "web": "http://www.radionacional.com.ar/category/santa-cruz/"
+            },
+            {
+                "id": "santacruz-radio-actual-93-5",
+                "name": "Radio Actual 93.5",
+                "image": "https://radioarg.net/storage/radios/21464/58108/conversions/rnVZaXqg7I7GPd8AmxwLSaJ3tNLy9r-metacmFkaW8tYWN0dWFsLTkzNS5qcGc=--lg.webp",
+                "city": "Santa Cruz",
+                "province": "Santa Cruz",
+                "stream": "https://stream.zeno.fm/fh68vgu6echvv",
+                "categories": [],
+                "web": "https://radioarg.net/radio-actual-935"
             }
         ]
     }

@@ -479,6 +479,154 @@
                 "categories": [
                     "comunidad"
                 ]
+            },
+            {
+                "id": "corrientes-soy-un-clasico",
+                "name": "Soy un Clasico",
+                "image": "https://streaminglocucionar.com/portal/images/logos/soyunclasico.png",
+                "city": "Corrientes",
+                "province": "Corrientes",
+                "stream": "https://streaming1.locucionar.com/proxy/soyunclasico?mp=/stream",
+                "categories": [
+                    "musica"
+                ],
+                "web": "http://soyunclasico.com.ar/"
+            },
+            {
+                "id": "corrientes-aspen-93-7-corrientes-aac-stream",
+                "name": "Aspen 93.7 Corrientes (AAC Stream)",
+                "image": "",
+                "city": "Corrientes",
+                "province": "Corrientes",
+                "stream": "http://centova2.veemesoft.com.ar:8396/live",
+                "categories": [
+                    "musica"
+                ],
+                "web": "http://www.reproface.com.ar/aspenfm"
+            },
+            {
+                "id": "corrientes-fm-impacto-107-3-bella-vista-ctes",
+                "name": "FM Impacto 107.3 Bella Vista Ctes",
+                "image": "https://fmimpacto107.com.ar/wp-content/themes/theme-impacto/logo-top.svg",
+                "city": "Corrientes",
+                "province": "Corrientes",
+                "stream": "https://radio01.ferozo.com/proxy/ra01000904?mp=/stream",
+                "categories": [],
+                "web": "https://fmimpacto107.com.ar/"
+            },
+            {
+                "id": "corrientes-lider-93-7-bella-vista-ctes",
+                "name": "Lider 93.7 Bella Vista ctes",
+                "image": "https://fmlider937.com.ar/imagenes/300.png",
+                "city": "Corrientes",
+                "province": "Corrientes",
+                "stream": "https://radiosar.com:8016/stream",
+                "categories": [],
+                "web": "https://fmlider937.com.ar/"
+            },
+            {
+                "id": "corrientes-radio-diario-el-litoral-corrientes",
+                "name": "Radio Diario El Litoral Corrientes",
+                "image": "https://www.ellitoral.com.ar/img/favicons/ms-icon-144x144.png",
+                "city": "Corrientes",
+                "province": "Corrientes",
+                "stream": "https://radios.solumedia.com/6446/stream",
+                "categories": [],
+                "web": "https://www.ellitoral.com.ar/"
+            },
+            {
+                "id": "corrientes-radio-sudamericana-100-5-corrientes-capital",
+                "name": "Radio Sudamericana 100.5 - Corrientes Capital",
+                "image": "",
+                "city": "Corrientes",
+                "province": "Corrientes",
+                "stream": "http://turadioenvivo.com:8530/stream?1562165478826",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ],
+                "web": "http://www.radiosudamericana.com/"
+            },
+            {
+                "id": "corrientes-fm-uno-corrientes",
+                "name": "Fm Uno Corrientes",
+                "image": "https://www.fmuno.com/img/player.webp",
+                "city": "Corrientes",
+                "province": "Corrientes",
+                "stream": "https://srv10.streamingradio.ar/8062/stream",
+                "categories": [],
+                "web": "https://www.fmuno.com/"
+            },
+            {
+                "id": "corrientes-frecuencia-z",
+                "name": "Frecuencia Z",
+                "image": "https://radioarg.net/storage/radios/22471/62484/conversions/MQ9ygtahJ1fRKsmv566iGJmFtUiT9b-metaZnJlY3VlbmNpYS16LTEwMTEuanBn--lg.webp",
+                "city": "Corrientes",
+                "province": "Corrientes",
+                "stream": "https://radios.streamingdha.com.ar:8102/",
+                "categories": [],
+                "web": "https://radioarg.net/frecuencia-z"
+            },
+            {
+                "id": "corrientes-sol-fm-106-7-bella-vista-ctes",
+                "name": "Sol FM 106.7 Bella Vista Ctes",
+                "image": "https://fmsolbellavista.com/imagenes/favicon1.png",
+                "city": "Corrientes",
+                "province": "Corrientes",
+                "stream": "https://radiosar.com:8126/stream",
+                "categories": [],
+                "web": "https://fmsolbellavista.com/"
+            },
+            {
+                "id": "corrientes-lt-12-radio-nacional-paso-de-los-libres",
+                "name": "LT 12 Radio Nacional Paso de los Libres",
+                "image": "https://admin.auto-messenger.ru/storage/city_radio/10684/24043/conversions/U8VpjXQYfCWPLijZL5hFCNPZCC9jUk-metabmFjaW9uYWwtcGFzby1kZS1sb3MtbGlicmVzLWFtODQwLnBuZw==--lg.webp",
+                "city": "Corrientes",
+                "province": "Corrientes",
+                "stream": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad43",
+                "categories": [],
+                "web": "https://radioarg.net/nacional-paso-de-los-libres"
+            },
+            {
+                "id": "corrientes-lt7-radio-provincia-de-corrientes",
+                "name": "LT7 Radio Provincia de Corrientes",
+                "image": "",
+                "city": "Corrientes",
+                "province": "Corrientes",
+                "stream": "http://turadioenvivo.com:11045/stream",
+                "categories": [
+                    "noticias",
+                    "comunidad"
+                ],
+                "web": "http://www.radiolt7.com/"
+            },
+            {
+                "id": "corrientes-radio-infinito",
+                "name": "Radio Infinito",
+                "image": "",
+                "city": "Corrientes",
+                "province": "Corrientes",
+                "stream": "https://radiosar.com/8088/stream",
+                "categories": [],
+                "web": "https://radioinfinito.com.ar/"
+            },
+            {
+                "id": "corrientes-asicoe-105-9-bella-viste-ctes",
+                "name": "AsiCoE 105.9 Bella Viste Ctes",
+                "image": "",
+                "city": "Corrientes",
+                "province": "Corrientes",
+                "stream": "https://radiosar.com:10893/stream",
+                "categories": []
+            },
+            {
+                "id": "corrientes-radio-bella-vista-ctes-92-1",
+                "name": "Radio Bella Vista Ctes 92.1",
+                "image": "",
+                "city": "Corrientes",
+                "province": "Corrientes",
+                "stream": "https://radio02.ferozo.com/proxy/ra02001485?mp=/stream",
+                "categories": []
             }
         ]
     }

@@ -515,6 +515,81 @@
                 "categories": [
                     "musica"
                 ]
+            },
+            {
+                "id": "neuquen-fm-che-junin-de-los-andes",
+                "name": "Fm Che Junín de los Andes",
+                "image": "https://enlatierra.com.ar/wp-content/uploads/2024/05/logo-che.png",
+                "city": "Neuquén",
+                "province": "Neuquén",
+                "stream": "https://server.streamcasthd.com/8102/stream",
+                "categories": [
+                    "comunidad",
+                    "noticias"
+                ],
+                "web": "https://www.fmchecomunitaria.com.ar/"
+            },
+            {
+                "id": "neuquen-radio-6-canciones-son-amores",
+                "name": "Radio 6: Canciones Son Amores",
+                "image": "https://www.eduneu.eu/logo_radio_amen.png",
+                "city": "Neuquén",
+                "province": "Neuquén",
+                "stream": "https://radio.eduneu.eu:8050/radio.mp3",
+                "categories": [
+                    "musica"
+                ],
+                "web": "https://radio.eduneu.eu/public/colegioamen"
+            },
+            {
+                "id": "neuquen-radio-7-de-la-noche-a-la-manana",
+                "name": "Radio 7: De La Noche A La Mañana",
+                "image": "https://www.eduneu.eu/logo_radio_eduneuradio.png",
+                "city": "Neuquén",
+                "province": "Neuquén",
+                "stream": "https://radio.eduneu.eu:8060/radio.mp3",
+                "categories": [],
+                "web": "https://radio.eduneu.eu/public/radio7"
+            },
+            {
+                "id": "neuquen-fm-cordillerana-jda",
+                "name": "Fm Cordillerana JDA",
+                "image": "",
+                "city": "Neuquén",
+                "province": "Neuquén",
+                "stream": "http://centova.radiosnethosting.com:9696/stream",
+                "categories": [],
+                "web": "https://fmcordilleranajunin.com.ar/envivo/"
+            },
+            {
+                "id": "neuquen-lra-17-radio-nacional-zapala",
+                "name": "LRA 17 Radio Nacional Zapala",
+                "image": "https://admin.auto-messenger.ru/storage/city_radio/10606/24255/conversions/GiN424oQatcpZqNUjgVprSMep4WFrP-metabmFjaW9uYWwtemFwYWxhLnBuZw==--lg.webp",
+                "city": "Neuquén",
+                "province": "Neuquén",
+                "stream": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad17",
+                "categories": [],
+                "web": "https://radioarg.net/nacional-zapala"
+            },
+            {
+                "id": "neuquen-lra-53-radio-nacional-san-martin-de-los-andes",
+                "name": "LRA 53 Radio Nacional San Martín de los Andes",
+                "image": "https://admin.auto-messenger.ru/storage/city_radio/10607/24212/conversions/Tzr9uzQhTR5qdAuxcl7oqYasBMJicT-metabmFjaW9uYWwtc2FuLW1hcnRpbi1kZS1sb3MtYW5kZXMucG5n--lg.webp",
+                "city": "Neuquén",
+                "province": "Neuquén",
+                "stream": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad53",
+                "categories": [],
+                "web": "https://radioarg.net/nacional-san-martin-de-los-andes"
+            },
+            {
+                "id": "neuquen-sensation-radio-107-5-neuquen",
+                "name": "Sensation Radio 107.5 Neuquén",
+                "image": "https://cdn.onlineradiobox.com/img/favicon-194x194.png",
+                "city": "Neuquén",
+                "province": "Neuquén",
+                "stream": "http://radio01.ferozo.com:8976/;stream.nsv",
+                "categories": [],
+                "web": "https://onlineradiobox.com/ar/San_Justo?cs=ar.sensationnqn"
             }
         ]
     }

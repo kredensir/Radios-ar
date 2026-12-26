@@ -126,6 +126,38 @@
                     "musica",
                     "comunidad"
                 ]
+            },
+            {
+                "id": "tierradelfuego-radio-universidad-fm93-5-la-tecno-utn-tierra-del-fuego",
+                "name": "Radio Universidad - FM93.5 La Tecno (UTN Tierra del Fuego)",
+                "image": "",
+                "city": "Tierra del Fuego",
+                "province": "Tierra del Fuego",
+                "stream": "http://streamall.alsolnet.com/latecno",
+                "categories": [
+                    "comunidad"
+                ],
+                "web": "https://www.radiouniversidad.com.ar/"
+            },
+            {
+                "id": "tierradelfuego-lra-10-nacional-ushuaia-e-islas-malvinas",
+                "name": "LRA 10 Nacional Ushuaia e Islas Malvinas",
+                "image": "https://radioarg.net/storage/radios/7779/73049/conversions/aXSgNjsj7szqxEyoUhlLgA5Be0Qvdk-metabmFjaW9uYWwtYW0tODcwLmpwZw==--lg.webp",
+                "city": "Tierra del Fuego",
+                "province": "Tierra del Fuego",
+                "stream": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad10",
+                "categories": [],
+                "web": "https://radioarg.net/nacional-ushuaia"
+            },
+            {
+                "id": "tierradelfuego-lra-24-radio-nacional-rio-grande",
+                "name": "LRA 24 Radio Nacional Río Grande",
+                "image": "https://admin.auto-messenger.ru/storage/city_radio/10612/24061/conversions/82JUuSfAqQNARYAKauM8VOxsaIjs6Z-metabmFjaW9uYWwtcmlvLWdyYW5kZS5qcGc=--lg.webp",
+                "city": "Tierra del Fuego",
+                "province": "Tierra del Fuego",
+                "stream": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad24",
+                "categories": [],
+                "web": "https://radioarg.net/nacional-rio-grande"
             }
         ]
     }

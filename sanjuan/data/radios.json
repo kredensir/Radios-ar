@@ -281,5 +281,112 @@
     {
         "zone": "Valle de Tulum y el Este",
         "items": []
+    },
+    {
+        "zone": "Otras",
+        "items": [
+            {
+                "id": "sanjuan-lider-104-3",
+                "name": "Lider 104.3",
+                "image": "https://conpacto.com.ar/wp-content/uploads/2024/03/LIDER-logo.png",
+                "city": "San Juan",
+                "province": "San Juan",
+                "stream": "https://stream.arcast.tv:8443/lidersanjuan/lidersanjuan.stream/playlist.m3u8",
+                "categories": [
+                    "musica"
+                ],
+                "web": "https://conpacto.com.ar/lider/"
+            },
+            {
+                "id": "sanjuan-radio-santa-lucia-99-7-fm",
+                "name": "Radio Santa Lucia 99.7 FM",
+                "image": "https://radioarg.net/storage/radios/7741/9863/conversions/radio-santa-lucia-lg.webp",
+                "city": "San Juan",
+                "province": "San Juan",
+                "stream": "https://streaming.radiosenlinea.com.ar:10740/",
+                "categories": [],
+                "web": "https://radioarg.net/radio-santa-lucia"
+            },
+            {
+                "id": "sanjuan-lra-23-radio-nacional-san-juan",
+                "name": "LRA 23 Radio Nacional San Juan",
+                "image": "https://admin.auto-messenger.ru/storage/city_radio/10805/24202/conversions/1tdgE472eyZ9nNCj6jjfvTGWhxMHI6-metabmFjaW9uYWwtc2FuLWp1YW4ucG5n--lg.webp",
+                "city": "San Juan",
+                "province": "San Juan",
+                "stream": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad23",
+                "categories": [],
+                "web": "https://radioarg.net/nacional-san-juan"
+            },
+            {
+                "id": "sanjuan-radio-la-popu-san-juan",
+                "name": "Radio La Popu San Juan",
+                "image": "https://radioarg.net/storage/radios/7951/10073/conversions/la-popu-fm-lg.webp",
+                "city": "San Juan",
+                "province": "San Juan",
+                "stream": "https://stream.arcast.tv:8443/popusanjuan/popusanjuan.stream/playlist.m3u8",
+                "categories": [],
+                "web": "https://radioarg.net/la-popu-fm-1023"
+            },
+            {
+                "id": "sanjuan-cristal-100-3",
+                "name": "Cristal 100.3",
+                "image": "https://radioarg.net/storage/radios/8179/10301/conversions/cristal-1003-san-juan-lg.webp",
+                "city": "San Juan",
+                "province": "San Juan",
+                "stream": "https://streaming01.shockmedia.com.ar:10158/stream?icy=http",
+                "categories": [],
+                "web": "https://radioarg.net/cristal-1003-san-juan"
+            },
+            {
+                "id": "sanjuan-fm-actitud-91-7",
+                "name": "FM Actitud 91.7",
+                "image": "https://radioarg.net/storage/radios/7879/10001/conversions/fm-actitud-917-lg.webp",
+                "city": "San Juan",
+                "province": "San Juan",
+                "stream": "https://streaming.hotmixradio.fr/hotmixradio-dance-128.mp3",
+                "categories": [],
+                "web": "https://radioarg.net/fm-actitud"
+            },
+            {
+                "id": "sanjuan-lra-51-radio-nacional-jachal",
+                "name": "LRA 51 Radio Nacional Jáchal",
+                "image": "https://admin.auto-messenger.ru/storage/city_radio/10616/23786/conversions/Ixsd7Fd37xhaJIl6ODm9q02BB9Mkqs-metabmFjaW9uYWwtamFjaGFsLWFtLTExNTAucG5n--lg.webp",
+                "city": "San Juan",
+                "province": "San Juan",
+                "stream": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad102",
+                "categories": [],
+                "web": "https://radioarg.net/nacional-jachal"
+            },
+            {
+                "id": "sanjuan-radio-103-7-fm-horizonte",
+                "name": "RADIO 103.7 FM Horizonte",
+                "image": "https://radioarg.net/storage/radios/24392/83698/conversions/9RvR6VoKtZu0Mhbtm59sB9NxoUOp8A-metacmFkaW8tMTAzcHVudG83LnBuZw==--lg.webp",
+                "city": "San Juan",
+                "province": "San Juan",
+                "stream": "https://radio.arcast.cloud:1060/stream",
+                "categories": [],
+                "web": "https://radioarg.net/con-voz"
+            },
+            {
+                "id": "sanjuan-radio-atomika",
+                "name": "Radio Atómika",
+                "image": "https://radioarg.net/storage/radios/8109/10231/conversions/radio-atomika-1061-fm-lg.webp",
+                "city": "San Juan",
+                "province": "San Juan",
+                "stream": "https://streaming.radiosenlinea.com.ar:10672/",
+                "categories": [],
+                "web": "https://radioarg.net/radio-atomika"
+            },
+            {
+                "id": "sanjuan-radio-cadena-vida",
+                "name": "Radio Cadena Vida",
+                "image": "https://radioarg.net/storage/radios/7785/9907/conversions/cadena-vida-lg.webp",
+                "city": "San Juan",
+                "province": "San Juan",
+                "stream": "https://host.serviceinfinito.com.ar:7006/;stream/;stream/1",
+                "categories": [],
+                "web": "https://radioarg.net/cadena-vida"
+            }
+        ]
     }
 ]

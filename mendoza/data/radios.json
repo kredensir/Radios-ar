@@ -300,5 +300,320 @@
                 ]
             }
         ]
+    },
+    {
+        "zone": "Otras",
+        "items": [
+            {
+                "id": "mendoza-cnn-radio-mendoza-93-9-fm",
+                "name": "CNN Radio Mendoza 93.9 FM",
+                "image": "https://admin.auto-messenger.ru/storage/city_radio/10917/75476/conversions/uUTv5uVNXJjQrazjaCrWolHWWqddd7-metaU2NyZWVuc2hvdF85LnBuZw==--lg.webp",
+                "city": "Mendoza",
+                "province": "Mendoza",
+                "stream": "https://radio13.servidorderadio.net:7034/stream",
+                "categories": [],
+                "web": "https://radioarg.net/cnn-argentina-mendoza"
+            },
+            {
+                "id": "mendoza-vinilo-mix",
+                "name": "Vinilo Mix",
+                "image": "",
+                "city": "Mendoza",
+                "province": "Mendoza",
+                "stream": "https://audiopanel.com.ar:8010/radio.aac",
+                "categories": [
+                    "musica"
+                ],
+                "web": "https://www.radios-argentinas.org/vinilo"
+            },
+            {
+                "id": "mendoza-radio-metropolitana-95-3",
+                "name": "Radio Metropolitana 95.3",
+                "image": "https://radioarg.net/storage/radios/7998/10120/conversions/metropolitana-fm-953-lg.webp",
+                "city": "Mendoza",
+                "province": "Mendoza",
+                "stream": "https://masservidor.net:7176/;",
+                "categories": [
+                    "musica"
+                ],
+                "web": "https://www.metropolitana953.com/"
+            },
+            {
+                "id": "mendoza-lt-a-radio",
+                "name": "LT+A Radio",
+                "image": "https://lta-radio.ideasdevops.com/static/uploads/browser_icon/192.png",
+                "city": "Mendoza",
+                "province": "Mendoza",
+                "stream": "https://lta-radio.ideasdevops.com/listen/lta/radio.mp3",
+                "categories": [
+                    "musica"
+                ],
+                "web": "https://lta-radio.ideasdevops.com/"
+            },
+            {
+                "id": "mendoza-onda261",
+                "name": "onda261",
+                "image": "https://radio.godeano.vip/api/station/onda261/art/cd95063dec71d3840e9fa463",
+                "city": "Mendoza",
+                "province": "Mendoza",
+                "stream": "https://radio.godeano.vip/listen/onda261/live",
+                "categories": [
+                    "musica",
+                    "tropical"
+                ],
+                "web": "https://radio.godeano.vip/public/onda261"
+            },
+            {
+                "id": "mendoza-fm-106-1-estacion-2",
+                "name": "Fm 106.1 Estacion 2",
+                "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgaSewJK0SPUoZbmeNE-IaGVLg4zUOFRyIVF4WjR7HnOoUrKJpHm1tJQptWA26iTg-jttCI5jNiYgRy8z08i5M34x3fw-rNj-w8bxcRpw-RELclNh7PBFlbTALSEg6ZwqWnzNL9R1m_SgDLg7T2f1t3Shn0Mz_x1nsOkNycbNYFYJBsy6HEG3xD5MXK/s320/1-logo%20top%20top%202023.jpg",
+                "city": "Mendoza",
+                "province": "Mendoza",
+                "stream": "https://emisora.zonasinergia.com/8068/stream",
+                "categories": [
+                    "musica",
+                    "tropical"
+                ],
+                "web": "https://estacion2palmira.blogspot.com/"
+            },
+            {
+                "id": "mendoza-la-coope-102-7",
+                "name": "La Coope 102.7",
+                "image": "https://radioarg.net/storage/radios/7941/10063/conversions/radio-la-coope-lg.webp",
+                "city": "Mendoza",
+                "province": "Mendoza",
+                "stream": "https://unlimited2-ar.dps.live/lacoope/aac/icecast.audio",
+                "categories": [],
+                "web": "https://radioarg.net/radio-la-coope"
+            },
+            {
+                "id": "mendoza-radio-u-96-5",
+                "name": "Radio U 96.5",
+                "image": "https://pbs.twimg.com/profile_images/1653404338235011073/uN_KRUuq_400x400.jpg",
+                "city": "Mendoza",
+                "province": "Mendoza",
+                "stream": "https://fm.uncu.edu.ar/",
+                "categories": [
+                    "cultura",
+                    "noticias",
+                    "comunidad",
+                    "musica"
+                ],
+                "web": "https://www.unidiversidad.com.ar/radio-universidad"
+            },
+            {
+                "id": "mendoza-andes-latina",
+                "name": "Andes Latina",
+                "image": "https://imgs.search.brave.com/4IFdXkOvzBNmNhXPbe8akX332hoD0sN8QcGGM0e1FkE/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/cmFkaW9zZGVtZW5k/b3phLmNvbS5hci93/cC1jb250ZW50L3Ro/ZW1lcy9yYWRpb3Nk/ZW1lbmRvemEyL2lt/Zy9yYWRpb3MvMTAy/LjEud2VicA",
+                "city": "Mendoza",
+                "province": "Mendoza",
+                "stream": "https://streamserver-2.xyz:8010/radio.aac",
+                "categories": [],
+                "web": "https://www.andeslatinafm.com.ar/"
+            },
+            {
+                "id": "mendoza-radio-utn-mendoza-fm-94-5",
+                "name": "Radio UTN Mendoza - FM 94.5",
+                "image": "https://www.fmutn.com.ar/wp-content/uploads/2023/03/LOGO-_FM-UTN_WEB-cuadrado.png",
+                "city": "Mendoza",
+                "province": "Mendoza",
+                "stream": "http://streaming.fmutn.com.ar:8000/FMUTN",
+                "categories": [
+                    "musica",
+                    "comunidad",
+                    "noticias"
+                ],
+                "web": "https://www.fmutn.com.ar/"
+            },
+            {
+                "id": "mendoza-estacion-prodan-fm-100-7",
+                "name": "Estación PRODAN fm 100.7",
+                "image": "https://www.estacionprodan.com.ar/",
+                "city": "Mendoza",
+                "province": "Mendoza",
+                "stream": "https://streaming01.shockmedia.com.ar/8064/stream",
+                "categories": [
+                    "musica"
+                ],
+                "web": "https://www.estacionprodan.com.ar/"
+            },
+            {
+                "id": "mendoza-radio-la-red-mendoza-94-1-fm",
+                "name": "Radio La Red Mendoza 94.1 FM",
+                "image": "https://radioarg.net/storage/radios/27417/83654/conversions/14DSHoPBb0Ahg2tFeW63AWenIXUceJ-metabGEtcmVkLW1lbmRvemEud2VicA==--lg.webp",
+                "city": "Mendoza",
+                "province": "Mendoza",
+                "stream": "https://playerservices.streamtheworld.com/api/livestream-redirect/LA_RED_MDZ_FM941.mp3",
+                "categories": [],
+                "web": "https://radioarg.net/la-red-mendoza"
+            },
+            {
+                "id": "mendoza-radio-mitre-mendoza",
+                "name": "Radio Mitre Mendoza",
+                "image": "https://radioarg.net/storage/radios/7990/10112/conversions/mitre-mendoza-lg.webp",
+                "city": "Mendoza",
+                "province": "Mendoza",
+                "stream": "https://playerservices.streamtheworld.com/api/livestream-redirect/FM1003_56AAC.aac",
+                "categories": [],
+                "web": "https://radioarg.net/mitre-mendoza"
+            },
+            {
+                "id": "mendoza-radio-nihuil",
+                "name": "Radio Nihuil",
+                "image": "https://radioarg.net/storage/radios/7843/9965/conversions/radioNihuil-lg.webp",
+                "city": "Mendoza",
+                "province": "Mendoza",
+                "stream": "https://playerservices.streamtheworld.com/api/livestream-redirect/NIHUIL_AM680AAC.aac",
+                "categories": [],
+                "web": "https://radioarg.net/nihuil"
+            },
+            {
+                "id": "mendoza-aconcagua-radio",
+                "name": "Aconcagua Radio",
+                "image": "https://www.aconcaguaradio.com/wp-content/uploads/2025/04/Recurso-22-150x150.png",
+                "city": "Mendoza",
+                "province": "Mendoza",
+                "stream": "https://server.streamcasthd.com/8756/stream",
+                "categories": [],
+                "web": "https://www.aconcaguaradio.com/"
+            },
+            {
+                "id": "mendoza-estacion-zafiro-89-5-fm",
+                "name": "Estación Zafiro 89.5 FM",
+                "image": "https://radioarg.net/storage/radios/7681/9803/conversions/estacion-zafiro-lg.webp",
+                "city": "Mendoza",
+                "province": "Mendoza",
+                "stream": "https://01.solumedia.com.ar:9030/stream",
+                "categories": [],
+                "web": "https://radioarg.net/estacion-zafiro-895"
+            },
+            {
+                "id": "mendoza-fm-ayer-98-1",
+                "name": "FM Ayer 98.1",
+                "image": "https://radioarg.net/storage/radios/8110/78609/conversions/SHTWl0hPcTmhPhdK27AGE28zlspB86-metaU2NyZWVuc2hvdF82MC5wbmc=--lg.webp",
+                "city": "Mendoza",
+                "province": "Mendoza",
+                "stream": "https://icecast.grupoamericainterior.com.ar/ayer",
+                "categories": [],
+                "web": "https://radioarg.net/ayer"
+            },
+            {
+                "id": "mendoza-fm-brava-94-9",
+                "name": "FM Brava 94.9",
+                "image": "https://radioarg.net/storage/radios/8055/10177/conversions/fm-brava-949-lg.webp",
+                "city": "Mendoza",
+                "province": "Mendoza",
+                "stream": "https://playerservices.streamtheworld.com/api/livestream-redirect/BRAVA_FM949.mp3",
+                "categories": [],
+                "web": "https://radioarg.net/fm-brava-949"
+            },
+            {
+                "id": "mendoza-la-radio-a-105-7",
+                "name": "La Radio A 105.7",
+                "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSp02sBeZ4jlbTGGP4IDhNeRl-Y2MLlORmiUw&s",
+                "city": "Mendoza",
+                "province": "Mendoza",
+                "stream": "https://masservidor.net:7180/;",
+                "categories": [
+                    "musica"
+                ],
+                "web": "https://laradioa.com/"
+            },
+            {
+                "id": "mendoza-lra-6-radio-nacional-mendoza",
+                "name": "LRA 6 Radio Nacional Mendoza",
+                "image": "https://admin.auto-messenger.ru/storage/city_radio/10645/24023/conversions/5ibalRS1M3HQDTJAOG6AyYvNCJeqzK-metabmFjaW9uYWwtbWVuZG96YS1hbS05NjAucG5n--lg.webp",
+                "city": "Mendoza",
+                "province": "Mendoza",
+                "stream": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad6",
+                "categories": [],
+                "web": "https://radioarg.net/nacional-mendoza"
+            },
+            {
+                "id": "mendoza-lv-19-nacional-malargue",
+                "name": "LV 19 Nacional Malargüe",
+                "image": "https://admin.auto-messenger.ru/storage/city_radio/10682/24019/conversions/6vK9wJZ54gbSurZcZOf3hYNJptYwNo-metabHUxOS1uYWNpb25hbC1tYWxhcmdlZS1hbS03OTAucG5n--lg.webp",
+                "city": "Mendoza",
+                "province": "Mendoza",
+                "stream": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad47",
+                "categories": [],
+                "web": "https://radioarg.net/nacional-malargee"
+            },
+            {
+                "id": "mendoza-m-sport-radio-101-9",
+                "name": "M SPORT RADIO 101.9",
+                "image": "https://radioarg.net/storage/radios/25142/69315/conversions/qfrt8JDeSyN9ypslvxn4l1TrUkpkTr-metabS1zcG9ydC1yYWRpby0xMDE5LnBuZw==--lg.webp",
+                "city": "Mendoza",
+                "province": "Mendoza",
+                "stream": "https://streaming.radiosenlinea.com.ar:10923/",
+                "categories": [],
+                "web": "https://radioarg.net/m-sport-radio-1019"
+            },
+            {
+                "id": "mendoza-mdz-radio",
+                "name": "MDZ Radio",
+                "image": "https://radioarg.net/storage/radios/8004/10126/conversions/mdz-1055-lg.webp",
+                "city": "Mendoza",
+                "province": "Mendoza",
+                "stream": "https://streaming6.locucionar.com:24110/stream",
+                "categories": [],
+                "web": "https://radioarg.net/mdz"
+            },
+            {
+                "id": "mendoza-radio-nacional-san-rafael-mendoza",
+                "name": "Radio nacional San Rafael Mendoza",
+                "image": "",
+                "city": "Mendoza",
+                "province": "Mendoza",
+                "stream": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad46",
+                "categories": [],
+                "web": "https://www.radionacional.com.ar/category/lv-4-san-rafael/"
+            },
+            {
+                "id": "mendoza-radio-comunitaria-cuyum",
+                "name": "Radio Comunitaria Cuyum",
+                "image": "",
+                "city": "Mendoza",
+                "province": "Mendoza",
+                "stream": "https://radios.liberaturadio.org/Cuyum",
+                "categories": []
+            },
+            {
+                "id": "mendoza-radio-conectada",
+                "name": "Radio Conectada",
+                "image": "",
+                "city": "Mendoza",
+                "province": "Mendoza",
+                "stream": "http://stream.zeno.fm/vpw7qtqaa5zuv",
+                "categories": []
+            },
+            {
+                "id": "mendoza-radio-fenix-fm-89-1",
+                "name": "Radio Fenix FM 89.1",
+                "image": "",
+                "city": "Mendoza",
+                "province": "Mendoza",
+                "stream": "http://radio.plandos.com:8040/stream",
+                "categories": []
+            },
+            {
+                "id": "mendoza-radio-nacional-argentina-am-780",
+                "name": "Radio Nacional Argentina AM 780",
+                "image": "https://myradioenvivo.ar/public/uploads/radio_img/radio-nacional/list_45.jpg",
+                "city": "Mendoza",
+                "province": "Mendoza",
+                "stream": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad48",
+                "categories": []
+            },
+            {
+                "id": "mendoza-radium-fm",
+                "name": "Radium FM",
+                "image": "",
+                "city": "Mendoza",
+                "province": "Mendoza",
+                "stream": "http://streaming3.locucionar.com:17818/stream/;",
+                "categories": []
+            }
+        ]
     }
 ]

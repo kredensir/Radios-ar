@@ -1938,5 +1938,399 @@
                 ]
             }
         ]
+    },
+    {
+        "zone": "Otras",
+        "items": [
+            {
+                "id": "caba-aspen-102-3",
+                "name": "Aspen 102.3",
+                "image": "https://myradioenvivo.ar/public/uploads/radio_img/aspen-102-3/list_45.jpg",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://playerservices.streamtheworld.com/api/livestream-redirect/ASPEN.mp3",
+                "categories": [],
+                "web": "https://fmaspen.com/"
+            },
+            {
+                "id": "caba-la-100-clasicos-disco-retro-clasicos",
+                "name": "La 100 Clásicos - Disco Retro Clásicos",
+                "image": "https://cloudfront-arc.cienradios.com/la100/favicons/android-icon-192x192.png",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://27323.live.streamtheworld.com/FCLASICOS_56AAC.aac?",
+                "categories": [
+                    "musica"
+                ],
+                "web": "https://la100.cienradios.com/player/la100-4-clasicos/"
+            },
+            {
+                "id": "caba-fm-la-boca-90-1-buenos-aires",
+                "name": "FM La Boca 90.1 Buenos Aires",
+                "image": "https://www.fmlaboca.com.ar/favicon.ico",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://s24.myradiostream.com/:14984/listen.mp3?nocache=1674464727",
+                "categories": [
+                    "musica",
+                    "noticias",
+                    "comunidad"
+                ],
+                "web": "https://www.fmlaboca.com.ar/"
+            },
+            {
+                "id": "caba-fm-soldados-87-5",
+                "name": "FM Soldados 87.5",
+                "image": "https://fmsoldados.com/favicon.png",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://radio02.ferozo.com/proxy/ra01000409?mp=/stream",
+                "categories": [],
+                "web": "https://fmsoldados.com/"
+            },
+            {
+                "id": "caba-89-net-radio",
+                "name": "89 Net Radio",
+                "image": "",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "http://streaming.escuchanosonline.com:8062/stream;",
+                "categories": [
+                    "musica"
+                ],
+                "web": "https://89netradioo.blogspot.com/"
+            },
+            {
+                "id": "caba-radio-belgrano-am-650",
+                "name": "Radio Belgrano - AM 650",
+                "image": "",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "http://server.laradio.online:25223/live.mp3",
+                "categories": [],
+                "web": "http://am570radioargentina.com.ar/radio-belgrano-a650-2/"
+            },
+            {
+                "id": "caba-lalala-radio-la-musica-de-luis-alberto-spinetta",
+                "name": "Lalala Radio La música de Luis Alberto Spinetta",
+                "image": "",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "http://server.laradio.online:25311/live",
+                "categories": [],
+                "web": "https://lalalaradio.com.ar/"
+            },
+            {
+                "id": "caba-107-9-el-observador-version-4",
+                "name": "107.9 El Observador version 4",
+                "image": "",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://redirector.dps.live/observador/aac/icecast.audio",
+                "categories": [],
+                "web": "https://elobservador1079.com.ar/"
+            },
+            {
+                "id": "caba-la-nacion-mas-musica-104-9",
+                "name": "La Nacion Mas Musica 104.9",
+                "image": "https://myradioenvivo.ar/public/uploads/radio_img/la-nacion-104-9/list_45.jpg",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://stream.radio.co/s2ed3bec0a/listen",
+                "categories": [
+                    "musica"
+                ],
+                "web": "https://www.lanacionmusica.com.ar/"
+            },
+            {
+                "id": "caba-radio-flow-on",
+                "name": "Radio Flow On",
+                "image": "",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "http://stream.zeno.fm/5rxr1mcdcxhvv",
+                "categories": [
+                    "musica"
+                ],
+                "web": "http://flowonradio.mex.tl/"
+            },
+            {
+                "id": "caba-fm-klimax",
+                "name": "FM KLIMAX",
+                "image": "https://www.fmklimax.com.ar/logo-klimax.png",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://streamall.alsolnet.com/fmklimax",
+                "categories": [],
+                "web": "https://www.fmklimax.com.ar/"
+            },
+            {
+                "id": "caba-cienradios-80s-internacional",
+                "name": "Cienradios - 80s Internacional",
+                "image": "",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://26643.live.streamtheworld.com/80INTERNACIONAL_PYTAAC.aac?",
+                "categories": [
+                    "musica"
+                ],
+                "web": "https://ar.cienradios.com/"
+            },
+            {
+                "id": "caba-horizonte-radio-95-3",
+                "name": "Horizonte Radio 95.3",
+                "image": "",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://streaming01.shockmedia.com.ar/8440/stream/;",
+                "categories": [
+                    "musica"
+                ],
+                "web": "https://horizonteradio.com/"
+            },
+            {
+                "id": "caba-radio-bendecidos-argentina",
+                "name": "Radio bendecidos Argentina",
+                "image": "",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://radio-bendecidos.duckdns.org/listen/radio_bendecidos/stream.aac",
+                "categories": [
+                    "religion"
+                ],
+                "web": "https://reference-friend.lovable.app/"
+            },
+            {
+                "id": "caba-bar-de-blues-radio",
+                "name": "Bar de Blues Radio",
+                "image": "",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://streamingraddios.online/proxy/bardeblues?mp=/stream",
+                "categories": [],
+                "web": "http://www.bardebluesradio.com/#!/-home/"
+            },
+            {
+                "id": "caba-radio-disney-argentina-fm-94-3",
+                "name": "Radio Disney - Argentina FM 94.3",
+                "image": "https://ar.radiodisney.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2FLogoPlayer.94eccc39.jpg&w=320&q=75",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://playerservices.streamtheworld.com/api/livestream-redirect/DISNEY_ARG_BA_ADP.aac",
+                "categories": [],
+                "web": "https://ar.radiodisney.com/"
+            },
+            {
+                "id": "caba-radio-jazz-cafe-fm-smooth-jazzy",
+                "name": "Radio Jazz Cafè FM-Smooth & Jazzy",
+                "image": "https://radioarg.net/storage/radios/8052/78645/conversions/2EIYdhWjd4ZfBzwuXGiKbQXhn8P1eO-metaU2NyZWVuc2hvdF82MS5wbmc=--lg.webp",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://stream.zeno.fm/qktzze7sb18uv",
+                "categories": [],
+                "web": "https://radioarg.net/jazz-cafe-fm"
+            },
+            {
+                "id": "caba-radio-la-nave",
+                "name": "radio La Nave",
+                "image": "",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://stream.zeno.fm/7zb5ppzk0mruv.aac",
+                "categories": [],
+                "web": "http://naveargenta.blogspot.com/"
+            },
+            {
+                "id": "caba-romanticas-del-recuerdo",
+                "name": "Romanticas Del Recuerdo",
+                "image": "https://radioarg.net/storage/radios/24773/68310/conversions/GxCCg5aIGL3lCln6xHHgKqeW2DLuzx-metacm9tYW50aWNhcy1kZWwtcmVjdWVyZG8ucG5n--lg.webp",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://node-33.zeno.fm/urmfkad2em0uv",
+                "categories": [],
+                "web": "https://radioarg.net/romanticas-del-recuerdo"
+            },
+            {
+                "id": "caba-cienradios-amo-la-musica",
+                "name": "Cienradios - Amo la música",
+                "image": "https://ar.cienradios.com/pf/resources/ar/logos/favicon.ico?",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://27373.live.streamtheworld.com/AMOLAMUSICA_PYTAAC.aac?",
+                "categories": [
+                    "musica"
+                ],
+                "web": "https://ar.cienradios.com/"
+            },
+            {
+                "id": "caba-cienradios-new-age",
+                "name": "Cienradios - New Age",
+                "image": "",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://24223.live.streamtheworld.com/NEWAGE_PYTAAC.aac?",
+                "categories": [],
+                "web": "https://ar.cienradios.com/"
+            },
+            {
+                "id": "caba-radio-buenos-aires-ls6-am-1350-khz",
+                "name": "Radio Buenos Aires LS6 AM 1350 khz",
+                "image": "",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://nl.digitalrm.pt:8052/stream",
+                "categories": [],
+                "web": "https://www.radiobuenosaires.com.ar/"
+            },
+            {
+                "id": "caba-am-con-vos-1420-am-1420",
+                "name": "AM Con Vos 1420. AM 1420",
+                "image": "",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://us9.maindigitalstream.com/ssl/7192",
+                "categories": [],
+                "web": "https://www.la1420.com.ar/"
+            },
+            {
+                "id": "caba-concepto-fm-95-5-mhz",
+                "name": "Concepto FM 95.5 MHz",
+                "image": "https://www.conceptofm.com.ar/nuevaweb/wp-content/uploads/2022/06/logo.png",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "http://radios.solumedia.com:6002/stream",
+                "categories": [
+                    "noticias"
+                ],
+                "web": "http://www.conceptofm.com.ar/"
+            },
+            {
+                "id": "caba-la-retro",
+                "name": "La Retro",
+                "image": "",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://stream-164.zeno.fm/0m2cjioahwjuv?",
+                "categories": [],
+                "web": "https://zeno.fm/radio/la_retro/"
+            },
+            {
+                "id": "caba-radio-ingenieria-online",
+                "name": "Radio Ingenieria Online",
+                "image": "https://lh3.googleusercontent.com/pw/AP1GczNU7Y6o2rrqrx1y1uhPliP86813dCG4KzrfkodZ38UYWEK99MD4p6PwOY8kId2LTAH_XyC7m2QylPlqcMGPzjirTTWoHlLeKtAg-yuRvC2OfFahel0OlEU2wQDPGL5q68yVymBp85otP1ZcZjXoDiht=w512-h512-s-no-gm?authuser=0",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://genexservicios.com:2000/stream/radioingenieria?1791143753645",
+                "categories": [
+                    "musica"
+                ],
+                "web": "https://radioingenieriaonline.com.ar/"
+            },
+            {
+                "id": "caba-vip-radio-clasicos",
+                "name": "VIP Radio Clásicos",
+                "image": "",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://server6.hostradios.com:7232/;?1775392057693",
+                "categories": [
+                    "musica"
+                ],
+                "web": "https://www.vipradio.com.ar/"
+            },
+            {
+                "id": "caba-radio-con-aguante-piezas-de-realidad",
+                "name": "Radio Con Aguante - Piezas de Realidad",
+                "image": "https://static.wixstatic.com/media/302c7c_5b57b5787705470e83f16006fd13b104~mv2.png/v1/crop/x_47,y_743,w_1900,h_630/fill/w_324,h_109,al_c,q_85,usm_0.66_1.00_0.01,enc_auto/LOGO_AGUANTE_01_ROJO.png",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://streaming01.shockmedia.com.ar/9536/;?1718973618118",
+                "categories": [],
+                "web": "https://www.radioconaguante.com.ar/"
+            },
+            {
+                "id": "caba-radio-la-luna",
+                "name": "Radio La Luna",
+                "image": "",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://ohradio.cc/9344/stream",
+                "categories": [],
+                "web": "https://fmlaluna.com.ar/"
+            },
+            {
+                "id": "caba-radio-semilla-fm-106-5-impa",
+                "name": "Radio Semilla FM 106.5 - IMPA",
+                "image": "https://www.facebook.com/photo/?fbid=4289779311059018&set=a.520457796754041",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://sslstream.online:7091/;",
+                "categories": [],
+                "web": "https://radiosemilla.com.ar/"
+            },
+            {
+                "id": "caba-eco-medios-am-1220",
+                "name": "ECO Medios AM 1220",
+                "image": "https://radioarg.net/storage/radios/8019/10141/conversions/eco-medios-am-1220-lg.webp",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://node-23.zeno.fm/uyd6h9w162quv?",
+                "categories": [],
+                "web": "https://radioarg.net/eco-1220-am"
+            },
+            {
+                "id": "caba-in-radio",
+                "name": "in.radio",
+                "image": "https://www.ciccus.org.ar/wp-content/uploads/2019/04/cropped-suri-para-sitio-180x180.png",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://stream.zeno.fm/n1f4vputgqbuv",
+                "categories": [],
+                "web": "https://www.ciccus.org.ar/radio/"
+            },
+            {
+                "id": "caba-now-97-9",
+                "name": "NOW 97.9",
+                "image": "https://979now.com/storage/2024/06/icon-now.jpg",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://ipanel.instream.audio:7002/stream",
+                "categories": [],
+                "web": "https://979now.com/"
+            },
+            {
+                "id": "caba-radio-la-colifata-fm-100-3",
+                "name": "Radio La Colifata FM 100.3",
+                "image": "",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://radios.solumedia.com:6076/stream",
+                "categories": [],
+                "web": "https://lacolifata.com.ar/"
+            },
+            {
+                "id": "caba-radio-led-led-fm",
+                "name": "Radio LED (LED.FM)",
+                "image": "https://led.fm/templates/ja_magz_ii/favicon.ico",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://live-ar1.cdnrad.com/hls/radio-1797/live.m3u8",
+                "categories": [
+                    "noticias",
+                    "comunidad"
+                ],
+                "web": "https://led.fm/"
+            },
+            {
+                "id": "caba-tmb-the-musical-box",
+                "name": "TMB The Musical Box",
+                "image": "",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://tmbradio.radioca.st/stream",
+                "categories": [],
+                "web": "https://www.themusicalbox.com.ar/tmbradio.htm"
+            }
+        ]
     }
 ]

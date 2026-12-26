@@ -398,6 +398,108 @@
                 "categories": [
                     "religion"
                 ]
+            },
+            {
+                "id": "chaco-la-radio-104-7-fm-resistencia-chaco-julio-wajcman",
+                "name": "La Radio 104.7 FM. Resistencia Chaco. Julio Wajcman",
+                "image": "",
+                "city": "Chaco",
+                "province": "Chaco",
+                "stream": "https://server.laradio.online/proxy/laradio1047",
+                "categories": [],
+                "web": "https://laradio1047.com.ar/"
+            },
+            {
+                "id": "chaco-lra-26-radio-nacional-resistencia",
+                "name": "LRA 26 Radio Nacional Resistencia",
+                "image": "https://admin.auto-messenger.ru/storage/city_radio/10647/24057/conversions/QNplJZ2IOYEhQcnIL3yBG3eXLNNLXR-metabmFjaW9uYWwtcmVzaXN0ZW5jaWEuanBn--lg.webp",
+                "city": "Chaco",
+                "province": "Chaco",
+                "stream": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad26",
+                "categories": [],
+                "web": "https://radioarg.net/nacional-resistencia"
+            },
+            {
+                "id": "chaco-radio-mitre-resistencia-90-7-fm",
+                "name": "Radio Mitre Resistencia 90.7 FM",
+                "image": "https://radioarg.net/storage/radios/27403/83459/conversions/KDG12nOPYLFcOiXp4EwfrEeguT5rpt-metabWl0cmUtcmVzaXN0ZW5jaWEtOTA3LndlYnA=--lg.webp",
+                "city": "Chaco",
+                "province": "Chaco",
+                "stream": "https://01.solumedia.com.ar:9068/stream",
+                "categories": [],
+                "web": "https://radioarg.net/mitre-resistencia"
+            },
+            {
+                "id": "chaco-radio-top-resistencia",
+                "name": "Radio Top Resistencia",
+                "image": "https://www.radiotopresistencia.com/assets/img/logo-radio-top.png",
+                "city": "Chaco",
+                "province": "Chaco",
+                "stream": "https://live-ar1.cdnrad.com/hls/radio-2075/live.m3u8",
+                "categories": [],
+                "web": "https://www.radiotopresistencia.com/"
+            },
+            {
+                "id": "chaco-rck-la-rocka-89-5",
+                "name": "RCK La Rocka 89.5",
+                "image": "",
+                "city": "Chaco",
+                "province": "Chaco",
+                "stream": "https://live-ar1.cdnrad.com/hls/la-rocka-fm/live.m3u8",
+                "categories": [],
+                "web": "https://www.rckfm.com/"
+            },
+            {
+                "id": "chaco-radio-10-resistencia-fm-92-9",
+                "name": "Radio 10 Resistencia FM 92.9",
+                "image": "https://radioarg.net/storage/radios/8133/10255/conversions/radio-10-lg.webp",
+                "city": "Chaco",
+                "province": "Chaco",
+                "stream": "https://01.solumedia.com.ar:9066/stream",
+                "categories": [],
+                "web": "https://radioarg.net/radio-10-resistencia"
+            },
+            {
+                "id": "chaco-radio-universidad-fm91-1-utn-resistencia",
+                "name": "Radio Universidad - FM91.1 UTN Resistencia",
+                "image": "",
+                "city": "Chaco",
+                "province": "Chaco",
+                "stream": "http://01.solumedia.com.ar:8336/",
+                "categories": [
+                    "comunidad"
+                ],
+                "web": "http://www.radiouniversidad911.com.ar/"
+            },
+            {
+                "id": "chaco-fm-gualamba-resistencia",
+                "name": "Fm Gualamba Resistencia",
+                "image": "https://fmgualamba.com.ar/07-2026/c0cff559042f1e10fcfd32b0a12539f0.jpg",
+                "city": "Chaco",
+                "province": "Chaco",
+                "stream": "https://ssl.radiosnethosting.com/?port=9072",
+                "categories": [],
+                "web": "https://www.fmgualamba.com.ar/"
+            },
+            {
+                "id": "chaco-radio-croma-87-5-fm-resistencia",
+                "name": "Radio Croma 87.5 FM Resistencia",
+                "image": "https://radioarg.net/storage/radios/27308/82257/conversions/bV9BuWRNqcreY9iL8I5rcPenF6xUam-metacmFkaW8tY3JvbWEucG5n--lg.webp",
+                "city": "Chaco",
+                "province": "Chaco",
+                "stream": "https://stream.zeno.fm/zmfc8fg22yzuv",
+                "categories": [],
+                "web": "https://radioarg.net/radio-croma"
+            },
+            {
+                "id": "chaco-radio-upcp",
+                "name": "Radio UPCP",
+                "image": "https://radioarg.net/storage/radios/27311/82276/conversions/nd0JMaQWguTdX4DEcYYWPCOm4wMDkH-metacmFkaW8tdXBjcC5wbmc=--lg.webp",
+                "city": "Chaco",
+                "province": "Chaco",
+                "stream": "https://stream.zeno.fm/sdehum3c3v8uv",
+                "categories": [],
+                "web": "https://radioarg.net/radio-upcp"
             }
         ]
     }

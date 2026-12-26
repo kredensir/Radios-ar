@@ -155,6 +155,142 @@
                 "categories": [
                     "comunidad"
                 ]
+            },
+            {
+                "id": "lapampa-infopico-radio-99-9-general-pico",
+                "name": "InfoPico Radio 99.9 - General Pico",
+                "image": "https://play-lh.googleusercontent.com/UVUAYYTmuoiVxEBXQuXgenelHFdScpeSFldgSl6uv0EHYFCqFaNO01OH55PhhoAN9FQ",
+                "city": "La Pampa",
+                "province": "La Pampa",
+                "stream": "https://streaming3.locucionar.com/proxy/infopico999?mp=%2Fstream",
+                "categories": [],
+                "web": "https://www.infopico.com/radio/"
+            },
+            {
+                "id": "lapampa-lu33-emisora-pampeana-am-890-santa-rosa",
+                "name": "LU33 Emisora Pampeana AM 890 - Santa Rosa",
+                "image": "https://www.solumedia.com.ar/radios/8324/img/logo.jpg",
+                "city": "La Pampa",
+                "province": "La Pampa",
+                "stream": "http://01.solumedia.com.ar:8324/stream",
+                "categories": [],
+                "web": "https://radiospampeanas.com.ar/escucha-2/"
+            },
+            {
+                "id": "lapampa-radio-libre-93-5-general-pico",
+                "name": "Radio Libre 93.5 General Pico",
+                "image": "https://streaminglocucionar.com/portal/images/logos/libre935.png",
+                "city": "La Pampa",
+                "province": "La Pampa",
+                "stream": "https://streaming1.locucionar.com/proxy/libre935?mp=/stream",
+                "categories": [],
+                "web": "https://streaminglocucionar.com/portal/?p=14245"
+            },
+            {
+                "id": "lapampa-patagonia-dinamica-105-5-general-pico",
+                "name": "Patagonia Dinámica 105.5 - General Pico",
+                "image": "https://play-lh.googleusercontent.com/o1O9pV7ydR1vAX9DKmcb03cVdkbJX6wyFqfVrB_lB4bbtYWEUrN6UVh0ITlRIfn4TwkQ",
+                "city": "La Pampa",
+                "province": "La Pampa",
+                "stream": "https://chino.republicahosting.com:2311/live",
+                "categories": [],
+                "web": "https://www.patagoniadinamica.com.ar/"
+            },
+            {
+                "id": "lapampa-radio-kermes-comunitaria",
+                "name": "Radio Kermés Comunitaria",
+                "image": "",
+                "city": "La Pampa",
+                "province": "La Pampa",
+                "stream": "http://server.laradio.online:8599/;",
+                "categories": [
+                    "comunidad"
+                ],
+                "web": "https://www.radiokermes.com/"
+            },
+            {
+                "id": "lapampa-radio-mas",
+                "name": "Radio Más",
+                "image": "",
+                "city": "La Pampa",
+                "province": "La Pampa",
+                "stream": "http://nvradios.com:9384/;",
+                "categories": [
+                    "noticias"
+                ],
+                "web": "http://radiomascastex.com.ar/"
+            },
+            {
+                "id": "lapampa-fm-santa-rosa-100-9",
+                "name": "FM Santa Rosa 100.9",
+                "image": "https://radioarg.net/storage/radios/26525/78330/conversions/5y9xqLDSnUeimdW9Q4fzpUW4w8pXiq-metaU2NyZWVuc2hvdF81NS5wbmc=--lg.webp",
+                "city": "La Pampa",
+                "province": "La Pampa",
+                "stream": "https://radiosar.com:10982/stream",
+                "categories": [],
+                "web": "https://radioarg.net/fm-santa-rosa-1009"
+            },
+            {
+                "id": "lapampa-la-100-santa-rosa-fm-105-3",
+                "name": "La 100 Santa Rosa FM 105.3",
+                "image": "https://radioarg.net/storage/radios/26822/82075/conversions/f2dfkae1w4m5ce9Ev0NSqVXB4az7Cw-metabGEtMTAwLXNhbnRhLXJvc2EuamZpZg==--lg.webp",
+                "city": "La Pampa",
+                "province": "La Pampa",
+                "stream": "https://01.solumedia.com.ar:8566/stream",
+                "categories": [],
+                "web": "https://radioarg.net/la-100-santa-rosa"
+            },
+            {
+                "id": "lapampa-lra-3-radio-nacional-santa-rosa",
+                "name": "LRA 3 Radio Nacional Santa Rosa",
+                "image": "https://admin.auto-messenger.ru/storage/city_radio/10620/24226/conversions/pVgU8Tr2oIBY82WYAg6cprkXbOYlox-metabmFjaW9uYWwtc2FudGEtcm9zYS5qcGc=--lg.webp",
+                "city": "La Pampa",
+                "province": "La Pampa",
+                "stream": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad3",
+                "categories": [],
+                "web": "https://radioarg.net/nacional-santa-rosa"
+            },
+            {
+                "id": "lapampa-nuestra-fm-la-adela-fm-107-5",
+                "name": "Nuestra FM La Adela FM 107.5",
+                "image": "",
+                "city": "La Pampa",
+                "province": "La Pampa",
+                "stream": "http://server1.veemesoft.com.ar:10147/;",
+                "categories": [
+                    "noticias",
+                    "musica"
+                ],
+                "web": "http://www.nuestrafm.com/"
+            },
+            {
+                "id": "lapampa-radio-contacto-104-1-fm",
+                "name": "Radio Contacto 104.1 FM",
+                "image": "https://radioarg.net/storage/radios/27202/81597/conversions/GkgsbSfwK8P3GVTdZrm8CuP16dkfni-metacmFkaW8tY29udGFjdG8tMTA0MS1mbS5wbmc=--lg.webp",
+                "city": "La Pampa",
+                "province": "La Pampa",
+                "stream": "https://ohradio.cc:7010/stream",
+                "categories": [],
+                "web": "https://radioarg.net/radio-contacto-1041-fm"
+            },
+            {
+                "id": "lapampa-radio-popular-la-pampa",
+                "name": "Radio Popular La Pampa",
+                "image": "https://radioarg.net/storage/radios/27209/81605/conversions/2Ge0S3y9l8iN52QyQ2KmuNrfclSF69-metacmFkaW8tcG9wdWxhci1sYS1wYW1wYS5wbmc=--lg.webp",
+                "city": "La Pampa",
+                "province": "La Pampa",
+                "stream": "https://01.solumedia.com.ar:8418/stream",
+                "categories": [],
+                "web": "https://radioarg.net/radio-popular-la-pampa"
+            },
+            {
+                "id": "lapampa-radio-5-100-5-general-pico",
+                "name": "Radio 5 100.5 - General Pico",
+                "image": "",
+                "city": "La Pampa",
+                "province": "La Pampa",
+                "stream": "https://streaming2.locucionar.com/proxy/radio5fm/stream",
+                "categories": []
             }
         ]
     }

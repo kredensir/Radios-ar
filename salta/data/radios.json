@@ -683,5 +683,74 @@
                 ]
             }
         ]
+    },
+    {
+        "zone": "Otras",
+        "items": [
+            {
+                "id": "salta-radio-deejay-92-5",
+                "name": "Radio Deejay 92.5",
+                "image": "https://radioarg.net/storage/radios/7746/9868/conversions/deejay-925-fm-lg.webp",
+                "city": "Salta",
+                "province": "Salta",
+                "stream": "https://streaming.radiosenlinea.com.ar:10648/stream",
+                "categories": [],
+                "web": "https://radioarg.net/deejay-925-fm"
+            },
+            {
+                "id": "salta-level-rock-fm",
+                "name": "Level Rock FM",
+                "image": "https://tuportalradio.com.ar/images/icono.png",
+                "city": "Salta",
+                "province": "Salta",
+                "stream": "https://streaming2.locucionar.com/proxy/levelrock?mp=/stream",
+                "categories": [
+                    "musica"
+                ],
+                "web": "https://www.levelrock.com.ar/"
+            },
+            {
+                "id": "salta-aries-fm-91-1",
+                "name": "Aries FM 91.1",
+                "image": "https://ariesfmsalta.com.ar/es/wp-content/uploads/2021/04/logo_mic.png",
+                "city": "Salta",
+                "province": "Salta",
+                "stream": "https://streaming3.locucionar.com/proxy/ariesonline?mp=/stream",
+                "categories": [
+                    "tropical"
+                ],
+                "web": "https://ariesfmsalta.com.ar/es/"
+            },
+            {
+                "id": "salta-radio-guemes-oran",
+                "name": "RADIO GUEMES ORAN",
+                "image": "",
+                "city": "Salta",
+                "province": "Salta",
+                "stream": "https://server.radiostreaming.com.ar/8564/stream?1796917411073",
+                "categories": [],
+                "web": "https://radioguemes.com.ar/"
+            },
+            {
+                "id": "salta-radio-la-cacharpaya-101-7",
+                "name": "Radio La Cacharpaya 101.7",
+                "image": "https://radioarg.net/storage/radios/7936/72133/conversions/n17TFCiErAkFKsqT4ZKVh0fg4jS23w-metabGEtY2FjaGFycGF5YS5qcGc=--lg.webp",
+                "city": "Salta",
+                "province": "Salta",
+                "stream": "https://streaming01.shockmedia.com.ar:10813/stream/1/",
+                "categories": [],
+                "web": "https://radioarg.net/la-cacharpaya"
+            },
+            {
+                "id": "salta-radio-mixer-zone",
+                "name": "Radio Mixer Zone",
+                "image": "https://radioarg.net/storage/radios/7778/9900/conversions/649-lg.webp",
+                "city": "Salta",
+                "province": "Salta",
+                "stream": "https://sonic.streamingchilenos.com:8138/",
+                "categories": [],
+                "web": "https://radioarg.net/mixer-zone"
+            }
+        ]
     }
 ]

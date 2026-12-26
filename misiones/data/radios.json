@@ -386,7 +386,6 @@
                     "comunidad"
                 ]
             },
-
             {
                 "id": "misiones-Tu-Radio-Online",
                 "name": "Tu Radio Online",
@@ -445,6 +444,119 @@
                 "categories": [
                     "musica"
                 ]
+            }
+        ]
+    },
+    {
+        "zone": "Otras",
+        "items": [
+            {
+                "id": "misiones-88-9-fm-radio-light",
+                "name": "88.9 FM Radio Light",
+                "image": "",
+                "city": "Misiones",
+                "province": "Misiones",
+                "stream": "http://streamall.alsolnet.com/radiolightfm",
+                "categories": [
+                    "musica"
+                ],
+                "web": "http://www.radiolightfm.com.ar/"
+            },
+            {
+                "id": "misiones-pontiac-rock",
+                "name": "Pontiac Rock",
+                "image": "https://pontiacrock.com.ar/img/icons/icon-192x192.png",
+                "city": "Misiones",
+                "province": "Misiones",
+                "stream": "https://radios.solumedia.com/6268/stream",
+                "categories": [
+                    "musica"
+                ],
+                "web": "https://pontiacrock.com.ar/"
+            },
+            {
+                "id": "misiones-radio-express-posadas-88-1-fm",
+                "name": "Radio Express Posadas 88.1 FM",
+                "image": "https://radioarg.net/storage/radios/7754/9876/conversions/radio-express-881-fm-lg.webp",
+                "city": "Misiones",
+                "province": "Misiones",
+                "stream": "http://streamall.alsolnet.com:443/cadenaexpress",
+                "categories": [],
+                "web": "https://radioarg.net/radio-express"
+            },
+            {
+                "id": "misiones-rock-and-more",
+                "name": "Rock And More",
+                "image": "",
+                "city": "Misiones",
+                "province": "Misiones",
+                "stream": "https://streaming01.shockmedia.com.ar/8616/;",
+                "categories": [],
+                "web": "https://linktr.ee/rockandmore"
+            },
+            {
+                "id": "misiones-radio-light-fm-posadas-88-9",
+                "name": "Radio Light FM Posadas 88.9",
+                "image": "https://radioarg.net/storage/radios/8124/10246/conversions/light-fm-88-9-lg.webp",
+                "city": "Misiones",
+                "province": "Misiones",
+                "stream": "https://streamall.alsolnet.com/radiolightfm",
+                "categories": [],
+                "web": "https://radioarg.net/889-radio-light"
+            },
+            {
+                "id": "misiones-radio-republica",
+                "name": "Radio República",
+                "image": "",
+                "city": "Misiones",
+                "province": "Misiones",
+                "stream": "http://streamlky.alsolnet.com:443/republica99",
+                "categories": [
+                    "noticias"
+                ],
+                "web": "http://www.republica99.com.ar/"
+            },
+            {
+                "id": "misiones-antena-uno-92-3fm-posadas",
+                "name": "Antena Uno 92.3FM Posadas",
+                "image": "https://antenamisiones.com/antena.jpg",
+                "city": "Misiones",
+                "province": "Misiones",
+                "stream": "https://radios.solumedia.com:10818/;",
+                "categories": [
+                    "noticias"
+                ],
+                "web": "https://antenamisiones.com/"
+            },
+            {
+                "id": "misiones-fm-street-101-5",
+                "name": "FM Street 101.5",
+                "image": "https://radioarg.net/storage/radios/7663/9785/conversions/street-lg.webp",
+                "city": "Misiones",
+                "province": "Misiones",
+                "stream": "https://ipanel.instream.audio:7006/stream",
+                "categories": [],
+                "web": "https://radioarg.net/fm-street-1015"
+            },
+            {
+                "id": "misiones-lrh-713-la-radio-89-9",
+                "name": "LRH 713, La Radio 89.9",
+                "image": "https://radioarg.net/storage/radios/25780/73985/conversions/aWKbAKxnYoCjBeC7QPVofIVodZcZhN-metabGEtcmFkaW8tODk5LnBuZw==--lg.webp",
+                "city": "Misiones",
+                "province": "Misiones",
+                "stream": "https://stream.obercom.com.ar:8020/radio.mp3",
+                "categories": [],
+                "web": "https://radioarg.net/la-radio-899"
+            },
+            {
+                "id": "misiones-radiactiva-100-7",
+                "name": "Radiactiva 100.7",
+                "image": "https://www.elterritorio.com.ar/images/custom/favicon/favicon-32x32.png?_v=282",
+                "city": "Misiones",
+                "province": "Misiones",
+                "stream": "http://sh4.radioonlinehd.com:8533/stream",
+                "categories": [],
+                "web": "https://www.elterritorio.com.ar/radio.htm"
             }
         ]
     }

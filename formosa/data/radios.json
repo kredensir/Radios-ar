@@ -245,5 +245,40 @@
                 ]
             }
         ]
+    },
+    {
+        "zone": "Otras",
+        "items": [
+            {
+                "id": "formosa-lra-8-radio-nacional-formosa",
+                "name": "LRA 8 Radio Nacional Formosa",
+                "image": "https://radioarg.net/storage/radios/7779/73049/conversions/aXSgNjsj7szqxEyoUhlLgA5Be0Qvdk-metabmFjaW9uYWwtYW0tODcwLmpwZw==--lg.webp",
+                "city": "Formosa",
+                "province": "Formosa",
+                "stream": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad8",
+                "categories": [],
+                "web": "https://radioarg.net/nacional-formosa"
+            },
+            {
+                "id": "formosa-radio-metropolis-105-3",
+                "name": "Radio Metropolis 105.3",
+                "image": "https://radioarg.net/storage/radios/7777/9899/conversions/radio-metropolis-lg.webp",
+                "city": "Formosa",
+                "province": "Formosa",
+                "stream": "https://ssl.radiosnethosting.com/index.php?port=9460/;stream.mp3",
+                "categories": [],
+                "web": "https://radioarg.net/radio-metropolis"
+            },
+            {
+                "id": "formosa-radio-del-sol-formosa",
+                "name": "Radio Del Sol Formosa",
+                "image": "https://radioarg.net/storage/radios/8186/10308/conversions/del-sol-formosa-lg.webp",
+                "city": "Formosa",
+                "province": "Formosa",
+                "stream": "https://stmvideo7.livecastv.com/rds959/rds959/playlist.m3u8",
+                "categories": [],
+                "web": "https://radioarg.net/del-sol-formosa"
+            }
+        ]
     }
 ]

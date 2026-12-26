@@ -288,6 +288,120 @@
                 "categories": [
                     "noticias"
                 ]
+            },
+            {
+                "id": "chubut-estacion-21-103-9-fm",
+                "name": "Estacion 21 103.9 FM",
+                "image": "https://radioarg.net/storage/radios/23639/65048/conversions/vh0h9gNR3XbK5OddoJy0GmFGv3k6vk-metaZXN0YWNpb24yMS5wbmc=--lg.webp",
+                "city": "Chubut",
+                "province": "Chubut",
+                "stream": "https://streaming01.shockmedia.com.ar:10557/stream?icy=http",
+                "categories": [],
+                "web": "https://radioarg.net/estacion21"
+            },
+            {
+                "id": "chubut-lra-58-radio-nacional-rio-mayo",
+                "name": "LRA 58 Radio Nacional Rio Mayo",
+                "image": "https://admin.auto-messenger.ru/storage/city_radio/10624/24058/conversions/1tgFs9jg07rrdP2d1bg3IR0lvmJNW9-metabmFjaW9uYWwtcmlvLW1heW8uanBn--lg.webp",
+                "city": "Chubut",
+                "province": "Chubut",
+                "stream": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad58",
+                "categories": [],
+                "web": "https://radioarg.net/nacional-rio-mayo"
+            },
+            {
+                "id": "chubut-cadena-de-los-andes-cholila-96-1-fm",
+                "name": "Cadena de los Andes Cholila 96.1 FM",
+                "image": "https://radioarg.net/storage/radios/8088/10210/conversions/cadena-de-los-andes-961-lg.webp",
+                "city": "Chubut",
+                "province": "Chubut",
+                "stream": "https://sonic.host-live.com:10860/;type=mp3",
+                "categories": [],
+                "web": "https://radioarg.net/cadena-de-los-andes"
+            },
+            {
+                "id": "chubut-fm-100-3",
+                "name": "FM 100.3",
+                "image": "https://radioarg.net/storage/radios/23605/64903/conversions/pZeboZrZ3h0BKGdH1dZUXnBtNbCIfI-metaZm0tMTAwMy1sdS0xNy5wbmc=--lg.webp",
+                "city": "Chubut",
+                "province": "Chubut",
+                "stream": "https://radios.lu17.com:8400/1003",
+                "categories": [],
+                "web": "https://radioarg.net/fm-1003-lu-17"
+            },
+            {
+                "id": "chubut-lra-11-radio-nacional-comodoro-rivadavia",
+                "name": "LRA 11 Radio Nacional Comodoro Rivadavia",
+                "image": "https://admin.auto-messenger.ru/storage/city_radio/10627/57061/conversions/TC8c5ZSJDpFzWvM4bsg2rU8UwII7SI-metaYWNpb25hbC1jb21vZG9yby1yaXZhZGF2aWEuanBn--lg.webp",
+                "city": "Chubut",
+                "province": "Chubut",
+                "stream": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad11",
+                "categories": [],
+                "web": "https://radioarg.net/nacional-comodoro-rivadavia"
+            },
+            {
+                "id": "chubut-lra-55-radio-nacional-alto-rio-senguer",
+                "name": "LRA 55 Radio Nacional Alto Rio Senguer",
+                "image": "https://admin.auto-messenger.ru/storage/city_radio/10687/24059/conversions/BxnVlZuOx1idkHSK6F0XQvTWXkAhE1-metabmFjaW9uYWwtcmlvLXNlbmd1ZXIucG5n--lg.webp",
+                "city": "Chubut",
+                "province": "Chubut",
+                "stream": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad55",
+                "categories": [],
+                "web": "https://radioarg.net/nacional-rio-senguer"
+            },
+            {
+                "id": "chubut-lra-9-radio-nacional-esquel",
+                "name": "LRA 9 Radio Nacional Esquel",
+                "image": "https://radioarg.net/storage/radios/27374/83152/conversions/g02t0fx4BJLgEEaGtI3tnyeDKkmvsO-metabmFjaW9uYWwtZXNxdWVsLndlYnA=--lg.webp",
+                "city": "Chubut",
+                "province": "Chubut",
+                "stream": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad9",
+                "categories": [],
+                "web": "https://radioarg.net/nacional-esquel"
+            },
+            {
+                "id": "chubut-lu-17-am-540",
+                "name": "Lu 17 AM 540",
+                "image": "https://radioarg.net/storage/radios/23601/64898/conversions/TlR2esrMiJjZMdTzDwjnpyOyv3ReBH-metabHUtMTctYW0tNTQwLnBuZw==--lg.webp",
+                "city": "Chubut",
+                "province": "Chubut",
+                "stream": "https://radios.lu17.com:8401/lu17",
+                "categories": [],
+                "web": "https://radioarg.net/lu-17-am-540"
+            },
+            {
+                "id": "chubut-radio-3-andina-am-1200",
+                "name": "Radio 3 Andina AM 1200",
+                "image": "https://radio3cadenapatagonia.com.ar/wp-content/uploads/2023/02/LOGO-R3-1.png",
+                "city": "Chubut",
+                "province": "Chubut",
+                "stream": "https://radio01.ferozo.com/proxy/ra01000982?mp=/stream",
+                "categories": [
+                    "deportes",
+                    "musica",
+                    "noticias"
+                ],
+                "web": "https://radio3cadenapatagonia.com.ar/"
+            },
+            {
+                "id": "chubut-radio-cristal-107-1",
+                "name": "Radio Cristal 107.1",
+                "image": "https://radioarg.net/storage/radios/23742/65275/conversions/3f4EvtfIiRNA7bXCwoBTqp9oRL6rZa-metacmFkaW8tY3Jpc3RhbC0xMDcxLmpwZw==--lg.webp",
+                "city": "Chubut",
+                "province": "Chubut",
+                "stream": "https://stream.zeno.fm/2cg12xpx2e0vv",
+                "categories": [],
+                "web": "https://radioarg.net/radio-cristal-1071"
+            },
+            {
+                "id": "chubut-radio-fm-sol-94-7",
+                "name": "Radio FM Sol 94.7",
+                "image": "https://radioarg.net/storage/radios/7902/10024/conversions/fm-sol-esquel-lg.webp",
+                "city": "Chubut",
+                "province": "Chubut",
+                "stream": "https://radios.solumedia.com:6434/stream",
+                "categories": [],
+                "web": "https://radioarg.net/radio-fm-sol"
             }
         ]
     }

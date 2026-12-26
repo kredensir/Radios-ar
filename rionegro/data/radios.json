@@ -404,5 +404,164 @@
     {
         "zone": "Línea Sur",
         "items": []
+    },
+    {
+        "zone": "Otras",
+        "items": [
+            {
+                "id": "rionegro-fm-bariloche",
+                "name": "FM Bariloche",
+                "image": "",
+                "city": "Río Negro",
+                "province": "Río Negro",
+                "stream": "https://streaming1.locucionar.com/proxy/colgados?mp=/stream",
+                "categories": [
+                    "noticias"
+                ],
+                "web": "https://fmbariloche.com.ar/"
+            },
+            {
+                "id": "rionegro-radio-seis-103-1-fm",
+                "name": "radio seis 103.1 FM",
+                "image": "https://www.bariloche2000.com/__export/1733951162000/sites/bariloche2000/arte/radio6.png",
+                "city": "Río Negro",
+                "province": "Río Negro",
+                "stream": "http://janus.shoutca.st:9149/stream",
+                "categories": [
+                    "deportes",
+                    "comunidad",
+                    "noticias",
+                    "musica"
+                ],
+                "web": "https://www.bariloche2000.com/radio-seis/"
+            },
+            {
+                "id": "rionegro-lra-2-radio-nacional-viedma",
+                "name": "LRA 2 Radio Nacional Viedma",
+                "image": "https://admin.auto-messenger.ru/storage/city_radio/10691/24250/conversions/rkgKjDVXX5ntxmEsI9hjxCEgUMPzhZ-metabmFjaW9uYWwtdmllZG1hLmpwZw==--lg.webp",
+                "city": "Río Negro",
+                "province": "Río Negro",
+                "stream": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad2",
+                "categories": [],
+                "web": "https://radioarg.net/nacional-viedma"
+            },
+            {
+                "id": "rionegro-prenicene-radio-icecast",
+                "name": "PreNicene Radio (Icecast)",
+                "image": "https://pre-nicene.org/images/favicon.ico",
+                "city": "Río Negro",
+                "province": "Río Negro",
+                "stream": "https://fra-pioneer01.dedicateware.com:2135/stream",
+                "categories": [],
+                "web": "https://pre-nicene.org/PreNicene-Radio.html"
+            },
+            {
+                "id": "rionegro-radio-lider-allen",
+                "name": "Radio Lider Allen",
+                "image": "https://cdn.instant.audio/images/logos/radioarg-com/lider-allen.png",
+                "city": "Río Negro",
+                "province": "Río Negro",
+                "stream": "https://server.laradio.online/proxy/martin_chavarria?mp=/stream",
+                "categories": [
+                    "noticias",
+                    "comunidad",
+                    "musica"
+                ],
+                "web": "http://radioliderallen.com.ar/"
+            },
+            {
+                "id": "rionegro-radio-rivadavia-bariloche-101-3-fm",
+                "name": "Radio Rivadavia Bariloche 101.3 FM",
+                "image": "https://radioarg.net/storage/radios/27338/82488/conversions/xzvf5jEpbzauRtYDrj2Dyj0QBJ75A8-metacml2YWRhdmlhLWJhcmlsb2NoZS5qcGc=--lg.webp",
+                "city": "Río Negro",
+                "province": "Río Negro",
+                "stream": "https://01.solumedia.com.ar:8180/stream?icy=http",
+                "categories": [],
+                "web": "https://radioarg.net/rivadavia-bariloche"
+            },
+            {
+                "id": "rionegro-emociones-102-5-fm",
+                "name": "Emociones 102.5 FM",
+                "image": "https://radioarg.net/storage/radios/25311/69942/conversions/wc7jVuqDX6f10Va6efhvg55J4NzkO2-metaZW1vY2lvbmVzLTEwMjUtZm0ucG5n--lg.webp",
+                "city": "Río Negro",
+                "province": "Río Negro",
+                "stream": "https://sonicpanel.hostradios.com:7167/",
+                "categories": [],
+                "web": "https://radioarg.net/emociones-1025-fm"
+            },
+            {
+                "id": "rionegro-en-vivo-radio-70",
+                "name": "En Vivo Radio 70",
+                "image": "https://radioarg.net/storage/radios/25309/69929/conversions/vZng4yqrP7UDt4uKR85Bx8FVU0F91A-metaZW4tdml2by1yYWRpby03MC5qcGc=--lg.webp",
+                "city": "Río Negro",
+                "province": "Río Negro",
+                "stream": "https://stream.zeno.fm/th2othplrestv",
+                "categories": [],
+                "web": "https://radioarg.net/en-vivo-radio-70"
+            },
+            {
+                "id": "rionegro-lra-54-radio-nacional-ingeniero-jacobacci",
+                "name": "LRA 54 Radio Nacional Ingeniero Jacobacci",
+                "image": "https://admin.auto-messenger.ru/storage/city_radio/10615/23785/conversions/pS3vlovtsMlXXOT7keawvLTriUD4eW-metabmFjaW9uYWwtaW5nZW5pZXJvLWphY29iYWNjaS1hbTEzNzAuanBn--lg.webp",
+                "city": "Río Negro",
+                "province": "Río Negro",
+                "stream": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad54",
+                "categories": [],
+                "web": "https://radioarg.net/nacional-ingeniero-jacobacci"
+            },
+            {
+                "id": "rionegro-lra-57-radio-nacional-el-bolson",
+                "name": "LRA 57 Radio Nacional El Bolsón",
+                "image": "https://admin.auto-messenger.ru/storage/city_radio/10630/23781/conversions/LTaesu06BXMq7ERXiUanrUPOssreXB-metabmFjaW9uYWwtZWwtYm9sc29uLWFtMTE2MC5qcGc=--lg.webp",
+                "city": "Río Negro",
+                "province": "Río Negro",
+                "stream": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad57",
+                "categories": [],
+                "web": "https://radioarg.net/nacional-el-bolson"
+            },
+            {
+                "id": "rionegro-max-classic-fm-103-9",
+                "name": "Max Classic FM 103.9",
+                "image": "https://radioarg.net/storage/radios/25310/69930/conversions/FGLI9LgALSvHsTUlxaRDf7PNd1VqZe-metabWF4LWNsYXNzaWMtMTAzOS5wbmc=--lg.webp",
+                "city": "Río Negro",
+                "province": "Río Negro",
+                "stream": "https://sonicpanel.hostradios.com:7278/",
+                "categories": [],
+                "web": "https://radioarg.net/max-classic-1039"
+            },
+            {
+                "id": "rionegro-radio-arul-online",
+                "name": "Radio Arul Online",
+                "image": "https://scontent.fnqn6-1.fna.fbcdn.net/v/t39.30808-1/618935308_1467305082065599_76087234157153681_n.jpg?stp=c80.80.864.864a_dst-jpg_s200x200_tt6&_nc_cat=103&ccb=1-7&_nc_sid=2d3e12&_nc_ohc=wVJw3kKGhcgQ7kNvwGADSWx&_nc_oc=AdqnoupMAcx1r_-fxNJOkABLCSInJcvNzxMoWaRzZ4NScMC-Wwt3l-y1PEDdk9ZUnkE&_nc_zt=24&_nc_ht=scontent.fnqn6-1.fna&_nc_gid=hR-ZrsMC2ze8sV8qtRR2Bw&oh=00_Af1YqrZjRuqQKmg6PEfaw9iJBG2KchlMxKo44I6j9oJvfg&oe=69F082ED",
+                "city": "Río Negro",
+                "province": "Río Negro",
+                "stream": "https://s11.myradiostream.com/24752/listen.mp3",
+                "categories": [],
+                "web": "https://radioarulonline.on-air.fm/"
+            },
+            {
+                "id": "rionegro-radio-del-sol-93-7",
+                "name": "Radio del Sol 93.7",
+                "image": "https://radioarg.net/storage/radios/25307/69924/conversions/WVFVsQIjDPo81pPtF8LMoVi1lTjU78-metaZGVsLXNvbC05MzcuanBn--lg.webp",
+                "city": "Río Negro",
+                "province": "Río Negro",
+                "stream": "https://stream.hego.com.ar/listen/radio_del_sol/radio.mp3",
+                "categories": [],
+                "web": "https://radioarg.net/del-sol-937"
+            },
+            {
+                "id": "rionegro-signos-fm-allen",
+                "name": "Signos FM Allen",
+                "image": "",
+                "city": "Río Negro",
+                "province": "Río Negro",
+                "stream": "https://radios.streamingdha.com.ar/8046/;/stream",
+                "categories": [
+                    "noticias",
+                    "comunidad"
+                ],
+                "web": "https://signosfm.ar/"
+            }
+        ]
     }
 ]
