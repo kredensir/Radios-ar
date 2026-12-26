@@ -23,6 +23,7 @@
                 "city": "Ciudad de Córdoba",
                 "province": "Córdoba",
                 "stream": "https://playerservices.streamtheworld.com/api/livestream-redirect/lapopu_SC?dist=c3-web",
+                "stream_2": "https://liveradio.mediainbox.net/popular.mp3",
                 "categories": [
                     "comunidad"
                 ]
@@ -715,6 +716,7 @@
                 "city": "Córdoba",
                 "province": "Córdoba",
                 "stream": "https://liveradio.mediainbox.net/radio3.mp3",
+                "stream_2": "https://playerservices.streamtheworld.com/api/livestream-redirect/radio3.mp3",
                 "categories": [
                     "noticias",
                     "musica",
@@ -897,6 +899,85 @@
                     "musica"
                 ],
                 "web": "https://www.noventaradio.com/"
+            },
+            {
+                "id": "cordoba-el-club-de-la-pluma",
+                "name": "EL CLUB DE LA PLUMA",
+                "image": "https://elclubdelapluma.esenvivo.com.ar/imagenes/logo.jpg",
+                "city": "Villa Carlos Paz",
+                "province": "Córdoba",
+                "stream": "https://streaming01.shockmedia.com.ar:10728/stream",
+                "categories": [
+                    "folklore",
+                    "comunidad",
+                    "noticias"
+                ],
+                "web": "https://elclubdelapluma.wordpress.com/"
+            },
+            {
+                "id": "cordoba-radio-mitre-cordoba",
+                "name": "Radio Mitre Córdoba",
+                "image": "https://radioarg.net/storage/radios/7991/10113/conversions/mitre-cordoba-lg.webp",
+                "city": "Córdoba",
+                "province": "Córdoba",
+                "stream": "https://playerservices.streamtheworld.com/api/livestream-redirect/AM810_56AAC.aac",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://radioarg.net/mitre-cordoba"
+            },
+            {
+                "id": "cordoba-pobre-johnny",
+                "name": "Pobre Johnny",
+                "image": "https://static.wixstatic.com/media/3e84df_ec590205fae242a7b22feb981c2e1114%7Emv2.png/v1/fill/w_32%2Ch_32%2Clg_1%2Cusm_0.66_1.00_0.01/3e84df_ec590205fae242a7b22feb981c2e1114%7Emv2.png",
+                "city": "Córdoba",
+                "province": "Córdoba",
+                "stream": "https://stream4.suenas.net/pobrejohnny",
+                "categories": [
+                    "musica"
+                ],
+                "web": "https://www.pobrejohnny.com.ar/"
+            },
+            {
+                "id": "cordoba-92-5-fm-radio-2000",
+                "name": "92.5 FM Radio 2000",
+                "image": "https://i0.wp.com/radio2000camilo.com.ar/wp-content/uploads/2023/09/Screenshot-2023-09-29-at-14-14-03-Radio2000-92.5Mhz.-CAMILO-ALDAO.png?w=319&ssl=1",
+                "city": "Camilo Aldao",
+                "province": "Córdoba",
+                "stream": "https://server6.hostradios.com/8390/stream",
+                "categories": [
+                    "tropical",
+                    "musica",
+                    "deportes",
+                    "noticias"
+                ],
+                "web": "https://radio2000camilo.com.ar/"
+            },
+            {
+                "id": "cordoba-golandpop",
+                "name": "GOLANDPOP",
+                "image": "https://cdn.radoxo.com/images/argentina/gol-amp-pop.webp?v=1791194402",
+                "city": "Córdoba",
+                "province": "Córdoba",
+                "stream": "https://media.nexxisgroup.com.ar:8441/stream",
+                "categories": [
+                    "deportes"
+                ],
+                "web": "https://golandpop.com/"
+            },
+            {
+                "id": "cordoba-radio-de-folklore",
+                "name": "Radio de Folklore",
+                "image": "https://radioarg.net/storage/radios/8028/10150/conversions/radio-de-folklore-911-lg.webp",
+                "city": "Córdoba",
+                "province": "Córdoba",
+                "stream": "https://stm17.xcast.com.br:7296/stream",
+                "categories": [
+                    "folklore",
+                    "musica",
+                    "noticias"
+                ],
+                "web": "https://radioarg.net/radio-de-folklore"
             }
         ]
     }

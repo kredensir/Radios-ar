@@ -155,6 +155,19 @@
                 "categories": [
                     "comunidad"
                 ]
+            },
+            {
+                "id": "lapampa-fm-latidos-95-1",
+                "name": "FM Latidos 95.1",
+                "image": "https://play-lh.googleusercontent.com/pi0zNBqKH8E-HykMkmCwXvx4TbQ3G2MaDS0frkSDqsKrzgayvkLiID_2ACv_ZJKf4A",
+                "city": "General Pico",
+                "province": "La Pampa",
+                "stream": "https://streamconex.com:8150/stream",
+                "categories": [
+                    "folklore",
+                    "noticias"
+                ],
+                "web": "https://latidosnoticias.com.ar/"
             }
         ]
     }

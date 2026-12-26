@@ -30,6 +30,7 @@
                 "city": "CABA",
                 "province": "Buenos Aires",
                 "stream": "https://27693.live.streamtheworld.com/AM790_56AAC.aac",
+                "stream_2": "https://playerservices.streamtheworld.com/api/livestream-redirect/AM790_56AAC.aac",
                 "categories": [
                     "noticias",
                     "deportes"
@@ -42,6 +43,7 @@
                 "city": "CABA",
                 "province": "Buenos Aires",
                 "stream": "https://27413.live.streamtheworld.com/LA_RED_AM910AAC.aac",
+                "stream_2": "https://playerservices.streamtheworld.com/api/livestream-redirect/LA_RED_AM910AAC.aac",
                 "categories": [
                     "noticias",
                     "deportes"
@@ -54,6 +56,7 @@
                 "city": "CABA",
                 "province": "Buenos Aires",
                 "stream": "https://24383.live.streamtheworld.com/ASPENAAC.aac",
+                "stream_2": "https://playerservices.streamtheworld.com/api/livestream-redirect/ASPEN.mp3",
                 "categories": [
                     "musica"
                 ]
@@ -100,6 +103,7 @@
                 "city": "CABA",
                 "province": "Buenos Aires",
                 "stream": "https://23243.live.streamtheworld.com/RIVADAVIAAAC.aac",
+                "stream_2": "https://playerservices.streamtheworld.com/api/livestream-redirect/RIVADAVIAAAC.aac",
                 "categories": [
                     "noticias"
                 ],
@@ -196,6 +200,7 @@
                 "city": "CABA",
                 "province": "Buenos Aires",
                 "stream": "https://27373.live.streamtheworld.com/DISNEY_ARG_BA_ADP/HLS/playlist.m3u8",
+                "stream_2": "https://playerservices.streamtheworld.com/api/livestream-redirect/DISNEY_ARG_BAAAC.aac",
                 "categories": [
                     "musica"
                 ]
@@ -306,7 +311,8 @@
                 "image": "https://cdn.jsdelivr.net/gh/kredensir/Radios-ar/caba/caba/1043-logo-urbana-play.webp",
                 "city": "CABA",
                 "province": "Buenos Aires",
-                "stream": "https://cdn.instream.audio:9660/stream",
+                "stream": "https://live-ar1.cdnrad.com/hls/radio-285/live.m3u8",
+                "stream_2": "https://cdn.instream.audio:9660/stream",
                 "categories": [
                     "musica"
                 ]
@@ -340,6 +346,7 @@
                 "city": "CABA",
                 "province": "Buenos Aires",
                 "stream": "https://ipanel.instream.audio/8004/stream",
+                "stream_2": "https://live-ar1.cdnrad.com/hls/radio-2123/live.m3u8",
                 "categories": [
                     "noticias",
                     "deportes"
@@ -801,6 +808,7 @@
                 "city": "CABA",
                 "province": "Buenos Aires",
                 "stream": "https://26523.live.streamtheworld.com/FCLASICOS_56AAC.aac",
+                "stream_2": "https://27323.live.streamtheworld.com/FCLASICOS_56AAC.aac?",
                 "categories": [
                     "musica",
                     "comunidad"
@@ -843,7 +851,8 @@
                 "image": "https://static.mytuner.mobi/media/tvos_radios/750/radio-berlin.f0b3ecae.png",
                 "city": "CABA",
                 "province": "Buenos Aires",
-                "stream": "https://s8.stweb.tv/berlin/live/playlist.m3u8",
+                "stream": "https://unlimited5-us.dps.live/berlin/aac/icecast.audio",
+                "stream_2": "https://s8.stweb.tv/berlin/live/playlist.m3u8",
                 "categories": [
                     "musica",
                     "comunidad"
@@ -2016,6 +2025,127 @@
                     "noticias"
                 ],
                 "web": "http://www.conceptofm.com.ar/"
+            },
+            {
+                "id": "caba-rock-and-pop-fm-95-9-rock-pop-ciudad-de-buenos-aires",
+                "name": "Rock And Pop FM 95.9 (Rock & Pop) Ciudad de Buenos Aires",
+                "image": "https://fmrockandpop.com/pwa/ios_192x192.png",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://playerservices.streamtheworld.com/api/livestream-redirect/ROCKANDPOPAAC.aac",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ],
+                "web": "https://fmrockandpop.com/"
+            },
+            {
+                "id": "caba-fm-soldados-87-5",
+                "name": "FM Soldados 87.5",
+                "image": "https://fmsoldados.com/favicon.png",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://radio02.ferozo.com/proxy/ra01000409?mp=/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ],
+                "web": "https://fmsoldados.com/"
+            },
+            {
+                "id": "caba-dubstep",
+                "name": "Dubstep",
+                "image": "https://ui-avatars.com/api/?name=Dubstep&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://stream.zeno.fm/24ghgp640uquv",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "caba-fm-klimax",
+                "name": "FM KLIMAX",
+                "image": "https://www.fmklimax.com.ar/logo-klimax.png",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://streamall.alsolnet.com/fmklimax",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://www.fmklimax.com.ar/"
+            },
+            {
+                "id": "caba-con-alma-de-blues",
+                "name": "Con Alma de Blues",
+                "image": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fzenolive.com&size=128",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://stream.zenolive.com/4k6pk89nmueuv",
+                "categories": [
+                    "musica"
+                ],
+                "web": "https://zenolive.com/"
+            },
+            {
+                "id": "caba-la-rocka-80-argentina",
+                "name": "La Rocka 80 Argentina",
+                "image": "https://radioarg.net/storage/radios/24377/67214/conversions/YjeAT6nTpin5cAN70bE63lBy1AYP7l-metabGEtcm9ja2EtODAucG5n--lg.webp",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://audiopanel.com.ar:8000/radio.aac",
+                "categories": [
+                    "musica"
+                ],
+                "web": "https://radioarg.net/la-rocka-80"
+            },
+            {
+                "id": "caba-romanticas-del-recuerdo",
+                "name": "Romanticas Del Recuerdo",
+                "image": "https://radioarg.net/storage/radios/24773/68310/conversions/GxCCg5aIGL3lCln6xHHgKqeW2DLuzx-metacm9tYW50aWNhcy1kZWwtcmVjdWVyZG8ucG5n--lg.webp",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://node-33.zeno.fm/urmfkad2em0uv",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://radioarg.net/romanticas-del-recuerdo"
+            },
+            {
+                "id": "caba-radio-popular-fm-bolivia",
+                "name": "Radio Popular FM Bolivia",
+                "image": "https://ui-avatars.com/api/?name=Radio+Popular+FM+Bolivia&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://stream.zeno.fm/6sg3sewx2tzuv",
+                "categories": [
+                    "folklore",
+                    "tropical"
+                ]
+            },
+            {
+                "id": "caba-radio-jazz-cafe-fm-smooth-jazzy",
+                "name": "Radio Jazz Cafè FM-Smooth & Jazzy",
+                "image": "https://radioarg.net/storage/radios/8052/78645/conversions/2EIYdhWjd4ZfBzwuXGiKbQXhn8P1eO-metaU2NyZWVuc2hvdF82MS5wbmc=--lg.webp",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://stream.zeno.fm/qktzze7sb18uv",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://radioarg.net/jazz-cafe-fm"
+            },
+            {
+                "id": "caba-radio-disney-argentina-94-3-ciudad-de-buenos-aires",
+                "name": "Radio Disney Argentina 94.3. Ciudad de Buenos Aires",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-disney.webp?v=1791194402",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://playerservices.streamtheworld.com/api/livestream-redirect/DISNEY_ARG_BA.mp3",
+                "categories": [
+                    "musica"
+                ],
+                "web": "http://radiodisney.disneylatino.com/argentina"
             }
         ]
     }

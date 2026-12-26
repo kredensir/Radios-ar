@@ -1150,7 +1150,8 @@
                 "image": "https://cdn.jsdelivr.net/gh/kredensir/Radios-ar/jujuy/valles/1067-logo-recuerdos.webp",
                 "city": "San Salvador de Jujuy",
                 "province": "Jujuy",
-                "stream": "https://icecasthd.net/proxy/radiorecuerdosjujuy/stream",
+                "stream": "https://streaming7.locucionar.com:26112/stream",
+                "stream_2": "https://icecasthd.net/proxy/radiorecuerdosjujuy/stream",
                 "categories": [
                     "musica"
                 ]

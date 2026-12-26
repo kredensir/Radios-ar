@@ -212,6 +212,18 @@
                     "comunidad"
                 ],
                 "web": "https://www.radioq.com.ar/"
+            },
+            {
+                "id": "tucuman-lv7-radio-tucuman",
+                "name": "LV7 Radio Tucumán",
+                "image": "https://radioarg.net/storage/radios/7986/10108/conversions/lv7-tucuman-am-930-lg.webp",
+                "city": "Tucumán",
+                "province": "Tucumán",
+                "stream": "https://stream.zeno.fm/hjb5if7bemvvv",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://radioarg.net/lv7-tucuman"
             }
         ]
     }

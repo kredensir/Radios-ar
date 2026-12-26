@@ -435,6 +435,7 @@
                 "city": "Ciudad de Salta",
                 "province": "Salta",
                 "stream": "https://streaming.radiosenlinea.com.ar:10648/stream/stream/?nocache=1&type=http",
+                "stream_2": "https://streaming.radiosenlinea.com.ar:10648/stream",
                 "categories": [
                     "comunidad"
                 ]

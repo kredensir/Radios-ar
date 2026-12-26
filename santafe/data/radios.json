@@ -541,6 +541,81 @@
                     "musica"
                 ],
                 "web": "http://m90radio.com/"
+            },
+            {
+                "id": "santafe-radio-boing-97-3-rosario",
+                "name": "Radio Boing 97.3 Rosario",
+                "image": "https://i0.wp.com/www.redboing.com/wp-content/uploads/2021/01/cropped-iso-4.png?fit=180%2c180&ssl=1",
+                "city": "Rosario",
+                "province": "Santa Fe",
+                "stream": "https://streaming.redboing.com/radio/8000/radio.aac",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ],
+                "web": "https://www.redboing.com/radio-boing-en-vivo-rosario/"
+            },
+            {
+                "id": "santafe-cumbia-ya",
+                "name": "Cumbia Ya!",
+                "image": "https://ui-avatars.com/api/?name=Cumbia+Ya%21&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+                "city": "Rosario",
+                "province": "Santa Fe",
+                "stream": "https://stream.zeno.fm/tcmvfd8c9e9uv",
+                "categories": [
+                    "musica",
+                    "tropical"
+                ]
+            },
+            {
+                "id": "santafe-aire-de-santa-fe",
+                "name": "Aire de Santa Fe",
+                "image": "https://radioarg.net/storage/radios/8118/10240/conversions/aire-de-santa-fe-911-lg.webp",
+                "city": "Santa Fe",
+                "province": "Santa Fe",
+                "stream": "https://mdstrm.com/audio/68c2de25a9416a333d960bb5/live.m3u8",
+                "categories": [
+                    "noticias"
+                ],
+                "web": "https://radioarg.net/aire-de-santa-fe"
+            },
+            {
+                "id": "santafe-sol-play-91-5-fm",
+                "name": "Sol Play 91.5 FM",
+                "image": "https://radioarg.net/storage/radios/7673/9795/conversions/sol-915-fm-lg.webp",
+                "city": "Santa Fe",
+                "province": "Santa Fe",
+                "stream": "https://stream.arcast.tv:8443/fmsol/fmsol.stream/playlist.m3u8",
+                "categories": [
+                    "deportes",
+                    "musica",
+                    "noticias"
+                ],
+                "web": "https://radioarg.net/sol-915-fm"
+            },
+            {
+                "id": "santafe-cadena-3-rosario",
+                "name": "Cadena 3 Rosario",
+                "image": "https://radioarg.net/storage/radios/27440/83792/conversions/nbnD5e1xBcl05h7jSIzU7Y5Eul3Rfw-metaY2FkZW5hLTMtcm9zYXJpby53ZWJw--lg.webp",
+                "city": "Rosario",
+                "province": "Santa Fe",
+                "stream": "https://playerservices.streamtheworld.com/api/livestream-redirect/c3rosario.mp3",
+                "categories": [
+                    "noticias"
+                ],
+                "web": "https://radioarg.net/cadena-3-rosario"
+            },
+            {
+                "id": "santafe-fm-recuerdos-91-1",
+                "name": "FM Recuerdos 91.1",
+                "image": "https://radioarg.net/storage/radios/7698/84805/conversions/S7dFA8u4Jx5mgTCU8dSyLDreEfz6st-metaZm0tcmVjdWVyZG9zLnBuZw==--lg.webp",
+                "city": "Santa Fe",
+                "province": "Santa Fe",
+                "stream": "https://server.streamcasthd.com:7371/",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://radioarg.net/fm-recuerdos"
             }
         ]
     }

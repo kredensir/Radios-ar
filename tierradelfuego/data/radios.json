@@ -126,6 +126,19 @@
                     "musica",
                     "comunidad"
                 ]
+            },
+            {
+                "id": "tierradelfuego-fm-amistad-93-5-mhz",
+                "name": "FM Amistad 93.5 Mhz",
+                "image": "https://fmamistad.com.ar/static/custom/logo.png?t=2024-09-16+03%3A01%3A17.879999",
+                "city": "Ushuaia",
+                "province": "Tierra del Fuego",
+                "stream": "https://server.laradio.online/proxy/raul_benitez?mp=/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ],
+                "web": "https://fmamistad.com.ar/"
             }
         ]
     }

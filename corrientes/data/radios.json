@@ -73,6 +73,7 @@
                 "city": "Ciudad de Corrientes",
                 "province": "Corrientes",
                 "stream": "https://turadioenvivo.com/proxy/feelingsource/stream",
+                "stream_2": "https://node-28.zeno.fm/139hcxnnvtzuv.aac",
                 "categories": [
                     "musica",
                     "comunidad"

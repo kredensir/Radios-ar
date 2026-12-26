@@ -296,6 +296,31 @@
                     "musica"
                 ],
                 "web": "https://conpacto.com.ar/lider/"
+            },
+            {
+                "id": "sanjuan-radio-santa-lucia-99-7-fm",
+                "name": "Radio Santa Lucia 99.7 FM",
+                "image": "https://radioarg.net/storage/radios/7741/9863/conversions/radio-santa-lucia-lg.webp",
+                "city": "San Juan",
+                "province": "San Juan",
+                "stream": "https://streaming.radiosenlinea.com.ar:10740/",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://radioarg.net/radio-santa-lucia"
+            },
+            {
+                "id": "sanjuan-radio-colon",
+                "name": "Radio Colon",
+                "image": "https://ui-avatars.com/api/?name=Radio+Colon&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+                "city": "San Juan 106.3 FM -",
+                "province": "San Juan",
+                "stream": "https://host.serviceinfinito.com.ar:7004/",
+                "categories": [
+                    "deportes",
+                    "noticias"
+                ],
+                "web": "https://host.serviceinfinito.com.ar/"
             }
         ]
     }
