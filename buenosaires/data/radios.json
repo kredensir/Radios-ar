@@ -1182,6 +1182,283 @@
                     "religion"
                 ],
                 "web": "https://fmmision2000.com/"
+            },
+            {
+                "id": "buenosaires-radio-am-750",
+                "name": "Radio AM 750",
+                "image": "https://radioarg.net/storage/radios/8120/10242/conversions/AM-750-lg.webp",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://playerservices.streamtheworld.com/api/livestream-redirect/AM750AAC.aac",
+                "categories": [
+                    "deportes",
+                    "noticias"
+                ],
+                "web": "https://radioarg.net/am-750"
+            },
+            {
+                "id": "buenosaires-futurock-fm",
+                "name": "Futurock FM",
+                "image": "https://radioarg.net/storage/radios/7911/10033/conversions/futurock-lg.webp",
+                "city": "Buenos Aires",
+                "province": "Buenos Aires",
+                "stream": "https://us-b4-p-e-qg12-audio.cdn.mdstrm.com/live-audio/5942a3a05fa68cca2efb4264/5d9d019112cbbb45d6a50960/chunks.m3u8",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://radioarg.net/futurock-fm"
+            },
+            {
+                "id": "buenosaires-aspen-mar-del-plata-89-3",
+                "name": "Aspen Mar del Plata 89.3",
+                "image": "https://radioarg.net/storage/radios/27596/84630/conversions/nX7DEIEjnDKuWQe2ZC4GyZjw0uaQkB-metaYXNwZW4tbWFyLWRlbC1wbGF0YS5qcGc=--lg.webp",
+                "city": "Buenos Aires",
+                "province": "Buenos Aires",
+                "stream": "https://streaming.escuchanosonline.com:7320/stream",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://radioarg.net/aspen-mar-del-plata-893"
+            },
+            {
+                "id": "buenosaires-radio-la-red-mar-del-plata-91-3-fm",
+                "name": "Radio La Red Mar del Plata 91.3 FM",
+                "image": "https://radioarg.net/storage/radios/27422/83716/conversions/S1rsh6FNxSfYuO56G3I0XZRNvA8TFZ-metabGEtcmVkLW1hci1kZWwtcGxhdGEtZm0tOTEzLnBuZw==--lg.webp",
+                "city": "Mar del Plata",
+                "province": "Buenos Aires",
+                "stream": "https://streaming01.shockmedia.com.ar:10921/stream",
+                "categories": [
+                    "noticias",
+                    "deportes"
+                ],
+                "web": "https://radioarg.net/la-red-mar-del-plata"
+            },
+            {
+                "id": "buenosaires-classique-una-radio-de-clasicos",
+                "name": "Classique: Una radio de clásicos",
+                "image": "https://www.classique.com.ar/adjuntos/180/bsaldia/footerlogo-2.png",
+                "city": "Buenos Aires",
+                "province": "Buenos Aires",
+                "stream": "https://01.solumedia.com.ar:8562/stream",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://www.classique.com.ar/"
+            },
+            {
+                "id": "buenosaires-221radio-fm-103-1",
+                "name": "221Radio (FM 103.1)",
+                "image": "https://221radio.com.ar/vistas/img/Logo-web-baja-400x86.png",
+                "city": "La Plata",
+                "province": "Buenos Aires",
+                "stream": "https://radios.solumedia.com:10815/stream",
+                "categories": [
+                    "noticias",
+                    "deportes"
+                ],
+                "web": "https://221radio.com.ar/"
+            },
+            {
+                "id": "buenosaires-planet-music-bahia-blanca",
+                "name": "Planet Music Bahía Blanca",
+                "image": "https://cdn.radoxo.com/images/argentina/planet-music-bahia-blanca.webp?v=1790852402",
+                "city": "Bahía Blanca",
+                "province": "Buenos Aires",
+                "stream": "https://strcdn.klm99.com:10987/planetbahia",
+                "categories": [
+                    "musica"
+                ],
+                "web": "https://www.planetmusic.fm/"
+            },
+            {
+                "id": "buenosaires-master-classics-rock-pop-hits",
+                "name": "Master Classics Rock & Pop Hits",
+                "image": "https://cdn.radoxo.com/images/argentina/master-classics.webp?v=1791194402",
+                "city": "La Rioja",
+                "province": "Buenos Aires",
+                "stream": "https://sc.host-live.com/8182/stream",
+                "categories": [
+                    "musica"
+                ],
+                "web": "https://masterclassics.com.ar/"
+            },
+            {
+                "id": "buenosaires-radio-la-plata-90-9",
+                "name": "Radio La Plata 90.9",
+                "image": "https://myradioenvivo.ar/public/uploads/radio_img/radio-la-plata-90-9/list_45.jpg",
+                "city": "La Plata",
+                "province": "Buenos Aires",
+                "stream": "https://radios.solumedia.com/6348/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ],
+                "web": "https://radiolaplata.com.ar/"
+            },
+            {
+                "id": "buenosaires-radioone",
+                "name": "RadioOne",
+                "image": "https://myradioenvivo.ar/public/uploads/radio_img/radio-one-103-7/list_45.jpg",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://one.stweb.tv/one/live/playlist.m3u8",
+                "categories": [
+                    "musica"
+                ],
+                "web": "https://www.radioone1037.fm/"
+            },
+            {
+                "id": "buenosaires-acqua-fm-100-1",
+                "name": "Acqua FM 100.1",
+                "image": "https://cdn.radoxo.com/images/argentina/acqua-fm-villa-gesell.webp?v=1791194402",
+                "city": "Villa Gesell",
+                "province": "Buenos Aires",
+                "stream": "https://strcdn.klm99.com:10985/acquavillagesell",
+                "categories": [
+                    "musica"
+                ],
+                "web": "http://www.acqua.fm/acqua-villagesell.php"
+            },
+            {
+                "id": "buenosaires-rock-pop-88-5-mar-del-plata",
+                "name": "Rock & Pop 88.5 Mar del Plata",
+                "image": "https://radioarg.net/storage/radios/27369/83096/conversions/i0Y8DY00XMdNdM3Z864ya9MGZluznQ-metacm9jay1pLXBvcC1tYXItZGVsLXBsYXRhLmpwZw==--lg.webp",
+                "city": "Buenos Aires",
+                "province": "Buenos Aires",
+                "stream": "https://tolkien.republicahosting.net:2112/live",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://radioarg.net/rock-i-pop-mar-del-plata"
+            },
+            {
+                "id": "buenosaires-aspen-88-3-fm-bahia-blanca",
+                "name": "Aspen 88.3 FM Bahía Blanca",
+                "image": "https://radioarg.net/storage/radios/27298/82162/conversions/laz1IocMlu1YxdqeyVn0LYz3CgyT88-metaYXNwZW4tODgzLWZtLWJhaGlhLmpwZw==--lg.webp",
+                "city": "Bahía Blanca",
+                "province": "Buenos Aires",
+                "stream": "https://srv1.streamingradio.ar:7136/stream",
+                "categories": [
+                    "musica"
+                ],
+                "web": "https://radioarg.net/aspen-883-fm-bahia-blanca"
+            },
+            {
+                "id": "buenosaires-fm-97-une",
+                "name": "FM 97.UNE",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-97une.webp?v=1789696802",
+                "city": "La Plata",
+                "province": "Buenos Aires",
+                "stream": "https://streaming.provinciaradio.com.ar:3352/fm",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ],
+                "web": "https://provinciaradio.com.ar/"
+            },
+            {
+                "id": "buenosaires-lu2-radio-bahia-blanca",
+                "name": "LU2 Radio Bahía Blanca",
+                "image": "https://radioarg.net/storage/radios/8111/10233/conversions/lu2-bahia-blanca-840-am-lg.webp",
+                "city": "Buenos Aires",
+                "province": "Buenos Aires",
+                "stream": "https://streaming6.locucionar.com:24228/stream?ver=492502",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://radioarg.net/radio-bahia-blanca-840-am"
+            },
+            {
+                "id": "buenosaires-radio-enjoy-fm-100-9-arrecifes",
+                "name": "Radio Enjoy FM 100.9 Arrecifes",
+                "image": "https://radioarg.net/storage/radios/26512/78283/conversions/FFMF5f7tOlWOaGTorHahXCnOhiTkaA-metadW5uYW1lZC53ZWJw--lg.webp",
+                "city": "Arrecifes",
+                "province": "Buenos Aires",
+                "stream": "https://streaming6.locucionar.com:24090/stream",
+                "categories": [
+                    "deportes",
+                    "musica",
+                    "noticias"
+                ],
+                "web": "https://radioarg.net/radio-enjoy-fm-1009"
+            },
+            {
+                "id": "buenosaires-alternativa-radiorock-107-9-fm",
+                "name": "Alternativa Radiorock 107.9 FM",
+                "image": "https://radioarg.net/storage/radios/8119/10241/conversions/alternativa-radiorock-lg.webp",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://streaming01.shockmedia.com.ar:10977/stream",
+                "categories": [
+                    "musica"
+                ],
+                "web": "https://radioarg.net/alternativa-radiorock"
+            },
+            {
+                "id": "buenosaires-am-890-radio-libre",
+                "name": "AM 890 Radio Libre",
+                "image": "https://radioarg.net/storage/radios/23118/63718/conversions/MjhvJpENhbVnBn6a6jOyjgsEUhQVh7-metaYW0tODkwLXJhZGlvLWxpYnJlLnBuZw==--lg.webp",
+                "city": "Buenos Aires",
+                "province": "Buenos Aires",
+                "stream": "https://01.solumedia.com.ar:8420/stream/1/",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://radioarg.net/am-890-radio-libre"
+            },
+            {
+                "id": "buenosaires-fm-cielo",
+                "name": "FM Cielo",
+                "image": "https://ui-avatars.com/api/?name=FM+Cielo&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+                "city": "Zárate",
+                "province": "Buenos Aires",
+                "stream": "https://streamall.alsolnet.com/radiocielo",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ],
+                "web": "https://streamall.alsolnet.com/"
+            },
+            {
+                "id": "buenosaires-fm-la-boca-90-1-fm",
+                "name": "Fm La Boca 90.1 FM",
+                "image": "https://radioarg.net/storage/radios/14917/22300/conversions/gU39T9e2UQYiNIWGqiPbrTRzHHJgTI-metaZm0tbGEtYm9jYS05MC0xLnBuZw==--lg.webp",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://s24.myradiostream.com/14984/listen.mp3",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ],
+                "web": "https://radioarg.net/fm-la-boca"
+            },
+            {
+                "id": "buenosaires-la-mega-radio-94-1",
+                "name": "La Mega Radio 94.1",
+                "image": "https://01.solumedia.com.ar:8110/stream",
+                "city": "Pehuajó",
+                "province": "Buenos Aires",
+                "stream": "https://01.solumedia.com.ar:8110/stream",
+                "categories": [
+                    "musica",
+                    "folklore",
+                    "noticias"
+                ],
+                "web": "https://01.solumedia.com.ar:8110/stream"
+            },
+            {
+                "id": "buenosaires-laser-106-7-merlo",
+                "name": "Laser 106.7 Merlo",
+                "image": "https://lasermerlo.com.ar/img/logo_1738610246.png",
+                "city": "Merlo",
+                "province": "Buenos Aires",
+                "stream": "https://streaming3.locucionar.com/proxy/lasermerlo?mp=/stream",
+                "categories": [
+                    "folklore",
+                    "musica",
+                    "noticias"
+                ],
+                "web": "https://lasermerlo.com.ar/"
             }
         ]
     }

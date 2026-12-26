@@ -406,6 +406,30 @@
                     "noticias"
                 ],
                 "web": "https://www.fmutn.com.ar/"
+            },
+            {
+                "id": "mendoza-cnn-radio-mendoza-93-9-fm",
+                "name": "CNN Radio Mendoza 93.9 FM",
+                "image": "https://admin.auto-messenger.ru/storage/city_radio/10917/75476/conversions/uUTv5uVNXJjQrazjaCrWolHWWqddd7-metaU2NyZWVuc2hvdF85LnBuZw==--lg.webp",
+                "city": "Mendoza",
+                "province": "Mendoza",
+                "stream": "https://radio13.servidorderadio.net:7034/stream",
+                "categories": [
+                    "noticias"
+                ],
+                "web": "https://radioarg.net/cnn-argentina-mendoza"
+            },
+            {
+                "id": "mendoza-la-coope-102-7",
+                "name": "La Coope 102.7",
+                "image": "https://radioarg.net/storage/radios/7941/10063/conversions/radio-la-coope-lg.webp",
+                "city": "Mendoza",
+                "province": "Mendoza",
+                "stream": "https://unlimited2-ar.dps.live/lacoope/aac/icecast.audio",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://radioarg.net/radio-la-coope"
             }
         ]
     }

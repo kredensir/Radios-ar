@@ -398,6 +398,42 @@
                 "categories": [
                     "religion"
                 ]
+            },
+            {
+                "id": "chaco-lra-26-radio-nacional-resistencia",
+                "name": "LRA 26 Radio Nacional Resistencia",
+                "image": "https://admin.auto-messenger.ru/storage/city_radio/10647/24057/conversions/QNplJZ2IOYEhQcnIL3yBG3eXLNNLXR-metabmFjaW9uYWwtcmVzaXN0ZW5jaWEuanBn--lg.webp",
+                "city": "Resistencia 620 AM -",
+                "province": "Chaco",
+                "stream": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad26",
+                "categories": [
+                    "noticias"
+                ],
+                "web": "https://radioarg.net/nacional-resistencia"
+            },
+            {
+                "id": "chaco-radio-10-resistencia-fm-92-9",
+                "name": "Radio 10 Resistencia FM 92.9",
+                "image": "https://radioarg.net/storage/radios/8133/10255/conversions/radio-10-lg.webp",
+                "city": "Chaco",
+                "province": "Chaco",
+                "stream": "https://01.solumedia.com.ar:9066/stream",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://radioarg.net/radio-10-resistencia"
+            },
+            {
+                "id": "chaco-radio-mitre-resistencia-90-7-fm",
+                "name": "Radio Mitre Resistencia 90.7 FM",
+                "image": "https://radioarg.net/storage/radios/27403/83459/conversions/KDG12nOPYLFcOiXp4EwfrEeguT5rpt-metabWl0cmUtcmVzaXN0ZW5jaWEtOTA3LndlYnA=--lg.webp",
+                "city": "Chaco",
+                "province": "Chaco",
+                "stream": "https://01.solumedia.com.ar:9068/stream",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://radioarg.net/mitre-resistencia"
             }
         ]
     }

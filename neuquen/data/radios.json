@@ -540,6 +540,43 @@
                     "musica"
                 ],
                 "web": "https://radio.eduneu.eu/public/colegioamen"
+            },
+            {
+                "id": "neuquen-the-voice-radio",
+                "name": "The Voice Radio",
+                "image": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fserver.streamcasthd.com&size=128",
+                "city": "Neuquén",
+                "province": "Neuquén",
+                "stream": "https://server.streamcasthd.com/8246/stream",
+                "categories": [
+                    "musica"
+                ],
+                "web": "https://server.streamcasthd.com/"
+            },
+            {
+                "id": "neuquen-radio-7-neuquen",
+                "name": "RADIO 7 NEUQUÉN",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-r7-977-fm.webp?v=1791194402",
+                "city": "Neuquén",
+                "province": "Neuquén",
+                "stream": "https://stream.arcast.net:4443/radio7neuquen/ngrp:radio7neuquen_all/playlist.m3u8",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ],
+                "web": "https://www.radio7neuquen.com.ar/"
+            },
+            {
+                "id": "neuquen-radio-factory-nqn-106-3",
+                "name": "Radio Factory Nqn 106.3",
+                "image": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fserver6.hostradios.com&size=128",
+                "city": "Neuquén",
+                "province": "Neuquén",
+                "stream": "https://server6.hostradios.com/8310/stream",
+                "categories": [
+                    "musica"
+                ],
+                "web": "https://server6.hostradios.com/"
             }
         ]
     }

@@ -302,6 +302,36 @@
                     "noticias"
                 ],
                 "web": "https://radio3cadenapatagonia.com.ar/"
+            },
+            {
+                "id": "chubut-fm-del-bosque-104-1",
+                "name": "FM del Bosque 104.1",
+                "image": "https://cdn.onlineradiobox.com/img/l/2/2102.v19.png",
+                "city": "Lago Puelo",
+                "province": "Chubut",
+                "stream": "https://radio01.ferozo.com/proxy/ra01000983?mp=/stream",
+                "categories": [
+                    "tropical",
+                    "musica",
+                    "folklore",
+                    "noticias"
+                ],
+                "web": "https://radio3cadenapatagonia.com.ar/fmbosque/"
+            },
+            {
+                "id": "chubut-fm-del-valle-99-9",
+                "name": "FM DEL VALLE 99.9",
+                "image": "https://fmdelvalletrevelin.com.ar/wp-content/uploads/2023/01/FM-DEL-VALLE-TRANS-copia-150x150.jpg",
+                "city": "Trevelin",
+                "province": "Chubut",
+                "stream": "https://01.solumedia.com.ar:8764/stream",
+                "categories": [
+                    "folklore",
+                    "comunidad",
+                    "musica",
+                    "noticias"
+                ],
+                "web": "https://fmdelvalletrevelin.com.ar/"
             }
         ]
     }

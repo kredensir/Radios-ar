@@ -126,6 +126,44 @@
                     "musica",
                     "comunidad"
                 ]
+            },
+            {
+                "id": "tierradelfuego-fm-amistad-93-5-mhz",
+                "name": "FM Amistad 93.5 Mhz",
+                "image": "https://fmamistad.com.ar/static/custom/logo.png?t=2024-09-16+03%3A01%3A17.879999",
+                "city": "Ushuaia",
+                "province": "Tierra del Fuego",
+                "stream": "https://server.laradio.online/proxy/raul_benitez?mp=/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ],
+                "web": "https://fmamistad.com.ar/"
+            },
+            {
+                "id": "tierradelfuego-fm-centro-100-7",
+                "name": "FM Centro 100.7",
+                "image": "https://www.radiofmcentro.com/icons/icon-192x192.png",
+                "city": "Ushuaia",
+                "province": "Tierra del Fuego",
+                "stream": "https://tolkien.republicahosting.net:2378/live",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ],
+                "web": "https://www.radiofmcentro.com/"
+            },
+            {
+                "id": "tierradelfuego-lra-24-radio-nacional-rio-grande",
+                "name": "LRA 24 Radio Nacional Río Grande",
+                "image": "https://admin.auto-messenger.ru/storage/city_radio/10612/24061/conversions/82JUuSfAqQNARYAKauM8VOxsaIjs6Z-metabmFjaW9uYWwtcmlvLWdyYW5kZS5qcGc=--lg.webp",
+                "city": "Río Grande 640 AM -",
+                "province": "Tierra del Fuego",
+                "stream": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad24",
+                "categories": [
+                    "noticias"
+                ],
+                "web": "https://radioarg.net/nacional-rio-grande"
             }
         ]
     }

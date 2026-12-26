@@ -362,6 +362,56 @@
                     "comunidad"
                 ],
                 "web": "https://medios.uner.edu.ar/radios/"
+            },
+            {
+                "id": "entrerios-radiostar-101-3",
+                "name": "Radiostar 101.3",
+                "image": "https://radioarg.net/storage/radios/7721/77705/conversions/XYgbXDpPk9jL1FykkTTxg1BelPpyUo-metaMzQyMzM0MzYxXzE1MDQyOTQwNzk4NjgxMl81MjIxMjEzMTgzOTE5MTk4OTczX24uanBn--lg.webp",
+                "city": "Entre Ríos",
+                "province": "Entre Ríos",
+                "stream": "https://stream.zeno.fm/63rxppwqpc9uv/;type=mp3",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://radioarg.net/radiostar-online"
+            },
+            {
+                "id": "entrerios-lt39-radio-victoria-90-3-fm",
+                "name": "LT39 Radio Victoria 90.3 FM",
+                "image": "https://admin.auto-messenger.ru/storage/city_radio/48256/66837/conversions/ODetXahEyWTLhVujWrR7AwkKsdP5zu-metabHQzOS1yYWRpby12aWN0b3JpYS1mbS05MDMucG5n--lg.webp",
+                "city": "Victoria",
+                "province": "Entre Ríos",
+                "stream": "https://chino.republicahosting.com:2347/live",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ],
+                "web": "https://radioarg.net/lt39-radio-victoria-fm-903"
+            },
+            {
+                "id": "entrerios-lra-42-radio-nacional-gualeguaychu",
+                "name": "LRA 42 Radio Nacional Gualeguaychú",
+                "image": "https://admin.auto-messenger.ru/storage/city_radio/10625/23784/conversions/V49ROO0FthFJnYbXOycnGOylBKZtUD-metabmFjaW9uYWwtZ3VhbGVndWF5Y2h1LWFtMTMxMC5wbmc=--lg.webp",
+                "city": "Gualeguaychú 98.7 FM -",
+                "province": "Entre Ríos",
+                "stream": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad31",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ],
+                "web": "https://radioarg.net/nacional-gualeguaychu"
+            },
+            {
+                "id": "entrerios-hechos-de-tango-radio-online",
+                "name": "Hechos de Tango Radio Online",
+                "image": "https://ui-avatars.com/api/?name=Hechos+de+Tango+Radio+Online&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+                "city": "Gualeguay",
+                "province": "Entre Ríos",
+                "stream": "https://argentina.republicahosting.com:1376/live",
+                "categories": [
+                    "musica"
+                ],
+                "web": "https://argentina.republicahosting.com/"
             }
         ]
     }
