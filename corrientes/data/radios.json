@@ -479,6 +479,18 @@
                 "categories": [
                     "comunidad"
                 ]
+            },
+            {
+                "id": "corrientes-soy-un-clasico",
+                "name": "Soy un Clasico",
+                "image": "https://streaminglocucionar.com/portal/images/logos/soyunclasico.png",
+                "city": "Corrientes",
+                "province": "Corrientes",
+                "stream": "https://streaming1.locucionar.com/proxy/soyunclasico?mp=/stream",
+                "categories": [
+                    "musica"
+                ],
+                "web": "http://soyunclasico.com.ar/"
             }
         ]
     }

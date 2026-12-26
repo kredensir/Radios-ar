@@ -174,8 +174,7 @@
     },
     {
         "zone": "Valles Calchaquíes",
-        "items": [
-        ]
+        "items": []
     },
     {
         "zone": "Circuito Sur",
@@ -196,7 +195,24 @@
     },
     {
         "zone": "Yungas y Cuenca del Salí",
+        "items": []
+    },
+    {
+        "zone": "Otras",
         "items": [
+            {
+                "id": "tucuman-radioq",
+                "name": "RadioQ",
+                "image": "https://radioq.com.ar/wp-content/uploads/logo1021web2-1-e1754139780847.png",
+                "city": "Tucumán",
+                "province": "Tucumán",
+                "stream": "https://stream.zeno.fm/bxeg2nrzhksvv",
+                "categories": [
+                    "noticias",
+                    "comunidad"
+                ],
+                "web": "https://www.radioq.com.ar/"
+            }
         ]
     }
 ]

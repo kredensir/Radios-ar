@@ -300,5 +300,113 @@
                 ]
             }
         ]
+    },
+    {
+        "zone": "Otras",
+        "items": [
+            {
+                "id": "mendoza-radio-metropolitana-95-3",
+                "name": "Radio Metropolitana 95.3",
+                "image": "https://radioarg.net/storage/radios/7998/10120/conversions/metropolitana-fm-953-lg.webp",
+                "city": "Mendoza",
+                "province": "Mendoza",
+                "stream": "https://masservidor.net:7176/;",
+                "categories": [
+                    "musica"
+                ],
+                "web": "https://www.metropolitana953.com/"
+            },
+            {
+                "id": "mendoza-lt-a-radio",
+                "name": "LT+A Radio",
+                "image": "https://lta-radio.ideasdevops.com/static/uploads/browser_icon/192.png",
+                "city": "Mendoza",
+                "province": "Mendoza",
+                "stream": "https://lta-radio.ideasdevops.com/listen/lta/radio.mp3",
+                "categories": [
+                    "musica"
+                ],
+                "web": "https://lta-radio.ideasdevops.com/"
+            },
+            {
+                "id": "mendoza-onda261",
+                "name": "onda261",
+                "image": "https://radio.godeano.vip/api/station/onda261/art/cd95063dec71d3840e9fa463",
+                "city": "Mendoza",
+                "province": "Mendoza",
+                "stream": "https://radio.godeano.vip/listen/onda261/live",
+                "categories": [
+                    "musica",
+                    "tropical"
+                ],
+                "web": "https://radio.godeano.vip/public/onda261"
+            },
+            {
+                "id": "mendoza-fm-106-1-estacion-2",
+                "name": "Fm 106.1 Estacion 2",
+                "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgaSewJK0SPUoZbmeNE-IaGVLg4zUOFRyIVF4WjR7HnOoUrKJpHm1tJQptWA26iTg-jttCI5jNiYgRy8z08i5M34x3fw-rNj-w8bxcRpw-RELclNh7PBFlbTALSEg6ZwqWnzNL9R1m_SgDLg7T2f1t3Shn0Mz_x1nsOkNycbNYFYJBsy6HEG3xD5MXK/s320/1-logo%20top%20top%202023.jpg",
+                "city": "Mendoza",
+                "province": "Mendoza",
+                "stream": "https://emisora.zonasinergia.com/8068/stream",
+                "categories": [
+                    "musica",
+                    "tropical"
+                ],
+                "web": "https://estacion2palmira.blogspot.com/"
+            },
+            {
+                "id": "mendoza-radio-u-96-5",
+                "name": "Radio U 96.5",
+                "image": "https://pbs.twimg.com/profile_images/1653404338235011073/uN_KRUuq_400x400.jpg",
+                "city": "Mendoza",
+                "province": "Mendoza",
+                "stream": "https://fm.uncu.edu.ar/",
+                "categories": [
+                    "cultura",
+                    "noticias",
+                    "comunidad",
+                    "musica"
+                ],
+                "web": "https://www.unidiversidad.com.ar/radio-universidad"
+            },
+            {
+                "id": "mendoza-estacion-prodan-fm-100-7",
+                "name": "Estación PRODAN fm 100.7",
+                "image": "https://www.estacionprodan.com.ar/",
+                "city": "Mendoza",
+                "province": "Mendoza",
+                "stream": "https://streaming01.shockmedia.com.ar/8064/stream",
+                "categories": [
+                    "musica"
+                ],
+                "web": "https://www.estacionprodan.com.ar/"
+            },
+            {
+                "id": "mendoza-la-radio-a-105-7",
+                "name": "La Radio A 105.7",
+                "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSp02sBeZ4jlbTGGP4IDhNeRl-Y2MLlORmiUw&s",
+                "city": "Mendoza",
+                "province": "Mendoza",
+                "stream": "https://masservidor.net:7180/;",
+                "categories": [
+                    "musica"
+                ],
+                "web": "https://laradioa.com/"
+            },
+            {
+                "id": "mendoza-radio-utn-mendoza",
+                "name": "Radio UTN Mendoza",
+                "image": "https://www.fmutn.com.ar/wp-content/uploads/2023/03/LOGO-_FM-UTN_WEB-cuadrado.png",
+                "city": "Mendoza",
+                "province": "Mendoza",
+                "stream": "http://streaming.fmutn.com.ar:8000/FMUTN",
+                "categories": [
+                    "musica",
+                    "comunidad",
+                    "noticias"
+                ],
+                "web": "https://www.fmutn.com.ar/"
+            }
+        ]
     }
 ]

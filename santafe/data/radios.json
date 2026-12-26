@@ -403,5 +403,145 @@
     {
         "zone": "Región de la Costa",
         "items": []
+    },
+    {
+        "zone": "Otras",
+        "items": [
+            {
+                "id": "santafe-rio-fm-96-9-rosario",
+                "name": "Rio FM 96.9 Rosario",
+                "image": "https://rio969.com/_static/thumbnail.png",
+                "city": "Santa Fe",
+                "province": "Santa Fe",
+                "stream": "https://streaming.redboing.com/radio/8070/radio.mp3",
+                "categories": [
+                    "musica"
+                ],
+                "web": "https://www.redboing.com/"
+            },
+            {
+                "id": "santafe-am-830-lt8-rosario",
+                "name": "AM 830 LT8 Rosario",
+                "image": "https://i0.wp.com/www.lt8.com.ar/wp-content/uploads/2020/06/cropped-android-chrome-512x512-1.png?fit=180%2c180&ssl=1",
+                "city": "Santa Fe",
+                "province": "Santa Fe",
+                "stream": "https://stream.lt8.com.ar:8443/lt8radio.mp3",
+                "categories": [
+                    "noticias",
+                    "comunidad"
+                ],
+                "web": "https://www.lt8.com.ar/"
+            },
+            {
+                "id": "santafe-elevate-102-1-fm-rosario",
+                "name": "Elevate 102.1 FM Rosario",
+                "image": "https://1021elevate.com.ar/assets/favicon.ico",
+                "city": "Santa Fe",
+                "province": "Santa Fe",
+                "stream": "https://sonic.host-live.com/8120/stream",
+                "categories": [
+                    "musica"
+                ],
+                "web": "https://1021elevate.com.ar/"
+            },
+            {
+                "id": "santafe-hollywood-fm-101-3-rosario",
+                "name": "Hollywood FM 101.3 Rosario",
+                "image": "https://www.grupocristal.com.ar/images/Hollywood-redu.png",
+                "city": "Santa Fe",
+                "province": "Santa Fe",
+                "stream": "https://radio02.ferozo.com/proxy/ra02001328?mp=/stream",
+                "categories": [
+                    "musica"
+                ],
+                "web": "https://www.grupocristal.com.ar/"
+            },
+            {
+                "id": "santafe-fahrenheit-fm-88-7-rosario",
+                "name": "Fahrenheit FM 88.7 Rosario",
+                "image": "https://radioboing.com/stream/logo2.png",
+                "city": "Santa Fe",
+                "province": "Santa Fe",
+                "stream": "https://streaming.redboing.com/radio/8010/radio.aac",
+                "categories": [
+                    "tropical",
+                    "musica"
+                ],
+                "web": "https://www.redboing.com/"
+            },
+            {
+                "id": "santafe-kiss-fm-95-1-rosario",
+                "name": "Kiss FM 95.1 Rosario",
+                "image": "https://fmkiss.com.ar/logo-kiss-t.png",
+                "city": "Santa Fe",
+                "province": "Santa Fe",
+                "stream": "https://streaming.redboing.com/radio/8060/radio.mp3",
+                "categories": [
+                    "musica"
+                ],
+                "web": "https://www.redboing.com/"
+            },
+            {
+                "id": "santafe-rivadavia-rosario-fm-106-3-rosario",
+                "name": "Rivadavia Rosario FM 106.3 Rosario",
+                "image": "https://grupocristal.com.ar/images/Logo-Rivadavia-2-copia.png",
+                "city": "Santa Fe",
+                "province": "Santa Fe",
+                "stream": "https://radio02.ferozo.com/proxy/ra02001331?mp=/stream",
+                "categories": [
+                    "noticias",
+                    "musica"
+                ],
+                "web": "https://www.rivadaviarosario.com.ar/"
+            },
+            {
+                "id": "santafe-comunidad-fan-fm-105-1-rosario",
+                "name": "Comunidad Fan FM 105.1 Rosario",
+                "image": "https://grupocristal.com.ar/images/Logo-Comunidad.png",
+                "city": "Santa Fe",
+                "province": "Santa Fe",
+                "stream": "https://radio02.ferozo.com/proxy/ra02001326?mp=/stream",
+                "categories": [
+                    "musica"
+                ],
+                "web": "https://comunidad.fan/"
+            },
+            {
+                "id": "santafe-plus-93-1-fm",
+                "name": "Plus 93.1 FM",
+                "image": "https://www.rosario3.com/__export/1559748440188/sites/rosario3/arte/v2/favicon.ico",
+                "city": "Santa Fe",
+                "province": "Santa Fe",
+                "stream": "http://fmplus.radio.rosario3.com:8006/fmplus",
+                "categories": [
+                    "musica"
+                ],
+                "web": "https://www.rosario3.com/"
+            },
+            {
+                "id": "santafe-m90-vintage-fm-94-1-rosario",
+                "name": "M90 Vintage FM 94.1 Rosario",
+                "image": "https://i.imgur.com/4BsVZXv.jpeg",
+                "city": "Santa Fe",
+                "province": "Santa Fe",
+                "stream": "http://23.111.184.195:8020/mileniumrosario.mp3",
+                "categories": [
+                    "musica"
+                ],
+                "web": "https://www.m90radio.com/"
+            },
+            {
+                "id": "santafe-m90-89-9-fm",
+                "name": "M90 89.9 FM",
+                "image": "https://cdn-radiotime-logos.tunein.com/s185502d.png",
+                "city": "Santa Fe",
+                "province": "Santa Fe",
+                "stream": "http://23.111.184.195:8030/m90.mp3",
+                "categories": [
+                    "musica"
+                ],
+                "web": "http://m90radio.com/"
+            }
+        ]
     }
 ]

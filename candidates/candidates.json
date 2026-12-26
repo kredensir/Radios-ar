@@ -1,0 +1,5455 @@
+{
+  "generated_at": "2026-12-26T02:53:45+00:00",
+  "filters": {
+    "max_candidates": 100,
+    "sources": [],
+    "require_image": true,
+    "require_categories": true,
+    "include_without_province": false
+  },
+  "stats": {
+    "raw_candidates": 2629,
+    "merged_candidates": 2018,
+    "duplicates_removed": 169,
+    "eligible": 1849,
+    "filtered_no_image": 967,
+    "filtered_no_categories": 688,
+    "excluded_without_province": 91,
+    "limited_out": 3,
+    "evaluated": 100,
+    "verified": 97,
+    "failed": 3,
+    "possible_duplicates": 10,
+    "without_province": 0,
+    "raw_by_source": {
+      "gist-mammoli": 1257,
+      "myradioenvivo": 161,
+      "radio-browser": 1211
+    }
+  },
+  "candidates": [
+    {
+      "name": "Cadena 3 Cordoba",
+      "stream": "https://liveradio.mediainbox.net/radio3.mp3",
+      "image": "https://www.cadena3.com/img/logo.png",
+      "city": "",
+      "province": "Córdoba",
+      "raw_province": "Córdoba",
+      "province_dir": "cordoba",
+      "categories": [
+        "noticias",
+        "musica",
+        "folklore"
+      ],
+      "web": "https://www.cadena3.com/radio-en-vivo/cadena-3",
+      "source": "radio-browser",
+      "sources": [
+        "radio-browser",
+        "gist-mammoli"
+      ],
+      "source_id": "df4fc0be-f064-41fc-9b3e-d729f0a8fa1c",
+      "clicks": 32,
+      "votes": 1,
+      "verification": {
+        "ok": true,
+        "status": 200,
+        "error": "",
+        "content_type": "audio/mpeg",
+        "codec": "MP3",
+        "bitrate": null,
+        "icy": false,
+        "icy_name": "",
+        "final_url": "https://liveradio.mediainbox.net/cadena3/radio3.mp3?sid=953324fd-8c85-4928-8ca7-a24d94624381",
+        "elapsed_ms": 287,
+        "checked_url": "https://liveradio.mediainbox.net/radio3.mp3"
+      },
+      "verified": true,
+      "resolved_url": "https://liveradio.mediainbox.net/radio3.mp3"
+    },
+    {
+      "name": "Classic Hits",
+      "stream": "https://stream-151.zeno.fm/7st5b8derm0uv?",
+      "image": "https://zeno.fm/static/icons/apple-icon-512x512.png",
+      "city": "",
+      "province": "Buenos Aires",
+      "raw_province": "Buenos Aires",
+      "province_dir": "buenosaires",
+      "categories": [
+        "musica"
+      ],
+      "web": "https://zeno.fm/radio/Classic-Hits/",
+      "source": "radio-browser",
+      "sources": [
+        "radio-browser",
+        "gist-mammoli"
+      ],
+      "source_id": "ed1d2dae-a530-46d5-83b4-1002795bb54c",
+      "clicks": 32,
+      "votes": 1,
+      "verification": {
+        "ok": true,
+        "status": 200,
+        "error": "",
+        "content_type": "audio/mpeg",
+        "codec": "MP3",
+        "bitrate": 128,
+        "icy": true,
+        "icy_name": "Classic Hits",
+        "final_url": "https://stream-179.surfernetwork.com/7st5b8derm0uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiI3c3Q1YjhkZXJtMHV2IiwiaG9zdCI6InN0cmVhbS0xNzkuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6ImZPVDU4VTVBUnEyejRhN05NaElzX3ciLCJpYXQiOjE3OTgyNTM2MjIsImV4cCI6MTc5ODI1MzY4Mn0.terBAFRKiGN_tBPriYO7DeshpATUBLzL-EndYgA5rrw",
+        "elapsed_ms": 249,
+        "checked_url": "https://stream-151.zeno.fm/7st5b8derm0uv?"
+      },
+      "verified": true,
+      "resolved_url": "https://stream-151.zeno.fm/7st5b8derm0uv?"
+    },
+    {
+      "name": "Cosquín Rock 95.5",
+      "stream": "https://playerservices.streamtheworld.com/api/livestream-redirect/cosquinrock.mp3",
+      "image": "https://thumbs.apolomedia.com/2-30-14-VNV9UV1726675713.mp3.jpg?889234",
+      "city": "",
+      "province": "Córdoba",
+      "raw_province": "Córdoba",
+      "province_dir": "cordoba",
+      "categories": [
+        "musica"
+      ],
+      "web": "https://cosquinrock.net/cosquin-rock-radio/",
+      "source": "radio-browser",
+      "sources": [
+        "radio-browser",
+        "gist-mammoli",
+        "myradioenvivo"
+      ],
+      "source_id": "f7077337-59d4-4b30-b95e-77d2b1295ba3",
+      "clicks": 19,
+      "votes": 0,
+      "verification": {
+        "ok": true,
+        "status": 200,
+        "error": "",
+        "content_type": "audio/mpeg",
+        "codec": "MP3",
+        "bitrate": 96,
+        "icy": true,
+        "icy_name": "COSQUINROCK",
+        "final_url": "https://24463.live.streamtheworld.com:443/COSQUINROCK.mp3",
+        "elapsed_ms": 1862,
+        "checked_url": "https://playerservices.streamtheworld.com/api/livestream-redirect/cosquinrock.mp3"
+      },
+      "verified": true,
+      "resolved_url": "https://playerservices.streamtheworld.com/api/livestream-redirect/cosquinrock.mp3"
+    },
+    {
+      "name": "FM La Boca 90.1 Buenos Aires",
+      "stream": "https://s24.myradiostream.com/:14984/listen.mp3?nocache=1674464727",
+      "image": "https://www.fmlaboca.com.ar/favicon.ico",
+      "city": "CABA",
+      "province": "Buenos Aires",
+      "raw_province": "Ciudad Autónoma de Buenos Aires",
+      "province_dir": "caba",
+      "categories": [
+        "musica",
+        "noticias",
+        "comunidad"
+      ],
+      "web": "https://www.fmlaboca.com.ar/",
+      "source": "radio-browser",
+      "sources": [
+        "radio-browser",
+        "gist-mammoli"
+      ],
+      "source_id": "774da6ef-9d08-4ab6-9afc-f7a8d2a82a03",
+      "clicks": 17,
+      "votes": 0,
+      "verification": {
+        "ok": true,
+        "status": 200,
+        "error": "",
+        "content_type": "audio/aacp",
+        "codec": "AAC",
+        "bitrate": 48,
+        "icy": true,
+        "icy_name": "FM LA BOCA",
+        "final_url": "https://s24.myradiostream.com/:14984/listen.mp3?nocache=1674464727",
+        "elapsed_ms": 402,
+        "checked_url": "https://s24.myradiostream.com/:14984/listen.mp3?nocache=1674464727"
+      },
+      "verified": true,
+      "resolved_url": "https://s24.myradiostream.com/:14984/listen.mp3?nocache=1674464727"
+    },
+    {
+      "name": "rock and pop 89.7 FM",
+      "stream": "https://streamlky.alsolnet.com/rockandpop_128k",
+      "image": "https://www.rockandpopmdp.com.ar/img/rock-and-pop-mdp-logo-web.png",
+      "city": "",
+      "province": "Buenos Aires",
+      "raw_province": "Buenos Aires",
+      "province_dir": "buenosaires",
+      "categories": [
+        "musica"
+      ],
+      "web": "https://www.rockandpopmdp.com.ar/",
+      "source": "radio-browser",
+      "sources": [
+        "radio-browser",
+        "gist-mammoli"
+      ],
+      "source_id": "c606eb70-801c-420a-aa4e-ccaccd2505a1",
+      "clicks": 15,
+      "votes": 0,
+      "verification": {
+        "ok": true,
+        "status": 200,
+        "error": "",
+        "content_type": "audio/aacp",
+        "codec": "AAC",
+        "bitrate": 128,
+        "icy": true,
+        "icy_name": "AlSolNet",
+        "final_url": "https://streamlky.alsolnet.com/rockandpop_128k",
+        "elapsed_ms": 321,
+        "checked_url": "https://streamlky.alsolnet.com/rockandpop_128k"
+      },
+      "verified": true,
+      "resolved_url": "https://streamlky.alsolnet.com/rockandpop_128k"
+    },
+    {
+      "name": "La Nacion Mas Musica 104.9",
+      "stream": "https://stream.radio.co/s2ed3bec0a/listen",
+      "image": "https://myradioenvivo.ar/public/uploads/radio_img/la-nacion-104-9/list_45.jpg",
+      "city": "CABA",
+      "province": "Buenos Aires",
+      "raw_province": "Ciudad Autónoma de Buenos Aires",
+      "province_dir": "caba",
+      "categories": [
+        "musica"
+      ],
+      "web": "https://www.lanacionmusica.com.ar/",
+      "source": "radio-browser",
+      "sources": [
+        "radio-browser",
+        "gist-mammoli",
+        "myradioenvivo"
+      ],
+      "source_id": "7a4fef3b-13e8-4ad4-8e2a-c9c02da14ba7",
+      "clicks": 12,
+      "votes": 2,
+      "verification": {
+        "ok": true,
+        "status": 200,
+        "error": "",
+        "content_type": "audio/mpeg",
+        "codec": "MP3",
+        "bitrate": 128,
+        "icy": true,
+        "icy_name": "LNMUSICA",
+        "final_url": "https://stream.radio.co/s2ed3bec0a/listen",
+        "elapsed_ms": 732,
+        "checked_url": "https://stream.radio.co/s2ed3bec0a/listen"
+      },
+      "verified": true,
+      "resolved_url": "https://stream.radio.co/s2ed3bec0a/listen"
+    },
+    {
+      "name": "100.7 Universidad",
+      "stream": "https://vps-c0159cbc.vps.ovh.ca/6256/;",
+      "image": "https://pbs.twimg.com/profile_images/1314213001549901829/BGK3fU0k.jpg",
+      "city": "",
+      "province": "Catamarca",
+      "raw_province": "Catamarca",
+      "province_dir": "catamarca",
+      "categories": [
+        "comunidad"
+      ],
+      "web": "https://radio.unca.edu.ar/",
+      "source": "radio-browser",
+      "sources": [
+        "radio-browser"
+      ],
+      "source_id": "239225ed-fd25-4fd0-9256-c3db55588a1b",
+      "clicks": 11,
+      "votes": 0,
+      "verification": {
+        "ok": true,
+        "status": 200,
+        "error": "",
+        "content_type": "audio/aacp",
+        "codec": "AAC",
+        "bitrate": 80,
+        "icy": true,
+        "icy_name": "RadioBOSS Stream",
+        "final_url": "https://vps-c0159cbc.vps.ovh.ca/6256/;",
+        "elapsed_ms": 99,
+        "checked_url": "https://vps-c0159cbc.vps.ovh.ca/6256/;"
+      },
+      "verified": true,
+      "resolved_url": "https://vps-c0159cbc.vps.ovh.ca/6256/;"
+    },
+    {
+      "name": "8Bitz Radio",
+      "stream": "https://stream.zeno.fm/fmjqs7kh7ttvv",
+      "image": "https://lh7-us.googleusercontent.com/sitesv-images-rt/APXyLQcyO-vDvRQtZ-pL4wVawr_-6CiitAu1twSw-kzc4FkBNfZ3S8NAL9FOuqGHIPzltWKWzKoU_JlJfAf9ZhZCUac7dZrcJdBCtBIAJHbHxpNkbq11p6_fgupFzgSg3sIGWciGG7kCdrZOS8LFxLISF78_HvDZcJdlfBT_NSmX2KJHbwzOHyHxynbxaBrM=w16383",
+      "city": "",
+      "province": "Buenos Aires",
+      "raw_province": "Buenos Aires",
+      "province_dir": "buenosaires",
+      "categories": [
+        "musica"
+      ],
+      "web": "https://www.8bitzradio.com.ar/",
+      "source": "radio-browser",
+      "sources": [
+        "radio-browser"
+      ],
+      "source_id": "5956a5a5-24cb-43f8-984e-eecf6fa9effa",
+      "clicks": 11,
+      "votes": 0,
+      "verification": {
+        "ok": true,
+        "status": 200,
+        "error": "",
+        "content_type": "audio/mpeg",
+        "codec": "MP3",
+        "bitrate": 96,
+        "icy": true,
+        "icy_name": "Discos Revenge Station",
+        "final_url": "https://stream-177.surfernetwork.com/fmjqs7kh7ttvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJmbWpxczdraDd0dHZ2IiwiaG9zdCI6InN0cmVhbS0xNzcuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IkFJQkJHdEQzVHNPM1M3Rjk2Ml8wV1EiLCJpYXQiOjE3OTgyNTM2MjIsImV4cCI6MTc5ODI1MzY4Mn0.KfZu0-b2sPTJuvniZi1L4oZfiC3l7kPjFd53kyrZras",
+        "elapsed_ms": 204,
+        "checked_url": "https://stream.zeno.fm/fmjqs7kh7ttvv"
+      },
+      "verified": true,
+      "resolved_url": "https://stream.zeno.fm/fmjqs7kh7ttvv"
+    },
+    {
+      "name": "Lider 104.3",
+      "stream": "https://stream.arcast.tv:8443/lidersanjuan/lidersanjuan.stream/playlist.m3u8",
+      "image": "https://conpacto.com.ar/wp-content/uploads/2024/03/LIDER-logo.png",
+      "city": "",
+      "province": "San Juan",
+      "raw_province": "San Juan",
+      "province_dir": "sanjuan",
+      "categories": [
+        "musica"
+      ],
+      "web": "https://conpacto.com.ar/lider/",
+      "source": "radio-browser",
+      "sources": [
+        "radio-browser",
+        "gist-mammoli"
+      ],
+      "source_id": "784e7073-055b-404c-bbc8-45db9ff826b1",
+      "clicks": 11,
+      "votes": 0,
+      "verification": {
+        "ok": true,
+        "status": 200,
+        "error": "",
+        "content_type": "application/vnd.apple.mpegurl",
+        "codec": "HLS",
+        "bitrate": null,
+        "icy": false,
+        "icy_name": "",
+        "final_url": "https://stream.arcast.tv:8443/lidersanjuan/lidersanjuan.stream/playlist.m3u8",
+        "elapsed_ms": 57,
+        "checked_url": "https://stream.arcast.tv:8443/lidersanjuan/lidersanjuan.stream/playlist.m3u8"
+      },
+      "verified": true,
+      "resolved_url": "https://stream.arcast.tv:8443/lidersanjuan/lidersanjuan.stream/playlist.m3u8"
+    },
+    {
+      "name": "Jaus90",
+      "stream": "https://stream.zeno.fm/e1th9vchbvxuv",
+      "image": "https://zeno.fm/_ipx/_/https://images.zeno.fm/Ador4J7gxbsyAxD2z-rJ9DqS1h-tPWtDxtO-e_PojjU/rs:fill:288:288/g:ce:0:0/aHR0cHM6Ly9wcm94eS56ZW5vLmZtL2NvbnRlbnQvc3RhdGlvbnMvNTU4M2VjOGMtNjk1NS00Mzg1LWI0YzAtODNhYzVhYWNmNGRkL2ltYWdlLz91PTE3NTgwMTcxNjQwMDA.webp",
+      "city": "",
+      "province": "Buenos Aires",
+      "raw_province": "Buenos Aires",
+      "province_dir": "buenosaires",
+      "categories": [
+        "musica"
+      ],
+      "web": "https://zeno.fm/radio/jaus90/",
+      "source": "radio-browser",
+      "sources": [
+        "radio-browser"
+      ],
+      "source_id": "418a8af7-4b87-4fcd-b772-a5b98f72dd3f",
+      "clicks": 10,
+      "votes": 1,
+      "verification": {
+        "ok": true,
+        "status": 200,
+        "error": "",
+        "content_type": "audio/mpeg",
+        "codec": "MP3",
+        "bitrate": 128,
+        "icy": true,
+        "icy_name": "Jaus90 - Dance 90 Hits HQ",
+        "final_url": "https://stream-175.surfernetwork.com/e1th9vchbvxuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJlMXRoOXZjaGJ2eHV2IiwiaG9zdCI6InN0cmVhbS0xNzUuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6ImxxNHJSTXdNUVFlZklKMUhXQTJSNkEiLCJpYXQiOjE3OTgyNTM2MjIsImV4cCI6MTc5ODI1MzY4Mn0.DSaSboTHEc5E_Cqf4tv8bM_gJWzDEpuBRNuPcg-r00k",
+        "elapsed_ms": 194,
+        "checked_url": "https://stream.zeno.fm/e1th9vchbvxuv"
+      },
+      "verified": true,
+      "resolved_url": "https://stream.zeno.fm/e1th9vchbvxuv"
+    },
+    {
+      "name": "FM CRISTAL 97.7",
+      "stream": "https://streaming.radiosenlinea.com.ar/8520/stream",
+      "image": "https://fmcristal.net/img/fmcristal.png",
+      "city": "",
+      "province": "Buenos Aires",
+      "raw_province": "Buenos Aires",
+      "province_dir": "buenosaires",
+      "categories": [
+        "tropical",
+        "musica"
+      ],
+      "web": "https://fmcristal.net/",
+      "source": "radio-browser",
+      "sources": [
+        "radio-browser",
+        "gist-mammoli"
+      ],
+      "source_id": "9a59a3f3-5d16-44b9-8475-27496e44b5f3",
+      "clicks": 8,
+      "votes": 0,
+      "verification": {
+        "ok": false,
+        "status": 401,
+        "error": "HTTP 401",
+        "content_type": "",
+        "codec": "",
+        "bitrate": null,
+        "icy": false,
+        "icy_name": "",
+        "final_url": "https://streaming.radiosenlinea.com.ar/8520/stream",
+        "elapsed_ms": 525,
+        "checked_url": "https://streaming.radiosenlinea.com.ar/8520/stream"
+      },
+      "verified": false,
+      "resolved_url": ""
+    },
+    {
+      "name": "RAD · Radio Argentina Digital",
+      "stream": "https://rad-radio.joepedev.workers.dev/stream.aac",
+      "image": "https://rad-radio.joepedev.workers.dev/icon-512.png",
+      "city": "",
+      "province": "Buenos Aires",
+      "raw_province": "Buenos Aires",
+      "province_dir": "buenosaires",
+      "categories": [
+        "musica",
+        "folklore"
+      ],
+      "web": "https://rad-radio.joepedev.workers.dev/",
+      "source": "radio-browser",
+      "sources": [
+        "radio-browser"
+      ],
+      "source_id": "592c7f2e-f00f-432f-8708-31742eed4b9e",
+      "clicks": 8,
+      "votes": 0,
+      "verification": {
+        "ok": true,
+        "status": 200,
+        "error": "",
+        "content_type": "audio/aac",
+        "codec": "AAC",
+        "bitrate": 96,
+        "icy": false,
+        "icy_name": "RAD Â· Radio Argentina Digital",
+        "final_url": "https://rad-radio.joepedev.workers.dev/stream.aac",
+        "elapsed_ms": 530,
+        "checked_url": "https://rad-radio.joepedev.workers.dev/stream.aac"
+      },
+      "verified": true,
+      "resolved_url": "https://rad-radio.joepedev.workers.dev/stream.aac"
+    },
+    {
+      "name": "PRN 103.5",
+      "stream": "https://srv591.grupomultimedios.com.ar:9902/listen/radio_zeta/radio.mp3",
+      "image": "https://www.noticiasdebariloche.com.ar/wp-content/uploads/2026/09/prn-1035-logo.jpg",
+      "city": "",
+      "province": "Río Negro",
+      "raw_province": "Río Negro",
+      "province_dir": "rionegro",
+      "categories": [
+        "musica"
+      ],
+      "web": "https://www.purorocknacional.com.ar/",
+      "source": "radio-browser",
+      "sources": [
+        "radio-browser"
+      ],
+      "source_id": "11b3a020-0fb3-47ec-91c3-96d5acc08869",
+      "clicks": 7,
+      "votes": 0,
+      "verification": {
+        "ok": false,
+        "status": null,
+        "error": "TLS: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unabl",
+        "content_type": "",
+        "codec": "",
+        "bitrate": null,
+        "icy": false,
+        "icy_name": "",
+        "final_url": "https://srv591.grupomultimedios.com.ar:9902/listen/radio_zeta/radio.mp3",
+        "elapsed_ms": 212,
+        "checked_url": "https://srv591.grupomultimedios.com.ar:9902/listen/radio_zeta/radio.mp3"
+      },
+      "verified": false,
+      "resolved_url": ""
+    },
+    {
+      "name": "Rio FM 96.9 Rosario",
+      "stream": "https://streaming.redboing.com/radio/8070/radio.mp3",
+      "image": "https://rio969.com/_static/thumbnail.png",
+      "city": "",
+      "province": "Santa Fe",
+      "raw_province": "Santa Fe",
+      "province_dir": "santafe",
+      "categories": [
+        "musica"
+      ],
+      "web": "https://www.redboing.com/",
+      "source": "radio-browser",
+      "sources": [
+        "radio-browser",
+        "gist-mammoli"
+      ],
+      "source_id": "22967a95-dff4-4797-8122-401d5d1f8a2f",
+      "clicks": 7,
+      "votes": 0,
+      "verification": {
+        "ok": true,
+        "status": 200,
+        "error": "",
+        "content_type": "audio/mpeg",
+        "codec": "MP3",
+        "bitrate": 128,
+        "icy": true,
+        "icy_name": "Radio Rio 96.9",
+        "final_url": "https://streaming.redboing.com/radio/8070/radio.mp3",
+        "elapsed_ms": 650,
+        "checked_url": "https://streaming.redboing.com/radio/8070/radio.mp3"
+      },
+      "verified": true,
+      "resolved_url": "https://streaming.redboing.com/radio/8070/radio.mp3"
+    },
+    {
+      "name": "Soy un Clasico",
+      "stream": "https://streaming1.locucionar.com/proxy/soyunclasico?mp=/stream",
+      "image": "https://streaminglocucionar.com/portal/images/logos/soyunclasico.png",
+      "city": "",
+      "province": "Corrientes",
+      "raw_province": "Corrientes",
+      "province_dir": "corrientes",
+      "categories": [
+        "musica"
+      ],
+      "web": "http://soyunclasico.com.ar/",
+      "source": "radio-browser",
+      "sources": [
+        "radio-browser",
+        "gist-mammoli"
+      ],
+      "source_id": "092418a9-c01d-472d-ad62-344d83f79afb",
+      "clicks": 7,
+      "votes": 0,
+      "verification": {
+        "ok": true,
+        "status": 200,
+        "error": "",
+        "content_type": "audio/aacp",
+        "codec": "AAC",
+        "bitrate": 32,
+        "icy": true,
+        "icy_name": "Orban Opticodec-PC Encoder",
+        "final_url": "https://streaming1.locucionar.com/proxy/soyunclasico?mp=/stream",
+        "elapsed_ms": 108,
+        "checked_url": "https://streaming1.locucionar.com/proxy/soyunclasico?mp=/stream"
+      },
+      "verified": true,
+      "resolved_url": "https://streaming1.locucionar.com/proxy/soyunclasico?mp=/stream"
+    },
+    {
+      "name": "Frecuencia Arena 98.3",
+      "stream": "https://stream.serviciowebdigital.com/8854/stream",
+      "image": "https://arena983.com.ar/wp-content/uploads/2022/10/cropped-logo_arena_alpha-3-192x192.png",
+      "city": "",
+      "province": "Buenos Aires",
+      "raw_province": "Buenos Aires",
+      "province_dir": "buenosaires",
+      "categories": [
+        "musica",
+        "noticias"
+      ],
+      "web": "https://arena983.com.ar/",
+      "source": "radio-browser",
+      "sources": [
+        "radio-browser",
+        "gist-mammoli"
+      ],
+      "source_id": "7a732ce1-be36-4527-888b-a281fecd2f32",
+      "clicks": 6,
+      "votes": 0,
+      "verification": {
+        "ok": true,
+        "status": 200,
+        "error": "",
+        "content_type": "audio/aacp",
+        "codec": "AAC",
+        "bitrate": 48,
+        "icy": true,
+        "icy_name": "Frecuencia Arena 98.3Mhz",
+        "final_url": "https://stream.serviciowebdigital.com/8854/stream",
+        "elapsed_ms": 832,
+        "checked_url": "https://stream.serviciowebdigital.com/8854/stream"
+      },
+      "verified": true,
+      "resolved_url": "https://stream.serviciowebdigital.com/8854/stream"
+    },
+    {
+      "name": "Radio Metropolitana 95.3",
+      "stream": "https://masservidor.net:7176/;",
+      "image": "https://radioarg.net/storage/radios/7998/10120/conversions/metropolitana-fm-953-lg.webp",
+      "city": "",
+      "province": "Mendoza",
+      "raw_province": "Mendoza",
+      "province_dir": "mendoza",
+      "categories": [
+        "musica"
+      ],
+      "web": "https://www.metropolitana953.com/",
+      "source": "radio-browser",
+      "sources": [
+        "radio-browser",
+        "gist-mammoli",
+        "myradioenvivo"
+      ],
+      "source_id": "0df8c8e2-3534-450e-b49f-57b0df4da67f",
+      "clicks": 6,
+      "votes": 0,
+      "verification": {
+        "ok": true,
+        "status": 200,
+        "error": "",
+        "content_type": "audio/aacp",
+        "codec": "AAC",
+        "bitrate": 96,
+        "icy": true,
+        "icy_name": "RadioCaster Stream",
+        "final_url": "https://masservidor.net:7176/;",
+        "elapsed_ms": 611,
+        "checked_url": "https://masservidor.net:7176/;"
+      },
+      "verified": true,
+      "resolved_url": "https://masservidor.net:7176/;"
+    },
+    {
+      "name": "FM Galaxia 88.7",
+      "stream": "https://vps-2333016-x.dattaweb.com/listen/fm_galaxia_88.7_cadena_3_san_francisco/radio.mp3",
+      "image": "https://vps-2333016-x.dattaweb.com/static/uploads/fm_galaxia_88.7_cadena_3_san_francisco/album_art.1688512362.png",
+      "city": "",
+      "province": "Córdoba",
+      "raw_province": "Córdoba",
+      "province_dir": "cordoba",
+      "categories": [
+        "noticias",
+        "comunidad"
+      ],
+      "web": "https://www.lavozdesanjusto.com.ar/",
+      "source": "radio-browser",
+      "sources": [
+        "radio-browser",
+        "gist-mammoli"
+      ],
+      "source_id": "6d22948c-78de-4c51-a103-f819cad895a8",
+      "clicks": 5,
+      "votes": 0,
+      "verification": {
+        "ok": true,
+        "status": 200,
+        "error": "",
+        "content_type": "audio/mpeg",
+        "codec": "MP3",
+        "bitrate": 128,
+        "icy": true,
+        "icy_name": "FM Galaxia 88.7 Cadena 3 San Francisco",
+        "final_url": "https://vps-2333016-x.dattaweb.com/listen/fm_galaxia_88.7_cadena_3_san_francisco/radio.mp3",
+        "elapsed_ms": 831,
+        "checked_url": "https://vps-2333016-x.dattaweb.com/listen/fm_galaxia_88.7_cadena_3_san_francisco/radio.mp3"
+      },
+      "verified": true,
+      "resolved_url": "https://vps-2333016-x.dattaweb.com/listen/fm_galaxia_88.7_cadena_3_san_francisco/radio.mp3"
+    },
+    {
+      "name": "LT+A Radio",
+      "stream": "https://lta-radio.ideasdevops.com/listen/lta/radio.mp3",
+      "image": "https://lta-radio.ideasdevops.com/static/uploads/browser_icon/192.png",
+      "city": "",
+      "province": "Mendoza",
+      "raw_province": "Mendoza",
+      "province_dir": "mendoza",
+      "categories": [
+        "musica"
+      ],
+      "web": "https://lta-radio.ideasdevops.com/",
+      "source": "radio-browser",
+      "sources": [
+        "radio-browser"
+      ],
+      "source_id": "fb2d2d97-d9a0-456f-8a44-982fc0fa3a55",
+      "clicks": 5,
+      "votes": 0,
+      "verification": {
+        "ok": true,
+        "status": 200,
+        "error": "",
+        "content_type": "audio/mpeg",
+        "codec": "MP3",
+        "bitrate": 192,
+        "icy": true,
+        "icy_name": "LT+A Radio",
+        "final_url": "https://lta-radio.ideasdevops.com/listen/lta/radio.mp3",
+        "elapsed_ms": 172,
+        "checked_url": "https://lta-radio.ideasdevops.com/listen/lta/radio.mp3"
+      },
+      "verified": true,
+      "resolved_url": "https://lta-radio.ideasdevops.com/listen/lta/radio.mp3"
+    },
+    {
+      "name": "onda261",
+      "stream": "https://radio.godeano.vip/listen/onda261/live",
+      "image": "https://radio.godeano.vip/api/station/onda261/art/cd95063dec71d3840e9fa463",
+      "city": "",
+      "province": "Mendoza",
+      "raw_province": "Mendoza",
+      "province_dir": "mendoza",
+      "categories": [
+        "musica",
+        "tropical"
+      ],
+      "web": "https://radio.godeano.vip/public/onda261",
+      "source": "radio-browser",
+      "sources": [
+        "radio-browser"
+      ],
+      "source_id": "bbdb1401-e3b2-4ddb-a415-fdb52774f1a8",
+      "clicks": 5,
+      "votes": 0,
+      "verification": {
+        "ok": true,
+        "status": 200,
+        "error": "",
+        "content_type": "audio/mpeg",
+        "codec": "MP3",
+        "bitrate": 128,
+        "icy": true,
+        "icy_name": "onda261",
+        "final_url": "https://radio.godeano.vip/listen/onda261/live",
+        "elapsed_ms": 176,
+        "checked_url": "https://radio.godeano.vip/listen/onda261/live"
+      },
+      "verified": true,
+      "resolved_url": "https://radio.godeano.vip/listen/onda261/live"
+    },
+    {
+      "name": "Radio UNER FM 91.3",
+      "stream": "https://fm.uner.edu.ar/cedelu",
+      "image": "https://medios.uner.edu.ar/wp-content/uploads/2021/03/radio-uruguay.png",
+      "city": "",
+      "province": "Entre Ríos",
+      "raw_province": "Entre Ríos",
+      "province_dir": "entrerios",
+      "categories": [
+        "comunidad"
+      ],
+      "web": "https://medios.uner.edu.ar/radios/",
+      "source": "radio-browser",
+      "sources": [
+        "radio-browser"
+      ],
+      "source_id": "627ba33a-763a-4a64-882f-1cc072e50d41",
+      "clicks": 4,
+      "votes": 0,
+      "verification": {
+        "ok": true,
+        "status": 200,
+        "error": "",
+        "content_type": "audio/aacp",
+        "codec": "AAC",
+        "bitrate": 96,
+        "icy": true,
+        "icy_name": "Radio UNER 91.3",
+        "final_url": "https://fm.uner.edu.ar/cedelu",
+        "elapsed_ms": 810,
+        "checked_url": "https://fm.uner.edu.ar/cedelu"
+      },
+      "verified": true,
+      "resolved_url": "https://fm.uner.edu.ar/cedelu"
+    },
+    {
+      "name": "Radio UTN FRC FM 94.3",
+      "stream": "https://01.solumedia.com.ar:8200/stream",
+      "image": "https://www.frc.utn.edu.ar/radio/pub/image/logoRadio.gif",
+      "city": "",
+      "province": "Córdoba",
+      "raw_province": "Córdoba",
+      "province_dir": "cordoba",
+      "categories": [
+        "musica",
+        "folklore",
+        "comunidad"
+      ],
+      "web": "https://www.frc.utn.edu.ar/radio/",
+      "source": "radio-browser",
+      "sources": [
+        "radio-browser",
+        "gist-mammoli"
+      ],
+      "source_id": "4bd0c575-f6ae-46b0-8efb-3267b9cb211c",
+      "clicks": 4,
+      "votes": 0,
+      "verification": {
+        "ok": true,
+        "status": 200,
+        "error": "",
+        "content_type": "audio/aac",
+        "codec": "AAC",
+        "bitrate": 128,
+        "icy": true,
+        "icy_name": "Radio UTN Cordoba 94.3 Mhz",
+        "final_url": "https://01.solumedia.com.ar:8200/stream",
+        "elapsed_ms": 196,
+        "checked_url": "https://01.solumedia.com.ar:8200/stream"
+      },
+      "verified": true,
+      "resolved_url": "https://01.solumedia.com.ar:8200/stream"
+    },
+    {
+      "name": "VIP Radio",
+      "stream": "https://server6.hostradios.com:7232/;?1741613055764",
+      "image": "https://www.vipradio.com.ar/img/apple-touch-icon.png",
+      "city": "",
+      "province": "Córdoba",
+      "raw_province": "Córdoba",
+      "province_dir": "cordoba",
+      "categories": [
+        "musica"
+      ],
+      "web": "https://www.vipradio.com.ar/",
+      "source": "radio-browser",
+      "sources": [
+        "radio-browser",
+        "gist-mammoli"
+      ],
+      "source_id": "9609830e-9b7f-4dd5-97c6-846f8cbcc56a",
+      "clicks": 4,
+      "votes": 0,
+      "verification": {
+        "ok": true,
+        "status": 200,
+        "error": "",
+        "content_type": "audio/aacp",
+        "codec": "AAC",
+        "bitrate": 36,
+        "icy": true,
+        "icy_name": "Orban Opticodec-PC Encoder",
+        "final_url": "https://server6.hostradios.com:7232/;?1741613055764",
+        "elapsed_ms": 772,
+        "checked_url": "https://server6.hostradios.com:7232/;?1741613055764"
+      },
+      "verified": true,
+      "resolved_url": "https://server6.hostradios.com:7232/;?1741613055764"
+    },
+    {
+      "name": "AM 830 LT8 Rosario",
+      "stream": "https://stream.lt8.com.ar:8443/lt8radio.mp3",
+      "image": "https://i0.wp.com/www.lt8.com.ar/wp-content/uploads/2020/06/cropped-android-chrome-512x512-1.png?fit=180%2c180&ssl=1",
+      "city": "",
+      "province": "Santa Fe",
+      "raw_province": "Santa Fe",
+      "province_dir": "santafe",
+      "categories": [
+        "noticias",
+        "comunidad"
+      ],
+      "web": "https://www.lt8.com.ar/",
+      "source": "radio-browser",
+      "sources": [
+        "radio-browser",
+        "gist-mammoli"
+      ],
+      "source_id": "8065a6c2-523b-4a45-bc85-f5eeeb4d8097",
+      "clicks": 3,
+      "votes": 0,
+      "verification": {
+        "ok": true,
+        "status": 200,
+        "error": "",
+        "content_type": "audio/mpeg",
+        "codec": "MP3",
+        "bitrate": 48,
+        "icy": true,
+        "icy_name": "lt8radio.mp3",
+        "final_url": "https://stream.lt8.com.ar:8443/lt8radio.mp3",
+        "elapsed_ms": 575,
+        "checked_url": "https://stream.lt8.com.ar:8443/lt8radio.mp3"
+      },
+      "verified": true,
+      "resolved_url": "https://stream.lt8.com.ar:8443/lt8radio.mp3"
+    },
+    {
+      "name": "Cienradios - Amo la música",
+      "stream": "https://27373.live.streamtheworld.com/AMOLAMUSICA_PYTAAC.aac?",
+      "image": "https://ar.cienradios.com/pf/resources/ar/logos/favicon.ico?",
+      "city": "CABA",
+      "province": "Buenos Aires",
+      "raw_province": "Ciudad Autónoma de Buenos Aires",
+      "province_dir": "caba",
+      "categories": [
+        "musica"
+      ],
+      "web": "https://ar.cienradios.com/",
+      "source": "radio-browser",
+      "sources": [
+        "radio-browser"
+      ],
+      "source_id": "0a3f9d55-c4de-4ab0-bee7-514e824fdce5",
+      "clicks": 3,
+      "votes": 0,
+      "verification": {
+        "ok": true,
+        "status": 200,
+        "error": "",
+        "content_type": "audio/aacp",
+        "codec": "AAC",
+        "bitrate": 96,
+        "icy": true,
+        "icy_name": "AMOLAMUSICA_PYT",
+        "final_url": "https://27373.live.streamtheworld.com/AMOLAMUSICA_PYTAAC.aac?",
+        "elapsed_ms": 1088,
+        "checked_url": "https://27373.live.streamtheworld.com/AMOLAMUSICA_PYTAAC.aac?"
+      },
+      "verified": true,
+      "resolved_url": "https://27373.live.streamtheworld.com/AMOLAMUSICA_PYTAAC.aac?"
+    },
+    {
+      "name": "Fm 106.1 Estacion 2",
+      "stream": "https://emisora.zonasinergia.com/8068/stream",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgaSewJK0SPUoZbmeNE-IaGVLg4zUOFRyIVF4WjR7HnOoUrKJpHm1tJQptWA26iTg-jttCI5jNiYgRy8z08i5M34x3fw-rNj-w8bxcRpw-RELclNh7PBFlbTALSEg6ZwqWnzNL9R1m_SgDLg7T2f1t3Shn0Mz_x1nsOkNycbNYFYJBsy6HEG3xD5MXK/s320/1-logo%20top%20top%202023.jpg",
+      "city": "",
+      "province": "Mendoza",
+      "raw_province": "Mendoza",
+      "province_dir": "mendoza",
+      "categories": [
+        "musica",
+        "tropical"
+      ],
+      "web": "https://estacion2palmira.blogspot.com/",
+      "source": "radio-browser",
+      "sources": [
+        "radio-browser",
+        "gist-mammoli"
+      ],
+      "source_id": "0f5450f3-c703-4eb6-8133-4fa484bdd183",
+      "clicks": 3,
+      "votes": 0,
+      "verification": {
+        "ok": true,
+        "status": 200,
+        "error": "",
+        "content_type": "audio/aacp",
+        "codec": "AAC",
+        "bitrate": 128,
+        "icy": true,
+        "icy_name": "Estacion 2",
+        "final_url": "https://emisora.zonasinergia.com/8068/stream",
+        "elapsed_ms": 623,
+        "checked_url": "https://emisora.zonasinergia.com/8068/stream"
+      },
+      "verified": true,
+      "resolved_url": "https://emisora.zonasinergia.com/8068/stream"
+    },
+    {
+      "name": "LV16",
+      "stream": "https://server6.hostradios.com/8552/stream/;",
+      "image": "https://www.lv16.com.ar/archivos/autor/t/31.png",
+      "city": "",
+      "province": "Córdoba",
+      "raw_province": "Córdoba",
+      "province_dir": "cordoba",
+      "categories": [
+        "noticias",
+        "comunidad"
+      ],
+      "web": "https://www.lv16.com/",
+      "source": "radio-browser",
+      "sources": [
+        "radio-browser",
+        "gist-mammoli"
+      ],
+      "source_id": "b1af2cf6-d2c6-40ca-a6f3-7ce2e533cb22",
+      "clicks": 3,
+      "votes": 0,
+      "verification": {
+        "ok": true,
+        "status": 200,
+        "error": "",
+        "content_type": "audio/mpeg",
+        "codec": "MP3",
+        "bitrate": 32,
+        "icy": true,
+        "icy_name": "Radio Rio Cuarto",
+        "final_url": "https://server6.hostradios.com/8552/stream/;",
+        "elapsed_ms": 664,
+        "checked_url": "https://server6.hostradios.com/8552/stream/;"
+      },
+      "verified": true,
+      "resolved_url": "https://server6.hostradios.com/8552/stream/;"
+    },
+    {
+      "name": "Pontiac Rock",
+      "stream": "https://radios.solumedia.com/6268/stream",
+      "image": "https://pontiacrock.com.ar/img/icons/icon-192x192.png",
+      "city": "",
+      "province": "Misiones",
+      "raw_province": "Misiones",
+      "province_dir": "misiones",
+      "categories": [
+        "musica"
+      ],
+      "web": "https://pontiacrock.com.ar/",
+      "source": "radio-browser",
+      "sources": [
+        "radio-browser",
+        "gist-mammoli"
+      ],
+      "source_id": "b329146d-490f-4cd1-b27f-80c2325001db",
+      "clicks": 3,
+      "votes": 0,
+      "verification": {
+        "ok": true,
+        "status": 200,
+        "error": "",
+        "content_type": "audio/aacp",
+        "codec": "AAC",
+        "bitrate": 32,
+        "icy": true,
+        "icy_name": "Orban Opticodec-PC Encoder",
+        "final_url": "https://radios.solumedia.com/6268/stream",
+        "elapsed_ms": 201,
+        "checked_url": "https://radios.solumedia.com/6268/stream"
+      },
+      "verified": true,
+      "resolved_url": "https://radios.solumedia.com/6268/stream"
+    },
+    {
+      "name": "Radio Forra",
+      "stream": "https://streaming01.shockmedia.com.ar/8470/stream",
+      "image": "https://radioforra.com.ar/favicon.ico",
+      "city": "",
+      "province": "Entre Ríos",
+      "raw_province": "Entre Ríos",
+      "province_dir": "entrerios",
+      "categories": [
+        "musica"
+      ],
+      "web": "https://radioforra.com.ar/",
+      "source": "radio-browser",
+      "sources": [
+        "radio-browser"
+      ],
+      "source_id": "10a8d844-99b9-494b-9f7a-b5f884f4a0ac",
+      "clicks": 3,
+      "votes": 0,
+      "verification": {
+        "ok": true,
+        "status": 200,
+        "error": "",
+        "content_type": "audio/aac",
+        "codec": "AAC",
+        "bitrate": 128,
+        "icy": true,
+        "icy_name": "Radio en vivo",
+        "final_url": "https://streaming01.shockmedia.com.ar/8470/stream",
+        "elapsed_ms": 214,
+        "checked_url": "https://streaming01.shockmedia.com.ar/8470/stream"
+      },
+      "verified": true,
+      "resolved_url": "https://streaming01.shockmedia.com.ar/8470/stream"
+    },
+    {
+      "name": "Radio U 96.5",
+      "stream": "https://fm.uncu.edu.ar/",
+      "image": "https://pbs.twimg.com/profile_images/1653404338235011073/uN_KRUuq_400x400.jpg",
+      "city": "",
+      "province": "Mendoza",
+      "raw_province": "Mendoza",
+      "province_dir": "mendoza",
+      "categories": [
+        "cultura",
+        "noticias",
+        "comunidad",
+        "musica"
+      ],
+      "web": "https://www.unidiversidad.com.ar/radio-universidad",
+      "source": "radio-browser",
+      "sources": [
+        "radio-browser",
+        "gist-mammoli"
+      ],
+      "source_id": "bd4ca994-5d84-41e6-a671-50f3ff9e28c8",
+      "clicks": 3,
+      "votes": 0,
+      "verification": {
+        "ok": true,
+        "status": 200,
+        "error": "",
+        "content_type": "audio/mpeg",
+        "codec": "MP3",
+        "bitrate": 128,
+        "icy": true,
+        "icy_name": "Radio Universidad Nacional de Cuyo",
+        "final_url": "https://fm.uncu.edu.ar/",
+        "elapsed_ms": 786,
+        "checked_url": "https://fm.uncu.edu.ar/"
+      },
+      "verified": true,
+      "resolved_url": "https://fm.uncu.edu.ar/"
+    },
+    {
+      "name": "RADIODJ",
+      "stream": "https://pulsedeck.org/listen/radiodj/radio.mp3",
+      "image": "https://imgur.com/a/j0r04LH",
+      "city": "",
+      "province": "Buenos Aires",
+      "raw_province": "Buenos Aires",
+      "province_dir": "buenosaires",
+      "categories": [
+        "musica"
+      ],
+      "web": "https://pulsedeck.org/public/radiodj",
+      "source": "radio-browser",
+      "sources": [
+        "radio-browser",
+        "gist-mammoli"
+      ],
+      "source_id": "16728b57-6d29-41ba-8640-1b0c73adeee4",
+      "clicks": 3,
+      "votes": 0,
+      "verification": {
+        "ok": true,
+        "status": 200,
+        "error": "",
+        "content_type": "audio/mpeg",
+        "codec": "MP3",
+        "bitrate": 192,
+        "icy": true,
+        "icy_name": "RadioDJ",
+        "final_url": "https://pulsedeck.org/listen/radiodj/radio.mp3",
+        "elapsed_ms": 409,
+        "checked_url": "https://pulsedeck.org/listen/radiodj/radio.mp3"
+      },
+      "verified": true,
+      "resolved_url": "https://pulsedeck.org/listen/radiodj/radio.mp3"
+    },
+    {
+      "name": "Sonifo FM 103.5",
+      "stream": "https://stream.serviciowebdigital.com/8780/stream",
+      "image": "https://sonidofm.com/favicon.ico",
+      "city": "",
+      "province": "Buenos Aires",
+      "raw_province": "Buenos Aires",
+      "province_dir": "buenosaires",
+      "categories": [
+        "musica"
+      ],
+      "web": "https://sonidofm.com/",
+      "source": "radio-browser",
+      "sources": [
+        "radio-browser",
+        "gist-mammoli"
+      ],
+      "source_id": "478d47a9-c4d7-420b-af85-0cf7b739b2a4",
+      "clicks": 3,
+      "votes": 0,
+      "verification": {
+        "ok": true,
+        "status": 200,
+        "error": "",
+        "content_type": "audio/aacp",
+        "codec": "AAC",
+        "bitrate": 64,
+        "icy": true,
+        "icy_name": "Sonido FM",
+        "final_url": "https://stream.serviciowebdigital.com/8780/stream",
+        "elapsed_ms": 617,
+        "checked_url": "https://stream.serviciowebdigital.com/8780/stream"
+      },
+      "verified": true,
+      "resolved_url": "https://stream.serviciowebdigital.com/8780/stream"
+    },
+    {
+      "name": "canal 26",
+      "stream": "https://stream-gtlc.telecentro.net.ar/hls/canal26hls/main.m3u8",
+      "image": "https://www.logostv.com.ar/2008/11/canal-26-noticias.html",
+      "city": "",
+      "province": "Buenos Aires",
+      "raw_province": "Buenos Aires",
+      "province_dir": "buenosaires",
+      "categories": [
+        "noticias"
+      ],
+      "web": "https://www.canal26.com/",
+      "source": "radio-browser",
+      "sources": [
+        "radio-browser"
+      ],
+      "source_id": "2a1509b8-f8a7-4559-97e8-ee7d2daf0c31",
+      "clicks": 2,
+      "votes": 1,
+      "verification": {
+        "ok": true,
+        "status": 200,
+        "error": "",
+        "content_type": "application/vnd.apple.mpegurl",
+        "codec": "HLS",
+        "bitrate": null,
+        "icy": false,
+        "icy_name": "",
+        "final_url": "https://stream-gtlc.telecentro.net.ar/hls/canal26hls/main.m3u8",
+        "elapsed_ms": 561,
+        "checked_url": "https://stream-gtlc.telecentro.net.ar/hls/canal26hls/main.m3u8"
+      },
+      "verified": true,
+      "resolved_url": "https://stream-gtlc.telecentro.net.ar/hls/canal26hls/main.m3u8"
+    },
+    {
+      "name": "Cienradios Radio X",
+      "stream": "https://playerservices.streamtheworld.com/api/livestream-redirect/RADIOX_56AAC.aac",
+      "image": "https://cloudfront-arc.cienradios.com/ar/favicons/apple-icon-120x120.png",
+      "city": "",
+      "province": "Buenos Aires",
+      "raw_province": "Buenos Aires",
+      "province_dir": "buenosaires",
+      "categories": [
+        "musica"
+      ],
+      "web": "https://ar.cienradios.com/player/radio-x/",
+      "source": "radio-browser",
+      "sources": [
+        "radio-browser",
+        "gist-mammoli"
+      ],
+      "source_id": "299a8625-4a9d-4325-bd09-48e4491af35f",
+      "clicks": 2,
+      "votes": 0,
+      "verification": {
+        "ok": true,
+        "status": 200,
+        "error": "",
+        "content_type": "audio/aacp",
+        "codec": "AAC",
+        "bitrate": 64,
+        "icy": true,
+        "icy_name": "RadioX",
+        "final_url": "https://27443.live.streamtheworld.com:443/RADIOX_56AAC.aac",
+        "elapsed_ms": 1573,
+        "checked_url": "https://playerservices.streamtheworld.com/api/livestream-redirect/RADIOX_56AAC.aac"
+      },
+      "verified": true,
+      "resolved_url": "https://playerservices.streamtheworld.com/api/livestream-redirect/RADIOX_56AAC.aac"
+    },
+    {
+      "name": "Dale FM 93.1",
+      "stream": "https://streaming01.shockmedia.com.ar:10891/;",
+      "image": "https://dale.fm/wp-content/uploads/2023/11/logo-completo.png",
+      "city": "",
+      "province": "Córdoba",
+      "raw_province": "Córdoba",
+      "province_dir": "cordoba",
+      "categories": [
+        "musica",
+        "tropical"
+      ],
+      "web": "https://dalefm.ar/",
+      "source": "radio-browser",
+      "sources": [
+        "radio-browser",
+        "gist-mammoli"
+      ],
+      "source_id": "5585f8e1-b731-46c5-a717-0a1b9979c2fe",
+      "clicks": 2,
+      "votes": 0,
+      "verification": {
+        "ok": true,
+        "status": 200,
+        "error": "",
+        "content_type": "audio/aacp",
+        "codec": "AAC",
+        "bitrate": 80,
+        "icy": true,
+        "icy_name": "RadioCaster Stream",
+        "final_url": "https://streaming01.shockmedia.com.ar:10891/;",
+        "elapsed_ms": 178,
+        "checked_url": "https://streaming01.shockmedia.com.ar:10891/;"
+      },
+      "verified": true,
+      "resolved_url": "https://streaming01.shockmedia.com.ar:10891/;"
+    },
+    {
+      "name": "Elevate 102.1 FM Rosario",
+      "stream": "https://sonic.host-live.com/8120/stream",
+      "image": "https://1021elevate.com.ar/assets/favicon.ico",
+      "city": "",
+      "province": "Santa Fe",
+      "raw_province": "Santa Fe",
+      "province_dir": "santafe",
+      "categories": [
+        "musica"
+      ],
+      "web": "https://1021elevate.com.ar/",
+      "source": "radio-browser",
+      "sources": [
+        "radio-browser",
+        "gist-mammoli"
+      ],
+      "source_id": "0b92a118-b6fa-49e2-a4cf-8d7c1fe8cee6",
+      "clicks": 2,
+      "votes": 0,
+      "verification": {
+        "ok": true,
+        "status": 200,
+        "error": "",
+        "content_type": "audio/aac",
+        "codec": "AAC",
+        "bitrate": 128,
+        "icy": true,
+        "icy_name": "102.1",
+        "final_url": "https://sonic.host-live.com/8120/stream",
+        "elapsed_ms": 400,
+        "checked_url": "https://sonic.host-live.com/8120/stream"
+      },
+      "verified": true,
+      "resolved_url": "https://sonic.host-live.com/8120/stream"
+    },
+    {
+      "name": "Hollywood FM 101.3 Rosario",
+      "stream": "https://radio02.ferozo.com/proxy/ra02001328?mp=/stream",
+      "image": "https://www.grupocristal.com.ar/images/Hollywood-redu.png",
+      "city": "",
+      "province": "Santa Fe",
+      "raw_province": "Santa Fe",
+      "province_dir": "santafe",
+      "categories": [
+        "musica"
+      ],
+      "web": "https://www.grupocristal.com.ar/",
+      "source": "radio-browser",
+      "sources": [
+        "radio-browser",
+        "gist-mammoli"
+      ],
+      "source_id": "ee676179-5dbf-47be-bdef-37690ddd0822",
+      "clicks": 2,
+      "votes": 0,
+      "verification": {
+        "ok": true,
+        "status": 200,
+        "error": "",
+        "content_type": "audio/mpeg",
+        "codec": "MP3",
+        "bitrate": 128,
+        "icy": true,
+        "icy_name": "Radio HOLLYWOOD",
+        "final_url": "https://radio02.ferozo.com/proxy/ra02001328?mp=/stream",
+        "elapsed_ms": 1022,
+        "checked_url": "https://radio02.ferozo.com/proxy/ra02001328?mp=/stream"
+      },
+      "verified": true,
+      "resolved_url": "https://radio02.ferozo.com/proxy/ra02001328?mp=/stream"
+    },
+    {
+      "name": "La Radio Activa",
+      "stream": "https://streaming.radiosenlinea.com.ar/9530/stream",
+      "image": "https://laradioactiva.net/images/favicon.ico",
+      "city": "",
+      "province": "Buenos Aires",
+      "raw_province": "Buenos Aires",
+      "province_dir": "buenosaires",
+      "categories": [
+        "musica"
+      ],
+      "web": "https://laradioactiva.net/",
+      "source": "radio-browser",
+      "sources": [
+        "radio-browser"
+      ],
+      "source_id": "5b4510ad-ec95-4297-8e07-18b5712cbf5c",
+      "clicks": 2,
+      "votes": 0,
+      "verification": {
+        "ok": true,
+        "status": 200,
+        "error": "",
+        "content_type": "audio/aacp",
+        "codec": "AAC",
+        "bitrate": 64,
+        "icy": true,
+        "icy_name": "La RadioActiva",
+        "final_url": "https://streaming.radiosenlinea.com.ar/9530/stream",
+        "elapsed_ms": 627,
+        "checked_url": "https://streaming.radiosenlinea.com.ar/9530/stream"
+      },
+      "verified": true,
+      "resolved_url": "https://streaming.radiosenlinea.com.ar/9530/stream"
+    },
+    {
+      "name": "Level Rock FM",
+      "stream": "https://streaming2.locucionar.com/proxy/levelrock?mp=/stream",
+      "image": "https://tuportalradio.com.ar/images/icono.png",
+      "city": "",
+      "province": "Salta",
+      "raw_province": "Salta",
+      "province_dir": "salta",
+      "categories": [
+        "musica"
+      ],
+      "web": "https://www.levelrock.com.ar/",
+      "source": "radio-browser",
+      "sources": [
+        "radio-browser",
+        "gist-mammoli"
+      ],
+      "source_id": "9d4bb1aa-ea8d-4353-acbf-5519300e1eed",
+      "clicks": 2,
+      "votes": 0,
+      "verification": {
+        "ok": true,
+        "status": 200,
+        "error": "",
+        "content_type": "audio/aacp",
+        "codec": "AAC",
+        "bitrate": 26,
+        "icy": true,
+        "icy_name": "Orban Opticodec-PC Encoder",
+        "final_url": "https://streaming2.locucionar.com/proxy/levelrock?mp=/stream",
+        "elapsed_ms": 236,
+        "checked_url": "https://streaming2.locucionar.com/proxy/levelrock?mp=/stream"
+      },
+      "verified": true,
+      "resolved_url": "https://streaming2.locucionar.com/proxy/levelrock?mp=/stream"
+    },
+    {
+      "name": "NaranjoFM",
+      "stream": "https://radio02.ferozo.com/proxy/ra02001228?mp=/stream",
+      "image": "https://naranjofm.com.ar/wp-content/uploads/2020/02/cropped-favicon-192x192.png",
+      "city": "",
+      "province": "Córdoba",
+      "raw_province": "Córdoba",
+      "province_dir": "cordoba",
+      "categories": [
+        "musica"
+      ],
+      "web": "https://naranjofm.com.ar/",
+      "source": "radio-browser",
+      "sources": [
+        "radio-browser",
+        "gist-mammoli"
+      ],
+      "source_id": "a56679a1-0bbd-4258-a2f9-63e9aa1cfe59",
+      "clicks": 2,
+      "votes": 0,
+      "verification": {
+        "ok": true,
+        "status": 200,
+        "error": "",
+        "content_type": "audio/aacp",
+        "codec": "AAC",
+        "bitrate": 128,
+        "icy": true,
+        "icy_name": "Naranjo FM",
+        "final_url": "https://radio02.ferozo.com/proxy/ra02001228?mp=/stream",
+        "elapsed_ms": 922,
+        "checked_url": "https://radio02.ferozo.com/proxy/ra02001228?mp=/stream"
+      },
+      "verified": true,
+      "resolved_url": "https://radio02.ferozo.com/proxy/ra02001228?mp=/stream"
+    },
+    {
+      "name": "Radio Cool FM 103.7",
+      "stream": "https://radios.solumedia.com:10805/stream/1/",
+      "image": "https://cdn.webrad.io/images/brand/icon_192x192.png",
+      "city": "",
+      "province": "Buenos Aires",
+      "raw_province": "Buenos Aires",
+      "province_dir": "buenosaires",
+      "categories": [
+        "musica"
+      ],
+      "web": "https://cadenacool.ar/",
+      "source": "radio-browser",
+      "sources": [
+        "radio-browser",
+        "gist-mammoli"
+      ],
+      "source_id": "4f263020-1bb4-413a-a67f-ab79e4fc904c",
+      "clicks": 2,
+      "votes": 0,
+      "verification": {
+        "ok": true,
+        "status": 200,
+        "error": "",
+        "content_type": "audio/aacp",
+        "codec": "AAC",
+        "bitrate": 192,
+        "icy": true,
+        "icy_name": "CADENA COOL",
+        "final_url": "https://radios.solumedia.com:10805/stream/1/",
+        "elapsed_ms": 185,
+        "checked_url": "https://radios.solumedia.com:10805/stream/1/"
+      },
+      "verified": true,
+      "resolved_url": "https://radios.solumedia.com:10805/stream/1/"
+    },
+    {
+      "name": "Radio Ingenieria Online",
+      "stream": "https://genexservicios.com:2000/stream/radioingenieria?1791143753645",
+      "image": "https://lh3.googleusercontent.com/pw/AP1GczNU7Y6o2rrqrx1y1uhPliP86813dCG4KzrfkodZ38UYWEK99MD4p6PwOY8kId2LTAH_XyC7m2QylPlqcMGPzjirTTWoHlLeKtAg-yuRvC2OfFahel0OlEU2wQDPGL5q68yVymBp85otP1ZcZjXoDiht=w512-h512-s-no-gm?authuser=0",
+      "city": "CABA",
+      "province": "Buenos Aires",
+      "raw_province": "Ciudad Autónoma de Buenos Aires",
+      "province_dir": "caba",
+      "categories": [
+        "musica"
+      ],
+      "web": "https://radioingenieriaonline.com.ar/",
+      "source": "radio-browser",
+      "sources": [
+        "radio-browser"
+      ],
+      "source_id": "323a46d7-326b-4f2d-8b21-368a07ca8248",
+      "clicks": 2,
+      "votes": 0,
+      "verification": {
+        "ok": true,
+        "status": 200,
+        "error": "",
+        "content_type": "audio/aacp",
+        "codec": "AAC",
+        "bitrate": 32,
+        "icy": true,
+        "icy_name": "Radio Ingenieria Online",
+        "final_url": "https://genexservicios.com:2000/stream/radioingenieria?1791143753645",
+        "elapsed_ms": 378,
+        "checked_url": "https://genexservicios.com:2000/stream/radioingenieria?1791143753645"
+      },
+      "verified": true,
+      "resolved_url": "https://genexservicios.com:2000/stream/radioingenieria?1791143753645"
+    },
+    {
+      "name": "XRADIO 99.1",
+      "stream": "https://radios.streamingdha.com.ar/9826/;",
+      "image": "https://xradio.ar/wp-content/uploads/2021/11/cropped-cropped-logo-radio-bariloche-san-clemente-1-1-150x150-1-180x180.png",
+      "city": "",
+      "province": "Buenos Aires",
+      "raw_province": "Buenos Aires",
+      "province_dir": "buenosaires",
+      "categories": [
+        "musica"
+      ],
+      "web": "https://xradio.ar/radiochannel/x-radio-la-costa-99-1/",
+      "source": "radio-browser",
+      "sources": [
+        "radio-browser",
+        "gist-mammoli"
+      ],
+      "source_id": "b6260dd3-337b-45dd-bdc4-e1bcd9dd953c",
+      "clicks": 2,
+      "votes": 0,
+      "verification": {
+        "ok": true,
+        "status": 200,
+        "error": "",
+        "content_type": "audio/aacp",
+        "codec": "AAC",
+        "bitrate": 128,
+        "icy": true,
+        "icy_name": "X radio San Bernardo",
+        "final_url": "https://radios.streamingdha.com.ar/9826/;",
+        "elapsed_ms": 840,
+        "checked_url": "https://radios.streamingdha.com.ar/9826/;"
+      },
+      "verified": true,
+      "resolved_url": "https://radios.streamingdha.com.ar/9826/;"
+    },
+    {
+      "name": "RPM Oldies & Retro Hits",
+      "stream": "https://radios.solumedia.com/6118/stream",
+      "image": "https://rpmhitsradio.blogspot.com/favicon.ico",
+      "city": "",
+      "province": "Buenos Aires",
+      "raw_province": "Buenos Aires",
+      "province_dir": "buenosaires",
+      "categories": [
+        "musica"
+      ],
+      "web": "https://rpmhitsradio.blogspot.com/",
+      "source": "radio-browser",
+      "sources": [
+        "radio-browser",
+        "gist-mammoli"
+      ],
+      "source_id": "ec81125d-379e-413f-9883-bd5628a8c72d",
+      "clicks": 1,
+      "votes": 2,
+      "verification": {
+        "ok": true,
+        "status": 200,
+        "error": "",
+        "content_type": "audio/aacp",
+        "codec": "AAC",
+        "bitrate": 48,
+        "icy": true,
+        "icy_name": "RPM Oldies & Retro Hits",
+        "final_url": "https://radios.solumedia.com/6118/stream",
+        "elapsed_ms": 201,
+        "checked_url": "https://radios.solumedia.com/6118/stream"
+      },
+      "verified": true,
+      "resolved_url": "https://radios.solumedia.com/6118/stream"
+    },
+    {
+      "name": "Aries FM 91.1",
+      "stream": "https://streaming3.locucionar.com/proxy/ariesonline?mp=/stream",
+      "image": "https://ariesfmsalta.com.ar/es/wp-content/uploads/2021/04/logo_mic.png",
+      "city": "",
+      "province": "Salta",
+      "raw_province": "Salta",
+      "province_dir": "salta",
+      "categories": [
+        "tropical"
+      ],
+      "web": "https://ariesfmsalta.com.ar/es/",
+      "source": "radio-browser",
+      "sources": [
+        "radio-browser",
+        "gist-mammoli"
+      ],
+      "source_id": "0ccd0bd7-64a2-40f6-90b1-96f098ce2d46",
+      "clicks": 1,
+      "votes": 0,
+      "verification": {
+        "ok": true,
+        "status": 200,
+        "error": "",
+        "content_type": "audio/aac",
+        "codec": "AAC",
+        "bitrate": 32,
+        "icy": true,
+        "icy_name": "",
+        "final_url": "https://streaming3.locucionar.com/proxy/ariesonline?mp=/stream",
+        "elapsed_ms": 815,
+        "checked_url": "https://streaming3.locucionar.com/proxy/ariesonline?mp=/stream"
+      },
+      "verified": true,
+      "resolved_url": "https://streaming3.locucionar.com/proxy/ariesonline?mp=/stream"
+    },
+    {
+      "name": "Emisora del Este 98.9 FM y 98.1 FM",
+      "stream": "https://streaming.radiosenlinea.com.ar/8008/;",
+      "image": "https://play-lh.googleusercontent.com/P_K9fzMJA0-vkOhC4_1DEa75SXyDfV6GVTl6W5Ey6MHnzcXf_2Shi7s7lIhyARsBrQ=w240-h480-rw",
+      "city": "",
+      "province": "Entre Ríos",
+      "raw_province": "Entre Ríos",
+      "province_dir": "entrerios",
+      "categories": [
+        "tropical",
+        "folklore",
+        "comunidad",
+        "musica"
+      ],
+      "web": "https://www.emisoradelestefm.com.ar/",
+      "source": "radio-browser",
+      "sources": [
+        "radio-browser",
+        "gist-mammoli"
+      ],
+      "source_id": "dff8fded-2f28-4db1-9626-8ac9803faf7f",
+      "clicks": 1,
+      "votes": 0,
+      "verification": {
+        "ok": true,
+        "status": 200,
+        "error": "",
+        "content_type": "audio/mpeg",
+        "codec": "MP3",
+        "bitrate": 128,
+        "icy": true,
+        "icy_name": "emisora del este",
+        "final_url": "https://streaming.radiosenlinea.com.ar/8008/;",
+        "elapsed_ms": 622,
+        "checked_url": "https://streaming.radiosenlinea.com.ar/8008/;"
+      },
+      "verified": true,
+      "resolved_url": "https://streaming.radiosenlinea.com.ar/8008/;"
+    },
+    {
+      "name": "Estación PRODAN fm 100.7",
+      "stream": "https://streaming01.shockmedia.com.ar/8064/stream",
+      "image": "https://www.estacionprodan.com.ar/",
+      "city": "",
+      "province": "Mendoza",
+      "raw_province": "Mendoza",
+      "province_dir": "mendoza",
+      "categories": [
+        "musica"
+      ],
+      "web": "https://www.estacionprodan.com.ar/",
+      "source": "radio-browser",
+      "sources": [
+        "radio-browser"
+      ],
+      "source_id": "f15af84b-34b3-43ba-a039-b80435ae2b6a",
+      "clicks": 1,
+      "votes": 0,
+      "verification": {
+        "ok": true,
+        "status": 200,
+        "error": "",
+        "content_type": "audio/aacp",
+        "codec": "AAC",
+        "bitrate": 192,
+        "icy": true,
+        "icy_name": "Estacion PRODAN",
+        "final_url": "https://streaming01.shockmedia.com.ar/8064/stream",
+        "elapsed_ms": 283,
+        "checked_url": "https://streaming01.shockmedia.com.ar/8064/stream"
+      },
+      "verified": true,
+      "resolved_url": "https://streaming01.shockmedia.com.ar/8064/stream"
+    },
+    {
+      "name": "Fahrenheit FM 88.7 Rosario",
+      "stream": "https://streaming.redboing.com/radio/8010/radio.aac",
+      "image": "https://radioboing.com/stream/logo2.png",
+      "city": "",
+      "province": "Santa Fe",
+      "raw_province": "Santa Fe",
+      "province_dir": "santafe",
+      "categories": [
+        "tropical",
+        "musica"
+      ],
+      "web": "https://www.redboing.com/",
+      "source": "radio-browser",
+      "sources": [
+        "radio-browser",
+        "gist-mammoli"
+      ],
+      "source_id": "83b2e6cf-5256-4b77-ba58-56cace827061",
+      "clicks": 1,
+      "votes": 0,
+      "verification": {
+        "ok": true,
+        "status": 200,
+        "error": "",
+        "content_type": "audio/mpeg",
+        "codec": "AAC",
+        "bitrate": 128,
+        "icy": true,
+        "icy_name": "F! 88.7 Rosario",
+        "final_url": "https://streaming.redboing.com/radio/8010/radio.aac",
+        "elapsed_ms": 647,
+        "checked_url": "https://streaming.redboing.com/radio/8010/radio.aac"
+      },
+      "verified": true,
+      "resolved_url": "https://streaming.redboing.com/radio/8010/radio.aac"
+    },
+    {
+      "name": "Fm Che Junín de los Andes",
+      "stream": "https://server.streamcasthd.com/8102/stream",
+      "image": "https://enlatierra.com.ar/wp-content/uploads/2024/05/logo-che.png",
+      "city": "",
+      "province": "Neuquén",
+      "raw_province": "Neuquén",
+      "province_dir": "neuquen",
+      "categories": [
+        "comunidad",
+        "noticias"
+      ],
+      "web": "https://www.fmchecomunitaria.com.ar/",
+      "source": "radio-browser",
+      "sources": [
+        "radio-browser"
+      ],
+      "source_id": "b06cf7d9-d4f8-4f3a-bccd-277621a97807",
+      "clicks": 1,
+      "votes": 0,
+      "verification": {
+        "ok": true,
+        "status": 200,
+        "error": "",
+        "content_type": "audio/mpeg",
+        "codec": "MP3",
+        "bitrate": 128,
+        "icy": true,
+        "icy_name": "RadioCaster Stream",
+        "final_url": "https://server.streamcasthd.com/8102/stream",
+        "elapsed_ms": 321,
+        "checked_url": "https://server.streamcasthd.com/8102/stream"
+      },
+      "verified": true,
+      "resolved_url": "https://server.streamcasthd.com/8102/stream"
+    },
+    {
+      "name": "Frecuencia 97",
+      "stream": "https://frecuencia97.com.ar/stream",
+      "image": "https://frecuencia97.com.ar/favicon.ico",
+      "city": "",
+      "province": "Córdoba",
+      "raw_province": "Córdoba",
+      "province_dir": "cordoba",
+      "categories": [
+        "noticias",
+        "musica"
+      ],
+      "web": "https://frecuencia97.com.ar/",
+      "source": "radio-browser",
+      "sources": [
+        "radio-browser"
+      ],
+      "source_id": "07a02a2c-47ef-4eb5-820f-0cd0ccf54870",
+      "clicks": 1,
+      "votes": 0,
+      "verification": {
+        "ok": true,
+        "status": 200,
+        "error": "",
+        "content_type": "audio/mpeg",
+        "codec": "MP3",
+        "bitrate": null,
+        "icy": false,
+        "icy_name": "",
+        "final_url": "https://frecuencia97.com.ar/stream",
+        "elapsed_ms": 1150,
+        "checked_url": "https://frecuencia97.com.ar/stream"
+      },
+      "verified": true,
+      "resolved_url": "https://frecuencia97.com.ar/stream"
+    },
+    {
+      "name": "Fresh Radio FM 102.9FM",
+      "stream": "https://streaming.escuchanosonline.com:7011/stream",
+      "image": "https://radios.escuchanosonline.com/favicon.ico",
+      "city": "",
+      "province": "Buenos Aires",
+      "raw_province": "Buenos Aires",
+      "province_dir": "buenosaires",
+      "categories": [
+        "noticias"
+      ],
+      "web": "https://radios.escuchanosonline.com/#/freshradio",
+      "source": "radio-browser",
+      "sources": [
+        "radio-browser",
+        "gist-mammoli"
+      ],
+      "source_id": "e0d34831-6f01-471d-99bb-f45bfb210de3",
+      "clicks": 1,
+      "votes": 0,
+      "verification": {
+        "ok": true,
+        "status": 200,
+        "error": "",
+        "content_type": "audio/mpeg",
+        "codec": "MP3",
+        "bitrate": 128,
+        "icy": true,
+        "icy_name": "No Name",
+        "final_url": "https://streaming.escuchanosonline.com:7011/stream",
+        "elapsed_ms": 249,
+        "checked_url": "https://streaming.escuchanosonline.com:7011/stream"
+      },
+      "verified": true,
+      "resolved_url": "https://streaming.escuchanosonline.com:7011/stream"
+    },
+    {
+      "name": "Kiss FM 95.1 Rosario",
+      "stream": "https://streaming.redboing.com/radio/8060/radio.mp3",
+      "image": "https://fmkiss.com.ar/logo-kiss-t.png",
+      "city": "",
+      "province": "Santa Fe",
+      "raw_province": "Santa Fe",
+      "province_dir": "santafe",
+      "categories": [
+        "musica"
+      ],
+      "web": "https://www.redboing.com/",
+      "source": "radio-browser",
+      "sources": [
+        "radio-browser",
+        "gist-mammoli"
+      ],
+      "source_id": "566cd594-5d11-495f-b42d-29708f7b5ae5",
+      "clicks": 1,
+      "votes": 0,
+      "verification": {
+        "ok": true,
+        "status": 200,
+        "error": "",
+        "content_type": "audio/mpeg",
+        "codec": "MP3",
+        "bitrate": 128,
+        "icy": true,
+        "icy_name": "DeRock FM 95.1",
+        "final_url": "https://streaming.redboing.com/radio/8060/radio.mp3",
+        "elapsed_ms": 682,
+        "checked_url": "https://streaming.redboing.com/radio/8060/radio.mp3"
+      },
+      "verified": true,
+      "resolved_url": "https://streaming.redboing.com/radio/8060/radio.mp3"
+    },
+    {
+      "name": "La Ranchada 103.9 FM",
+      "stream": "https://server.laradio.online/proxy/javier_diaz01?mp=/stream",
+      "image": "https://laranchada.com.ar/wp-content/uploads/2022/07/LaRanchada_Logo-Comercial-bco-1536x395.png",
+      "city": "",
+      "province": "Córdoba",
+      "raw_province": "Córdoba",
+      "province_dir": "cordoba",
+      "categories": [
+        "comunidad"
+      ],
+      "web": "https://laranchada.com.ar/",
+      "source": "radio-browser",
+      "sources": [
+        "radio-browser"
+      ],
+      "source_id": "a36ab8a7-73f4-4e65-901f-77a868206e1b",
+      "clicks": 1,
+      "votes": 0,
+      "verification": {
+        "ok": false,
+        "status": 404,
+        "error": "HTTP 404",
+        "content_type": "",
+        "codec": "",
+        "bitrate": null,
+        "icy": false,
+        "icy_name": "",
+        "final_url": "https://server.laradio.online/proxy/javier_diaz01?mp=/stream",
+        "elapsed_ms": 217,
+        "checked_url": "https://server.laradio.online/proxy/javier_diaz01?mp=/stream"
+      },
+      "verified": false,
+      "resolved_url": ""
+    },
+    {
+      "name": "LGG RADIO",
+      "stream": "https://usa14.fastcast4u.com/proxy/leo148?mp=/1",
+      "image": "https://cdn-profiles.tunein.com/s366316/images/logod.png?t=639326436490000000",
+      "city": "",
+      "province": "Entre Ríos",
+      "raw_province": "Entre Ríos",
+      "province_dir": "entrerios",
+      "categories": [
+        "folklore",
+        "musica"
+      ],
+      "web": "https://leonardogabrielgarcia.musica.ar/",
+      "source": "radio-browser",
+      "sources": [
+        "radio-browser"
+      ],
+      "source_id": "663a9d48-80fc-4d52-97a4-0e2182de5c3c",
+      "clicks": 1,
+      "votes": 0,
+      "verification": {
+        "ok": true,
+        "status": 200,
+        "error": "",
+        "content_type": "audio/mpeg",
+        "codec": "MP3",
+        "bitrate": 96,
+        "icy": true,
+        "icy_name": "Stream",
+        "final_url": "https://usa14.fastcast4u.com/proxy/leo148?mp=/1",
+        "elapsed_ms": 188,
+        "checked_url": "https://usa14.fastcast4u.com/proxy/leo148?mp=/1"
+      },
+      "verified": true,
+      "resolved_url": "https://usa14.fastcast4u.com/proxy/leo148?mp=/1"
+    },
+    {
+      "name": "Radio 6: Canciones Son Amores",
+      "stream": "https://radio.eduneu.eu:8050/radio.mp3",
+      "image": "https://www.eduneu.eu/logo_radio_amen.png",
+      "city": "",
+      "province": "Neuquén",
+      "raw_province": "Neuquén",
+      "province_dir": "neuquen",
+      "categories": [
+        "musica"
+      ],
+      "web": "https://radio.eduneu.eu/public/colegioamen",
+      "source": "radio-browser",
+      "sources": [
+        "radio-browser",
+        "gist-mammoli"
+      ],
+      "source_id": "9f93d2f9-d044-4a17-b6cd-7d9ea7306a19",
+      "clicks": 1,
+      "votes": 0,
+      "verification": {
+        "ok": true,
+        "status": 200,
+        "error": "",
+        "content_type": "audio/mpeg",
+        "codec": "MP3",
+        "bitrate": 192,
+        "icy": true,
+        "icy_name": "Radio 6: Canciones Son Amores",
+        "final_url": "https://radio.eduneu.eu:8050/radio.mp3",
+        "elapsed_ms": 688,
+        "checked_url": "https://radio.eduneu.eu:8050/radio.mp3"
+      },
+      "verified": true,
+      "resolved_url": "https://radio.eduneu.eu:8050/radio.mp3"
+    },
+    {
+      "name": "Radio chascomús La voz Regional AM 1520 khz",
+      "stream": "https://streaming1.locucionar.com/proxy/radiochascomus?mp=/stream",
+      "image": "https://www.facebook.com/favicon.ico",
+      "city": "",
+      "province": "Buenos Aires",
+      "raw_province": "Buenos Aires",
+      "province_dir": "buenosaires",
+      "categories": [
+        "noticias",
+        "musica"
+      ],
+      "web": "https://www.facebook.com/radiochascomusam1520/posts/2691213151201264",
+      "source": "radio-browser",
+      "sources": [
+        "radio-browser",
+        "gist-mammoli"
+      ],
+      "source_id": "ba4d41c6-1dc4-4100-8079-c1c91363fbcb",
+      "clicks": 1,
+      "votes": 0,
+      "verification": {
+        "ok": true,
+        "status": 200,
+        "error": "",
+        "content_type": "audio/aacp",
+        "codec": "AAC",
+        "bitrate": 32,
+        "icy": true,
+        "icy_name": "Radio Chascomus AM 1520",
+        "final_url": "https://streaming1.locucionar.com/proxy/radiochascomus?mp=/stream",
+        "elapsed_ms": 167,
+        "checked_url": "https://streaming1.locucionar.com/proxy/radiochascomus?mp=/stream"
+      },
+      "verified": true,
+      "resolved_url": "https://streaming1.locucionar.com/proxy/radiochascomus?mp=/stream"
+    },
+    {
+      "name": "Radio Lamil35 Campana",
+      "stream": "https://az03.streaminghd.net.ar/8078/stream",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj-_rVrK2rVBDYlLVZ7Ed1VfkjWzQPMlQTHdh8A5OBwKoGBCJqLHwmspDCdjeQjfKMAk8_yaSKHV5GgSziMkPq7Lqvt_LEi9-agaXVpBH5YqbX0-7kCFwdw4uiQx0bH8U353WhWsoGuNMMxlgViw4aIzlmJk893GXBgE7EARSEg4YOFDK1FyWK4vgC0x_Ln/s1254/LOGO%20LAMIL35%202026.png",
+      "city": "",
+      "province": "Buenos Aires",
+      "raw_province": "Buenos Aires",
+      "province_dir": "buenosaires",
+      "categories": [
+        "tropical",
+        "folklore",
+        "noticias",
+        "deportes",
+        "musica"
+      ],
+      "web": "https://www.lamil35.com.ar/",
+      "source": "radio-browser",
+      "sources": [
+        "radio-browser"
+      ],
+      "source_id": "ef6a7f1e-ac16-482f-b88d-1ff75363ab18",
+      "clicks": 1,
+      "votes": 0,
+      "verification": {
+        "ok": true,
+        "status": 200,
+        "error": "",
+        "content_type": "audio/aacp",
+        "codec": "AAC",
+        "bitrate": 128,
+        "icy": true,
+        "icy_name": "RadioBOSS Stream",
+        "final_url": "https://az03.streaminghd.net.ar/8078/stream",
+        "elapsed_ms": 282,
+        "checked_url": "https://az03.streaminghd.net.ar/8078/stream"
+      },
+      "verified": true,
+      "resolved_url": "https://az03.streaminghd.net.ar/8078/stream"
+    },
+    {
+      "name": "Radio Lider Allen",
+      "stream": "https://server.laradio.online/proxy/martin_chavarria?mp=/stream",
+      "image": "https://cdn.instant.audio/images/logos/radioarg-com/lider-allen.png",
+      "city": "",
+      "province": "Río Negro",
+      "raw_province": "Río Negro",
+      "province_dir": "rionegro",
+      "categories": [
+        "noticias",
+        "comunidad",
+        "musica"
+      ],
+      "web": "http://radioliderallen.com.ar/",
+      "source": "radio-browser",
+      "sources": [
+        "radio-browser",
+        "gist-mammoli"
+      ],
+      "source_id": "6f0096cf-0618-4133-a875-128adbb44b0a",
+      "clicks": 1,
+      "votes": 0,
+      "verification": {
+        "ok": true,
+        "status": 200,
+        "error": "",
+        "content_type": "audio/mpeg",
+        "codec": "MP3",
+        "bitrate": 128,
+        "icy": true,
+        "icy_name": "FM LIDER 94.1 MHZ",
+        "final_url": "https://server.laradio.online/proxy/martin_chavarria?mp=/stream",
+        "elapsed_ms": 350,
+        "checked_url": "https://server.laradio.online/proxy/martin_chavarria?mp=/stream"
+      },
+      "verified": true,
+      "resolved_url": "https://server.laradio.online/proxy/martin_chavarria?mp=/stream"
+    },
+    {
+      "name": "Radio Music 24hs",
+      "stream": "https://stream-177.surfernetwork.com/kpe8291pcq8uv?zt",
+      "image": "https://static.mytuner.mobi/media/tvos_radios/759/radio-music-argentina.c15cfd1a.jpg",
+      "city": "",
+      "province": "Buenos Aires",
+      "raw_province": "Buenos Aires",
+      "province_dir": "buenosaires",
+      "categories": [
+        "musica"
+      ],
+      "web": "https://radiomusic24hs.wixsite.com/web-site",
+      "source": "radio-browser",
+      "sources": [
+        "radio-browser"
+      ],
+      "source_id": "b41d8cbb-9f27-4f9f-82b4-fa6e7a3e1f52",
+      "clicks": 1,
+      "votes": 0,
+      "verification": {
+        "ok": true,
+        "status": 200,
+        "error": "",
+        "content_type": "audio/mpeg",
+        "codec": "MP3",
+        "bitrate": 128,
+        "icy": true,
+        "icy_name": "Radio Music",
+        "final_url": "https://stream-177.surfernetwork.com/kpe8291pcq8uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJrcGU4MjkxcGNxOHV2IiwiaG9zdCI6InN0cmVhbS0xNzcuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6ImR4VVV5OFBMVFl5M1dGcm1FV1NzcHciLCJpYXQiOjE3OTgyNTM2MjMsImV4cCI6MTc5ODI1MzY4M30.XjMMGdS8-lZpCrgAdeuwUT-hqnngs9pYh-u3HVefO8s&zt=",
+        "elapsed_ms": 332,
+        "checked_url": "https://stream-177.surfernetwork.com/kpe8291pcq8uv?zt"
+      },
+      "verified": true,
+      "resolved_url": "https://stream-177.surfernetwork.com/kpe8291pcq8uv?zt"
+    },
+    {
+      "name": "Radio UNER FM 100.3",
+      "stream": "https://fm.uner.edu.ar/parana",
+      "image": "https://medios.uner.edu.ar/wp-content/uploads/2021/03/radio-parana.png",
+      "city": "",
+      "province": "Entre Ríos",
+      "raw_province": "Entre Ríos",
+      "province_dir": "entrerios",
+      "categories": [
+        "comunidad"
+      ],
+      "web": "https://medios.uner.edu.ar/radios/",
+      "source": "radio-browser",
+      "sources": [
+        "radio-browser"
+      ],
+      "source_id": "761cead6-c76f-444d-baa5-0289b60aa3b7",
+      "clicks": 1,
+      "votes": 0,
+      "verification": {
+        "ok": true,
+        "status": 200,
+        "error": "",
+        "content_type": "audio/mpeg",
+        "codec": "MP3",
+        "bitrate": 96,
+        "icy": true,
+        "icy_name": "Radio UNER",
+        "final_url": "https://fm.uner.edu.ar/parana",
+        "elapsed_ms": 890,
+        "checked_url": "https://fm.uner.edu.ar/parana"
+      },
+      "verified": true,
+      "resolved_url": "https://fm.uner.edu.ar/parana"
+    },
+    {
+      "name": "Radio UNER FM 97.3",
+      "stream": "https://fm.uner.edu.ar/concordia",
+      "image": "https://medios.uner.edu.ar/wp-content/uploads/2021/03/radio-concordia.png",
+      "city": "",
+      "province": "Entre Ríos",
+      "raw_province": "Entre Ríos",
+      "province_dir": "entrerios",
+      "categories": [
+        "comunidad"
+      ],
+      "web": "https://medios.uner.edu.ar/radios/",
+      "source": "radio-browser",
+      "sources": [
+        "radio-browser"
+      ],
+      "source_id": "fc666dc1-67ce-4634-baeb-882c0b14c550",
+      "clicks": 1,
+      "votes": 0,
+      "verification": {
+        "ok": true,
+        "status": 200,
+        "error": "",
+        "content_type": "audio/mpeg",
+        "codec": "MP3",
+        "bitrate": 192,
+        "icy": true,
+        "icy_name": "UNER Concordia",
+        "final_url": "https://fm.uner.edu.ar/concordia",
+        "elapsed_ms": 784,
+        "checked_url": "https://fm.uner.edu.ar/concordia"
+      },
+      "verified": true,
+      "resolved_url": "https://fm.uner.edu.ar/concordia"
+    },
+    {
+      "name": "RadioQ",
+      "stream": "https://stream.zeno.fm/bxeg2nrzhksvv",
+      "image": "https://radioq.com.ar/wp-content/uploads/logo1021web2-1-e1754139780847.png",
+      "city": "",
+      "province": "Tucumán",
+      "raw_province": "Tucumán",
+      "province_dir": "tucuman",
+      "categories": [
+        "noticias",
+        "comunidad"
+      ],
+      "web": "https://www.radioq.com.ar/",
+      "source": "radio-browser",
+      "sources": [
+        "radio-browser"
+      ],
+      "source_id": "0b166724-9a4f-4dc5-84a6-47ddfcc7b56d",
+      "clicks": 1,
+      "votes": 0,
+      "verification": {
+        "ok": true,
+        "status": 200,
+        "error": "",
+        "content_type": "audio/aac",
+        "codec": "AAC",
+        "bitrate": 128,
+        "icy": true,
+        "icy_name": "Radio Q - FM 102.1",
+        "final_url": "https://stream-177.surfernetwork.com/bxeg2nrzhksvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJieGVnMm5yemhrc3Z2IiwiaG9zdCI6InN0cmVhbS0xNzcuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6InVod2g1SEJxVEM2YXBaNlRLbkhKeXciLCJpYXQiOjE3OTgyNTM2MjMsImV4cCI6MTc5ODI1MzY4M30.vhHjKHAq9kXhDbg8rZlZar4sW3VDtxFZKvkb4O0t_j4",
+        "elapsed_ms": 220,
+        "checked_url": "https://stream.zeno.fm/bxeg2nrzhksvv"
+      },
+      "verified": true,
+      "resolved_url": "https://stream.zeno.fm/bxeg2nrzhksvv"
+    },
+    {
+      "name": "Rivadavia Rosario FM 106.3 Rosario",
+      "stream": "https://radio02.ferozo.com/proxy/ra02001331?mp=/stream",
+      "image": "https://grupocristal.com.ar/images/Logo-Rivadavia-2-copia.png",
+      "city": "",
+      "province": "Santa Fe",
+      "raw_province": "Santa Fe",
+      "province_dir": "santafe",
+      "categories": [
+        "noticias",
+        "musica"
+      ],
+      "web": "https://www.rivadaviarosario.com.ar/",
+      "source": "radio-browser",
+      "sources": [
+        "radio-browser",
+        "gist-mammoli"
+      ],
+      "source_id": "184ce867-2a57-4b31-ae67-10d65327bcaa",
+      "clicks": 1,
+      "votes": 0,
+      "verification": {
+        "ok": true,
+        "status": 200,
+        "error": "",
+        "content_type": "audio/mpeg",
+        "codec": "MP3",
+        "bitrate": 128,
+        "icy": true,
+        "icy_name": "Radio RIVADAVIA Rosario",
+        "final_url": "https://radio02.ferozo.com/proxy/ra02001331?mp=/stream",
+        "elapsed_ms": 1015,
+        "checked_url": "https://radio02.ferozo.com/proxy/ra02001331?mp=/stream"
+      },
+      "verified": true,
+      "resolved_url": "https://radio02.ferozo.com/proxy/ra02001331?mp=/stream"
+    },
+    {
+      "name": "Achala",
+      "stream": "https://streaming2.mundoradio.com.ar/9134/stream",
+      "image": "https://vocesresonantes.neocities.org/images/radio/achala.png",
+      "city": "",
+      "province": "Córdoba",
+      "raw_province": "Córdoba",
+      "province_dir": "cordoba",
+      "categories": [
+        "comunidad"
+      ],
+      "web": "https://achalafm.blogspot.com/",
+      "source": "radio-browser",
+      "sources": [
+        "radio-browser",
+        "gist-mammoli"
+      ],
+      "source_id": "94f9c4eb-179c-4d92-8ae0-4777278d2d04",
+      "clicks": 0,
+      "votes": 0,
+      "verification": {
+        "ok": true,
+        "status": 200,
+        "error": "",
+        "content_type": "audio/mpeg",
+        "codec": "MP3",
+        "bitrate": 128,
+        "icy": true,
+        "icy_name": "No Name",
+        "final_url": "https://streaming2.mundoradio.com.ar/9134/stream",
+        "elapsed_ms": 433,
+        "checked_url": "https://streaming2.mundoradio.com.ar/9134/stream"
+      },
+      "verified": true,
+      "resolved_url": "https://streaming2.mundoradio.com.ar/9134/stream"
+    },
+    {
+      "name": "Antena Uno 92.3FM Posadas",
+      "stream": "https://radios.solumedia.com:10818/;",
+      "image": "https://antenamisiones.com/antena.jpg",
+      "city": "",
+      "province": "Misiones",
+      "raw_province": "Misiones",
+      "province_dir": "misiones",
+      "categories": [
+        "noticias"
+      ],
+      "web": "https://antenamisiones.com/",
+      "source": "radio-browser",
+      "sources": [
+        "radio-browser",
+        "gist-mammoli"
+      ],
+      "source_id": "e3e567ef-f3a6-43ab-b933-d3cf54f5bccb",
+      "clicks": 0,
+      "votes": 0,
+      "verification": {
+        "ok": true,
+        "status": 200,
+        "error": "",
+        "content_type": "audio/aacp",
+        "codec": "AAC",
+        "bitrate": 32,
+        "icy": true,
+        "icy_name": "Radio Antena Uno",
+        "final_url": "https://radios.solumedia.com:10818/;",
+        "elapsed_ms": 195,
+        "checked_url": "https://radios.solumedia.com:10818/;"
+      },
+      "verified": true,
+      "resolved_url": "https://radios.solumedia.com:10818/;"
+    },
+    {
+      "name": "Cadena Rio FM 88.7",
+      "stream": "https://radio02.ferozo.com/proxy/ra02001342?mp=/stream",
+      "image": "https://www.cadenario.com/images/logo_cadenario.png?v=1",
+      "city": "",
+      "province": "Buenos Aires",
+      "raw_province": "Buenos Aires",
+      "province_dir": "buenosaires",
+      "categories": [
+        "deportes",
+        "musica",
+        "noticias",
+        "tropical"
+      ],
+      "web": "https://www.cadenario.com/Novedades",
+      "source": "radio-browser",
+      "sources": [
+        "radio-browser",
+        "gist-mammoli"
+      ],
+      "source_id": "021d9359-a35f-497d-bafe-2580d4074460",
+      "clicks": 0,
+      "votes": 0,
+      "verification": {
+        "ok": true,
+        "status": 200,
+        "error": "",
+        "content_type": "audio/mpeg",
+        "codec": "MP3",
+        "bitrate": 128,
+        "icy": true,
+        "icy_name": "RadioCaster Stream",
+        "final_url": "https://radio02.ferozo.com/proxy/ra02001342?mp=/stream",
+        "elapsed_ms": 1004,
+        "checked_url": "https://radio02.ferozo.com/proxy/ra02001342?mp=/stream"
+      },
+      "verified": true,
+      "resolved_url": "https://radio02.ferozo.com/proxy/ra02001342?mp=/stream"
+    },
+    {
+      "name": "Coctel online",
+      "stream": "https://streaming01.shockmedia.com.ar:8452/stream",
+      "image": "https://i.postimg.cc/X7VShdgT/Logo-Coctel-On-line-NEGRO-copia.jpg",
+      "city": "",
+      "province": "Buenos Aires",
+      "raw_province": "Buenos Aires",
+      "province_dir": "buenosaires",
+      "categories": [
+        "musica"
+      ],
+      "web": "https://cocteltodounclasico.com.ar/",
+      "source": "radio-browser",
+      "sources": [
+        "radio-browser",
+        "gist-mammoli"
+      ],
+      "source_id": "b57b6fa9-b658-44a4-8848-b7cc09bc7332",
+      "clicks": 0,
+      "votes": 0,
+      "verification": {
+        "ok": true,
+        "status": 200,
+        "error": "",
+        "content_type": "audio/aacp",
+        "codec": "AAC",
+        "bitrate": 128,
+        "icy": true,
+        "icy_name": "coctel online",
+        "final_url": "https://streaming01.shockmedia.com.ar:8452/stream",
+        "elapsed_ms": 226,
+        "checked_url": "https://streaming01.shockmedia.com.ar:8452/stream"
+      },
+      "verified": true,
+      "resolved_url": "https://streaming01.shockmedia.com.ar:8452/stream"
+    },
+    {
+      "name": "Comunidad Fan FM 105.1 Rosario",
+      "stream": "https://radio02.ferozo.com/proxy/ra02001326?mp=/stream",
+      "image": "https://grupocristal.com.ar/images/Logo-Comunidad.png",
+      "city": "",
+      "province": "Santa Fe",
+      "raw_province": "Santa Fe",
+      "province_dir": "santafe",
+      "categories": [
+        "musica"
+      ],
+      "web": "https://comunidad.fan/",
+      "source": "radio-browser",
+      "sources": [
+        "radio-browser",
+        "gist-mammoli"
+      ],
+      "source_id": "be096cf2-43c2-44c4-8619-0e19e31ad147",
+      "clicks": 0,
+      "votes": 0,
+      "verification": {
+        "ok": true,
+        "status": 200,
+        "error": "",
+        "content_type": "audio/mpeg",
+        "codec": "MP3",
+        "bitrate": 128,
+        "icy": true,
+        "icy_name": "RadioCaster Stream",
+        "final_url": "https://radio02.ferozo.com/proxy/ra02001326?mp=/stream",
+        "elapsed_ms": 959,
+        "checked_url": "https://radio02.ferozo.com/proxy/ra02001326?mp=/stream"
+      },
+      "verified": true,
+      "resolved_url": "https://radio02.ferozo.com/proxy/ra02001326?mp=/stream"
+    },
+    {
+      "name": "Eco Medios 1220 AM",
+      "stream": "https://stream.zeno.fm/uyd6h9w162quv",
+      "image": "https://ecomedios.com/wp-content/uploads/2024/02/cropped-Ecomedios-rojo-apaisado-web.png",
+      "city": "",
+      "province": "Buenos Aires",
+      "raw_province": "Buenos Aires",
+      "province_dir": "buenosaires",
+      "categories": [
+        "noticias",
+        "musica"
+      ],
+      "web": "https://ecomedios.com/",
+      "source": "radio-browser",
+      "sources": [
+        "radio-browser",
+        "gist-mammoli"
+      ],
+      "source_id": "c7cf510d-75a3-4aea-bf94-93a534a13853",
+      "clicks": 0,
+      "votes": 0,
+      "verification": {
+        "ok": true,
+        "status": 200,
+        "error": "",
+        "content_type": "audio/mpeg",
+        "codec": "MP3",
+        "bitrate": 128,
+        "icy": true,
+        "icy_name": "ECO Medios AM 1220",
+        "final_url": "https://stream-290.surfernetwork.com/uyd6h9w162quv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ1eWQ2aDl3MTYycXV2IiwiaG9zdCI6InN0cmVhbS0yOTAuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6Im8wMlF6TV9UUUQtWHNWTjZwNnp0VmciLCJpYXQiOjE3OTgyNTM2MjMsImV4cCI6MTc5ODI1MzY4M30.PM1nSS7za5vnHiB5hid0MGs3asrEWHU4rqKlfwOA6Do",
+        "elapsed_ms": 205,
+        "checked_url": "https://stream.zeno.fm/uyd6h9w162quv"
+      },
+      "verified": true,
+      "resolved_url": "https://stream.zeno.fm/uyd6h9w162quv"
+    },
+    {
+      "name": "Elite FM 101.5",
+      "stream": "https://radios.solumedia.com/6314/stream",
+      "image": "https://www.elitefm.com.ar/img/ausp/guia_pagina_radio.jpg",
+      "city": "",
+      "province": "Córdoba",
+      "raw_province": "Córdoba",
+      "province_dir": "cordoba",
+      "categories": [
+        "musica"
+      ],
+      "web": "https://www.elitefm.com.ar/",
+      "source": "radio-browser",
+      "sources": [
+        "radio-browser",
+        "gist-mammoli",
+        "myradioenvivo"
+      ],
+      "source_id": "6e1d7173-03c4-4fb0-a211-4541859f4cb4",
+      "clicks": 0,
+      "votes": 0,
+      "verification": {
+        "ok": true,
+        "status": 200,
+        "error": "",
+        "content_type": "audio/aacp",
+        "codec": "AAC",
+        "bitrate": 32,
+        "icy": true,
+        "icy_name": "LRT809 Elite FM 101.5 General Cabrera",
+        "final_url": "https://radios.solumedia.com/6314/stream",
+        "elapsed_ms": 167,
+        "checked_url": "https://radios.solumedia.com/6314/stream"
+      },
+      "verified": true,
+      "resolved_url": "https://radios.solumedia.com/6314/stream"
+    },
+    {
+      "name": "FM Córdoba",
+      "stream": "https://liveradio.mediainbox.net/fmcordoba.mp3",
+      "image": "https://myradioenvivo.ar/public/uploads/radio_img/cadena-3/list_45.jpg",
+      "city": "",
+      "province": "Córdoba",
+      "raw_province": "Córdoba",
+      "province_dir": "cordoba",
+      "categories": [
+        "noticias",
+        "comunidad"
+      ],
+      "web": "https://www.fmcordoba.com/",
+      "source": "radio-browser",
+      "sources": [
+        "radio-browser",
+        "gist-mammoli",
+        "myradioenvivo"
+      ],
+      "source_id": "60ef0cf9-59d2-4cd9-a846-8c4703bcbb77",
+      "clicks": 0,
+      "votes": 0,
+      "verification": {
+        "ok": true,
+        "status": 200,
+        "error": "",
+        "content_type": "audio/mpeg",
+        "codec": "MP3",
+        "bitrate": null,
+        "icy": false,
+        "icy_name": "",
+        "final_url": "https://liveradio.mediainbox.net/cadena3/fmcordoba.mp3?sid=ec8da2a1-14ca-45d4-9b8b-2d39086cf1ab",
+        "elapsed_ms": 292,
+        "checked_url": "https://liveradio.mediainbox.net/fmcordoba.mp3"
+      },
+      "verified": true,
+      "resolved_url": "https://liveradio.mediainbox.net/fmcordoba.mp3"
+    },
+    {
+      "name": "FM En Tránsito 93.9",
+      "stream": "https://direct-ar1.cdnrad.com:9443/listen/fmentransito",
+      "image": "https://comunicacionsocial.org.ar/wp-content/uploads/2015/08/cropped-logoCoop-180x180.jpg",
+      "city": "",
+      "province": "Buenos Aires",
+      "raw_province": "Buenos Aires",
+      "province_dir": "buenosaires",
+      "categories": [
+        "comunidad"
+      ],
+      "web": "https://comunicacionsocial.org.ar/",
+      "source": "radio-browser",
+      "sources": [
+        "radio-browser"
+      ],
+      "source_id": "aff9810f-f490-41e1-ad01-a35874c3054c",
+      "clicks": 0,
+      "votes": 0,
+      "verification": {
+        "ok": true,
+        "status": 200,
+        "error": "",
+        "content_type": "audio/aac",
+        "codec": "AAC",
+        "bitrate": 128,
+        "icy": true,
+        "icy_name": "FM En TrÃ¡nsito",
+        "final_url": "https://direct-ar1.cdnrad.com:9443/listen/fmentransito",
+        "elapsed_ms": 756,
+        "checked_url": "https://direct-ar1.cdnrad.com:9443/listen/fmentransito"
+      },
+      "verified": true,
+      "resolved_url": "https://direct-ar1.cdnrad.com:9443/listen/fmentransito"
+    },
+    {
+      "name": "FM Estudio Playa Pinamar 98.1",
+      "stream": "https://radios.solumedia.com:8998/stream",
+      "image": "https://fmestudioplaya.com.ar/icons/icon@192.png?v1",
+      "city": "",
+      "province": "Buenos Aires",
+      "raw_province": "Buenos Aires",
+      "province_dir": "buenosaires",
+      "categories": [
+        "musica",
+        "noticias"
+      ],
+      "web": "https://fmestudioplaya.com.ar/",
+      "source": "radio-browser",
+      "sources": [
+        "radio-browser",
+        "gist-mammoli"
+      ],
+      "source_id": "ebf06794-3e49-449f-b402-011900fe1572",
+      "clicks": 0,
+      "votes": 0,
+      "verification": {
+        "ok": true,
+        "status": 200,
+        "error": "",
+        "content_type": "audio/mpeg",
+        "codec": "MP3",
+        "bitrate": 192,
+        "icy": true,
+        "icy_name": "ESTUDIO PLAYA - BY SOLUMEDIA.COM.AR",
+        "final_url": "https://radios.solumedia.com:8998/stream",
+        "elapsed_ms": 127,
+        "checked_url": "https://radios.solumedia.com:8998/stream"
+      },
+      "verified": true,
+      "resolved_url": "https://radios.solumedia.com:8998/stream"
+    },
+    {
+      "name": "La 106.1 FM",
+      "stream": "https://streamconex.com:2000/stream/La106",
+      "image": "https://static-media.streema.com/media/cache/b6/4f/b64fcd4654491afe7aad5e1ff8b8ab45.gif",
+      "city": "",
+      "province": "Buenos Aires",
+      "raw_province": "Buenos Aires",
+      "province_dir": "buenosaires",
+      "categories": [
+        "musica"
+      ],
+      "web": "https://www.la106.com/",
+      "source": "radio-browser",
+      "sources": [
+        "radio-browser",
+        "gist-mammoli"
+      ],
+      "source_id": "242061a4-1fdd-430f-8ee8-9be3bbc62f69",
+      "clicks": 0,
+      "votes": 0,
+      "verification": {
+        "ok": true,
+        "status": 200,
+        "error": "",
+        "content_type": "audio/mpeg",
+        "codec": "MP3",
+        "bitrate": 128,
+        "icy": true,
+        "icy_name": "La 106.1 FM",
+        "final_url": "https://streamconex.com:2000/stream/La106",
+        "elapsed_ms": 257,
+        "checked_url": "https://streamconex.com:2000/stream/La106"
+      },
+      "verified": true,
+      "resolved_url": "https://streamconex.com:2000/stream/La106"
+    },
+    {
+      "name": "La Radio A 105.7",
+      "stream": "https://masservidor.net:7180/;",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSp02sBeZ4jlbTGGP4IDhNeRl-Y2MLlORmiUw&s",
+      "city": "",
+      "province": "Mendoza",
+      "raw_province": "Mendoza",
+      "province_dir": "mendoza",
+      "categories": [
+        "musica"
+      ],
+      "web": "https://laradioa.com/",
+      "source": "radio-browser",
+      "sources": [
+        "radio-browser",
+        "gist-mammoli"
+      ],
+      "source_id": "41084b4e-ec96-4a68-bc4f-4e1214deabed",
+      "clicks": 0,
+      "votes": 0,
+      "verification": {
+        "ok": true,
+        "status": 200,
+        "error": "",
+        "content_type": "audio/aacp",
+        "codec": "AAC",
+        "bitrate": 96,
+        "icy": true,
+        "icy_name": "RadioCaster Stream",
+        "final_url": "https://masservidor.net:7180/;",
+        "elapsed_ms": 644,
+        "checked_url": "https://masservidor.net:7180/;"
+      },
+      "verified": true,
+      "resolved_url": "https://masservidor.net:7180/;"
+    },
+    {
+      "name": "La Rocka XXI",
+      "stream": "https://audiopanel.com.ar:8040/radio.aac",
+      "image": "https://d371i8ihhgym7w.cloudfront.net/17986379.png",
+      "city": "",
+      "province": "Buenos Aires",
+      "raw_province": "Buenos Aires",
+      "province_dir": "buenosaires",
+      "categories": [
+        "musica"
+      ],
+      "web": "https://radioarg.net/la-rocka-xxi",
+      "source": "radio-browser",
+      "sources": [
+        "radio-browser"
+      ],
+      "source_id": "be4ba3aa-f3d7-4973-aa30-33900943919a",
+      "clicks": 0,
+      "votes": 0,
+      "verification": {
+        "ok": true,
+        "status": 200,
+        "error": "",
+        "content_type": "audio/aac",
+        "codec": "AAC",
+        "bitrate": 64,
+        "icy": true,
+        "icy_name": "PowerPlay Radio",
+        "final_url": "https://audiopanel.com.ar:8040/radio.aac",
+        "elapsed_ms": 613,
+        "checked_url": "https://audiopanel.com.ar:8040/radio.aac"
+      },
+      "verified": true,
+      "resolved_url": "https://audiopanel.com.ar:8040/radio.aac"
+    },
+    {
+      "name": "Radio 3 Andina AM 1200",
+      "stream": "https://radio01.ferozo.com/proxy/ra01000982?mp=/stream",
+      "image": "https://radio3cadenapatagonia.com.ar/wp-content/uploads/2023/02/LOGO-R3-1.png",
+      "city": "",
+      "province": "Chubut",
+      "raw_province": "Chubut",
+      "province_dir": "chubut",
+      "categories": [
+        "deportes",
+        "musica",
+        "noticias"
+      ],
+      "web": "https://radio3cadenapatagonia.com.ar/",
+      "source": "radio-browser",
+      "sources": [
+        "radio-browser",
+        "gist-mammoli"
+      ],
+      "source_id": "e60ba99d-0d2c-4c11-9f49-6eac40490016",
+      "clicks": 0,
+      "votes": 0,
+      "verification": {
+        "ok": true,
+        "status": 200,
+        "error": "",
+        "content_type": "audio/mpeg",
+        "codec": "MP3",
+        "bitrate": 32,
+        "icy": true,
+        "icy_name": "No Name",
+        "final_url": "https://radio01.ferozo.com/proxy/ra01000982?mp=/stream",
+        "elapsed_ms": 1040,
+        "checked_url": "https://radio01.ferozo.com/proxy/ra01000982?mp=/stream"
+      },
+      "verified": true,
+      "resolved_url": "https://radio01.ferozo.com/proxy/ra01000982?mp=/stream"
+    },
+    {
+      "name": "Radio LED (LED.FM)",
+      "stream": "https://live-ar1.cdnrad.com/hls/radio-1797/live.m3u8",
+      "image": "https://led.fm/templates/ja_magz_ii/favicon.ico",
+      "city": "CABA",
+      "province": "Buenos Aires",
+      "raw_province": "Ciudad Autónoma de Buenos Aires",
+      "province_dir": "caba",
+      "categories": [
+        "noticias",
+        "comunidad"
+      ],
+      "web": "https://led.fm/",
+      "source": "radio-browser",
+      "sources": [
+        "radio-browser"
+      ],
+      "source_id": "f95d62a4-e4f0-49d2-b715-fa4abadfb229",
+      "clicks": 0,
+      "votes": 0,
+      "verification": {
+        "ok": true,
+        "status": 200,
+        "error": "",
+        "content_type": "application/vnd.apple.mpegurl",
+        "codec": "HLS",
+        "bitrate": null,
+        "icy": false,
+        "icy_name": "",
+        "final_url": "https://live-ar1.cdnrad.com/hls/radio-1797/live.m3u8",
+        "elapsed_ms": 552,
+        "checked_url": "https://live-ar1.cdnrad.com/hls/radio-1797/live.m3u8"
+      },
+      "verified": true,
+      "resolved_url": "https://live-ar1.cdnrad.com/hls/radio-1797/live.m3u8"
+    },
+    {
+      "name": "Vale 97.1",
+      "stream": "http://vale.stweb.tv:1935/vale/live/playlist.m3u8",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Vale975.png/225px-Vale975.png",
+      "city": "",
+      "province": "Buenos Aires",
+      "raw_province": "Buenos Aires",
+      "province_dir": "buenosaires",
+      "categories": [
+        "musica"
+      ],
+      "web": "https://www.minutouno.com/radio-vale",
+      "source": "radio-browser",
+      "sources": [
+        "radio-browser",
+        "gist-mammoli"
+      ],
+      "source_id": "934227d3-8f39-42c7-843b-8b923f2f9f9c",
+      "clicks": 21,
+      "votes": 8,
+      "verification": {
+        "ok": true,
+        "status": 200,
+        "error": "",
+        "content_type": "application/vnd.apple.mpegurl",
+        "codec": "HLS",
+        "bitrate": null,
+        "icy": false,
+        "icy_name": "",
+        "final_url": "http://vale.stweb.tv:1935/vale/live/playlist.m3u8",
+        "elapsed_ms": 53,
+        "checked_url": "http://vale.stweb.tv:1935/vale/live/playlist.m3u8"
+      },
+      "verified": true,
+      "resolved_url": "http://vale.stweb.tv:1935/vale/live/playlist.m3u8"
+    },
+    {
+      "name": "Alegría FM 99.7",
+      "stream": "http://radio.solumedia.com.ar:8004/;",
+      "image": "https://cadenaalegria.com.ar///favicon.ico",
+      "city": "",
+      "province": "Córdoba",
+      "raw_province": "Córdoba",
+      "province_dir": "cordoba",
+      "categories": [
+        "tropical",
+        "musica"
+      ],
+      "web": "https://cadenaalegria.com.ar/",
+      "source": "radio-browser",
+      "sources": [
+        "radio-browser",
+        "gist-mammoli"
+      ],
+      "source_id": "c09fabdc-0f38-45a2-a50c-07187343dd07",
+      "clicks": 7,
+      "votes": 0,
+      "verification": {
+        "ok": true,
+        "status": 200,
+        "error": "",
+        "content_type": "audio/mpeg",
+        "codec": "MP3",
+        "bitrate": 128,
+        "icy": true,
+        "icy_name": "cadena alegria",
+        "final_url": "http://radio.solumedia.com.ar:8004/;",
+        "elapsed_ms": 207,
+        "checked_url": "http://radio.solumedia.com.ar:8004/;"
+      },
+      "verified": true,
+      "resolved_url": "http://radio.solumedia.com.ar:8004/;"
+    },
+    {
+      "name": "Radio Nacional Córdoba",
+      "stream": "http://sa.mp3.icecast.magma.edge-access.net:7200/sc_rad7",
+      "image": "https://external-content.duckduckgo.com/ip3/www.radionacional.com.ar.ico",
+      "city": "",
+      "province": "Córdoba",
+      "raw_province": "Córdoba",
+      "province_dir": "cordoba",
+      "categories": [
+        "noticias"
+      ],
+      "web": "https://www.radionacional.com.ar/category/lra-7-cordoba/",
+      "source": "radio-browser",
+      "sources": [
+        "radio-browser",
+        "gist-mammoli"
+      ],
+      "source_id": "a7c8c27a-e1a2-485f-a723-2f1161359dcd",
+      "clicks": 4,
+      "votes": 0,
+      "verification": {
+        "ok": true,
+        "status": 200,
+        "error": "",
+        "content_type": "audio/mpeg",
+        "codec": "MP3",
+        "bitrate": 140,
+        "icy": true,
+        "icy_name": "LRA7 Cordoba AM 750",
+        "final_url": "http://sa.mp3.icecast.magma.edge-access.net:7200/sc_rad7",
+        "elapsed_ms": 420,
+        "checked_url": "http://sa.mp3.icecast.magma.edge-access.net:7200/sc_rad7"
+      },
+      "verified": true,
+      "resolved_url": "http://sa.mp3.icecast.magma.edge-access.net:7200/sc_rad7"
+    },
+    {
+      "name": "Plus 93.1 FM",
+      "stream": "http://fmplus.radio.rosario3.com:8006/fmplus",
+      "image": "https://www.rosario3.com/__export/1559748440188/sites/rosario3/arte/v2/favicon.ico",
+      "city": "",
+      "province": "Santa Fe",
+      "raw_province": "Santa Fe",
+      "province_dir": "santafe",
+      "categories": [
+        "musica"
+      ],
+      "web": "https://www.rosario3.com/",
+      "source": "radio-browser",
+      "sources": [
+        "radio-browser",
+        "gist-mammoli"
+      ],
+      "source_id": "17520f6a-159f-11e8-ae97-52543be04c81",
+      "clicks": 3,
+      "votes": 0,
+      "verification": {
+        "ok": true,
+        "status": 200,
+        "error": "",
+        "content_type": "audio/aacp",
+        "codec": "AAC",
+        "bitrate": 64,
+        "icy": true,
+        "icy_name": "Frecuencia Plus",
+        "final_url": "http://fmplus.radio.rosario3.com:8006/fmplus",
+        "elapsed_ms": 99,
+        "checked_url": "http://fmplus.radio.rosario3.com:8006/fmplus"
+      },
+      "verified": true,
+      "resolved_url": "http://fmplus.radio.rosario3.com:8006/fmplus"
+    },
+    {
+      "name": "Concepto FM 95.5 MHz",
+      "stream": "http://radios.solumedia.com:6002/stream",
+      "image": "https://www.conceptofm.com.ar/nuevaweb/wp-content/uploads/2022/06/logo.png",
+      "city": "CABA",
+      "province": "Buenos Aires",
+      "raw_province": "Ciudad Autónoma de Buenos Aires",
+      "province_dir": "caba",
+      "categories": [
+        "noticias"
+      ],
+      "web": "http://www.conceptofm.com.ar/",
+      "source": "radio-browser",
+      "sources": [
+        "radio-browser",
+        "gist-mammoli"
+      ],
+      "source_id": "654a44a7-bd61-45a0-a415-3f8aae0b749f",
+      "clicks": 2,
+      "votes": 0,
+      "verification": {
+        "ok": true,
+        "status": 200,
+        "error": "",
+        "content_type": "audio/mpeg",
+        "codec": "MP3",
+        "bitrate": 64,
+        "icy": true,
+        "icy_name": "Concepto FM",
+        "final_url": "http://radios.solumedia.com:6002/stream",
+        "elapsed_ms": 76,
+        "checked_url": "http://radios.solumedia.com:6002/stream"
+      },
+      "verified": true,
+      "resolved_url": "http://radios.solumedia.com:6002/stream"
+    },
+    {
+      "name": "M90 Vintage FM 94.1 Rosario",
+      "stream": "http://23.111.184.195:8020/mileniumrosario.mp3",
+      "image": "https://i.imgur.com/4BsVZXv.jpeg",
+      "city": "",
+      "province": "Santa Fe",
+      "raw_province": "Santa Fe",
+      "province_dir": "santafe",
+      "categories": [
+        "musica"
+      ],
+      "web": "https://www.m90radio.com/",
+      "source": "radio-browser",
+      "sources": [
+        "radio-browser",
+        "gist-mammoli"
+      ],
+      "source_id": "33999e0a-018c-49c5-8fc9-fcdfe7e0f81c",
+      "clicks": 2,
+      "votes": 0,
+      "verification": {
+        "ok": true,
+        "status": 200,
+        "error": "",
+        "content_type": "audio/mpeg",
+        "codec": "MP3",
+        "bitrate": 128,
+        "icy": true,
+        "icy_name": "M90Vintage",
+        "final_url": "http://23.111.184.195:8020/mileniumrosario.mp3",
+        "elapsed_ms": 126,
+        "checked_url": "http://23.111.184.195:8020/mileniumrosario.mp3"
+      },
+      "verified": true,
+      "resolved_url": "http://23.111.184.195:8020/mileniumrosario.mp3"
+    },
+    {
+      "name": "radio seis 103.1 FM",
+      "stream": "http://janus.shoutca.st:9149/stream",
+      "image": "https://www.bariloche2000.com/__export/1733951162000/sites/bariloche2000/arte/radio6.png",
+      "city": "",
+      "province": "Río Negro",
+      "raw_province": "Río Negro",
+      "province_dir": "rionegro",
+      "categories": [
+        "deportes",
+        "comunidad",
+        "noticias",
+        "musica"
+      ],
+      "web": "https://www.bariloche2000.com/radio-seis/",
+      "source": "radio-browser",
+      "sources": [
+        "radio-browser",
+        "gist-mammoli"
+      ],
+      "source_id": "a2d2eab6-9dcb-4c42-b817-9287cdbca81e",
+      "clicks": 2,
+      "votes": 0,
+      "verification": {
+        "ok": true,
+        "status": 200,
+        "error": "",
+        "content_type": "audio/mpeg",
+        "codec": "MP3",
+        "bitrate": 96,
+        "icy": true,
+        "icy_name": "Radio 6",
+        "final_url": "http://janus.shoutca.st:9149/stream",
+        "elapsed_ms": 352,
+        "checked_url": "http://janus.shoutca.st:9149/stream"
+      },
+      "verified": true,
+      "resolved_url": "http://janus.shoutca.st:9149/stream"
+    },
+    {
+      "name": "Radio UTN Mendoza",
+      "stream": "http://streaming.fmutn.com.ar:8000/FMUTN",
+      "image": "https://www.fmutn.com.ar/wp-content/uploads/2023/03/LOGO-_FM-UTN_WEB-cuadrado.png",
+      "city": "",
+      "province": "Mendoza",
+      "raw_province": "Mendoza",
+      "province_dir": "mendoza",
+      "categories": [
+        "musica",
+        "comunidad",
+        "noticias"
+      ],
+      "web": "https://www.fmutn.com.ar/",
+      "source": "radio-browser",
+      "sources": [
+        "radio-browser",
+        "gist-mammoli"
+      ],
+      "source_id": "eccafccb-21f5-4a04-8417-ef3a61d42c34",
+      "clicks": 2,
+      "votes": 0,
+      "verification": {
+        "ok": true,
+        "status": 200,
+        "error": "",
+        "content_type": "audio/mpeg",
+        "codec": "MP3",
+        "bitrate": 128,
+        "icy": true,
+        "icy_name": "Radio UTN 94.5 Mendoza",
+        "final_url": "http://streaming.fmutn.com.ar:8000/FMUTN",
+        "elapsed_ms": 1086,
+        "checked_url": "http://streaming.fmutn.com.ar:8000/FMUTN"
+      },
+      "verified": true,
+      "resolved_url": "http://streaming.fmutn.com.ar:8000/FMUTN"
+    },
+    {
+      "name": "90 Radio (FM 90.1)",
+      "stream": "http://sonicpanel.hostradios.com:8108/;",
+      "image": "https://www.noventaradio.com/assets/img/logo.png",
+      "city": "",
+      "province": "Córdoba",
+      "raw_province": "Córdoba",
+      "province_dir": "cordoba",
+      "categories": [
+        "musica"
+      ],
+      "web": "https://www.noventaradio.com/",
+      "source": "radio-browser",
+      "sources": [
+        "radio-browser",
+        "gist-mammoli"
+      ],
+      "source_id": "80ff4af6-f06b-46f6-acd2-d7186d5ca8c0",
+      "clicks": 0,
+      "votes": 0,
+      "verification": {
+        "ok": true,
+        "status": 200,
+        "error": "",
+        "content_type": "audio/aacp",
+        "codec": "AAC",
+        "bitrate": 64,
+        "icy": true,
+        "icy_name": "90radio",
+        "final_url": "http://sonicpanel.hostradios.com:8108/;",
+        "elapsed_ms": 300,
+        "checked_url": "http://sonicpanel.hostradios.com:8108/;"
+      },
+      "verified": true,
+      "resolved_url": "http://sonicpanel.hostradios.com:8108/;"
+    },
+    {
+      "name": "FM Universidad 107.5 UNLP",
+      "stream": "http://163.10.186.71:8001/broadwavehigh.mp3",
+      "image": "https://www.radiouniversidad.unlp.edu.ar/favicon.ico",
+      "city": "",
+      "province": "Buenos Aires",
+      "raw_province": "Buenos Aires",
+      "province_dir": "buenosaires",
+      "categories": [
+        "musica"
+      ],
+      "web": "https://www.radiouniversidad.unlp.edu.ar/",
+      "source": "radio-browser",
+      "sources": [
+        "radio-browser",
+        "gist-mammoli"
+      ],
+      "source_id": "81c46d57-82c6-4802-874c-1bd7b7b10ac9",
+      "clicks": 0,
+      "votes": 0,
+      "verification": {
+        "ok": true,
+        "status": 200,
+        "error": "",
+        "content_type": "audio/mpeg",
+        "codec": "MP3",
+        "bitrate": 128,
+        "icy": true,
+        "icy_name": "no name",
+        "final_url": "http://163.10.186.71:8001/broadwavehigh.mp3",
+        "elapsed_ms": 397,
+        "checked_url": "http://163.10.186.71:8001/broadwavehigh.mp3"
+      },
+      "verified": true,
+      "resolved_url": "http://163.10.186.71:8001/broadwavehigh.mp3"
+    },
+    {
+      "name": "M90 89.9 FM",
+      "stream": "http://23.111.184.195:8030/m90.mp3",
+      "image": "https://cdn-radiotime-logos.tunein.com/s185502d.png",
+      "city": "",
+      "province": "Santa Fe",
+      "raw_province": "Santa Fe",
+      "province_dir": "santafe",
+      "categories": [
+        "musica"
+      ],
+      "web": "http://m90radio.com/",
+      "source": "radio-browser",
+      "sources": [
+        "radio-browser",
+        "gist-mammoli"
+      ],
+      "source_id": "653a89fe-159d-11e8-ae97-52543be04c81",
+      "clicks": 0,
+      "votes": 0,
+      "verification": {
+        "ok": true,
+        "status": 200,
+        "error": "",
+        "content_type": "audio/mpeg",
+        "codec": "MP3",
+        "bitrate": 128,
+        "icy": true,
+        "icy_name": "M90Radio 899",
+        "final_url": "http://23.111.184.195:8030/m90.mp3",
+        "elapsed_ms": 209,
+        "checked_url": "http://23.111.184.195:8030/m90.mp3"
+      },
+      "verified": true,
+      "resolved_url": "http://23.111.184.195:8030/m90.mp3"
+    },
+    {
+      "name": "Mision 2000",
+      "stream": "http://genexservicios.com:8282/",
+      "image": "https://es.streema.com/_ipx/f_avif,webp&q_80&s_80x80/https://static-media.streema.com/media/cache/b9/e6/b9e6df13eece74df37f91fe2b793754b.jpg",
+      "city": "",
+      "province": "Buenos Aires",
+      "raw_province": "Buenos Aires",
+      "province_dir": "buenosaires",
+      "categories": [
+        "religion"
+      ],
+      "web": "https://fmmision2000.com/",
+      "source": "radio-browser",
+      "sources": [
+        "radio-browser"
+      ],
+      "source_id": "39f52a38-45e3-4f04-9f05-de62368b0b32",
+      "clicks": 0,
+      "votes": 0,
+      "verification": {
+        "ok": true,
+        "status": 200,
+        "error": "",
+        "content_type": "audio/aacp",
+        "codec": "AAC",
+        "bitrate": 32,
+        "icy": true,
+        "icy_name": "No Name",
+        "final_url": "http://genexservicios.com:8282/",
+        "elapsed_ms": 407,
+        "checked_url": "http://genexservicios.com:8282/"
+      },
+      "verified": true,
+      "resolved_url": "http://genexservicios.com:8282/"
+    },
+    {
+      "name": "Radio Disney",
+      "stream": "https://playerservices.streamtheworld.com/api/livestream-redirect/DISNEY_ARG_BAAAC.aac",
+      "image": "https://ar.radiodisney.com/favicon.ico",
+      "city": "",
+      "province": "Buenos Aires",
+      "raw_province": "Buenos Aires",
+      "province_dir": "buenosaires",
+      "categories": [
+        "musica"
+      ],
+      "web": "https://ar.radiodisney.com/",
+      "source": "radio-browser",
+      "sources": [
+        "radio-browser",
+        "gist-mammoli"
+      ],
+      "source_id": "5e56863d-b865-4803-a957-761877f686e2",
+      "clicks": 63,
+      "votes": 2,
+      "possible_duplicate": "nombre similar a «Disnep FM 94.3» en caba (AMBA)",
+      "verification": {
+        "ok": true,
+        "status": 200,
+        "error": "",
+        "content_type": "audio/aacp",
+        "codec": "AAC",
+        "bitrate": 128,
+        "icy": true,
+        "icy_name": "DISNEY_ARG_BA",
+        "final_url": "https://24373.live.streamtheworld.com:443/DISNEY_ARG_BAAAC.aac",
+        "elapsed_ms": 1372,
+        "checked_url": "https://playerservices.streamtheworld.com/api/livestream-redirect/DISNEY_ARG_BAAAC.aac"
+      },
+      "verified": true,
+      "resolved_url": "https://playerservices.streamtheworld.com/api/livestream-redirect/DISNEY_ARG_BAAAC.aac"
+    },
+    {
+      "name": "La 100 Clásicos",
+      "stream": "https://27323.live.streamtheworld.com/FCLASICOS_56AAC.aac?",
+      "image": "https://cloudfront-arc.cienradios.com/la100/favicons/android-icon-192x192.png",
+      "city": "CABA",
+      "province": "Buenos Aires",
+      "raw_province": "Ciudad Autónoma de Buenos Aires",
+      "province_dir": "caba",
+      "categories": [
+        "musica"
+      ],
+      "web": "https://la100.cienradios.com/player/la100-4-clasicos/",
+      "source": "radio-browser",
+      "sources": [
+        "radio-browser",
+        "gist-mammoli"
+      ],
+      "source_id": "2fe423fd-39cd-49ff-a07c-6f757c89c3c4",
+      "clicks": 51,
+      "votes": 4,
+      "possible_duplicate": "nombre similar a «La 100 Clasicos 80/90 FM 99.9» en caba",
+      "verification": {
+        "ok": true,
+        "status": 200,
+        "error": "",
+        "content_type": "audio/aacp",
+        "codec": "AAC",
+        "bitrate": 64,
+        "icy": true,
+        "icy_name": "La100 Oldies",
+        "final_url": "https://27323.live.streamtheworld.com/FCLASICOS_56AAC.aac?",
+        "elapsed_ms": 1333,
+        "checked_url": "https://27323.live.streamtheworld.com/FCLASICOS_56AAC.aac?"
+      },
+      "verified": true,
+      "resolved_url": "https://27323.live.streamtheworld.com/FCLASICOS_56AAC.aac?"
+    },
+    {
+      "name": "Metro 95.1",
+      "stream": "https://playerservices.streamtheworld.com/api/livestream-redirect/METRO.mp3",
+      "image": "https://cdn-profiles.tunein.com/s25987/images/logog.jpg",
+      "city": "",
+      "province": "Buenos Aires",
+      "raw_province": "Buenos Aires",
+      "province_dir": "buenosaires",
+      "categories": [
+        "musica"
+      ],
+      "web": "https://www.metro951.com/",
+      "source": "radio-browser",
+      "sources": [
+        "radio-browser",
+        "gist-mammoli",
+        "myradioenvivo"
+      ],
+      "source_id": "4ff249e9-131b-4fae-88f0-d93c744240ee",
+      "clicks": 50,
+      "votes": 2,
+      "possible_duplicate": "nombre similar a «Metro FM 95.1» en caba (AMBA)",
+      "verification": {
+        "ok": true,
+        "status": 200,
+        "error": "",
+        "content_type": "audio/mpeg",
+        "codec": "MP3",
+        "bitrate": 96,
+        "icy": true,
+        "icy_name": "METRO",
+        "final_url": "https://27423.live.streamtheworld.com:443/METRO.mp3",
+        "elapsed_ms": 1534,
+        "checked_url": "https://playerservices.streamtheworld.com/api/livestream-redirect/METRO.mp3"
+      },
+      "verified": true,
+      "resolved_url": "https://playerservices.streamtheworld.com/api/livestream-redirect/METRO.mp3"
+    },
+    {
+      "name": "El Destape Radio",
+      "stream": "https://live-ar1.cdnrad.com/hls/radio-2123/live.m3u8",
+      "image": "https://www.google.com/s2/favicons?sz=256&domain_url=https%3A%2F%2Fwww.eldestapeweb.com%2Feldestaperadio",
+      "city": "CABA",
+      "province": "Buenos Aires",
+      "raw_province": "Ciudad Autónoma de Buenos Aires",
+      "province_dir": "caba",
+      "categories": [
+        "noticias"
+      ],
+      "web": "https://www.eldestapeweb.com/eldestaperadio",
+      "source": "radio-browser",
+      "sources": [
+        "radio-browser",
+        "myradioenvivo"
+      ],
+      "source_id": "cc30da91-69ca-4fe6-b397-03382d4a692c",
+      "clicks": 29,
+      "votes": 8,
+      "possible_duplicate": "nombre similar a «El Destape Radio FM 107.3» en caba",
+      "verification": {
+        "ok": true,
+        "status": 200,
+        "error": "",
+        "content_type": "application/vnd.apple.mpegurl",
+        "codec": "HLS",
+        "bitrate": null,
+        "icy": false,
+        "icy_name": "",
+        "final_url": "https://live-ar1.cdnrad.com/hls/radio-2123/live.m3u8",
+        "elapsed_ms": 200,
+        "checked_url": "https://live-ar1.cdnrad.com/hls/radio-2123/live.m3u8"
+      },
+      "verified": true,
+      "resolved_url": "https://live-ar1.cdnrad.com/hls/radio-2123/live.m3u8"
+    },
+    {
+      "name": "La Popu",
+      "stream": "https://liveradio.mediainbox.net/popular.mp3",
+      "image": "https://www.lapopu.com.ar/img/favicon.png",
+      "city": "",
+      "province": "Córdoba",
+      "raw_province": "Córdoba",
+      "province_dir": "cordoba",
+      "categories": [
+        "tropical",
+        "noticias",
+        "comunidad"
+      ],
+      "web": "https://www.lapopu.com.ar/",
+      "source": "radio-browser",
+      "sources": [
+        "radio-browser",
+        "gist-mammoli",
+        "myradioenvivo"
+      ],
+      "source_id": "47d1e0f9-ce15-4557-a73c-a703b3762d06",
+      "clicks": 24,
+      "votes": 4,
+      "possible_duplicate": "nombre similar a «La Popu FM 92.3» en cordoba",
+      "verification": {
+        "ok": true,
+        "status": 200,
+        "error": "",
+        "content_type": "audio/mpeg",
+        "codec": "MP3",
+        "bitrate": null,
+        "icy": false,
+        "icy_name": "",
+        "final_url": "https://liveradio.mediainbox.net/cadena3/popular.mp3?sid=32bb7f44-7480-4d3e-b6e1-9c49408b53c7",
+        "elapsed_ms": 297,
+        "checked_url": "https://liveradio.mediainbox.net/popular.mp3"
+      },
+      "verified": true,
+      "resolved_url": "https://liveradio.mediainbox.net/popular.mp3"
+    },
+    {
+      "name": "ROCK & METAL",
+      "stream": "https://cesarradio.realserver.es/listen/rock_y_metal/radio.mp3",
+      "image": "https://i.pinimg.com/736x/cd/fa/41/cdfa4183ecd08577e20eb2932617a414.jpg",
+      "city": "",
+      "province": "Misiones",
+      "raw_province": "Misiones",
+      "province_dir": "misiones",
+      "categories": [
+        "musica"
+      ],
+      "web": "https://rock-metal-web.vercel.app/",
+      "source": "radio-browser",
+      "sources": [
+        "radio-browser"
+      ],
+      "source_id": "f4df535d-d65b-46ad-8498-df5b56a011c7",
+      "clicks": 17,
+      "votes": 1,
+      "possible_duplicate": "nombre similar a «Rock & Metal Online» en misiones",
+      "verification": {
+        "ok": true,
+        "status": 200,
+        "error": "",
+        "content_type": "audio/mpeg",
+        "codec": "MP3",
+        "bitrate": 128,
+        "icy": true,
+        "icy_name": "ROCK & METAL",
+        "final_url": "https://cesarradio.realserver.es/listen/rock_y_metal/radio.mp3",
+        "elapsed_ms": 612,
+        "checked_url": "https://cesarradio.realserver.es/listen/rock_y_metal/radio.mp3"
+      },
+      "verified": true,
+      "resolved_url": "https://cesarradio.realserver.es/listen/rock_y_metal/radio.mp3"
+    },
+    {
+      "name": "Radio Recuerdos FM 106.7",
+      "stream": "https://streaming7.locucionar.com:26112/stream",
+      "image": "https://www.radiorecuerdosjujuy.com/images/logo.png",
+      "city": "",
+      "province": "Jujuy",
+      "raw_province": "Jujuy",
+      "province_dir": "jujuy",
+      "categories": [
+        "musica"
+      ],
+      "web": "https://www.radiorecuerdosjujuy.com/",
+      "source": "radio-browser",
+      "sources": [
+        "radio-browser"
+      ],
+      "source_id": "6216a417-161d-4beb-b8bd-56afbd6c8232",
+      "clicks": 4,
+      "votes": 1,
+      "possible_duplicate": "nombre similar a «Recuerdos FM 106.7» en jujuy",
+      "verification": {
+        "ok": true,
+        "status": 200,
+        "error": "",
+        "content_type": "audio/aac",
+        "codec": "AAC",
+        "bitrate": 32,
+        "icy": true,
+        "icy_name": "Orban Opticodec-PC Encoder",
+        "final_url": "https://streaming7.locucionar.com:26112/stream",
+        "elapsed_ms": 614,
+        "checked_url": "https://streaming7.locucionar.com:26112/stream"
+      },
+      "verified": true,
+      "resolved_url": "https://streaming7.locucionar.com:26112/stream"
+    },
+    {
+      "name": "LVDIEZ",
+      "stream": "https://streamserver-2.xyz:8000/radio.aac",
+      "image": "https://imgs.search.brave.com/IwYzpypQLPDKuhsOUo3lsisNinD2ZWZHfF1mqfl3Cis/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9jZG4t/cHJvZmlsZXMudHVu/ZWluLmNvbS9zODQ5/ODcvaW1hZ2VzL2xv/Z29kLnBuZz90PTYz/ODQ3OTIxNzIyMDAw/MDAwMA",
+      "city": "",
+      "province": "Mendoza",
+      "raw_province": "Mendoza",
+      "province_dir": "mendoza",
+      "categories": [
+        "musica"
+      ],
+      "web": "https://lvdiez.com.ar/",
+      "source": "radio-browser",
+      "sources": [
+        "radio-browser",
+        "gist-mammoli"
+      ],
+      "source_id": "e54cdb58-24c6-43b2-bd7c-37624fe2b3f3",
+      "clicks": 1,
+      "votes": 0,
+      "possible_duplicate": "nombre similar a «LVDiez 720 AM» en mendoza",
+      "verification": {
+        "ok": true,
+        "status": 200,
+        "error": "",
+        "content_type": "audio/aac",
+        "codec": "AAC",
+        "bitrate": 64,
+        "icy": true,
+        "icy_name": "LVDIEZ",
+        "final_url": "https://streamserver-2.xyz:8000/radio.aac",
+        "elapsed_ms": 250,
+        "checked_url": "https://streamserver-2.xyz:8000/radio.aac"
+      },
+      "verified": true,
+      "resolved_url": "https://streamserver-2.xyz:8000/radio.aac"
+    },
+    {
+      "name": "Oro Verde Radio 103.3 FM",
+      "stream": "https://stm1.voxhd.com.br:11096/stream",
+      "image": "https://oro-verde-radio.oroverderadio.chatgpt.site/icon-512.png",
+      "city": "",
+      "province": "Entre Ríos",
+      "raw_province": "Entre Ríos",
+      "province_dir": "entrerios",
+      "categories": [
+        "folklore",
+        "noticias",
+        "comunidad"
+      ],
+      "web": "https://www.oroverderadio.com.ar/",
+      "source": "radio-browser",
+      "sources": [
+        "radio-browser"
+      ],
+      "source_id": "a73f0303-fda7-4ea0-8761-8804ff735863",
+      "clicks": 1,
+      "votes": 0,
+      "possible_duplicate": "nombre similar a «Oro Verde Radio» en entrerios",
+      "verification": {
+        "ok": true,
+        "status": 200,
+        "error": "",
+        "content_type": "audio/mpeg",
+        "codec": "MP3",
+        "bitrate": 128,
+        "icy": true,
+        "icy_name": "RadioCaster Stream",
+        "final_url": "https://stm1.voxhd.com.br:11096/stream",
+        "elapsed_ms": 224,
+        "checked_url": "https://stm1.voxhd.com.br:11096/stream"
+      },
+      "verified": true,
+      "resolved_url": "https://stm1.voxhd.com.br:11096/stream"
+    },
+    {
+      "name": "Radio 2 AM 1230",
+      "stream": "https://streaming320tb.locucionar.com/proxy/radio2?mp=/stream",
+      "image": "https://www.rosario3.com/__export/1559661968129/sites/rosario3/arte/v2/r3-logo.svg",
+      "city": "",
+      "province": "Santa Fe",
+      "raw_province": "Santa Fe",
+      "province_dir": "santafe",
+      "categories": [
+        "deportes",
+        "noticias"
+      ],
+      "web": "https://www.rosario3.com/",
+      "source": "radio-browser",
+      "sources": [
+        "radio-browser",
+        "gist-mammoli"
+      ],
+      "source_id": "df219979-09e1-441b-80dd-a00b3c6dfb68",
+      "clicks": 1,
+      "votes": 0,
+      "possible_duplicate": "nombre similar a «Radio 2 AM 1230» en santafe",
+      "verification": {
+        "ok": true,
+        "status": 200,
+        "error": "",
+        "content_type": "audio/aacp",
+        "codec": "AAC",
+        "bitrate": 64,
+        "icy": true,
+        "icy_name": "Radio 2",
+        "final_url": "https://streaming320tb.locucionar.com/proxy/radio2?mp=/stream",
+        "elapsed_ms": 254,
+        "checked_url": "https://streaming320tb.locucionar.com/proxy/radio2?mp=/stream"
+      },
+      "verified": true,
+      "resolved_url": "https://streaming320tb.locucionar.com/proxy/radio2?mp=/stream"
+    }
+  ],
+  "duplicates": [
+    {
+      "name": "Radio Con Vos 89.9",
+      "stream": "https://server1.stweb.tv/rcvos/live/playlist.m3u8",
+      "province_dir": "caba",
+      "province": "Buenos Aires",
+      "sources": [
+        "radio-browser",
+        "gist-mammoli",
+        "myradioenvivo"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "LRA1 Radio Nacional Argentina",
+      "stream": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad1",
+      "province_dir": "caba",
+      "province": "Buenos Aires",
+      "sources": [
+        "radio-browser",
+        "gist-mammoli",
+        "myradioenvivo"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "Fm Cumbiambera",
+      "stream": "https://streaming1.locucionar.com/proxy/fmcumbiambera?mp=/stream",
+      "province_dir": "salta",
+      "province": "Salta",
+      "sources": [
+        "radio-browser",
+        "gist-mammoli"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "Radio Nacional Folklórica FM 98.7",
+      "stream": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad38",
+      "province_dir": "caba",
+      "province": "Buenos Aires",
+      "sources": [
+        "radio-browser",
+        "gist-mammoli",
+        "myradioenvivo"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "La 2x4",
+      "stream": "https://media.radios.ar:9270/",
+      "province_dir": "caba",
+      "province": "Buenos Aires",
+      "sources": [
+        "radio-browser",
+        "gist-mammoli",
+        "myradioenvivo"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "AM 550 LA PRIMERA",
+      "stream": "https://sonic.host-live.com:10851/stream",
+      "province_dir": "neuquen",
+      "province": "Neuquén",
+      "sources": [
+        "radio-browser",
+        "gist-mammoli"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "FM Millenium 106.7",
+      "stream": "https://sonicpanel.hostradios.com/8002/stream",
+      "province_dir": "caba",
+      "province": "Buenos Aires",
+      "sources": [
+        "radio-browser",
+        "gist-mammoli"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "Radio 2 AM 1230 Rosario",
+      "stream": "https://streaming320tb.locucionar.com/proxy/radio2?mp=/stream/1/",
+      "province_dir": "santafe",
+      "province": "Santa Fe",
+      "sources": [
+        "radio-browser"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "Radio UBA 87.9",
+      "stream": "https://radiostreaming.rec.uba.ar:8000/LiveRadioUBA",
+      "province_dir": "caba",
+      "province": "Buenos Aires",
+      "sources": [
+        "radio-browser",
+        "gist-mammoli"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "FM Pueblo Viejo 89.9",
+      "stream": "https://s3.netradiofm.com/p/6042/stream",
+      "province_dir": "rionegro",
+      "province": "Río Negro",
+      "sources": [
+        "radio-browser"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "Radio El Faro",
+      "stream": "https://tolkien.republicahosting.net:2374/live",
+      "province_dir": "mendoza",
+      "province": "Mendoza",
+      "sources": [
+        "radio-browser",
+        "gist-mammoli"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "LU20 Radio Chubut",
+      "stream": "https://streaming1.locucionar.com/proxy/radiochubut?mp=/stream",
+      "province_dir": "chubut",
+      "province": "Chubut",
+      "sources": [
+        "radio-browser",
+        "gist-mammoli",
+        "myradioenvivo"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "Digital FM 102.1",
+      "stream": "https://turadioenvivo.com/proxy/fmdigital/stream",
+      "province_dir": "corrientes",
+      "province": "Corrientes",
+      "sources": [
+        "radio-browser",
+        "gist-mammoli"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "El Destape",
+      "stream": "https://ipanel.instream.audio/8004/stream",
+      "province_dir": "caba",
+      "province": "Buenos Aires",
+      "sources": [
+        "radio-browser",
+        "gist-mammoli"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "Radio Ciudad 88.1",
+      "stream": "http://181.177.20.20:8000/radiociudad",
+      "province_dir": "jujuy",
+      "province": "Jujuy",
+      "sources": [
+        "radio-browser",
+        "gist-mammoli"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "LT15-Radio del litoral",
+      "stream": "https://lt15concordia.radioca.st/stream",
+      "province_dir": "entrerios",
+      "province": "Entre Ríos",
+      "sources": [
+        "radio-browser",
+        "gist-mammoli"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "Radio Latina 101.1",
+      "stream": "https://stream-gtlc.telecentro.net.ar/hls/latinatvhls/main.m3u8",
+      "province_dir": "buenosaires",
+      "province": "Buenos Aires",
+      "sources": [
+        "radio-browser"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "Radio Nacional Clásica 96.7 FM",
+      "stream": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad37",
+      "province_dir": "buenosaires",
+      "province": "Buenos Aires",
+      "sources": [
+        "radio-browser",
+        "gist-mammoli",
+        "myradioenvivo"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "Nacional Rock FM 93.7",
+      "stream": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad39",
+      "province_dir": "caba",
+      "province": "Buenos Aires",
+      "sources": [
+        "radio-browser",
+        "gist-mammoli",
+        "myradioenvivo"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "Radio Gama",
+      "stream": "https://stream-174.zeno.fm/a31p9p451xhvv",
+      "province_dir": "buenosaires",
+      "province": "Buenos Aires",
+      "sources": [
+        "radio-browser"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "Radio O Bariloche",
+      "stream": "https://s9.stweb.tv/Radioo/live/playlist.m3u8",
+      "province_dir": "rionegro",
+      "province": "Río Negro",
+      "sources": [
+        "radio-browser"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "Radio Salta AM 840",
+      "stream": "https://01.solumedia.com.ar:8348/stream",
+      "province_dir": "salta",
+      "province": "Salta",
+      "sources": [
+        "radio-browser"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "Radio Brisas 98.5",
+      "stream": "https://radio.ecolan.com:8443/stream.mp3",
+      "province_dir": "buenosaires",
+      "province": "Buenos Aires",
+      "sources": [
+        "radio-browser",
+        "gist-mammoli"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "Radio Suquia",
+      "stream": "https://streaming01.shockmedia.com.ar:10945/",
+      "province_dir": "cordoba",
+      "province": "Córdoba",
+      "sources": [
+        "radio-browser",
+        "gist-mammoli",
+        "myradioenvivo"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "Radio Vale 97.5",
+      "stream": "https://vale.stweb.tv/vale/live/playlist.m3u8",
+      "province_dir": "buenosaires",
+      "province": "Buenos Aires",
+      "sources": [
+        "radio-browser",
+        "myradioenvivo"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "Power 90.3 FM",
+      "stream": "https://streaming2.locucionar.com/proxy/fmpower903?mp=/stream",
+      "province_dir": "larioja",
+      "province": "La Rioja",
+      "sources": [
+        "radio-browser"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "Frecuencia Sundance 98.7",
+      "stream": "https://streaming01.shockmedia.com.ar:10948/stream?icy=http",
+      "province_dir": "sanluis",
+      "province": "San Luis",
+      "sources": [
+        "radio-browser"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "LRA 30 Radio Nacional Bariloche",
+      "stream": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad30",
+      "province_dir": "rionegro",
+      "province": "Río Negro",
+      "sources": [
+        "radio-browser",
+        "myradioenvivo"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "LT 14 Radio Nacional Gral Urquiza Paraná",
+      "stream": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad44",
+      "province_dir": "entrerios",
+      "province": "Entre Ríos",
+      "sources": [
+        "radio-browser",
+        "gist-mammoli",
+        "myradioenvivo"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "LT10",
+      "stream": "https://radio.arcast.net:1060/stream",
+      "province_dir": "santafe",
+      "province": "Santa Fe",
+      "sources": [
+        "radio-browser",
+        "gist-mammoli",
+        "myradioenvivo"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "Radio Ancasti",
+      "stream": "https://streaming.gostreaming.com.ar:10957/;/;type=mp3",
+      "province_dir": "catamarca",
+      "province": "Catamarca",
+      "sources": [
+        "radio-browser"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "Radio Belgrano Suardi",
+      "stream": "https://stm.livecastradio.com:7160/stream",
+      "province_dir": "santafe",
+      "province": "Santa Fe",
+      "sources": [
+        "radio-browser",
+        "myradioenvivo"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "Radio Trelew Noticias 96.9 FM",
+      "stream": "https://radios.lu17.com:8400/rtn",
+      "province_dir": "chubut",
+      "province": "Chubut",
+      "sources": [
+        "radio-browser"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "LT39 Radio Victoria",
+      "stream": "https://chino.republicahosting.com:2346/live",
+      "province_dir": "entrerios",
+      "province": "Entre Ríos",
+      "sources": [
+        "radio-browser"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "Campeones Radio",
+      "stream": "https://01.solumedia.com.ar:7193/stream",
+      "province_dir": "buenosaires",
+      "province": "Buenos Aires",
+      "sources": [
+        "radio-browser"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "FM EL CHUBUT",
+      "stream": "https://radios.streamingdha.com.ar:9382/;",
+      "province_dir": "chubut",
+      "province": "Chubut",
+      "sources": [
+        "radio-browser",
+        "gist-mammoli"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "FM Rio 107.5",
+      "stream": "https://streaming01.shockmedia.com.ar:10543/stream?icy=http",
+      "province_dir": "buenosaires",
+      "province": "Buenos Aires",
+      "sources": [
+        "radio-browser"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "FM Trópico 97.7",
+      "stream": "https://radio.arcast.cloud:1300/stream",
+      "province_dir": "jujuy",
+      "province": "Jujuy",
+      "sources": [
+        "radio-browser"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "La 100 Nogoyá",
+      "stream": "https://01.solumedia.com.ar:8712/stream",
+      "province_dir": "entrerios",
+      "province": "Entre Ríos",
+      "sources": [
+        "radio-browser"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "La Estación FM 107.9",
+      "stream": "https://01.solumedia.com.ar:8462/stream",
+      "province_dir": "salta",
+      "province": "Salta",
+      "sources": [
+        "radio-browser"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "Light FM 97.3 San Juan",
+      "stream": "https://host.serviceinfinito.com.ar:7000/;stream",
+      "province_dir": "sanjuan",
+      "province": "San Juan",
+      "sources": [
+        "radio-browser"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "LRA 16 Radio Nacional La Quiaca",
+      "stream": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad16",
+      "province_dir": "jujuy",
+      "province": "Jujuy",
+      "sources": [
+        "radio-browser",
+        "myradioenvivo"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "LRA 22 Radio Nacional Jujuy AM 790",
+      "stream": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad22",
+      "province_dir": "jujuy",
+      "province": "Jujuy",
+      "sources": [
+        "radio-browser"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "LT32 Radio Chivilcoy",
+      "stream": "https://streaming1.locucionar.com/proxy/laradiodechivilcoy?mp=/stream",
+      "province_dir": "buenosaires",
+      "province": "Buenos Aires",
+      "sources": [
+        "radio-browser"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "LU 19",
+      "stream": "https://sonic.host-live.com:10967/stream",
+      "province_dir": "rionegro",
+      "province": "Río Negro",
+      "sources": [
+        "radio-browser",
+        "myradioenvivo"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "LV10 Radio De Cuyo",
+      "stream": "https://streamserver-2.xyz/listen/lvdiez/radio.aac",
+      "province_dir": "mendoza",
+      "province": "Mendoza",
+      "sources": [
+        "radio-browser"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "Radio 10",
+      "stream": "https://radio10.stweb.tv/radio10/live/chunks.m3u8",
+      "province_dir": "buenosaires",
+      "province": "Buenos Aires",
+      "sources": [
+        "radio-browser",
+        "gist-mammoli",
+        "myradioenvivo"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "Radio 2 Rock",
+      "stream": "https://edge-st1-audio.masterhost.com.ar/listen/radio_2_fm/radio.mp3",
+      "province_dir": "mendoza",
+      "province": "Mendoza",
+      "sources": [
+        "radio-browser"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "Radio Belgrano AM 570",
+      "stream": "https://server.laradio.online/proxy/lisandro_civit1?mp=/live.mp3",
+      "province_dir": "buenosaires",
+      "province": "Buenos Aires",
+      "sources": [
+        "radio-browser"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "Radio Caput",
+      "stream": "https://radiostreamingserver.com.ar:2020/stream/radiocaput/",
+      "province_dir": "caba",
+      "province": "Buenos Aires",
+      "sources": [
+        "radio-browser",
+        "gist-mammoli"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "Radio Colonia AM 550",
+      "stream": "https://playerservices.streamtheworld.com/api/livestream-redirect/COLONIAAAC.aac",
+      "province_dir": "buenosaires",
+      "province": "Buenos Aires",
+      "sources": [
+        "radio-browser"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "Radio Contacto 104.5",
+      "stream": "https://streaming.tucumanradio.com.ar:7208/",
+      "province_dir": "tucuman",
+      "province": "Tucumán",
+      "sources": [
+        "radio-browser"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "Radio Facundo Quiroga 99.5 FM",
+      "stream": "https://01.solumedia.com.ar:9038/stream",
+      "province_dir": "chaco",
+      "province": "Chaco",
+      "sources": [
+        "radio-browser",
+        "myradioenvivo"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "Rádio La Brújula 24",
+      "stream": "https://icecast.hostingbahia.com.ar:8020/live",
+      "province_dir": "buenosaires",
+      "province": "Buenos Aires",
+      "sources": [
+        "radio-browser"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "Radio News Posadas 89.5",
+      "stream": "https://01.solumedia.com.ar:7678/stream",
+      "province_dir": "misiones",
+      "province": "Misiones",
+      "sources": [
+        "radio-browser"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "Radio Rock de San Juan",
+      "stream": "https://host.serviceinfinito.com.ar:7002/;stream",
+      "province_dir": "sanjuan",
+      "province": "San Juan",
+      "sources": [
+        "radio-browser"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "Radio Satélite LRK 428 FM 90.7 MHz",
+      "stream": "https://laradiodelaciudad.com.ar/escuchar.php",
+      "province_dir": "jujuy",
+      "province": "Jujuy",
+      "sources": [
+        "radio-browser"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "Sonic FM",
+      "stream": "https://streams.cloudcast.media/radio/8000/listen.mp3",
+      "province_dir": "buenosaires",
+      "province": "Buenos Aires",
+      "sources": [
+        "radio-browser"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "Pop Life 107.7",
+      "stream": "http://streaming1.locucionar.com:14835/stream/;stream/1",
+      "province_dir": "sanjuan",
+      "province": "San Juan",
+      "sources": [
+        "radio-browser",
+        "gist-mammoli"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "Radio Ciudad AM 1110",
+      "stream": "https://media.radios.ar:1110/",
+      "province_dir": "caba",
+      "province": "Buenos Aires",
+      "sources": [
+        "radio-browser",
+        "gist-mammoli"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "RADIO CENTRO",
+      "stream": "https://sonicpanel.hostradios.com/8710/stream",
+      "province_dir": "cordoba",
+      "province": "Córdoba",
+      "sources": [
+        "radio-browser",
+        "gist-mammoli"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "Radio Universidad AM580",
+      "stream": "https://radios.solumedia.com:10976/stream",
+      "province_dir": "cordoba",
+      "province": "Córdoba",
+      "sources": [
+        "radio-browser",
+        "gist-mammoli"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "Radio Provincia de Santa Cruz AM 830 khz Rio Gallegos",
+      "stream": "https://transmision-lu14.santacruz.gob.ar/lu14.mp3",
+      "province_dir": "santacruz",
+      "province": "Santa Cruz",
+      "sources": [
+        "radio-browser",
+        "gist-mammoli"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "LU24 Radio Tres Arroyos",
+      "stream": "https://streaming01.shockmedia.com.ar:10889/stream?icy=http",
+      "province_dir": "buenosaires",
+      "province": "Buenos Aires",
+      "sources": [
+        "radio-browser",
+        "gist-mammoli"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "Radio 2 Jujuy",
+      "stream": "http://181.177.20.20:8000/radio2",
+      "province_dir": "jujuy",
+      "province": "Jujuy",
+      "sources": [
+        "radio-browser",
+        "gist-mammoli"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "Vorterix",
+      "stream": "https://ice2.edge-apps.net/radio1_high-20057.audio",
+      "province_dir": "caba",
+      "province": "Buenos Aires",
+      "sources": [
+        "radio-browser",
+        "gist-mammoli"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "Radio Fiesta 97.1 Jujuy",
+      "stream": "https://5cd577a3dd8ec.streamlock.net/radiofiesta/live_1/playlist.m3u8",
+      "province_dir": "jujuy",
+      "province": "Jujuy",
+      "sources": [
+        "radio-browser",
+        "gist-mammoli"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "FMQ",
+      "stream": "https://streamlky.alsolnet.com/radiofmq",
+      "province_dir": "buenosaires",
+      "province": "Buenos Aires",
+      "sources": [
+        "radio-browser",
+        "gist-mammoli"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "Lw8 Radio Jujuy",
+      "stream": "https://radio.arcast.cloud:1280/stream",
+      "province_dir": "jujuy",
+      "province": "Jujuy",
+      "sources": [
+        "radio-browser",
+        "gist-mammoli"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "RADIO CIUDAD ORAN",
+      "stream": "https://radios.solumedia.com/6430/stream",
+      "province_dir": "salta",
+      "province": "Salta",
+      "sources": [
+        "radio-browser"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "107.9 El Observador",
+      "stream": "https://s8.stweb.tv/observador/live/playlist.m3u8",
+      "province_dir": "caba",
+      "province": "Buenos Aires",
+      "sources": [
+        "gist-mammoli"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "Malva FM - General Pico",
+      "stream": "https://cdn.instream.audio/:9310/stream",
+      "province_dir": "lapampa",
+      "province": "La Pampa",
+      "sources": [
+        "gist-mammoli"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "Radio 21 FM 90.1",
+      "stream": "https://cdn.instream.audio/:9135/stream",
+      "province_dir": "santacruz",
+      "province": "Santa Cruz",
+      "sources": [
+        "gist-mammoli"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "Radio Cristiana fm 88.3",
+      "stream": "https://rr5100.globalhost1.com/8540/stream;",
+      "province_dir": "buenosaires",
+      "province": "Buenos Aires",
+      "sources": [
+        "gist-mammoli"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "Radio Zónica AM 820",
+      "stream": "https://streamlky.alsolnet.com/radiozonica",
+      "province_dir": "buenosaires",
+      "province": "Buenos Aires",
+      "sources": [
+        "gist-mammoli"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "Urbana Play 104.4",
+      "stream": "https://cdn.instream.audio:9660/stream",
+      "province_dir": "buenosaires",
+      "province": "Buenos Aires",
+      "sources": [
+        "gist-mammoli"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "Estación Del Siglo Rio Grande FM 105.3",
+      "stream": "http://streamall.alsolnet.com/estaciondelsigloaudio",
+      "province_dir": "tierradelfuego",
+      "province": "Tierra del Fuego",
+      "sources": [
+        "gist-mammoli"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "Sonomix Radio",
+      "stream": "https://s2.servicioderadio.com/8664/stream",
+      "province_dir": "",
+      "province": "",
+      "sources": [
+        "radio-browser",
+        "gist-mammoli"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "XRADIO Bariloche",
+      "stream": "https://radios.streamingdha.com.ar/8004/;",
+      "province_dir": "",
+      "province": "",
+      "sources": [
+        "radio-browser",
+        "gist-mammoli"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "FM Cielo 93.1",
+      "stream": "https://streaming1.locucionar.com/proxy/fmcielo931?mp=/stream",
+      "province_dir": "",
+      "province": "",
+      "sources": [
+        "radio-browser",
+        "gist-mammoli"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "FM Club Patagonia 88.9",
+      "stream": "https://radio01.ferozo.com/proxy/ra01000872?mp=/stream",
+      "province_dir": "",
+      "province": "",
+      "sources": [
+        "radio-browser",
+        "gist-mammoli"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "FM Dimension 100.3",
+      "stream": "https://streaming2.locucionar.com/proxy/fmdimension1003?mp=/stream",
+      "province_dir": "",
+      "province": "",
+      "sources": [
+        "radio-browser",
+        "gist-mammoli"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "Radio NOW 97.9",
+      "stream": "https://ipanel.instream.audio:7002/stream?_=18fea7232d5",
+      "province_dir": "",
+      "province": "",
+      "sources": [
+        "radio-browser",
+        "gist-mammoli"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "Radio 10",
+      "stream": "https://radio10.stweb.tv/radio10/live/playlist.m3u8",
+      "province_dir": "",
+      "province": "",
+      "sources": [
+        "radio-browser",
+        "gist-mammoli"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "AM 840 Radio General Belgrano",
+      "stream": "https://streaming2.locucionar.com/proxy/radiowall1?mp=/stream",
+      "province_dir": "",
+      "province": "",
+      "sources": [
+        "radio-browser",
+        "gist-mammoli"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "Continental 590 AM. Bs. As. Version 3",
+      "stream": "https://frontend.radiohdvivo.com/continental/live",
+      "province_dir": "",
+      "province": "",
+      "sources": [
+        "radio-browser",
+        "gist-mammoli",
+        "myradioenvivo"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "Radio Activa",
+      "stream": "https://frontend.radiohdvivo.com/radioactiva1033/live",
+      "province_dir": "",
+      "province": "",
+      "sources": [
+        "radio-browser"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "Radio Vida Yrigoyen",
+      "stream": "https://stream.zeno.fm/0ub92c8af2zuv",
+      "province_dir": "",
+      "province": "",
+      "sources": [
+        "radio-browser"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "Planet Music Mar del PLata 101.1",
+      "stream": "https://strcdn.klm99.com:10991/planetmdp",
+      "province_dir": "",
+      "province": "",
+      "sources": [
+        "radio-browser",
+        "gist-mammoli"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "FM Classic",
+      "stream": "https://radiohd.net/7028/stream",
+      "province_dir": "",
+      "province": "",
+      "sources": [
+        "radio-browser"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "Radio Saladas",
+      "stream": "https://stream.zeno.fm/emsaxdlcoayuv",
+      "province_dir": "",
+      "province": "",
+      "sources": [
+        "radio-browser"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "OCHENTOXICO Retro",
+      "stream": "https://miestacion.turadioonline.com.ar/8016/stream",
+      "province_dir": "",
+      "province": "",
+      "sources": [
+        "radio-browser"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "Radio Mega",
+      "stream": "https://mega.stweb.tv/mega983/live/playlist.m3u8",
+      "province_dir": "",
+      "province": "",
+      "sources": [
+        "radio-browser",
+        "gist-mammoli",
+        "myradioenvivo"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "Pop Radio. FM 101.5. Ciudad de Bs. As. Version 3",
+      "stream": "https://popradio.stweb.tv/popradio/live/playlist.m3u8",
+      "province_dir": "",
+      "province": "",
+      "sources": [
+        "radio-browser",
+        "gist-mammoli",
+        "myradioenvivo"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "FM La Tribu 88.7",
+      "stream": "https://icecast.zeclogiccloud.com.de/fmlatribu",
+      "province_dir": "",
+      "province": "",
+      "sources": [
+        "radio-browser",
+        "gist-mammoli"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "FM Popular Salta",
+      "stream": "https://emisora.radiosplay.com.ar/8194/stream",
+      "province_dir": "",
+      "province": "",
+      "sources": [
+        "radio-browser"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "La FM Latina",
+      "stream": "https://argentina.republicahosting.com:1143/live",
+      "province_dir": "",
+      "province": "",
+      "sources": [
+        "radio-browser"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "Radio Dos Corrientes FM 99.3. Ciudad de Corrientes",
+      "stream": "https://radios.solumedia.com/6396/stream",
+      "province_dir": "",
+      "province": "",
+      "sources": [
+        "radio-browser",
+        "gist-mammoli",
+        "myradioenvivo"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "Radio Fantástica",
+      "stream": "https://frontend.radiohdvivo.com/fantastica/live",
+      "province_dir": "",
+      "province": "",
+      "sources": [
+        "radio-browser"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "Radio Folklore 90",
+      "stream": "https://stm8.xcast.com.br:12502/;",
+      "province_dir": "",
+      "province": "",
+      "sources": [
+        "radio-browser",
+        "gist-mammoli"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "Radio La Quebrada Folclore",
+      "stream": "https://radio.enlaotrapuerta.com.ar/listen/radiolaquebrada/quebrada",
+      "province_dir": "",
+      "province": "",
+      "sources": [
+        "radio-browser"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "Radio Porteña",
+      "stream": "https://us9.maindigitalstream.com/ssl/7194",
+      "province_dir": "",
+      "province": "",
+      "sources": [
+        "radio-browser"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "Radio Verdad Villa Dolores",
+      "stream": "https://streaming1.locucionar.com/proxy/radioverdad?mp=/stream",
+      "province_dir": "",
+      "province": "",
+      "sources": [
+        "radio-browser",
+        "gist-mammoli"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "FM Capital Salta",
+      "stream": "https://streaming01.shockmedia.com.ar/8660/stream",
+      "province_dir": "",
+      "province": "",
+      "sources": [
+        "radio-browser"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "Jack Radio",
+      "stream": "https://sonic.mediatelekom.net/8458/stream",
+      "province_dir": "",
+      "province": "",
+      "sources": [
+        "radio-browser"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "La Cacharpaya",
+      "stream": "https://streaming01.shockmedia.com.ar:10813/stream?icy=http",
+      "province_dir": "",
+      "province": "",
+      "sources": [
+        "radio-browser"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "Master FM",
+      "stream": "https://frontend.radiohdvivo.com/master899/live",
+      "province_dir": "",
+      "province": "",
+      "sources": [
+        "radio-browser"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "Radio Bariloche 2000",
+      "stream": "https://guille777.radioca.st/stream",
+      "province_dir": "",
+      "province": "",
+      "sources": [
+        "radio-browser"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "Radio Católica",
+      "stream": "https://stream.zeno.fm/smctf84agy5tv",
+      "province_dir": "",
+      "province": "",
+      "sources": [
+        "radio-browser"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "Radio Centinela",
+      "stream": "https://01.solumedia.com.ar:8050/stream",
+      "province_dir": "",
+      "province": "",
+      "sources": [
+        "radio-browser",
+        "gist-mammoli"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "Radio F5",
+      "stream": "https://sonic.host-live.com:10993/stream",
+      "province_dir": "",
+      "province": "",
+      "sources": [
+        "radio-browser"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "Radio Line Concordia",
+      "stream": "https://server.streamcasthd.com/8712/stream",
+      "province_dir": "",
+      "province": "",
+      "sources": [
+        "radio-browser"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "Radio Rebelde",
+      "stream": "https://stream.radiojar.com/qkxht62hy8hvv",
+      "province_dir": "",
+      "province": "",
+      "sources": [
+        "radio-browser"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "Radio Vos",
+      "stream": "https://streaming01.shockmedia.com.ar/9200/stream",
+      "province_dir": "",
+      "province": "",
+      "sources": [
+        "radio-browser"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "Radio Zero 91.1 MHz",
+      "stream": "https://radiozero.fm/reproductor/proxy/",
+      "province_dir": "",
+      "province": "",
+      "sources": [
+        "radio-browser",
+        "gist-mammoli",
+        "myradioenvivo"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "Sudamericana FM",
+      "stream": "https://turadioenvivo.com/proxy/sudamericana/stream",
+      "province_dir": "",
+      "province": "",
+      "sources": [
+        "radio-browser",
+        "myradioenvivo"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "Desire FM",
+      "stream": "https://centova.servidoraweb.net:9031/stream",
+      "province_dir": "",
+      "province": "",
+      "sources": [
+        "radio-browser"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "FM Show",
+      "stream": "https://streamlky.alsolnet.com/fmshow",
+      "province_dir": "",
+      "province": "",
+      "sources": [
+        "radio-browser"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "InfoPico Radio 99.9",
+      "stream": "https://streaming3.locucionar.com/proxy/infopico999?mp=/stream",
+      "province_dir": "",
+      "province": "",
+      "sources": [
+        "radio-browser",
+        "gist-mammoli"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "LA 810 RADIO",
+      "stream": "https://01.solumedia.com.ar:8218/stream",
+      "province_dir": "",
+      "province": "",
+      "sources": [
+        "radio-browser"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "La UNO 103.1",
+      "stream": "https://playerservices.streamtheworld.com/api/livestream-redirect/UNOAAC_SC",
+      "province_dir": "",
+      "province": "",
+      "sources": [
+        "radio-browser"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "Late FM",
+      "stream": "https://radiolinksmedia.net.ar/8252",
+      "province_dir": "",
+      "province": "",
+      "sources": [
+        "radio-browser"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "Radio Amor Mar del Plata",
+      "stream": "https://strcdn.klm99.com:10992/amormdp",
+      "province_dir": "",
+      "province": "",
+      "sources": [
+        "radio-browser"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "Radio And Rock Live",
+      "stream": "https://server.radiostreaming.com.ar/8324/stream",
+      "province_dir": "",
+      "province": "",
+      "sources": [
+        "radio-browser"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "Radio Conexion Web",
+      "stream": "https://emisora.zonasinergia.com/8146/stream",
+      "province_dir": "",
+      "province": "",
+      "sources": [
+        "radio-browser"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "Radio ECO Jujuy 90.5 Mhz.",
+      "stream": "https://sonic.cloudstreaming.eu/9974/stream",
+      "province_dir": "",
+      "province": "",
+      "sources": [
+        "radio-browser"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "Radio Fernando 92.9",
+      "stream": "https://streaming.radiosenlinea.com.ar/8116/stream",
+      "province_dir": "",
+      "province": "",
+      "sources": [
+        "radio-browser"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "Radio General Guemes AM",
+      "stream": "https://sonic.host-live.com/8482/stream",
+      "province_dir": "",
+      "province": "",
+      "sources": [
+        "radio-browser"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "Radio Gualeguay LT38",
+      "stream": "https://streaming01.shockmedia.com.ar/8340/stream",
+      "province_dir": "",
+      "province": "",
+      "sources": [
+        "radio-browser",
+        "myradioenvivo"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "Radio Güemes",
+      "stream": "https://server.radiostreaming.com.ar/8564/stream",
+      "province_dir": "",
+      "province": "",
+      "sources": [
+        "radio-browser",
+        "myradioenvivo"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "Radio Invox",
+      "stream": "https://stream.zeno.fm/b5q3dbe6zuquv",
+      "province_dir": "",
+      "province": "",
+      "sources": [
+        "radio-browser"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "Radio on line saenz peña",
+      "stream": "https://stream.zeno.fm/sexyeampbrzuv",
+      "province_dir": "",
+      "province": "",
+      "sources": [
+        "radio-browser"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "Radio Popular",
+      "stream": "https://sonicpanel.hostradios.com/8094/stream",
+      "province_dir": "",
+      "province": "",
+      "sources": [
+        "radio-browser"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "Radio Provincia AM 1270",
+      "stream": "https://streaming.provinciaradio.com.ar:7008/am",
+      "province_dir": "",
+      "province": "",
+      "sources": [
+        "radio-browser",
+        "gist-mammoli",
+        "myradioenvivo"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "Radio Republica",
+      "stream": "https://streamlky.alsolnet.com/republica99",
+      "province_dir": "",
+      "province": "",
+      "sources": [
+        "radio-browser"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "Radio Studio UTN",
+      "stream": "https://streamingradiolinks.xyz/8218/;",
+      "province_dir": "",
+      "province": "",
+      "sources": [
+        "radio-browser"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "Radio Total Cristiana",
+      "stream": "https://sc.host-live.com/8040/stream",
+      "province_dir": "",
+      "province": "",
+      "sources": [
+        "radio-browser"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "Radio Trasmix",
+      "stream": "https://mpc1.mediacp.eu:8106/stream",
+      "province_dir": "",
+      "province": "",
+      "sources": [
+        "radio-browser"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "Radio Valle Viejo",
+      "stream": "https://stm2.livecastradio.com:9379/stream",
+      "province_dir": "",
+      "province": "",
+      "sources": [
+        "gist-mammoli",
+        "myradioenvivo"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "FM Riel",
+      "stream": "https://streamconex.com:2000/stream/FMRiel",
+      "province_dir": "",
+      "province": "",
+      "sources": [
+        "myradioenvivo"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "LOS40 Argentina",
+      "stream": "https://frontend.radiohdvivo.com/los40/live",
+      "province_dir": "",
+      "province": "",
+      "sources": [
+        "myradioenvivo"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "LU5",
+      "stream": "https://live.lu5am.com:8443/LU5",
+      "province_dir": "",
+      "province": "",
+      "sources": [
+        "myradioenvivo"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "Mujer FM",
+      "stream": "https://radio01.ferozo.com/proxy/ra01001141?mp=/stream",
+      "province_dir": "",
+      "province": "",
+      "sources": [
+        "myradioenvivo"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "Radio 3 Cadena Patagonia",
+      "stream": "https://radio01.ferozo.com/proxy/ra01000981?mp=/stream",
+      "province_dir": "",
+      "province": "",
+      "sources": [
+        "myradioenvivo"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "Radio América 90.7",
+      "stream": "https://emisora.radiosplay.com.ar/8406/stream",
+      "province_dir": "",
+      "province": "",
+      "sources": [
+        "myradioenvivo"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "Radio El Mundo AM 1070",
+      "stream": "https://streaming.escuchanosonline.com:7118/stream",
+      "province_dir": "",
+      "province": "",
+      "sources": [
+        "myradioenvivo"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "Radio LT7",
+      "stream": "https://turadioenvivo.com/proxy/radiolt7/stream",
+      "province_dir": "",
+      "province": "",
+      "sources": [
+        "myradioenvivo"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "Radio María Argentina",
+      "stream": "https://dreamsiteradiocp6.com/proxy/argentinarm?mp=/stream",
+      "province_dir": "",
+      "province": "",
+      "sources": [
+        "myradioenvivo"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "jaja cba",
+      "stream": "https://streaming5.locucionar.com/proxy/radiojaja?mp=/stream",
+      "province_dir": "",
+      "province": "",
+      "sources": [
+        "radio-browser",
+        "gist-mammoli"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "Radio Infinity Classic",
+      "stream": "https://sonic.host-live.com/8192/stream",
+      "province_dir": "",
+      "province": "",
+      "sources": [
+        "radio-browser",
+        "gist-mammoli"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "La 97",
+      "stream": "https://streaming01.shockmedia.com.ar:10586/stream",
+      "province_dir": "",
+      "province": "",
+      "sources": [
+        "radio-browser",
+        "gist-mammoli"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "La Radio De Los Lentos",
+      "stream": "https://01.solumedia.com.ar:7828/stream",
+      "province_dir": "",
+      "province": "",
+      "sources": [
+        "radio-browser",
+        "gist-mammoli"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "Radio FM Gualamba 93.7. Resistencia Chaco",
+      "stream": "https://ssl.radiosnethosting.com/index.php?port=9072",
+      "province_dir": "",
+      "province": "",
+      "sources": [
+        "radio-browser",
+        "gist-mammoli"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "FM 89.3 Santa María de las Misiones",
+      "stream": "https://vps-c0159cbc.vps.ovh.ca/9682/;",
+      "province_dir": "",
+      "province": "",
+      "sources": [
+        "radio-browser",
+        "gist-mammoli"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "FM Federal 99.5",
+      "stream": "https://sonic.host-live.com/8176/stream",
+      "province_dir": "",
+      "province": "",
+      "sources": [
+        "radio-browser",
+        "gist-mammoli"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "Red 92",
+      "stream": "https://radios.solumedia.com/6426/stream",
+      "province_dir": "",
+      "province": "",
+      "sources": [
+        "radio-browser",
+        "gist-mammoli"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "AM CUMBRE 1400",
+      "stream": "https://cdn.instream.audio/:9366/stream",
+      "province_dir": "",
+      "province": "",
+      "sources": [
+        "gist-mammoli"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "CNN",
+      "stream": "https://unlimited2-ar.dps.live/cnn-ar/aac/icecast.audio",
+      "province_dir": "",
+      "province": "",
+      "sources": [
+        "gist-mammoli"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "Cultura",
+      "stream": "https://usa5.fastcast4u.com/proxy/radiocultura?mp=/1",
+      "province_dir": "",
+      "province": "",
+      "sources": [
+        "gist-mammoli"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "Delta",
+      "stream": "https://cdn.instream.audio/:9069/stream",
+      "province_dir": "",
+      "province": "",
+      "sources": [
+        "gist-mammoli"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "FM De la Isla 91.1 Mhz",
+      "stream": "https://streaming1.locucionar.com/proxy/fmisla911?mp=/stream",
+      "province_dir": "",
+      "province": "",
+      "sources": [
+        "gist-mammoli"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "FM Santa María 106.1",
+      "stream": "https://radios.solumedia.com:6464/stream?icy=http",
+      "province_dir": "",
+      "province": "",
+      "sources": [
+        "gist-mammoli"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "LED FM",
+      "stream": "https://cdn.instream.audio/:9068/stream",
+      "province_dir": "",
+      "province": "",
+      "sources": [
+        "gist-mammoli"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "LU6 Radio Atlántica AM 760",
+      "stream": "https://streaming.escuchanosonline.com:7056/stream",
+      "province_dir": "",
+      "province": "",
+      "sources": [
+        "gist-mammoli"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "Radio del Mar 98.7",
+      "stream": "https://cdn.instream.audio/:9051/stream",
+      "province_dir": "",
+      "province": "",
+      "sources": [
+        "gist-mammoli"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "Radio UNR",
+      "stream": "https://cdn.instream.audio/:9202/stream",
+      "province_dir": "",
+      "province": "",
+      "sources": [
+        "gist-mammoli"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "La Rocka RcK FM 107.3",
+      "stream": "http://cdn.instream.audio:8137/stream",
+      "province_dir": "",
+      "province": "",
+      "sources": [
+        "gist-mammoli"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "LU17Radio Golfo Nuevo AM 540",
+      "stream": "http://138.36.96.199:8001/lu17",
+      "province_dir": "",
+      "province": "",
+      "sources": [
+        "gist-mammoli"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    },
+    {
+      "name": "Radio Punto",
+      "stream": "http://serv3.veemesoft.com.ar:26619/;",
+      "province_dir": "",
+      "province": "",
+      "sources": [
+        "gist-mammoli"
+      ],
+      "reason": "stream ya existe en el catálogo"
+    }
+  ],
+  "source_errors": []
+}

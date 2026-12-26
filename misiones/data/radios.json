@@ -386,7 +386,6 @@
                     "comunidad"
                 ]
             },
-
             {
                 "id": "misiones-Tu-Radio-Online",
                 "name": "Tu Radio Online",
@@ -445,6 +444,35 @@
                 "categories": [
                     "musica"
                 ]
+            }
+        ]
+    },
+    {
+        "zone": "Otras",
+        "items": [
+            {
+                "id": "misiones-pontiac-rock",
+                "name": "Pontiac Rock",
+                "image": "https://pontiacrock.com.ar/img/icons/icon-192x192.png",
+                "city": "Misiones",
+                "province": "Misiones",
+                "stream": "https://radios.solumedia.com/6268/stream",
+                "categories": [
+                    "musica"
+                ],
+                "web": "https://pontiacrock.com.ar/"
+            },
+            {
+                "id": "misiones-antena-uno-92-3fm-posadas",
+                "name": "Antena Uno 92.3FM Posadas",
+                "image": "https://antenamisiones.com/antena.jpg",
+                "city": "Misiones",
+                "province": "Misiones",
+                "stream": "https://radios.solumedia.com:10818/;",
+                "categories": [
+                    "noticias"
+                ],
+                "web": "https://antenamisiones.com/"
             }
         ]
     }
