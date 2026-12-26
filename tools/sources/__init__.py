@@ -15,6 +15,7 @@ DEFAULT_SOURCES = [
     "myradioenvivo",
     "generic_html",
     "radoxo",
+    "streema",
     "radios_argentinas",
 ]
 

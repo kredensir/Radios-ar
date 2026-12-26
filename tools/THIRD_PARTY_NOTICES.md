@@ -52,6 +52,12 @@ SOFTWARE.
   requests, para descubrir nombres, streams, logos, géneros y ubicación. Los
   datos, logos y marcas pertenecen a Radoxo y a sus respectivos titulares; se
   atenderán pedidos de corrección o eliminación.
+- **Streema** (<https://streema.com/radios/country/Argentina>): directorio
+  público de radios; se consultan sólo páginas HTML de listado por
+  estado/provincia y páginas públicas de estación, de forma secuencial y con
+  pausa entre requests, para descubrir nombres, streams, logos, géneros y
+  ubicación. Los datos, logos y marcas pertenecen a Streema y a sus
+  respectivos titulares; se atenderán pedidos de corrección o eliminación.
 
 Las emisoras, sus streams y sus logos son propiedad de sus respectivos dueños;
 este repositorio sólo mantiene un índice de referencia.

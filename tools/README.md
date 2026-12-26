@@ -17,7 +17,7 @@ La única fuente con dependencias opcionales es `radios_argentinas`
 | `tools/verify.py` | Verificación de streams: HTTP, content-type, playlists `.pls`/`.m3u`, HLS e ICY. |
 | `tools/net.py` | HTTP con `urllib` y workaround `prefer_ipv4()` para Windows. |
 | `tools/sources.json` | Configuración de fuentes. |
-| `tools/sources/` | Parsers de cada fuente (`radio_browser`, `gist_tsv`, `myradioenvivo`, `generic_html`, `radoxo`, `radios_argentinas`). |
+| `tools/sources/` | Parsers de cada fuente (`radio_browser`, `gist_tsv`, `myradioenvivo`, `generic_html`, `radoxo`, `streema`, `radios_argentinas`). |
 | `tools/THIRD_PARTY_NOTICES.md` | Atribución a `camammoli/radio` (MIT) y fuentes de datos. |
 
 ## Flujo recomendado
@@ -62,7 +62,7 @@ verifica los streams.
 |---|---|---|
 | `--out-dir` | `candidates` | Escribe `candidates.json` y `report.md`. |
 | `--max-candidates` | `200` | Máximo de candidatas a verificar; `0` = sin límite. |
-| `--sources` | todas las habilitadas | Lista separada por coma: `radio_browser,gist_tsv,myradioenvivo,generic_html,radoxo,radios_argentinas`. |
+| `--sources` | todas las habilitadas | Lista separada por coma: `radio_browser,gist_tsv,myradioenvivo,generic_html,radoxo,streema,radios_argentinas`. |
 | `--config` | `tools/sources.json` | Ruta alternativa de configuración. |
 | `--workers` | `16` | Hilos de verificación. |
 | `--timeout` | `6` | Timeout por stream en segundos. |
@@ -74,7 +74,7 @@ Detalles:
 
 - **Fusión por URL de stream** (`stream_key` normaliza esquema, host, puerto
   por defecto, query y `/`/`;` finales). Prioridad:
-  `radio_browser > gist_tsv > myradioenvivo > generic_html > radoxo > radios_argentinas`.
+  `radio_browser > gist_tsv > myradioenvivo > generic_html > radoxo > streema > radios_argentinas`.
   Se conserva la candidata de mayor prioridad y se completan huecos (imagen,
   provincia, ciudad, web, categorías, fuentes) con las demás.
 - **Categoría provisional**: si después de fusionar todas las fuentes una
@@ -205,6 +205,7 @@ Reglas de aplicación:
   "myradioenvivo": { "enabled": true, "max_pages": 3, "delay": 0.4, "timeout": 20 },
   "generic_html": { "enabled": true, "timeout": 20, "sites": [] },
   "radoxo": { "enabled": true, "base_url": "https://radoxo.com/argentina", "provinces": [], "max_pages": 0, "delay": 1.0, "timeout": 25 },
+  "streema": { "enabled": true, "base_url": "https://streema.com/radios/country/Argentina", "provinces": [], "max_pages": 0, "max_stations": 200, "skip_known": true, "delay": 1.0, "timeout": 25 },
   "radios_argentinas": { "enabled": false, "limit_radios": 50, "limit_provinces": 0, "max_pages": 20, "timeout": 40, "settle_delay": 2.0, "concurrency": 2, "headless": true }
 }
 ```
@@ -227,8 +228,8 @@ provincia aunque no traiga logo, web ni categorías.
 Páginas públicas `/radios-en-vivo`, `/radios-en-vivo/2` y `/radios-en-vivo/3`
 (54 radios cada una; las páginas 4+ redirigen). El stream viene en base64 en
 `data-src`. La página de listado **no informa provincia ni ciudad**, por lo que
-esas candidatas quedan con `province_dir: ""`: `apply` las omite salvo que se
-pase `--default-province-dir` (por ejemplo tras revisarlas a mano). Usa un
+esas candidatas quedan con `province_dir: ""` y reciben el fallback
+`buenosaires` al fusionar/aplicar (salvo `--default-province-dir`). Usa un
 `delay` bajo (`0.4` s) para no castigar el sitio.
 
 ### `generic_html`
@@ -288,6 +289,30 @@ de Radoxo o carpetas del catálogo, por ejemplo `["caba", "cordoba"]`),
 `max_pages` (por provincia; `0` = todas las páginas), `delay` y `timeout`.
 Con ~2.857 radios el recorrido completo son ~58 páginas, por lo que tarda
 alrededor de un minuto.
+
+### `streema`
+
+Directorio público [Streema](https://streema.com/radios/country/Argentina). Se
+recorren los listados HTML por estado/provincia (Buenos Aires, Córdoba, Santa
+Fe, etc.) y, para cada estación seleccionada, su página pública para obtener el
+stream. Todo es secuencial y con una pausa (`delay`, por defecto 1 s) entre
+requests; no se usan `/api/` ni rutas deshabilitadas por `robots.txt`.
+
+De la página de estación se toman nombre, stream (comprimido en el payload de
+Nuxt y decodificado localmente), logo (`static-media.streema.com`), géneros
+(mapeados a las categorías de Argento), ciudad, provincia/estado y sitio web.
+Los estados que no son provincias (Rosario, La Matanza) se asignan a su
+provincia; los desconocidos quedan sin provincia y reciben el fallback
+`buenosaires`.
+
+Streema tiene ~5.000 radios argentinas y el stream sólo aparece en la página de
+cada estación, por lo que la fuente es más lenta que Radoxo. Claves de
+configuración: `base_url`, `provinces` (vacío = todas; acepta slugs de estado o
+carpetas del catálogo), `max_pages` (por estado; `0` = todas las páginas),
+`max_stations` (máximo de páginas de estación a consultar; `0` = sin límite,
+no recomendado), `skip_known` (por defecto `true`: omite estaciones cuyo nombre
+ya existe en la misma provincia/AMBA para avanzar con las nuevas en cada
+corrida), `delay` y `timeout`.
 
 ### `radios_argentinas` (opcional, Playwright)
 

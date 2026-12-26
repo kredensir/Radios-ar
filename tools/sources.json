@@ -29,6 +29,16 @@
     "delay": 1.0,
     "timeout": 25
   },
+  "streema": {
+    "enabled": true,
+    "base_url": "https://streema.com/radios/country/Argentina",
+    "provinces": [],
+    "max_pages": 0,
+    "max_stations": 200,
+    "skip_known": true,
+    "delay": 1.0,
+    "timeout": 25
+  },
   "radios_argentinas": {
     "enabled": false,
     "limit_radios": 50,
