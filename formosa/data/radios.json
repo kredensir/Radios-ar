@@ -495,6 +495,18 @@
                 "categories": [
                     "musica"
                 ]
+            },
+            {
+                "id": "formosa-radio-metropolis-105-3",
+                "name": "Radio Metropolis 105.3",
+                "image": "https://radioarg.net/storage/radios/7777/9899/conversions/radio-metropolis-lg.webp",
+                "city": "Formosa",
+                "province": "Formosa",
+                "stream": "https://ssl.radiosnethosting.com/index.php?port=9460/;stream.mp3",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://radioarg.net/radio-metropolis"
             }
         ]
     }

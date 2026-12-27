@@ -3124,6 +3124,18 @@
                 "categories": [
                     "musica"
                 ]
+            },
+            {
+                "id": "santafe-radio-8",
+                "name": "Radio 8",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-8.webp?v=1790532002",
+                "city": "Santa Clara de Buena Vista",
+                "province": "Santa Fe",
+                "stream": "https://streaming2.locucionar.com/proxy/radio8fm?mp=/stream",
+                "categories": [
+                    "noticias",
+                    "musica"
+                ]
             }
         ]
     }

@@ -1268,6 +1268,18 @@
                     "musica",
                     "noticias"
                 ]
+            },
+            {
+                "id": "salta-radio-libertad-pichanal",
+                "name": "Radio Libertad Pichanal",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-libertad-pichanal.webp?v=1791194402",
+                "city": "Pichanal",
+                "province": "Salta",
+                "stream": "https://streaming01.shockmedia.com.ar:10447/stream?icy=http",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
             }
         ]
     }

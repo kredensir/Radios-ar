@@ -3538,6 +3538,19 @@
                 "categories": [
                     "noticias"
                 ]
+            },
+            {
+                "id": "cordoba-la-ranchada-103-9-fm",
+                "name": "La Ranchada 103.9 FM",
+                "image": "https://laranchada.com.ar/wp-content/uploads/2022/07/LaRanchada_Logo-Comercial-bco-1536x395.png",
+                "city": "Córdoba",
+                "province": "Córdoba",
+                "stream": "https://server.laradio.online/proxy/javier_diaz01?mp=/stream",
+                "categories": [
+                    "comunidad",
+                    "noticias"
+                ],
+                "web": "https://laranchada.com.ar/"
             }
         ]
     }

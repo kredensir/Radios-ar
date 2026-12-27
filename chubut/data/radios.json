@@ -921,6 +921,19 @@
                     "tropical",
                     "musica"
                 ]
+            },
+            {
+                "id": "chubut-fm-genesis-101-5",
+                "name": "FM Génesis 101.5",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-genesis.webp?v=1790125201",
+                "city": "Sarmiento",
+                "province": "Chubut",
+                "stream": "https://streaming1.locucionar.com/proxy/fmgenesis1015?mp=/stream",
+                "categories": [
+                    "deportes",
+                    "musica",
+                    "noticias"
+                ]
             }
         ]
     }
