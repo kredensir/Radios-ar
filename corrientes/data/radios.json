@@ -829,6 +829,85 @@
                 "categories": [
                     "religion"
                 ]
+            },
+            {
+                "id": "corrientes-fmradiohead",
+                "name": "FMRadiohead",
+                "image": "https://cdn.radoxo.com/images/argentina/fmradiohead.webp?v=1791194402",
+                "city": "Ituzaingó",
+                "province": "Corrientes",
+                "stream": "https://streampanel.online/8195/stream",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "corrientes-la-mega",
+                "name": "La Mega",
+                "image": "https://cdn.radoxo.com/images/argentina/la-mega.webp?v=1796211871",
+                "city": "Gobernador Virasoro",
+                "province": "Corrientes",
+                "stream": "https://streaming.radiosenlinea.com.ar/9380/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "corrientes-lt-25-radio-guarani",
+                "name": "LT 25 Radio Guarani",
+                "image": "https://cdn.radoxo.com/images/argentina/lt-25-radio-guarani.webp?v=1789459202",
+                "city": "Corrientes",
+                "province": "Corrientes",
+                "stream": "https://a.tunzilla.com/http://argentina.republicahosting.com:8117/live",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "corrientes-lt6-radio-goya",
+                "name": "LT6 Radio Goya",
+                "image": "https://cdn.radoxo.com/images/argentina/lt6-radio-goya.webp?v=1797900163",
+                "city": "Goya",
+                "province": "Corrientes",
+                "stream": "https://stm8.voxhd.com.br:7862/;",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "corrientes-nande-reko-radio",
+                "name": "Ñande Reko Radio",
+                "image": "https://cdn.radoxo.com/images/argentina/nande-reko-radio.webp?v=1797350218",
+                "city": "Corrientes",
+                "province": "Corrientes",
+                "stream": "https://stream.biszo.com/8498/stream",
+                "categories": [
+                    "folklore"
+                ]
+            },
+            {
+                "id": "corrientes-onda-21",
+                "name": "Onda 21",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-onda-21.webp?v=1791028801",
+                "city": "La Cruz",
+                "province": "Corrientes",
+                "stream": "https://sc.host-live.com:10893/stream",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "corrientes-pasion-por-la-musica",
+                "name": "Pasión Por La Música",
+                "image": "https://cdn.radoxo.com/images/argentina/pasion-por-la-musica.webp?v=1791194402",
+                "city": "Goya",
+                "province": "Corrientes",
+                "stream": "https://streaming2.locucionar.com/proxy/pasionporlamusica?mp=/stream",
+                "categories": [
+                    "musica"
+                ]
             }
         ]
     }

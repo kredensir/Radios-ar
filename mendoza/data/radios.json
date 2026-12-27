@@ -1093,6 +1093,188 @@
                 "categories": [
                     "religion"
                 ]
+            },
+            {
+                "id": "mendoza-fm-tropimax",
+                "name": "FM TROPIMAX",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-tropimax.webp?v=1791194402",
+                "city": "San Rafael",
+                "province": "Mendoza",
+                "stream": "https://stream.zeno.fm/zkviwfanhl8tv",
+                "categories": [
+                    "tropical"
+                ]
+            },
+            {
+                "id": "mendoza-fm-utn-94-5",
+                "name": "FM UTN 94.5",
+                "image": "https://cdn.radoxo.com/images/argentina/utn-mendoza.webp?v=1791194402",
+                "city": "Mendoza",
+                "province": "Mendoza",
+                "stream": "https://fm945s.frm.utn.edu.ar/FMUTN",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "mendoza-fm-vibra",
+                "name": "FM Vibra",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-vibra.webp?v=1791194402",
+                "city": "San Rafael",
+                "province": "Mendoza",
+                "stream": "https://radios.solumedia.com:6564/stream",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "mendoza-fm-vos-94-5",
+                "name": "FM Vos 94.5",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-vos-945.webp?v=1796259049",
+                "city": "San Rafael",
+                "province": "Mendoza",
+                "stream": "https://live-ar1.cdnrad.com/hls/radio-1849/live.m3u8",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "mendoza-fm-zeta-95-tunuyan",
+                "name": "FM Zeta 95 Tunuyan",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-zeta-95-tunuyan.webp?v=1790539202",
+                "city": "Tunuyán",
+                "province": "Mendoza",
+                "stream": "https://streaming.escuchanosonline.com:7098/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "mendoza-grito-de-rock",
+                "name": "Grito de Rock",
+                "image": "https://cdn.radoxo.com/images/argentina/grito-de-rock.webp?v=1791298683",
+                "city": "Tunuyán",
+                "province": "Mendoza",
+                "stream": "https://streamconex.com:8134/stream",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "mendoza-la-new-fm",
+                "name": "La New FM",
+                "image": "https://cdn.radoxo.com/images/argentina/la-new-fm.webp?v=1789945201",
+                "city": "San Rafael",
+                "province": "Mendoza",
+                "stream": "https://masservidor.net/8318/stream",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "mendoza-la-tropical-retro",
+                "name": "La Tropical Retro",
+                "image": "https://cdn.radoxo.com/images/argentina/la-tropical-retro.webp?v=1791194402",
+                "city": "San Rafael",
+                "province": "Mendoza",
+                "stream": "https://streaming01.radiosenlinea.com.ar:9748/stream",
+                "categories": [
+                    "tropical"
+                ]
+            },
+            {
+                "id": "mendoza-lider-fm-102-5",
+                "name": "Líder FM 102.5",
+                "image": "https://cdn.radoxo.com/images/argentina/msport-radio.webp?v=1790114401",
+                "city": "San Rafael",
+                "province": "Mendoza",
+                "stream": "https://a.tunzilla.com/http://streaming.radiosenlinea.com.ar:8084/stream/;",
+                "categories": [
+                    "deportes",
+                    "tropical"
+                ]
+            },
+            {
+                "id": "mendoza-lv4-radio-nacional-san-rafael",
+                "name": "LV4 Radio Nacional San Rafael",
+                "image": "https://cdn.radoxo.com/images/argentina/lv-4-radio-san-rafael.webp?v=1791194402",
+                "city": "San Rafael 620 AM -",
+                "province": "Mendoza",
+                "stream": "https://lv4.com.ar/api/radio-stream",
+                "categories": [
+                    "deportes",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "mendoza-mendoza-economico-radio",
+                "name": "Mendoza Económico Radio",
+                "image": "https://cdn.radoxo.com/images/argentina/mendoza-economico-radio.webp?v=1791194402",
+                "city": "Mendoza",
+                "province": "Mendoza",
+                "stream": "https://emisora.zonasinergia.com:7167/stream",
+                "categories": [
+                    "folklore",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "mendoza-mnews-radio",
+                "name": "MNews Radio",
+                "image": "https://cdn.radoxo.com/images/argentina/mnews.webp?v=1797348245",
+                "city": "Mendoza",
+                "province": "Mendoza",
+                "stream": "https://server.streamcasthd.com/8258/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "mendoza-mtc-radio",
+                "name": "MTC Radio",
+                "image": "https://cdn.radoxo.com/images/argentina/mtc-radio-fm.webp?v=1788721202",
+                "city": "San Rafael",
+                "province": "Mendoza",
+                "stream": "https://a.tunzilla.com/http://server3.veemesoft.com.ar:26004/;",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "mendoza-muzyklp",
+                "name": "MuzykLP",
+                "image": "https://cdn.radoxo.com/images/argentina/muzyklp.webp?v=1791194402",
+                "city": "Mendoza",
+                "province": "Mendoza",
+                "stream": "https://stream.zeno.fm/pav5bgmhyrhvv",
+                "categories": [
+                    "otros"
+                ]
+            },
+            {
+                "id": "mendoza-oasis-mza-radio-online",
+                "name": "Oasis Mza Radio Online",
+                "image": "https://cdn.radoxo.com/images/argentina/oasis-mza-online.webp?v=1791194402",
+                "city": "Mendoza",
+                "province": "Mendoza",
+                "stream": "https://srv7.streamingradio.ar/8088/stream",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "mendoza-origen-fm",
+                "name": "Origen FM",
+                "image": "https://cdn.radoxo.com/images/argentina/origen-fm.webp?v=1791194402",
+                "city": "Godoy Cruz",
+                "province": "Mendoza",
+                "stream": "https://stream.zeno.fm/brrz0nuv3yzuv",
+                "categories": [
+                    "religion"
+                ]
             }
         ]
     }

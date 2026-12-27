@@ -643,6 +643,99 @@
                     "deportes",
                     "noticias"
                 ]
+            },
+            {
+                "id": "chubut-fm-viva-91-9",
+                "name": "FM Viva 91.9",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-viva-919.webp?v=1791144001",
+                "city": "Comodoro Rivadavia",
+                "province": "Chubut",
+                "stream": "https://a.tunzilla.com/http://centova2.veemesoft.com.ar:8652/live",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "chubut-isonica",
+                "name": "ISONICA",
+                "image": "https://cdn.radoxo.com/images/argentina/isonica.webp?v=1797935160",
+                "city": "Lago Puelo",
+                "province": "Chubut",
+                "stream": "https://streaming01.shockmedia.com.ar:10459/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "chubut-jornada-radio",
+                "name": "Jornada Radio",
+                "image": "https://cdn.radoxo.com/images/argentina/cadena-tiempo.webp?v=1790539202",
+                "city": "Puerto Madryn",
+                "province": "Chubut",
+                "stream": "https://sc.host-live.com/8156/stream",
+                "categories": [
+                    "deportes",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "chubut-kaizen-fm",
+                "name": "Kaizen FM",
+                "image": "https://cdn.radoxo.com/images/argentina/kaizen-fm.webp?v=1791032401",
+                "city": "Trelew",
+                "province": "Chubut",
+                "stream": "https://vivo.solumedia.com:19360/kaizen/kaizen.m3u8",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "chubut-la-100-1",
+                "name": "La 100.1",
+                "image": "https://cdn.radoxo.com/images/argentina/la-cien-punto-uno.webp?v=1797945821",
+                "city": "Comodoro Rivadavia",
+                "province": "Chubut",
+                "stream": "https://live-ar1.cdnrad.com/hls/lacienpuntouno/master.m3u8",
+                "categories": [
+                    "deportes",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "chubut-ministerio-radial-patagonico",
+                "name": "Ministerio Radial Patagónico",
+                "image": "https://cdn.radoxo.com/images/argentina/ministerio-radial-patagonico.webp?v=1787980510",
+                "city": "Sarmiento",
+                "province": "Chubut",
+                "stream": "https://stream.fmvida.net/stream",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "chubut-morena-fm-99-7",
+                "name": "Morena FM 99.7",
+                "image": "https://cdn.radoxo.com/images/argentina/morena-fm-997.webp?v=1791194402",
+                "city": "Esquel",
+                "province": "Chubut",
+                "stream": "https://streaming01.shockmedia.com.ar:10758/stream",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "chubut-nativa-102-5",
+                "name": "Nativa 102.5",
+                "image": "https://cdn.radoxo.com/images/argentina/nativa-1025.webp?v=1789083210",
+                "city": "Puerto Madryn",
+                "province": "Chubut",
+                "stream": "https://ssl2.veemesoft.com.ar/625b1d40dee6728db803",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
             }
         ]
     }

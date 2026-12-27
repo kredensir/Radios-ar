@@ -344,6 +344,18 @@
                 "categories": [
                     "religion"
                 ]
+            },
+            {
+                "id": "formosa-la-100-formosa",
+                "name": "La 100 Formosa",
+                "image": "https://cdn.radoxo.com/images/argentina/la-100-formosa.webp?v=1796237001",
+                "city": "Formosa",
+                "province": "Formosa",
+                "stream": "https://live-ar1.cdnrad.com/hls/radio-1779/live.m3u8",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
             }
         ]
     }

@@ -306,6 +306,28 @@
                     "tropical",
                     "noticias"
                 ]
+            },
+            {
+                "id": "catamarca-inthemix-radio",
+                "name": "Inthemix Radio",
+                "image": "https://cdn.radoxo.com/images/argentina/inthemix-radio.webp?v=1791194402",
+                "city": "San Fernando del Valle de Catamarca",
+                "province": "Catamarca",
+                "stream": "https://01.solumedia.com.ar:8230/stream",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "catamarca-lra-27-radio-nacional-catamarca",
+                "name": "LRA 27 Radio Nacional Catamarca",
+                "image": "https://cdn.radoxo.com/images/argentina/lra-27-radio-nacional.webp?v=1791194402",
+                "city": "San Fernando del Valle de Catamarca 103.5 FM -",
+                "province": "Catamarca",
+                "stream": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad27",
+                "categories": [
+                    "noticias"
+                ]
             }
         ]
     }

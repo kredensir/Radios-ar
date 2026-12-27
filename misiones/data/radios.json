@@ -852,6 +852,88 @@
                 "categories": [
                     "noticias"
                 ]
+            },
+            {
+                "id": "misiones-hit-zone-fm",
+                "name": "Hit Zone FM",
+                "image": "https://cdn.radoxo.com/images/argentina/hit-zone-fm.webp?v=1791194402",
+                "city": "Posadas",
+                "province": "Misiones",
+                "stream": "https://stream.zeno.fm/yk21758rmm0uv",
+                "categories": [
+                    "musica",
+                    "tropical"
+                ]
+            },
+            {
+                "id": "misiones-ilusion-digital",
+                "name": "Ilusion Digital",
+                "image": "https://cdn.radoxo.com/images/argentina/ilusiondigital.webp?v=1797340524",
+                "city": "Apóstoles",
+                "province": "Misiones",
+                "stream": "https://s2.servicioderadio.com:7140/stream",
+                "categories": [
+                    "tropical",
+                    "musica"
+                ]
+            },
+            {
+                "id": "misiones-ilusion-radio",
+                "name": "Ilusion Radio",
+                "image": "https://cdn.radoxo.com/images/argentina/ilusion-radio.webp?v=1791194402",
+                "city": "Posadas",
+                "province": "Misiones",
+                "stream": "https://stream.zeno.fm/5uqb3wks91zuv",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "misiones-lt17-radio-provincia-de-misiones",
+                "name": "LT17 Radio Provincia de Misiones",
+                "image": "https://cdn.radoxo.com/images/argentina/lt17-provicia.webp?v=1791194402",
+                "city": "Posadas",
+                "province": "Misiones",
+                "stream": "https://media.radios.ar:2020/hls/8006/8006.m3u8",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "misiones-md-radio-streaming",
+                "name": "MD Radio Streaming",
+                "image": "https://cdn.radoxo.com/images/argentina/md-radio-streaming.webp?v=1791194402",
+                "city": "Posadas",
+                "province": "Misiones",
+                "stream": "https://streaming01.radiosenlinea.com.ar:9594/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "misiones-music-91-5",
+                "name": "Music 91.5",
+                "image": "https://cdn.radoxo.com/images/argentina/music-915.webp?v=1797335451",
+                "city": "Oberá",
+                "province": "Misiones",
+                "stream": "https://stream.valenzuelasistemas.net.ar:8443/music915",
+                "categories": [
+                    "musica",
+                    "folklore"
+                ]
+            },
+            {
+                "id": "misiones-o-f-music-102-9",
+                "name": "O.F. Music 102.9",
+                "image": "https://cdn.radoxo.com/images/argentina/of-music-1029.webp?v=1791194402",
+                "city": "Posadas",
+                "province": "Misiones",
+                "stream": "https://radiohd.net/8020/stream",
+                "categories": [
+                    "musica"
+                ]
             }
         ]
     }

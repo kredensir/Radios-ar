@@ -1724,6 +1724,357 @@
                 "categories": [
                     "musica"
                 ]
+            },
+            {
+                "id": "santafe-fm-93-7-san-jeronimo-norte",
+                "name": "FM 93.7 San Jerónimo Norte",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-937-san-jeronimo-norte.webp?v=1791194402",
+                "city": "San Jerónimo Norte",
+                "province": "Santa Fe",
+                "stream": "https://fm937.com.ar/stream.php",
+                "categories": [
+                    "deportes",
+                    "folklore"
+                ]
+            },
+            {
+                "id": "santafe-fm-avance",
+                "name": "FM Avance",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-avance.webp?v=1791194402",
+                "city": "Rosario",
+                "province": "Santa Fe",
+                "stream": "https://stream.zeno.fm/snxctprvodhtv",
+                "categories": [
+                    "religion"
+                ]
+            },
+            {
+                "id": "santafe-fm-universal-rufino-98-9",
+                "name": "FM Universal Rufino 98.9",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-universal-rufino-989.webp?v=1797892111",
+                "city": "Rufino",
+                "province": "Santa Fe",
+                "stream": "https://server4.hostradios.com/9680/stream",
+                "categories": [
+                    "deportes",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "santafe-fm-vida-fortin-olmos",
+                "name": "FM Vida Fortin Olmos",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-vida-fortin-olmos.webp?v=1795618986",
+                "city": "Fortín Olmos",
+                "province": "Santa Fe",
+                "stream": "https://a.tunzilla.com/http://centova1.veemesoft.com.ar:8170/live",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "santafe-fm-vida-las-toscas-101-7",
+                "name": "FM Vida Las Toscas 101.7",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-vida-toscas-1017.webp?v=1791194402",
+                "city": "Las Toscas",
+                "province": "Santa Fe",
+                "stream": "https://radio.serviciosinformaticoslt.com:10443/radio/8000/AAC64",
+                "categories": [
+                    "folklore",
+                    "musica"
+                ]
+            },
+            {
+                "id": "santafe-fm-vida-san-jose",
+                "name": "FM Vida San Jose",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-vida-san-jose.webp?v=1791194402",
+                "city": "San José de la Esquina",
+                "province": "Santa Fe",
+                "stream": "https://streaming01.shockmedia.com.ar:10207/stream?icy=http",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "santafe-fm-vital-89-9",
+                "name": "FM Vital 89.9",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-vital-899.webp?v=1797869194",
+                "city": "Helvecia",
+                "province": "Santa Fe",
+                "stream": "https://streaming1.locucionar.com/proxy/fmvital899?mp=/stream",
+                "categories": [
+                    "deportes",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "santafe-fm-winner",
+                "name": "FM Winner",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-winner.webp?v=1791194402",
+                "city": "Rosario",
+                "province": "Santa Fe",
+                "stream": "https://emisora.zonasinergia.com:7011/stream",
+                "categories": [
+                    "musica",
+                    "tropical"
+                ]
+            },
+            {
+                "id": "santafe-frecuencia-plus",
+                "name": "Frecuencia Plus",
+                "image": "https://cdn.radoxo.com/images/argentina/frecuencia-plus.webp?v=1791194402",
+                "city": "Rosario",
+                "province": "Santa Fe",
+                "stream": "https://a.tunzilla.com/http://fmplus.radio.rosario3.com:8006/fmplus",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "santafe-horizonte-fm",
+                "name": "Horizonte FM",
+                "image": "https://cdn.radoxo.com/images/argentina/horizonte-fm.webp?v=1790197201",
+                "city": "Alcorta",
+                "province": "Santa Fe",
+                "stream": "https://server4.hostradios.com:7107/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "santafe-ibiza-fm-radio-folclore",
+                "name": "Ibiza FM Radio Folclore",
+                "image": "https://cdn.radoxo.com/images/argentina/ibiza-fm-radio-folclore.webp?v=1791194402",
+                "city": "Santa Fe",
+                "province": "Santa Fe",
+                "stream": "https://streaming5.locucionar.com/proxy/folclore?mp=/stream",
+                "categories": [
+                    "folklore"
+                ]
+            },
+            {
+                "id": "santafe-ibiza-fm-radio-reggae",
+                "name": "Ibiza FM Radio Reggae",
+                "image": "https://cdn.radoxo.com/images/argentina/ibiza-fm-radio-reggae.webp?v=1791194402",
+                "city": "Santa Fe",
+                "province": "Santa Fe",
+                "stream": "https://streaming5.locucionar.com/proxy/reggae?mp=/stream",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "santafe-ibiza-fm-radio-regueton",
+                "name": "Ibiza FM Radio Reguetón",
+                "image": "https://cdn.radoxo.com/images/argentina/ibiza-fm-radio-regueton.webp?v=1791194402",
+                "city": "Santa Fe",
+                "province": "Santa Fe",
+                "stream": "https://streaming5.locucionar.com/proxy/reggaeton?mp=/stream",
+                "categories": [
+                    "musica",
+                    "tropical"
+                ]
+            },
+            {
+                "id": "santafe-ibiza-fm-radio-retro",
+                "name": "Ibiza FM Radio Retro",
+                "image": "https://cdn.radoxo.com/images/argentina/ibiza-fm-radio-retro.webp?v=1791194402",
+                "city": "Santa Fe",
+                "province": "Santa Fe",
+                "stream": "https://streaming5.locucionar.com/proxy/retro?mp=/stream",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "santafe-ibiza-fm-radio-rock",
+                "name": "Ibiza FM Radio Rock",
+                "image": "https://cdn.radoxo.com/images/argentina/ibiza-fm-radio-rock.webp?v=1791194402",
+                "city": "Santa Fe",
+                "province": "Santa Fe",
+                "stream": "https://streaming5.locucionar.com/proxy/rocknacional?mp=/stream",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "santafe-ibiza-fm-radio-salsa",
+                "name": "Ibiza FM Radio Salsa",
+                "image": "https://cdn.radoxo.com/images/argentina/ibiza-fm-radio-salsa.webp?v=1791194402",
+                "city": "Santa Fe",
+                "province": "Santa Fe",
+                "stream": "https://streaming5.locucionar.com/proxy/salsa?mp=/stream",
+                "categories": [
+                    "tropical"
+                ]
+            },
+            {
+                "id": "santafe-ibiza-fm-radio-tropical",
+                "name": "Ibiza FM Radio Tropical",
+                "image": "https://cdn.radoxo.com/images/argentina/ibiza-fm-radio-tropical.webp?v=1791194402",
+                "city": "Santa Fe",
+                "province": "Santa Fe",
+                "stream": "https://streaming5.locucionar.com/proxy/tropical?mp=%2Fstream",
+                "categories": [
+                    "tropical",
+                    "musica"
+                ]
+            },
+            {
+                "id": "santafe-instantes-compartidos",
+                "name": "Instantes Compartidos",
+                "image": "https://cdn.radoxo.com/images/argentina/instantes-compartidos.webp?v=1790013602",
+                "city": "Villa Gobernador Gálvez",
+                "province": "Santa Fe",
+                "stream": "https://streaming2.locucionar.com/proxy/fm925vgg?mp=/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "santafe-ire-informacion-regional",
+                "name": "IRE Información Regional",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-ire-informacion-regional.webp?v=1797896588",
+                "city": "Oliveros 88.9 -",
+                "province": "Santa Fe",
+                "stream": "https://server.laradio.online/proxy/fabrina_donato?mp=/stream",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "santafe-juventud-fm-103-9",
+                "name": "Juventud FM 103.9",
+                "image": "https://cdn.radoxo.com/images/argentina/juventud-fm-1039.webp?v=1791194402",
+                "city": "Cañada Rosquín",
+                "province": "Santa Fe",
+                "stream": "https://a.tunzilla.com/http://streaming2.locucionar.com:8646/stream",
+                "categories": [
+                    "deportes",
+                    "musica",
+                    "folklore",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "santafe-la-mega-romang",
+                "name": "La Mega Romang",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-la-mega-romang.webp?v=1790604002",
+                "city": "Romang",
+                "province": "Santa Fe",
+                "stream": "https://radio.arcast.cloud:1200/stream",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "santafe-la-nueve-fm",
+                "name": "La Nueve Fm",
+                "image": "https://cdn.radoxo.com/images/argentina/la-nueve-fm.webp?v=1791194402",
+                "city": "Venado Tuerto",
+                "province": "Santa Fe",
+                "stream": "https://a.tunzilla.com/http://server2.veemesoft.com.ar:9960/;",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "santafe-la-radio-del-marchu",
+                "name": "La Radio Del Marchu",
+                "image": "https://cdn.radoxo.com/images/argentina/la-radio-del-marchu.webp?v=1791194402",
+                "city": "Venado Tuerto",
+                "province": "Santa Fe",
+                "stream": "https://radiosar.com:9484/stream",
+                "categories": [
+                    "tropical",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "santafe-lra-14-radio-nacional",
+                "name": "LRA 14 Radio Nacional",
+                "image": "https://cdn.radoxo.com/images/argentina/lra-14-radio-nacional.webp?v=1789246801",
+                "city": "Santa Fe 102.9 FM -",
+                "province": "Santa Fe",
+                "stream": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad14",
+                "categories": [
+                    "deportes",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "santafe-maxima-fm-95-5",
+                "name": "Maxima FM 95.5",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-maxima-955.webp?v=1788660001",
+                "city": "Ceres",
+                "province": "Santa Fe",
+                "stream": "https://server.streamcasthd.com/8730/stream",
+                "categories": [
+                    "deportes",
+                    "musica"
+                ]
+            },
+            {
+                "id": "santafe-mb-radio",
+                "name": "MB Radio",
+                "image": "https://cdn.radoxo.com/images/argentina/mb-radio.webp?v=1790539202",
+                "city": "Rafaela",
+                "province": "Santa Fe",
+                "stream": "https://streaming01.shockmedia.com.ar:10508/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "santafe-mega-98-3-santa-fe",
+                "name": "Mega 98.3 Santa Fe",
+                "image": "https://cdn.radoxo.com/images/argentina/mega-fm-santa-fe.webp?v=1791194402",
+                "city": "Santa Fe",
+                "province": "Santa Fe",
+                "stream": "https://streaming.radiosenlinea.com.ar/8572/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "santafe-onda-horizonte",
+                "name": "Onda Horizonte",
+                "image": "https://cdn.radoxo.com/images/argentina/onda-horizonte.webp?v=1787984140",
+                "city": "Santa Fe",
+                "province": "Santa Fe",
+                "stream": "https://a.tunzilla.com/http://s1.radiosnethosting.com:9816/;",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "santafe-open-radio-106-9",
+                "name": "Open Radio 106.9",
+                "image": "https://cdn.radoxo.com/images/argentina/open-radio-1035.webp?v=1791194402",
+                "city": "Villa Constitución",
+                "province": "Santa Fe",
+                "stream": "https://icecast.airwebinternet.com/liveopenradio.mp3",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "santafe-open-radio-97-9",
+                "name": "Open Radio 97.9",
+                "image": "https://cdn.radoxo.com/images/argentina/open-radio-esperanza.webp?v=1789696802",
+                "city": "Esperanza",
+                "province": "Santa Fe",
+                "stream": "https://streaming.gostreaming.com.ar/8078/;/stream?icy=http",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
             }
         ]
     }

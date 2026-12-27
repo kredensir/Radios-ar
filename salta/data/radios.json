@@ -920,6 +920,67 @@
                     "musica",
                     "noticias"
                 ]
+            },
+            {
+                "id": "salta-gira-magica-retro-music",
+                "name": "Gira Mágica Retro Music",
+                "image": "https://cdn.radoxo.com/images/argentina/gira-magica-retro-music.webp?v=1791194402",
+                "city": "Salta",
+                "province": "Salta",
+                "stream": "https://a.tunzilla.com/http://51.79.51.128:3101/;stream.nsv",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "salta-infinito-fm",
+                "name": "Infinito FM",
+                "image": "https://cdn.radoxo.com/images/argentina/infinito-fm.webp?v=1797351673",
+                "city": "Salta",
+                "province": "Salta",
+                "stream": "https://sonic.host-live.com/8356/stream;",
+                "categories": [
+                    "deportes",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "salta-la-90-9",
+                "name": "La 90-9",
+                "image": "https://cdn.radoxo.com/images/argentina/la-90-9.webp?v=1791194402",
+                "city": "Salta",
+                "province": "Salta",
+                "stream": "https://streaming01.shockmedia.com.ar:10828/stream",
+                "categories": [
+                    "noticias",
+                    "musica"
+                ]
+            },
+            {
+                "id": "salta-libra-fm",
+                "name": "Libra FM",
+                "image": "https://cdn.radoxo.com/images/argentina/libra-fm.webp?v=1791194402",
+                "city": "Salta",
+                "province": "Salta",
+                "stream": "https://stream.zeno.fm/9rpazkztyd0uv",
+                "categories": [
+                    "tropical",
+                    "musica",
+                    "folklore"
+                ]
+            },
+            {
+                "id": "salta-panamericana",
+                "name": "Panamericana",
+                "image": "https://cdn.radoxo.com/images/argentina/panamericana.webp?v=1790197201",
+                "city": "Embarcación",
+                "province": "Salta",
+                "stream": "https://radio01.ferozo.com/proxy/ra01001080?mp=/stream",
+                "categories": [
+                    "deportes",
+                    "musica",
+                    "noticias"
+                ]
             }
         ]
     }

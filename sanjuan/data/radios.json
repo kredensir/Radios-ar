@@ -491,6 +491,41 @@
                 "categories": [
                     "noticias"
                 ]
+            },
+            {
+                "id": "sanjuan-la-red-de-medios-san-juan",
+                "name": "La Red de Medios San Juan",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-la-red-clarin.webp?v=1791194402",
+                "city": "San Juan",
+                "province": "San Juan",
+                "stream": "https://streaming.radiosenlinea.com.ar/8072/stream",
+                "categories": [
+                    "deportes",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "sanjuan-la-roca-fm",
+                "name": "La Roca FM",
+                "image": "https://cdn.radoxo.com/images/argentina/la-roca-fm.webp?v=1791194402",
+                "city": "Barreal",
+                "province": "San Juan",
+                "stream": "https://streaming2.locucionar.com/proxy/fmlaroca?mp=/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "sanjuan-mas-mega",
+                "name": "MAS MEGA",
+                "image": "https://cdn.radoxo.com/images/argentina/mas-mega.webp?v=1791194402",
+                "city": "San Juan",
+                "province": "San Juan",
+                "stream": "https://radio.arcast.cloud:1600/stream",
+                "categories": [
+                    "musica"
+                ]
             }
         ]
     }

@@ -296,6 +296,29 @@
                     "musica",
                     "noticias"
                 ]
+            },
+            {
+                "id": "tierradelfuego-la-97-radio-fueguina",
+                "name": "La 97 Radio Fueguina",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-fueguina.webp?v=1791194402",
+                "city": "Río Grande",
+                "province": "Tierra del Fuego",
+                "stream": "https://streamlky.alsolnet.com/radiofueguina",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "tierradelfuego-mia-tdf-radio-en-linea",
+                "name": "MIA, TDF Radio en Linea",
+                "image": "https://cdn.radoxo.com/images/argentina/mia-tdf-radio-en-linea.webp?v=1797312779",
+                "city": "Río Grande",
+                "province": "Tierra del Fuego",
+                "stream": "https://stream.zeno.fm/qm9esluiml6uv",
+                "categories": [
+                    "musica"
+                ]
             }
         ]
     }

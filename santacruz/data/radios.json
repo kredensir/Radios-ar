@@ -438,6 +438,18 @@
                     "tropical",
                     "musica"
                 ]
+            },
+            {
+                "id": "santacruz-info24-radio",
+                "name": "Info24 Radio",
+                "image": "https://cdn.radoxo.com/images/argentina/info24-radio.webp?v=1791194402",
+                "city": "Río Gallegos",
+                "province": "Santa Cruz",
+                "stream": "https://radio.info24radio.com/listen/info24radio/radio.mp3",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
             }
         ]
     }

@@ -464,6 +464,122 @@
                 "categories": [
                     "religion"
                 ]
+            },
+            {
+                "id": "tucuman-la-750-tucuman",
+                "name": "La 750 Tucumán",
+                "image": "https://cdn.radoxo.com/images/argentina/cnn-radio-san-miguel-de-tucuman.webp?v=1790841601",
+                "city": "San Miguel de Tucumán",
+                "province": "Tucumán",
+                "stream": "https://ssl.radiosnethosting.com/index.php?port=9260",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "tucuman-la-97-1-radio-tucuman",
+                "name": "La 97.1 Radio Tucumán",
+                "image": "https://cdn.radoxo.com/images/argentina/la-971-radio-tucuman.webp?v=1797344404",
+                "city": "San Miguel de Tucumán",
+                "province": "Tucumán",
+                "stream": "https://a.tunzilla.com/http://centova.radiosnethosting.com:8498/stream",
+                "categories": [
+                    "deportes",
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "tucuman-la-pop-99-3",
+                "name": "La Pop 99.3",
+                "image": "https://cdn.radoxo.com/images/argentina/la-pop-993.webp?v=1797339995",
+                "city": "San Miguel de Tucumán",
+                "province": "Tucumán",
+                "stream": "https://server6.hostradios.com/8360/stream",
+                "categories": [
+                    "deportes",
+                    "musica"
+                ]
+            },
+            {
+                "id": "tucuman-los40-san-miguel-de-tucuman",
+                "name": "LOS40 San Miguel de Tucumán",
+                "image": "https://cdn.radoxo.com/images/argentina/los-40-san-miguel-de-tucuman.webp?v=1791194402",
+                "city": "San Miguel de Tucumán",
+                "province": "Tucumán",
+                "stream": "https://streaming01.shockmedia.com.ar:10307/stream",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "tucuman-metroclassics",
+                "name": "MetroClassics",
+                "image": "https://cdn.radoxo.com/images/argentina/metroclassics.webp?v=1791359590",
+                "city": "Concepción",
+                "province": "Tucumán",
+                "stream": "https://serverssl.deradios.stream:7087/;type=mp3",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "tucuman-metrolatina",
+                "name": "MetroLatina",
+                "image": "https://cdn.radoxo.com/images/argentina/metrolatina.webp?v=1791194402",
+                "city": "Concepción",
+                "province": "Tucumán",
+                "stream": "https://serverssl.deradios.stream:7088/;",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "tucuman-metropolitana-93-5",
+                "name": "Metropolitana 93.5",
+                "image": "https://cdn.radoxo.com/images/argentina/metropolitana-fm-935.webp?v=1791194402",
+                "city": "San Miguel de Tucumán",
+                "province": "Tucumán",
+                "stream": "https://srv1.streamingradio.ar/8296/stream",
+                "categories": [
+                    "deportes",
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "tucuman-metropolitana-fm-100-5",
+                "name": "Metropolitana FM 100.5",
+                "image": "https://cdn.radoxo.com/images/argentina/metropolitana-fm-1005.webp?v=1791194402",
+                "city": "San Miguel de Tucumán",
+                "province": "Tucumán",
+                "stream": "https://a.tunzilla.com/http://stream1.tucbbs.com.ar:8000/Metropolitana",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "tucuman-metroradio",
+                "name": "MetroRadio",
+                "image": "https://cdn.radoxo.com/images/argentina/metroradio.webp?v=1791194402",
+                "city": "Concepción",
+                "province": "Tucumán",
+                "stream": "https://serverssl.deradios.stream:7089/;type=mp3",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "tucuman-mia-tucuman-fm",
+                "name": "Mía Tucumán FM",
+                "image": "https://cdn.radoxo.com/images/argentina/mia-tucuman-fm.webp?v=1797334285",
+                "city": "San Miguel de Tucumán",
+                "province": "Tucumán",
+                "stream": "https://streaming1.locucionar.com/proxy/miatucuman?mp=/stream",
+                "categories": [
+                    "musica"
+                ]
             }
         ]
     }

@@ -418,6 +418,42 @@
                     "musica",
                     "noticias"
                 ]
+            },
+            {
+                "id": "lapampa-fm-voz-en-el-desierto",
+                "name": "FM Voz en el Desierto",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-voz-en-el-desierto.webp?v=1795650518",
+                "city": "Puelén",
+                "province": "La Pampa",
+                "stream": "https://a.tunzilla.com/http://www.genexservicios.com:8024/stream",
+                "categories": [
+                    "religion"
+                ]
+            },
+            {
+                "id": "lapampa-la-ruta-fm",
+                "name": "La Ruta FM",
+                "image": "https://cdn.radoxo.com/images/argentina/la-ruta-fm.webp?v=1796259033",
+                "city": "Santa Rosa",
+                "province": "La Pampa",
+                "stream": "https://a.tunzilla.com/http://server4.hostradios.com:8152/live",
+                "categories": [
+                    "deportes",
+                    "musica",
+                    "folklore",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "lapampa-paraiso-mix-fm",
+                "name": "Paraiso Mix FM",
+                "image": "https://cdn.radoxo.com/images/argentina/paraiso-mix-fm.webp?v=1791194402",
+                "city": "Jacinto Aráuz",
+                "province": "La Pampa",
+                "stream": "https://a.tunzilla.com/http://server3.veemesoft.com.ar:26383/;",
+                "categories": [
+                    "noticias"
+                ]
             }
         ]
     }
