@@ -450,6 +450,31 @@
                     "folklore"
                 ],
                 "web": "https://fmbariloche.com.ar/"
+            },
+            {
+                "id": "rionegro-lra-57-radio-nacional-el-bolson",
+                "name": "LRA 57 Radio Nacional El Bolsón",
+                "image": "https://admin.auto-messenger.ru/storage/city_radio/10630/23781/conversions/LTaesu06BXMq7ERXiUanrUPOssreXB-metabmFjaW9uYWwtZWwtYm9sc29uLWFtMTE2MC5qcGc=--lg.webp",
+                "city": "El Bolsón 1160 AM -",
+                "province": "Río Negro",
+                "stream": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad57",
+                "categories": [
+                    "deportes",
+                    "noticias"
+                ],
+                "web": "https://radioarg.net/nacional-el-bolson"
+            },
+            {
+                "id": "rionegro-prenicene-radio-icecast",
+                "name": "PreNicene Radio (Icecast)",
+                "image": "https://pre-nicene.org/images/favicon.ico",
+                "city": "Río Negro",
+                "province": "Río Negro",
+                "stream": "https://fra-pioneer01.dedicateware.com:2135/stream",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://pre-nicene.org/PreNicene-Radio.html"
             }
         ]
     }

@@ -629,6 +629,159 @@
                     "musica"
                 ],
                 "web": "https://surf.aloncast.com./s/mikiradio"
+            },
+            {
+                "id": "santafe-cristal-fm",
+                "name": "Cristal FM",
+                "image": "https://cdn.radoxo.com/images/argentina/cristal-fm.webp?v=1791194402",
+                "city": "Rosario",
+                "province": "Santa Fe",
+                "stream": "https://radio02.ferozo.com/proxy/ra02001330?mp=/stream",
+                "categories": [
+                    "musica"
+                ],
+                "web": "https://www.cristalfm.com.ar/"
+            },
+            {
+                "id": "santafe-f-88-7-fm",
+                "name": "F! 88.7 FM",
+                "image": "https://radioarg.net/storage/radios/7872/75635/conversions/m2dcSZotX3GjUqpQUFfUqLC47Seh6j-meta0JHQtdC3INC90LDQt9Cy0LDQvdC40Y8ucG5n--lg.webp",
+                "city": "Santa Fe",
+                "province": "Santa Fe",
+                "stream": "https://streaming.redboing.com/radio/8020/radio.mp3",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://radioarg.net/fahrenheit-887"
+            },
+            {
+                "id": "santafe-fm-vida-santa-fe-107-9",
+                "name": "FM Vida Santa Fe 107.9",
+                "image": "https://radioarg.net/storage/radios/8197/83624/conversions/6d0RTYIomOAuPwIyNqLRDjNkL9egoF-metaZm0tdmlkYS1zYW50YS1mZS0xMDc5LnBuZw==--lg.webp",
+                "city": "Santa Fe",
+                "province": "Santa Fe",
+                "stream": "https://stm6.xcast.com.br:8818/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ],
+                "web": "https://radioarg.net/fm-vida-santa-fe"
+            },
+            {
+                "id": "santafe-am-1330-rosario",
+                "name": "AM 1330 Rosario",
+                "image": "https://radioarg.net/storage/radios/22291/61544/conversions/vfgMCvxqIVdKyTy94zrfiH0O7O9DZq-metaYW0tMTMzMC1yb3NhcmlvLnBuZw==--lg.webp",
+                "city": "Rosario",
+                "province": "Santa Fe",
+                "stream": "https://sonic.host-live.com:10921/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ],
+                "web": "https://radioarg.net/am-1330-rosario"
+            },
+            {
+                "id": "santafe-cadena-tropical-santa-fe",
+                "name": "Cadena Tropical Santa Fe",
+                "image": "https://radioarg.net/storage/radios/24162/66482/conversions/euDFlde76sa8okHqdrTa5sJn06pcEq-metaY2FkZW5hLXRyb3BpY2FsLnBuZw==--lg.webp",
+                "city": "Santa Fe",
+                "province": "Santa Fe",
+                "stream": "https://stm.livecastradio.com:7010/",
+                "categories": [
+                    "tropical"
+                ],
+                "web": "https://radioarg.net/cadena-tropical"
+            },
+            {
+                "id": "santafe-fm-blue-92-1",
+                "name": "FM BLUE 92.1",
+                "image": "https://radioarg.net/storage/radios/25777/73925/conversions/eUA7Sb40j7H0zu6QVATyZMrpmz9EFP-metaZm0tYmx1ZS05MjEuanBn--lg.webp",
+                "city": "Santa Fe",
+                "province": "Santa Fe",
+                "stream": "https://01.solumedia.com.ar:7495/stream?icy=http",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://radioarg.net/fm-blue-921"
+            },
+            {
+                "id": "santafe-fm-ciudad-88-3",
+                "name": "FM Ciudad 88.3",
+                "image": "https://www.fmciudaddetotoras.com.ar/img/logo.png",
+                "city": "Totoras",
+                "province": "Santa Fe",
+                "stream": "https://genexservicios.com:2000/stream/ciudadtotoras",
+                "categories": [
+                    "noticias",
+                    "comunidad",
+                    "deportes"
+                ],
+                "web": "https://www.fmciudaddetotoras.com.ar/"
+            },
+            {
+                "id": "santafe-full-fm-94-9",
+                "name": "Full FM 94.9",
+                "image": "https://radioarg.net/storage/radios/22675/62990/conversions/5xg4OA8gKoJyiI9DRJOxpMWRIubZd5-metaZnVsbC1mbS05NC45LnBuZw==--lg.webp",
+                "city": "Santa Fe",
+                "province": "Santa Fe",
+                "stream": "https://https.nvradios.com/radio/9396//radio.mp3",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://radioarg.net/full-fm"
+            },
+            {
+                "id": "santafe-radio-de-la-costa-101-9-fm",
+                "name": "Radio De La Costa 101.9 FM",
+                "image": "https://fm102radiodelacosta.com.ar/images/logo.png",
+                "city": "Granadero Baigorria",
+                "province": "Santa Fe",
+                "stream": "https://streaming2.locucionar.com/proxy/porlavida102?mp=/stream",
+                "categories": [
+                    "deportes",
+                    "musica",
+                    "folklore",
+                    "noticias"
+                ],
+                "web": "https://fm102radiodelacosta.com.ar/"
+            },
+            {
+                "id": "santafe-radio-la-quebrada-folclore",
+                "name": "Radio La Quebrada Folclore",
+                "image": "https://ui-avatars.com/api/?name=Radio+La+Quebrada+Folclore&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+                "city": "Carcarañá",
+                "province": "Santa Fe",
+                "stream": "https://radio.enlaotrapuerta.com.ar/listen/radiolaquebrada/quebrada",
+                "categories": [
+                    "folklore"
+                ],
+                "web": "https://radio.enlaotrapuerta.com.ar/"
+            },
+            {
+                "id": "santafe-radio-la-red-rosario-98-3-fm",
+                "name": "Radio La Red Rosario 98.3 FM",
+                "image": "https://radioarg.net/storage/radios/27420/83680/conversions/KFkElPtMP1iYFhGn4ChmCVzrn4dfd6-metabGEtcmVkLXJvc2FyaW8ud2VicA==--lg.webp",
+                "city": "Rosario",
+                "province": "Santa Fe",
+                "stream": "https://stream.lt8.com.ar:8443/laredrosario.mp3",
+                "categories": [
+                    "musica",
+                    "noticias",
+                    "deportes"
+                ],
+                "web": "https://radioarg.net/la-red-rosario"
+            },
+            {
+                "id": "santafe-radio-rosario-3",
+                "name": "Radio Rosario 3",
+                "image": "https://radioarg.net/storage/radios/25663/71767/conversions/g46yTkhxIWSvds1qASH1fwrJoe8vv6-metacm9zYXJpby0zLmpwZw==--lg.webp",
+                "city": "Santa Fe",
+                "province": "Santa Fe",
+                "stream": "https://g2.vxral-slo.transport.edge-access.net/nx-beta/nx.hor.livetx.01/60a2b24baf8c7e00145e64e1.m3u8",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://radioarg.net/rosario-3"
             }
         ]
     }

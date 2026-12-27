@@ -2138,6 +2138,151 @@
                     "noticias"
                 ],
                 "web": "http://www.bardebluesradio.com/#!/-home/"
+            },
+            {
+                "id": "caba-radio-popular-fm-bolivia",
+                "name": "Radio Popular FM Bolivia",
+                "image": "https://ui-avatars.com/api/?name=Radio+Popular+FM+Bolivia&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://stream.zeno.fm/6sg3sewx2tzuv",
+                "categories": [
+                    "folklore",
+                    "tropical"
+                ]
+            },
+            {
+                "id": "caba-radio-buenos-aires-ls6-am-1350-khz",
+                "name": "Radio Buenos Aires LS6 AM 1350 khz",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-buenos-aires.webp?v=1789916402",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://nl.digitalrm.pt:8052/stream",
+                "categories": [
+                    "noticias"
+                ],
+                "web": "https://www.radiobuenosaires.com.ar/"
+            },
+            {
+                "id": "caba-am-con-vos-1420-am-1420",
+                "name": "AM Con Vos 1420. AM 1420",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-con-vos-buenos-aires-am.webp?v=1791194402",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://us9.maindigitalstream.com/ssl/7192",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ],
+                "web": "https://www.la1420.com.ar/"
+            },
+            {
+                "id": "caba-fmdelrock-argentina",
+                "name": "Fmdelrock Argentina",
+                "image": "https://ui-avatars.com/api/?name=Fmdelrock+Argentina&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://stream.zeno.fm/bm3vfnmv8k0uv",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "caba-radio-latidos-argentina",
+                "name": "Radio latidos Argentina",
+                "image": "https://ui-avatars.com/api/?name=Radio+latidos+Argentina&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://streaming01.shockmedia.com.ar:10822/stream?icy=http",
+                "categories": [
+                    "musica",
+                    "tropical"
+                ]
+            },
+            {
+                "id": "caba-tmb-the-musical-box",
+                "name": "TMB The Musical Box",
+                "image": "https://cdn.radoxo.com/images/argentina/the-musical-box-radio.webp?v=1791032401",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://tmbradio.radioca.st/stream",
+                "categories": [
+                    "musica"
+                ],
+                "web": "https://www.themusicalbox.com.ar/tmbradio.htm"
+            },
+            {
+                "id": "caba-am-1230-creativa",
+                "name": "AM 1230 Creativa",
+                "image": "https://cdn.radoxo.com/images/argentina/am1230-creativa.webp?v=1790802002",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://streaming3.locucionar.com/proxy/creativaonline?mp=/stream",
+                "categories": [
+                    "musica",
+                    "noticias",
+                    "deportes"
+                ],
+                "web": "https://www.am1230creativa.com.ar/"
+            },
+            {
+                "id": "caba-jam-sk8-radio",
+                "name": "Jam Sk8 Radio",
+                "image": "https://ui-avatars.com/api/?name=Jam+Sk8+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://stream.zeno.fm/dgz81twx34zuv",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "caba-la-810-radio",
+                "name": "LA 810 RADIO",
+                "image": "https://radioarg.net/storage/radios/25775/73918/conversions/nUqwyKwtmWqMEU1JGwZKOCZAXTHagZ-metaMjk2NzU4MzExXzEzOTM2NDQyODc4MjY5MF8yMTE3ODU0NDQ1MzU0NTcwNjBfbi5qcGc=--lg.webp",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://01.solumedia.com.ar:8218/stream",
+                "categories": [
+                    "deportes",
+                    "noticias"
+                ],
+                "web": "https://radioarg.net/la-810"
+            },
+            {
+                "id": "caba-ln-musica",
+                "name": "LN+ musica",
+                "image": "https://cdn.radoxo.com/images/argentina/la-nacion-1049-mas-musica.webp?v=1791194402",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://api-distribucion-ln.lnapps.com.ar/audiofm1049",
+                "categories": [
+                    "musica"
+                ],
+                "web": "https://masmusica.lanacion.com.ar/"
+            },
+            {
+                "id": "caba-mix-radio-905",
+                "name": "Mix Radio 905",
+                "image": "https://ui-avatars.com/api/?name=Mix+Radio+905&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://stream.zeno.fm/k3934apsbxquv",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "caba-palacio-libertad-radio-online",
+                "name": "Palacio Libertad (radio online)",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-palacio-libertad.webp?v=1796256390",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://radio-ar1.cdnrad.com/hls/ministerio-de-cultura/aac.m3u8",
+                "categories": [
+                    "musica"
+                ],
+                "web": "https://palaciolibertad.gob.ar/radio/"
             }
         ]
     }

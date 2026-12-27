@@ -565,6 +565,43 @@
                     "noticias"
                 ],
                 "web": "https://www.radio7neuquen.com.ar/"
+            },
+            {
+                "id": "neuquen-radio-factory-nqn-106-3",
+                "name": "Radio Factory Nqn 106.3",
+                "image": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fserver6.hostradios.com&size=128",
+                "city": "Neuquén",
+                "province": "Neuquén",
+                "stream": "https://server6.hostradios.com/8310/stream",
+                "categories": [
+                    "musica"
+                ],
+                "web": "https://server6.hostradios.com/"
+            },
+            {
+                "id": "neuquen-radio-las-palmas",
+                "name": "Radio Las Palmas",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-las-palmas.webp?v=1791194402",
+                "city": "Neuquén",
+                "province": "Neuquén",
+                "stream": "https://sonic.host-live.com:10853/stream?_=1",
+                "categories": [
+                    "musica"
+                ],
+                "web": "http://www.radiolaspalmas.com.ar/"
+            },
+            {
+                "id": "neuquen-estacion-urbana-104-7-fm",
+                "name": "Estación Urbana 104.7 FM",
+                "image": "https://cdn.radoxo.com/images/argentina/estacion-urbana-1047.webp?v=1791194402",
+                "city": "Neuquén",
+                "province": "Neuquén",
+                "stream": "https://streaming2.locucionar.com/proxy/estacionurbana?mp=/stream",
+                "categories": [
+                    "noticias",
+                    "musica"
+                ],
+                "web": "https://streaminglocucionar.com/portal/?p=9365"
             }
         ]
     }

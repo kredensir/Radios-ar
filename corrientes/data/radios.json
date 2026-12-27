@@ -491,6 +491,42 @@
                     "musica"
                 ],
                 "web": "http://soyunclasico.com.ar/"
+            },
+            {
+                "id": "corrientes-sol-fm-106-7-bella-vista-ctes",
+                "name": "Sol FM 106.7 Bella Vista Ctes",
+                "image": "https://fmsolbellavista.com/imagenes/favicon1.png",
+                "city": "Corrientes",
+                "province": "Corrientes",
+                "stream": "https://radiosar.com:8126/stream",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://fmsolbellavista.com/"
+            },
+            {
+                "id": "corrientes-fm-impacto-107-3-bella-vista-ctes",
+                "name": "FM Impacto 107.3 Bella Vista Ctes",
+                "image": "https://fmimpacto107.com.ar/wp-content/themes/theme-impacto/logo-top.svg",
+                "city": "Corrientes",
+                "province": "Corrientes",
+                "stream": "https://radio01.ferozo.com/proxy/ra01000904?mp=/stream",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://fmimpacto107.com.ar/"
+            },
+            {
+                "id": "corrientes-radio-diario-el-litoral-corrientes",
+                "name": "Radio Diario El Litoral Corrientes",
+                "image": "https://www.ellitoral.com.ar/img/favicons/ms-icon-144x144.png",
+                "city": "Corrientes",
+                "province": "Corrientes",
+                "stream": "https://radios.solumedia.com/6446/stream",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://www.ellitoral.com.ar/"
             }
         ]
     }

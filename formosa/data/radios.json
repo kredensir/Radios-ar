@@ -245,5 +245,22 @@
                 ]
             }
         ]
+    },
+    {
+        "zone": "Otras",
+        "items": [
+            {
+                "id": "formosa-radio-del-sol-formosa",
+                "name": "Radio Del Sol Formosa",
+                "image": "https://radioarg.net/storage/radios/8186/10308/conversions/del-sol-formosa-lg.webp",
+                "city": "Formosa",
+                "province": "Formosa",
+                "stream": "https://stmvideo7.livecastv.com/rds959/rds959/playlist.m3u8",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://radioarg.net/del-sol-formosa"
+            }
+        ]
     }
 ]
