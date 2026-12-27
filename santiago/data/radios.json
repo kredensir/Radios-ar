@@ -124,5 +124,22 @@
     {
         "zone": "Los Ríos",
         "items": []
+    },
+    {
+        "zone": "Otras",
+        "items": [
+            {
+                "id": "santiago-chacarereando-radio",
+                "name": "Chacarereando Radio",
+                "image": "https://radioarg.net/storage/radios/21476/58141/conversions/m0g3zonQQDjzBQLoLDd9XmygqpAA0y-metaY2hhY2FyZXJlYW5kby5wbmc=--lg.webp",
+                "city": "Santiago del Estero",
+                "province": "Santiago del Estero",
+                "stream": "https://streamconex.com:8116/stream",
+                "categories": [
+                    "folklore"
+                ],
+                "web": "https://radioarg.net/chacarereando"
+            }
+        ]
     }
 ]

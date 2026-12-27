@@ -362,6 +362,18 @@
                     "comunidad"
                 ],
                 "web": "https://medios.uner.edu.ar/radios/"
+            },
+            {
+                "id": "entrerios-radiostar-101-3",
+                "name": "Radiostar 101.3",
+                "image": "https://radioarg.net/storage/radios/7721/77705/conversions/XYgbXDpPk9jL1FykkTTxg1BelPpyUo-metaMzQyMzM0MzYxXzE1MDQyOTQwNzk4NjgxMl81MjIxMjEzMTgzOTE5MTk4OTczX24uanBn--lg.webp",
+                "city": "Entre Ríos",
+                "province": "Entre Ríos",
+                "stream": "https://stream.zeno.fm/63rxppwqpc9uv/;type=mp3",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://radioarg.net/radiostar-online"
             }
         ]
     }

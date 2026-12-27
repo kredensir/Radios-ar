@@ -2016,6 +2016,128 @@
                     "noticias"
                 ],
                 "web": "http://www.conceptofm.com.ar/"
+            },
+            {
+                "id": "caba-rock-and-pop-fm-95-9-rock-pop-ciudad-de-buenos-aires",
+                "name": "Rock And Pop FM 95.9 (Rock & Pop) Ciudad de Buenos Aires",
+                "image": "https://fmrockandpop.com/pwa/ios_192x192.png",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://playerservices.streamtheworld.com/api/livestream-redirect/ROCKANDPOPAAC.aac",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ],
+                "web": "https://fmrockandpop.com/"
+            },
+            {
+                "id": "caba-fm-soldados-87-5",
+                "name": "FM Soldados 87.5",
+                "image": "https://fmsoldados.com/favicon.png",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://radio02.ferozo.com/proxy/ra01000409?mp=/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ],
+                "web": "https://fmsoldados.com/"
+            },
+            {
+                "id": "caba-dubstep",
+                "name": "Dubstep",
+                "image": "https://ui-avatars.com/api/?name=Dubstep&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://stream.zeno.fm/24ghgp640uquv",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "caba-romanticas-del-recuerdo",
+                "name": "Romanticas Del Recuerdo",
+                "image": "https://radioarg.net/storage/radios/24773/68310/conversions/GxCCg5aIGL3lCln6xHHgKqeW2DLuzx-metacm9tYW50aWNhcy1kZWwtcmVjdWVyZG8ucG5n--lg.webp",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://node-33.zeno.fm/urmfkad2em0uv",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://radioarg.net/romanticas-del-recuerdo"
+            },
+            {
+                "id": "caba-fm-klimax",
+                "name": "FM KLIMAX",
+                "image": "https://www.fmklimax.com.ar/logo-klimax.png",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://streamall.alsolnet.com/fmklimax",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://www.fmklimax.com.ar/"
+            },
+            {
+                "id": "caba-con-alma-de-blues",
+                "name": "Con Alma de Blues",
+                "image": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fzenolive.com&size=128",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://stream.zenolive.com/4k6pk89nmueuv",
+                "categories": [
+                    "musica"
+                ],
+                "web": "https://zenolive.com/"
+            },
+            {
+                "id": "caba-radio-jazz-cafe-fm-smooth-jazzy",
+                "name": "Radio Jazz Cafè FM-Smooth & Jazzy",
+                "image": "https://radioarg.net/storage/radios/8052/78645/conversions/2EIYdhWjd4ZfBzwuXGiKbQXhn8P1eO-metaU2NyZWVuc2hvdF82MS5wbmc=--lg.webp",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://stream.zeno.fm/qktzze7sb18uv",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://radioarg.net/jazz-cafe-fm"
+            },
+            {
+                "id": "caba-la-rocka-80-argentina",
+                "name": "La Rocka 80 Argentina",
+                "image": "https://radioarg.net/storage/radios/24377/67214/conversions/YjeAT6nTpin5cAN70bE63lBy1AYP7l-metabGEtcm9ja2EtODAucG5n--lg.webp",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://audiopanel.com.ar:8000/radio.aac",
+                "categories": [
+                    "musica"
+                ],
+                "web": "https://radioarg.net/la-rocka-80"
+            },
+            {
+                "id": "caba-mantra-fm",
+                "name": "Mantra FM",
+                "image": "https://ui-avatars.com/api/?name=Mantra+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://streamlky.alsolnet.com/mantrafm",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://streamlky.alsolnet.com/"
+            },
+            {
+                "id": "caba-bar-de-blues-radio",
+                "name": "Bar de Blues Radio",
+                "image": "https://cdn.radoxo.com/images/argentina/bar-de-blues-radio.webp?v=1788746402",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://streamingraddios.online/proxy/bardeblues?mp=/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ],
+                "web": "http://www.bardebluesradio.com/#!/-home/"
             }
         ]
     }
