@@ -3100,6 +3100,149 @@
                 "categories": [
                     "musica"
                 ]
+            },
+            {
+                "id": "caba-radio-disney-argentina-94-3-ciudad-de-buenos-aires",
+                "name": "Radio Disney Argentina 94.3. Ciudad de Buenos Aires",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-disney.webp?v=1791194402",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://playerservices.streamtheworld.com/api/livestream-redirect/DISNEY_ARG_BA.mp3",
+                "categories": [
+                    "musica"
+                ],
+                "web": "http://radiodisney.disneylatino.com/argentina"
+            },
+            {
+                "id": "caba-las-99-radio-cristiana",
+                "name": "Las 99 Radio Cristiana",
+                "image": "https://cdn.radoxo.com/images/argentina/las-99-radio-cristiana.webp?v=1791154801",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://stream.zeno.fm/a6qmqc8wsa0uv",
+                "categories": [
+                    "religion"
+                ],
+                "web": "https://zeno.fm/las-99/"
+            },
+            {
+                "id": "caba-red-familia",
+                "name": "Red Familia",
+                "image": "https://cdn.radoxo.com/images/argentina/red-aleluya.webp?v=1791154801",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://nl.digitalrm.pt:8050/stream",
+                "categories": [
+                    "religion",
+                    "comunidad"
+                ],
+                "web": "https://redfamilia.ar/"
+            },
+            {
+                "id": "caba-radio-amadeus",
+                "name": "Radio Amadeus",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-amadeus.webp?v=1791194402",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://usa3.fastcast4u.com/proxy/amadeusradio?mp=/1",
+                "categories": [
+                    "musica",
+                    "cultura"
+                ],
+                "web": "https://radioamadeus.com.ar/"
+            },
+            {
+                "id": "caba-estudio-radio",
+                "name": "Estudio Radio",
+                "image": "https://cdn.radoxo.com/images/argentina/hemisferios-radio.webp?v=1797977332",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://streaming3.locucionar.com/proxy/hemisferios?mp=/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "caba-eternity",
+                "name": "Eternity",
+                "image": "https://cdn.radoxo.com/images/argentina/eternity.webp?v=1788714001",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://a.tunzilla.com/http://server.laradio.online:25064/autodj",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "caba-fm-el-socorro",
+                "name": "FM El Socorro",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-el-socorro.webp?v=1791194402",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://stream.zeno.fm/xd4qhkss1uhvv/;stream.mp3",
+                "categories": [
+                    "musica",
+                    "folklore",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "caba-fm-excalibur",
+                "name": "FM Excalibur",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-excalibur.webp?v=1788108131",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://streaming2.locucionar.com/proxy/fmexcalibur?mp=/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "caba-fm-favorita",
+                "name": "FM Favorita",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-favorita.webp?v=1797003918",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://live.restauraciondefe.com.ar:2083/favorita",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "caba-fm-la-voz-latina",
+                "name": "FM La Voz Latina",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-la-voz-latina.webp?v=1795972764",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://streaming01.radiosenlinea.com.ar:10375/stream",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "caba-fm-mixeen",
+                "name": "FM Mixeen",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-mixeen.webp?v=1791194402",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://stream.laut.fm/mixeen",
+                "categories": [
+                    "tropical",
+                    "musica"
+                ]
+            },
+            {
+                "id": "caba-fm-parroquial",
+                "name": "FM Parroquial",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-parroquial.webp?v=1789380001",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://a.tunzilla.com/http://server4.hostradios.com:8146/stream;",
+                "categories": [
+                    "religion"
+                ]
             }
         ]
     }

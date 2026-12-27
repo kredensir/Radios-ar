@@ -663,6 +663,195 @@
                 "categories": [
                     "religion"
                 ]
+            },
+            {
+                "id": "misiones-radio-biblica-misionera",
+                "name": "Radio Bíblica Misionera",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-biblica-misionera.webp?v=1791194402",
+                "city": "Posadas",
+                "province": "Misiones",
+                "stream": "https://streamall.alsolnet.com/biblicafm",
+                "categories": [
+                    "religion"
+                ],
+                "web": "https://www.facebook.com/iglesiablimisionera"
+            },
+            {
+                "id": "misiones-radio-uno-93-1-mhz",
+                "name": "Radio Uno 93.1 MHz",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-uno-931-mhz.webp?v=1791194402",
+                "city": "San Javier",
+                "province": "Misiones",
+                "stream": "https://server.laradio.online/proxy/roberto_mendoza04?mp=/stream;",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ],
+                "web": "https://radiouno931.com.ar/"
+            },
+            {
+                "id": "misiones-radio-horizonte-fm",
+                "name": "Radio Horizonte FM",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-horizonte-montecarlo.webp?v=1797287417",
+                "city": "Montecarlo",
+                "province": "Misiones",
+                "stream": "https://radio02.ferozo.com/proxy/ra02001614?mp=/stream",
+                "categories": [
+                    "musica",
+                    "noticias",
+                    "tropical"
+                ],
+                "web": "https://horizonte.ar/"
+            },
+            {
+                "id": "misiones-estudio-show-4",
+                "name": "Estudio Show 4",
+                "image": "https://cdn.radoxo.com/images/argentina/estudio-show-4.webp?v=1789768802",
+                "city": "Puerto Rico",
+                "province": "Misiones",
+                "stream": "https://stream.zeno.fm/nbqs15fh07zuv",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "misiones-flor-de-misiones-fm",
+                "name": "Flor de Misiones FM",
+                "image": "https://cdn.radoxo.com/images/argentina/flor-de-misiones-fm.webp?v=1791194402",
+                "city": "Apóstoles",
+                "province": "Misiones",
+                "stream": "https://stream.zeno.fm/ptsusu22f2zuv",
+                "categories": [
+                    "tropical",
+                    "folklore"
+                ]
+            },
+            {
+                "id": "misiones-fm-alto-uruguay-100-3",
+                "name": "Fm Alto Uruguay 100.3",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-alto-uruguay-1003.webp?v=1791194402",
+                "city": "San Javier",
+                "province": "Misiones",
+                "stream": "https://a.tunzilla.com/http://miestacion.turadioonline.com.ar:8004/stream/",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "misiones-fm-costanera-88-1",
+                "name": "FM Costanera 88.1",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-costanera-881.webp?v=1791194402",
+                "city": "San Antonio",
+                "province": "Misiones",
+                "stream": "https://miestacion.turadioonline.com.ar/8022/stream",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "misiones-fm-del-norte-100-9",
+                "name": "FM Del Norte 100.9",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-del-norte-1009.webp?v=1797346723",
+                "city": "Posadas",
+                "province": "Misiones",
+                "stream": "https://radio02.ferozo.com/proxy/ra02001690?mp=/stream",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "misiones-fm-ecos-104-3",
+                "name": "FM Ecos 104.3",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-ecos-1043.webp?v=1795626015",
+                "city": "Capioví",
+                "province": "Misiones",
+                "stream": "https://ssl3.veemesoft.com.ar/3214c72fcfe561030270",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "misiones-fm-estilo-99-5",
+                "name": "FM Estilo 99.5",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-estilo-995.webp?v=1790791202",
+                "city": "Posadas",
+                "province": "Misiones",
+                "stream": "https://streaming1.locucionar.com/proxy/estilo995?mp=/stream",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "misiones-fm-los-pioneros",
+                "name": "FM Los Pioneros",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-los-pioneros.webp?v=1791194402",
+                "city": "Capioví",
+                "province": "Misiones",
+                "stream": "https://01.solumedia.com.ar:9108/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "misiones-fm-mensu-96-5",
+                "name": "FM Mensú 96.5",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-mensu-965.webp?v=1797939850",
+                "city": "Posadas",
+                "province": "Misiones",
+                "stream": "https://streaming.radiosenlinea.com.ar/9514/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "misiones-fm-municipal-92-9-mhz",
+                "name": "FM Municipal 92.9 MHz",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-municipal-929-mhz.webp?v=1797343992",
+                "city": "Puerto Rico",
+                "province": "Misiones",
+                "stream": "https://radios2.tecnosoul.com.ar:8001/fmmunicipal.mp3",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "misiones-fm-municipal-garuhape",
+                "name": "FM Municipal Garuhape",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-municipal-garuhape.webp?v=1791194402",
+                "city": "Garuhapé",
+                "province": "Misiones",
+                "stream": "https://01.solumedia.com.ar:8826/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "misiones-fm-ossion-95-3",
+                "name": "FM Ossion 95.3",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-ossion-953.webp?v=1791194402",
+                "city": "El Soberbio 95.3",
+                "province": "Misiones",
+                "stream": "https://caster.engers.online/listen/fmossion/live",
+                "categories": [
+                    "tropical",
+                    "noticias",
+                    "musica"
+                ]
+            },
+            {
+                "id": "misiones-fm-salvacion-106-5",
+                "name": "FM Salvación 106.5",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-salvacion-106-5.webp?v=1788340255",
+                "city": "San Vicente",
+                "province": "Misiones",
+                "stream": "https://streamconex.com:8136/stream",
+                "categories": [
+                    "noticias"
+                ]
             }
         ]
     }

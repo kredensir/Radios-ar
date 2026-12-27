@@ -1831,6 +1831,366 @@
                 "categories": [
                     "folklore"
                 ]
+            },
+            {
+                "id": "cordoba-99-1-repetidora-cadena-3",
+                "name": "99.1 (repetidora Cadena 3)",
+                "image": "https://static-media.streema.com/media/cache/52/7d/527dad4bc1d159e7bf5b0990e8df01f9.jpg",
+                "city": "Cordoba",
+                "province": "Córdoba",
+                "stream": "https://playerservices.streamtheworld.com/api/livestream-redirect/AM700.mp3",
+                "categories": [
+                    "noticias",
+                    "deportes"
+                ],
+                "web": "https://www.cadena3.com/"
+            },
+            {
+                "id": "cordoba-radio-centro-morteros",
+                "name": "Radio Centro Morteros",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-centro-morteros.webp?v=1789056737",
+                "city": "Morteros",
+                "province": "Córdoba",
+                "stream": "https://01.solumedia.com.ar:7237/stream",
+                "categories": [
+                    "folklore",
+                    "noticias"
+                ],
+                "web": "https://www.facebook.com/am1530radiomorteros/"
+            },
+            {
+                "id": "cordoba-radio-marcos-juarez",
+                "name": "Radio Marcos Juárez",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-marcos-juarez.webp?v=1789122926",
+                "city": "Marcos Juárez",
+                "province": "Córdoba",
+                "stream": "https://streaming3.locucionar.com/proxy/radiomarcosjua?mp=/stream",
+                "categories": [
+                    "folklore"
+                ],
+                "web": "http://www.radiomarcosjuarez.com.ar/"
+            },
+            {
+                "id": "cordoba-flashback-radio-el-eco-del-tiempo",
+                "name": "FlashBack Radio - El Eco del Tiempo",
+                "image": "https://cdn.radoxo.com/images/argentina/flashback-radio-el-eco-del-tiempo.webp?v=1789732802",
+                "city": "Capilla del Monte",
+                "province": "Córdoba",
+                "stream": "https://stream.zeno.fm/b4waiz3jkmnvv",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "cordoba-fm-101-3-vida",
+                "name": "FM 101.3 Vida",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-1013-vida.webp?v=1789073161",
+                "city": "Villa María",
+                "province": "Córdoba",
+                "stream": "https://sonicpanel.hostradios.com/8116/stream",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "cordoba-fm-91-1-america-argentina",
+                "name": "FM 91.1 America Argentina",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-911-america-argentina.webp?v=1790344801",
+                "city": "Río Cuarto",
+                "province": "Córdoba",
+                "stream": "https://stream.zeno.fm/jjlflltc94xvv",
+                "categories": [
+                    "tropical"
+                ]
+            },
+            {
+                "id": "cordoba-fm-alcira-gigena",
+                "name": "FM Alcira Gigena",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-alcira-gigena.webp?v=1791194402",
+                "city": "Córdoba",
+                "province": "Córdoba",
+                "stream": "https://streaming.gostreaming.com.ar/8048/;",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "cordoba-fm-alpina-103-3",
+                "name": "FM Alpina 103.3",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-alpina-1033-fm.webp?v=1791194402",
+                "city": "Villa General Belgrano",
+                "province": "Córdoba",
+                "stream": "https://streaming2.locucionar.com/proxy/fmalpina?mp=/stream",
+                "categories": [
+                    "deportes",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "cordoba-fm-arco-iris",
+                "name": "FM Arco Iris",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-arco-iris.webp?v=1790776802",
+                "city": "Santa María de Punilla",
+                "province": "Córdoba",
+                "stream": "https://sonicpanel.hostradios.com/4058/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "cordoba-fm-axioma",
+                "name": "FM Axioma",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-axioma.webp?v=1791194402",
+                "city": "Río Cuarto",
+                "province": "Córdoba",
+                "stream": "https://stream.zeno.fm/dakgztlh2otuv",
+                "categories": [
+                    "otros"
+                ]
+            },
+            {
+                "id": "cordoba-fm-compartir-93-1",
+                "name": "FM Compartir 93.1",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-compartir-931.webp?v=1790125201",
+                "city": "Etruria",
+                "province": "Córdoba",
+                "stream": "https://sonicpanel.hostradios.com/8730/;",
+                "categories": [
+                    "folklore",
+                    "musica"
+                ]
+            },
+            {
+                "id": "cordoba-fm-contacto",
+                "name": "FM ConTacto",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-contacto.webp?v=1791194402",
+                "city": "La Cumbre",
+                "province": "Córdoba",
+                "stream": "https://media.nexxisgroup.com.ar:8171/stream",
+                "categories": [
+                    "folklore",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "cordoba-fm-cristal-devoto",
+                "name": "FM Cristal Devoto",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-cristal-devoto.webp?v=1797310547",
+                "city": "Devoto",
+                "province": "Córdoba",
+                "stream": "https://stm.livecastradio.com:7120/;",
+                "categories": [
+                    "deportes",
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "cordoba-fm-de-la-medialuna",
+                "name": "FM de la Medialuna",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-de-la-medialuna.webp?v=1790539202",
+                "city": "Justiniano Posse",
+                "province": "Córdoba",
+                "stream": "https://a.tunzilla.com/http://server12.veemesoft.com.ar:19460/stream/;",
+                "categories": [
+                    "deportes",
+                    "folklore",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "cordoba-fm-emprender",
+                "name": "FM Emprender",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-emprender.webp?v=1797916214",
+                "city": "Villa Concepción del Tío",
+                "province": "Córdoba",
+                "stream": "https://a.tunzilla.com/http://server3.veemesoft.com.ar:26513/;",
+                "categories": [
+                    "musica",
+                    "folklore",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "cordoba-fm-genesis-106-9",
+                "name": "FM Génesis 106.9",
+                "image": "https://cdn.radoxo.com/images/argentina/1049-fm-genesis.webp?v=1791194402",
+                "city": "Villa Huidobro",
+                "province": "Córdoba",
+                "stream": "https://radiosar.com:9494/stream",
+                "categories": [
+                    "deportes",
+                    "folklore",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "cordoba-fm-identidad",
+                "name": "FM Identidad",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-identidad-las-varillas.webp?v=1797878517",
+                "city": "Las Varillas",
+                "province": "Córdoba",
+                "stream": "https://stream.desatec.net:7245/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "cordoba-fm-la-cumbrecita",
+                "name": "FM La Cumbrecita",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-la-cumbrecita.webp?v=1791194402",
+                "city": "La Cumbrecita",
+                "province": "Córdoba",
+                "stream": "https://radio01.ferozo.com/proxy/ra01000863?mp=/stream",
+                "categories": [
+                    "otros"
+                ]
+            },
+            {
+                "id": "cordoba-fm-la-hechicera",
+                "name": "FM La Hechicera",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-la-hechicera.webp?v=1791194402",
+                "city": "Villa Carlos Paz",
+                "province": "Córdoba",
+                "stream": "https://a.tunzilla.com/http://ohradio.cc:8170/stream/",
+                "categories": [
+                    "tropical"
+                ]
+            },
+            {
+                "id": "cordoba-fm-libertad",
+                "name": "FM Libertad",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-libertad-buchardo.webp?v=1789068663",
+                "city": "Buchardo",
+                "province": "Córdoba",
+                "stream": "https://a.tunzilla.com/http://server9.veemesoft.com.ar:11612/;",
+                "categories": [
+                    "folklore",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "cordoba-fm-morrison-104-3",
+                "name": "FM Morrison 104.3",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-morrison-1043.webp?v=1789069569",
+                "city": "Morrison",
+                "province": "Córdoba",
+                "stream": "https://streaming1.locucionar.com/proxy/infomorrison?mp=/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "cordoba-fm-music",
+                "name": "FM Music",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-music.webp?v=1790125201",
+                "city": "Sampacho",
+                "province": "Córdoba",
+                "stream": "https://streaming01.shockmedia.com.ar:10823/stream?icy=http",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "cordoba-fm-onda-libre",
+                "name": "FM Onda Libre",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-onda-libre.webp?v=1791194402",
+                "city": "San Francisco",
+                "province": "Córdoba",
+                "stream": "https://ssl.radiosnethosting.com/index.php?port=9146",
+                "categories": [
+                    "folklore",
+                    "tropical"
+                ]
+            },
+            {
+                "id": "cordoba-fm-power-argentina",
+                "name": "FM Power Argentina",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-power-1035.webp?v=1790899202",
+                "city": "Río Tercero",
+                "province": "Córdoba",
+                "stream": "https://streaming01.shockmedia.com.ar:10962/stream",
+                "categories": [
+                    "tropical",
+                    "musica"
+                ]
+            },
+            {
+                "id": "cordoba-fm-ranquel",
+                "name": "FM Ranquel",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-ranquel.webp?v=1789092002",
+                "city": "Río Cuarto",
+                "province": "Córdoba",
+                "stream": "https://server6.hostradios.com/8556/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "cordoba-fm-sensaciones-en-el-aire",
+                "name": "FM Sensaciones en El Aire",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-sensaciones-en-el-aire.webp?v=1791194402",
+                "city": "General Cabrera",
+                "province": "Córdoba",
+                "stream": "https://a.tunzilla.com/http://streaming.escuchanosonline.com:8600/stream/",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "cordoba-fm-sierras-chicas",
+                "name": "FM Sierras Chicas",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-sierras-chicas.webp?v=1791194402",
+                "city": "Río Ceballos",
+                "province": "Córdoba",
+                "stream": "https://streaming2.locucionar.com/proxy/radioturismo?mp=/stream",
+                "categories": [
+                    "folklore",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "cordoba-fm-sol-carrilobo",
+                "name": "FM Sol Carrilobo",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-sol-carrilobo.webp?v=1791194402",
+                "city": "Carrilobo",
+                "province": "Córdoba",
+                "stream": "https://streaming.escuchanosonline.com:7392/stream",
+                "categories": [
+                    "deportes",
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "cordoba-fm-sol-rio-tercero",
+                "name": "FM Sol Río Tercero",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-sol-rio-tercero.webp?v=1791194402",
+                "city": "Río Tercero",
+                "province": "Córdoba",
+                "stream": "https://streaming01.shockmedia.com.ar:10856/;",
+                "categories": [
+                    "deportes",
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "cordoba-fm-suenos",
+                "name": "FM Sueños",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-suenos-las-varillas.webp?v=1791194402",
+                "city": "Las Varillas",
+                "province": "Córdoba",
+                "stream": "https://a.tunzilla.com/http://centova1.veemesoft.com.ar:26525/;",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
             }
         ]
     }

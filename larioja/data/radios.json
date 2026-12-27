@@ -233,6 +233,90 @@
                 "categories": [
                     "musica"
                 ]
+            },
+            {
+                "id": "larioja-radio-chamical",
+                "name": "Radio Chamical",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-chamical-1051.webp?v=1791126001",
+                "city": "Chamical",
+                "province": "La Rioja",
+                "stream": "https://streaming.radiosenlinea.com.ar/8966/stream",
+                "categories": [
+                    "deportes",
+                    "noticias"
+                ],
+                "web": "https://radiofmchamical.com/sitio/"
+            },
+            {
+                "id": "larioja-fm-93-1-radio-municipal-la-rioja",
+                "name": "FM 93.1 Radio Municipal La Rioja",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-municipal-la-rioja.webp?v=1791194402",
+                "city": "La Rioja",
+                "province": "La Rioja",
+                "stream": "https://radios.solumedia.com:6508/stream/",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "larioja-fm-cristal-99-7-villa-union",
+                "name": "FM Cristal 99.7 Villa Unión",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-cristal-997-villa-union.webp?v=1791194402",
+                "city": "Villa Unión",
+                "province": "La Rioja",
+                "stream": "https://a.tunzilla.com/http://server.laradio.online:8385/stream/",
+                "categories": [
+                    "deportes",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "larioja-fm-horizonte-94-1",
+                "name": "FM Horizonte 94.1",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-horizonte-941.webp?v=1791194402",
+                "city": "San Blas de los Sauces",
+                "province": "La Rioja",
+                "stream": "https://streaming01.shockmedia.com.ar:10403/stream",
+                "categories": [
+                    "folklore",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "larioja-fm-monarca",
+                "name": "FM Monarca",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-monarca.webp?v=1797883497",
+                "city": "Villa Castelli",
+                "province": "La Rioja",
+                "stream": "https://streaming5.locucionar.com/proxy/monarca?mp=/stream",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "larioja-fm-open-99-1",
+                "name": "FM Open 99.1",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-open-991.webp?v=1797940568",
+                "city": "Chamical",
+                "province": "La Rioja",
+                "stream": "https://radio.plandos.com/8044/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "larioja-fm-tiempo-98-3",
+                "name": "FM Tiempo 98.3",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-tiempo-983.webp?v=1791194402",
+                "city": "Chamical",
+                "province": "La Rioja",
+                "stream": "https://streaming.radiosenlinea.com.ar/9256/stream",
+                "categories": [
+                    "musica",
+                    "tropical"
+                ]
             }
         ]
     }

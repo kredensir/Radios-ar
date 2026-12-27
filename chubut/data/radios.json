@@ -524,6 +524,125 @@
                     "tropical",
                     "noticias"
                 ]
+            },
+            {
+                "id": "chubut-fm-cielo-88-7",
+                "name": "FM Cielo 88.7",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-cielo-887.webp?v=1790953202",
+                "city": "Comodoro Rivadavia",
+                "province": "Chubut",
+                "stream": "https://a.tunzilla.com/http://genexservicios.com:8172/stream/;",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "chubut-fm-del-lago",
+                "name": "FM Del Lago",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-del-lago.webp?v=1797894239",
+                "city": "Esquel",
+                "province": "Chubut",
+                "stream": "https://radio14.servidorderadio.net/8872/stream",
+                "categories": [
+                    "deportes",
+                    "folklore",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "chubut-fm-del-pueblo",
+                "name": "FM del Pueblo",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-del-pueblo.webp?v=1791194402",
+                "city": "Comodoro Rivadavia",
+                "province": "Chubut",
+                "stream": "https://radios.solumedia.com/6022/stream",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "chubut-fm-del-sur-89-3",
+                "name": "FM del Sur 89.3",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-del-sur-893.webp?v=1791194402",
+                "city": "Esquel",
+                "province": "Chubut",
+                "stream": "https://streaming5.locucionar.com/proxy/fmdelsur893?mp=/stream",
+                "categories": [
+                    "tropical",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "chubut-fm-del-viento",
+                "name": "FM Del Viento",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-del-viento.webp?v=1796227915",
+                "city": "Puerto Madryn",
+                "province": "Chubut",
+                "stream": "https://live-ar1.cdnrad.com/hls/delviento977/master.m3u8",
+                "categories": [
+                    "deportes",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "chubut-fm-la-petrolera-89-3",
+                "name": "FM La Petrolera 89.3",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-la-petrolera.webp?v=1790884801",
+                "city": "Comodoro Rivadavia",
+                "province": "Chubut",
+                "stream": "https://server.laradio.online/proxy/infinito_03?mp=/stream",
+                "categories": [
+                    "deportes",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "chubut-fm-magica",
+                "name": "FM Mágica",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-magica.webp?v=1791194402",
+                "city": "Comodoro Rivadavia",
+                "province": "Chubut",
+                "stream": "https://masservidor.net/8420/;type=mp3",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "chubut-fm-municipal-88-9",
+                "name": "FM Municipal 88.9",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-municipal-981-mhz.webp?v=1794315939",
+                "city": "Río Mayo",
+                "province": "Chubut",
+                "stream": "https://live-ar1.cdnrad.com/hls/radio-1955/live.m3u8",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "chubut-fm-records-89-1",
+                "name": "FM Records 89.1",
+                "image": "https://cdn.radoxo.com/images/argentina/records-891.webp?v=1797892558",
+                "city": "Comodoro Rivadavia",
+                "province": "Chubut",
+                "stream": "https://live-ar1.cdnrad.com/hls/radio-1843/live.m3u8",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "chubut-fm-tehuelche-90-7",
+                "name": "FM Tehuelche 90.7",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-tehuelche-907.webp?v=1791194402",
+                "city": "Trelew",
+                "province": "Chubut",
+                "stream": "https://stream.radioinfo.ar/9526/stream/stream",
+                "categories": [
+                    "deportes",
+                    "noticias"
+                ]
             }
         ]
     }

@@ -238,6 +238,64 @@
                     "musica",
                     "noticias"
                 ]
+            },
+            {
+                "id": "tierradelfuego-fm-del-pueblo-94-5",
+                "name": "FM del Pueblo 94.5",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-del-pueblo-945.webp?v=1791194402",
+                "city": "Río Grande",
+                "province": "Tierra del Fuego",
+                "stream": "https://streaming2.locucionar.com/proxy/delpueblo955?mp=/stream",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "tierradelfuego-fm-del-sur",
+                "name": "FM del Sur",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-del-sur.webp?v=1791194402",
+                "city": "Ushuaia",
+                "province": "Tierra del Fuego",
+                "stream": "https://a.tunzilla.com/http://az03.streaminghd.net.ar:8020/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "tierradelfuego-fm-la-isla",
+                "name": "FM La Isla",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-la-isla.webp?v=1791194402",
+                "city": "Río Grande",
+                "province": "Tierra del Fuego",
+                "stream": "https://streaming2.locucionar.com/proxy/fmlaisla?mp=/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "tierradelfuego-fm-origen-99-1",
+                "name": "FM Origen 99.1",
+                "image": "https://cdn.radoxo.com/images/argentina/origen-fm-991.webp?v=1791194402",
+                "city": "Río Grande",
+                "province": "Tierra del Fuego",
+                "stream": "https://streaming2.locucionar.com/proxy/origen991?mp=/stream",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "tierradelfuego-fm-rio-grande-102-1",
+                "name": "FM Río Grande 102.1",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-rio-grande-1021-90fa2a.webp?v=1796160229",
+                "city": "Río Grande",
+                "province": "Tierra del Fuego",
+                "stream": "https://streaming7.locucionar.com:26212/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
             }
         ]
     }

@@ -321,6 +321,29 @@
                 "categories": [
                     "musica"
                 ]
+            },
+            {
+                "id": "formosa-fm-104-5-la-radio",
+                "name": "FM 104.5 La Radio",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-1045-la-radio.webp?v=1791194402",
+                "city": "Formosa",
+                "province": "Formosa",
+                "stream": "https://cp9.serverse.com/proxy/laradio/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "formosa-fm-bet-el-102-9",
+                "name": "FM Bet-el 102.9",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-bet-el-1029.webp?v=1790870402",
+                "city": "Formosa",
+                "province": "Formosa",
+                "stream": "https://emisora.radiosplay.com.ar/8340/stream",
+                "categories": [
+                    "religion"
+                ]
             }
         ]
     }

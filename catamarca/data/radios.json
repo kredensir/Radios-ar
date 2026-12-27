@@ -294,6 +294,18 @@
                     "musica",
                     "noticias"
                 ]
+            },
+            {
+                "id": "catamarca-fds-radio-95-1",
+                "name": "FDS Radio 95.1",
+                "image": "https://cdn.radoxo.com/images/argentina/fds-radio.webp?v=1791194402",
+                "city": "San Fernando del Valle de Catamarca",
+                "province": "Catamarca",
+                "stream": "https://streaming1.locucionar.com/proxy/fdsradio951?mp=/stream",
+                "categories": [
+                    "tropical",
+                    "noticias"
+                ]
             }
         ]
     }
