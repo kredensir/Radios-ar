@@ -139,6 +139,59 @@
                     "noticias"
                 ],
                 "web": "https://fmamistad.com.ar/"
+            },
+            {
+                "id": "tierradelfuego-lra-24-radio-nacional-rio-grande",
+                "name": "LRA 24 Radio Nacional Río Grande",
+                "image": "https://admin.auto-messenger.ru/storage/city_radio/10612/24061/conversions/82JUuSfAqQNARYAKauM8VOxsaIjs6Z-metabmFjaW9uYWwtcmlvLWdyYW5kZS5qcGc=--lg.webp",
+                "city": "Río Grande 640 AM -",
+                "province": "Tierra del Fuego",
+                "stream": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad24",
+                "categories": [
+                    "noticias"
+                ],
+                "web": "https://radioarg.net/nacional-rio-grande"
+            },
+            {
+                "id": "tierradelfuego-fm-centro-100-7",
+                "name": "FM Centro 100.7",
+                "image": "https://www.radiofmcentro.com/icons/icon-192x192.png",
+                "city": "Ushuaia",
+                "province": "Tierra del Fuego",
+                "stream": "https://tolkien.republicahosting.net:2378/live",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ],
+                "web": "https://www.radiofmcentro.com/"
+            },
+            {
+                "id": "tierradelfuego-lra-10-nacional-ushuaia-e-islas-malvinas",
+                "name": "LRA 10 Nacional Ushuaia e Islas Malvinas",
+                "image": "https://radioarg.net/storage/radios/7779/73049/conversions/aXSgNjsj7szqxEyoUhlLgA5Be0Qvdk-metabmFjaW9uYWwtYW0tODcwLmpwZw==--lg.webp",
+                "city": "Ushuaia 92.1 FM -",
+                "province": "Tierra del Fuego",
+                "stream": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad10",
+                "categories": [
+                    "deportes",
+                    "musica",
+                    "noticias"
+                ],
+                "web": "https://radioarg.net/nacional-ushuaia"
+            },
+            {
+                "id": "tierradelfuego-radio-universidad-93-5",
+                "name": "Radio Universidad 93.5",
+                "image": "https://ui-avatars.com/api/?name=Radio+Universidad+93.5&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+                "city": "Río Grande",
+                "province": "Tierra del Fuego",
+                "stream": "https://streamall.alsolnet.com/latecno",
+                "categories": [
+                    "deportes",
+                    "musica",
+                    "noticias"
+                ],
+                "web": "https://streamall.alsolnet.com/"
             }
         ]
     }

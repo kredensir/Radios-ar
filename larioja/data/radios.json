@@ -198,6 +198,18 @@
                     "otros"
                 ],
                 "web": "https://radioarg.net/fm-horizonte-1063"
+            },
+            {
+                "id": "larioja-radio-la-red-la-rioja-88-3-fm",
+                "name": "Radio La Red La Rioja 88.3 FM",
+                "image": "https://radioarg.net/storage/radios/27418/83657/conversions/QGSaMaVicSw3dZ4llxLwHulyoxbXk9-metabGEtcmVkLTg4My1sYS1yaW9qYS53ZWJw--lg.webp",
+                "city": "La Rioja",
+                "province": "La Rioja",
+                "stream": "https://streaming01.shockmedia.com.ar:10623/stream",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://radioarg.net/la-red-la-rioja"
             }
         ]
     }

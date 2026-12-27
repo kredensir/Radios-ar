@@ -317,6 +317,71 @@
                     "noticias"
                 ],
                 "web": "https://fmdelvalletrevelin.com.ar/"
+            },
+            {
+                "id": "chubut-fm-100-3",
+                "name": "FM 100.3",
+                "image": "https://radioarg.net/storage/radios/23605/64903/conversions/pZeboZrZ3h0BKGdH1dZUXnBtNbCIfI-metaZm0tMTAwMy1sdS0xNy5wbmc=--lg.webp",
+                "city": "Chubut",
+                "province": "Chubut",
+                "stream": "https://radios.lu17.com:8400/1003",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://radioarg.net/fm-1003-lu-17"
+            },
+            {
+                "id": "chubut-fm-del-bosque-104-1",
+                "name": "FM del Bosque 104.1",
+                "image": "https://cdn.onlineradiobox.com/img/l/2/2102.v19.png",
+                "city": "Lago Puelo",
+                "province": "Chubut",
+                "stream": "https://radio01.ferozo.com/proxy/ra01000983?mp=/stream",
+                "categories": [
+                    "tropical",
+                    "musica",
+                    "folklore",
+                    "noticias"
+                ],
+                "web": "https://radio3cadenapatagonia.com.ar/fmbosque/"
+            },
+            {
+                "id": "chubut-lra-58-radio-nacional-rio-mayo",
+                "name": "LRA 58 Radio Nacional Rio Mayo",
+                "image": "https://admin.auto-messenger.ru/storage/city_radio/10624/24058/conversions/1tgFs9jg07rrdP2d1bg3IR0lvmJNW9-metabmFjaW9uYWwtcmlvLW1heW8uanBn--lg.webp",
+                "city": "Río Mayo",
+                "province": "Chubut",
+                "stream": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad58",
+                "categories": [
+                    "deportes",
+                    "noticias"
+                ],
+                "web": "https://radioarg.net/nacional-rio-mayo"
+            },
+            {
+                "id": "chubut-radio-club-s-a",
+                "name": "Radio Club S.A",
+                "image": "https://ui-avatars.com/api/?name=Radio+Club+S.A&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+                "city": "Comodoro Rivadavia",
+                "province": "Chubut",
+                "stream": "https://stream.zeno.fm/574tupdqyc9uv",
+                "categories": [
+                    "musica",
+                    "tropical"
+                ]
+            },
+            {
+                "id": "chubut-radio-fm-sol-94-7",
+                "name": "Radio FM Sol 94.7",
+                "image": "https://radioarg.net/storage/radios/7902/10024/conversions/fm-sol-esquel-lg.webp",
+                "city": "Esquel",
+                "province": "Chubut",
+                "stream": "https://radios.solumedia.com:6434/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ],
+                "web": "https://radioarg.net/radio-fm-sol"
             }
         ]
     }

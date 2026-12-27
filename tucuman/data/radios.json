@@ -236,6 +236,68 @@
                     "otros"
                 ],
                 "web": "https://radioarg.net/lv7-tucuman"
+            },
+            {
+                "id": "tucuman-fm-milenium-tucuman",
+                "name": "FM Milenium Tucumán",
+                "image": "https://radioarg.net/storage/radios/27366/83089/conversions/98064D5dF4YM2AArdtps94g2cKi9lr-metaZm0tbWlsZW5pdW0tdHVjdW1hbi5wbmc=--lg.webp",
+                "city": "Tucumán",
+                "province": "Tucumán",
+                "stream": "https://streaming.tucumanradio.com.ar:7067/",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://radioarg.net/fm-milenium-tucuman"
+            },
+            {
+                "id": "tucuman-fmi-tucuman",
+                "name": "FMI TUCUMAN",
+                "image": "https://cdn.radoxo.com/images/argentina/fmi.webp?v=1790618401",
+                "city": "San Miguel de Tucumán",
+                "province": "Tucumán",
+                "stream": "https://ssl.radiosnethosting.com/index.php?port=9808",
+                "categories": [
+                    "deportes",
+                    "musica"
+                ],
+                "web": "https://radiofmi.com.ar/"
+            },
+            {
+                "id": "tucuman-radio-activa-91-3-fm",
+                "name": "Radio Activa 91.3 FM",
+                "image": "https://radioarg.net/storage/radios/8132/10254/conversions/activa-913-fm-lg.webp",
+                "city": "San Miguel de Tucumán",
+                "province": "Tucumán",
+                "stream": "https://streamall.alsolnet.com/radioactivahd",
+                "categories": [
+                    "musica"
+                ],
+                "web": "https://radioarg.net/activa-913-fm"
+            },
+            {
+                "id": "tucuman-americana-fm",
+                "name": "Americana FM",
+                "image": "https://radioarg.net/storage/radios/8078/10200/conversions/americana-fm-lg.webp",
+                "city": "Tucumán",
+                "province": "Tucumán",
+                "stream": "https://stream.zeno.fm/c8g4d755xuhvv",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://radioarg.net/americana-fm"
+            },
+            {
+                "id": "tucuman-radio-universidad-94-7",
+                "name": "Radio Universidad 94.7",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-universidad-tucuman.webp?v=1791194402",
+                "city": "San Miguel de Tucumán",
+                "province": "Tucumán",
+                "stream": "https://radio01.ferozo.com/proxy/ra01001156?mp=/stream;stream.mp3",
+                "categories": [
+                    "comunidad",
+                    "noticias"
+                ],
+                "web": "https://radio.unt.edu.ar/"
             }
         ]
     }

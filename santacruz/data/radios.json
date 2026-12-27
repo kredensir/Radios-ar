@@ -215,6 +215,45 @@
                     "noticias"
                 ],
                 "web": "https://radioarg.net/nacional-rio-turbio"
+            },
+            {
+                "id": "santacruz-fm-tiempo-95-5-mhz",
+                "name": "FM Tiempo 95.5 MHz",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-tiempo.webp?v=1795632134",
+                "city": "Río Turbio",
+                "province": "Santa Cruz",
+                "stream": "https://streaming2.locucionar.com/proxy/fmtiempo?mp=/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ],
+                "web": "http://www.fmtiempo955rt.com.ar/index.html"
+            },
+            {
+                "id": "santacruz-lra-56-radio-nacional-perito-moreno",
+                "name": "LRA 56 Radio Nacional Perito Moreno",
+                "image": "https://admin.auto-messenger.ru/storage/city_radio/10686/24055/conversions/hvJbr2D2ESUp870TR4GdCPa3awtxT6-metabmFjaW9uYWwtcGVyaXRvLW1vcmVuby1hbTg2MC5wbmc=--lg.webp",
+                "city": "Perito Moreno",
+                "province": "Santa Cruz",
+                "stream": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad34",
+                "categories": [
+                    "deportes",
+                    "noticias"
+                ],
+                "web": "https://radioarg.net/nacional-perito-moreno"
+            },
+            {
+                "id": "santacruz-lu23-radio-nacional-calafate",
+                "name": "LU23 Radio Nacional Calafate",
+                "image": "https://admin.auto-messenger.ru/storage/city_radio/10640/57052/conversions/xSpAdc87KIjHIkq4nLAsUV8mv1dYrX-metabmF0aW9uYWxjYWxhZmF0ZS5qcGc=--lg.webp",
+                "city": "El Calafate 88.1 FM -",
+                "province": "Santa Cruz",
+                "stream": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad49",
+                "categories": [
+                    "deportes",
+                    "noticias"
+                ],
+                "web": "https://radioarg.net/nacional-calafate"
             }
         ]
     }
