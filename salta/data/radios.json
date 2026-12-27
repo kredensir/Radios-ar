@@ -981,6 +981,201 @@
                     "musica",
                     "noticias"
                 ]
+            },
+            {
+                "id": "salta-probando-con-de-todo",
+                "name": "Probando con de Todo",
+                "image": "https://cdn.radoxo.com/images/argentina/probando-con-de-todo.webp?v=1791194402",
+                "city": "Salta",
+                "province": "Salta",
+                "stream": "https://streaming.radiosenlinea.com.ar/8902/stream",
+                "categories": [
+                    "tropical",
+                    "musica"
+                ]
+            },
+            {
+                "id": "salta-radio-10-salta",
+                "name": "Radio 10 Salta",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-10-salta.webp?v=1791194402",
+                "city": "Salta",
+                "province": "Salta",
+                "stream": "https://ohradio.cc:8066/stream",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "salta-radio-balcarce",
+                "name": "Radio Balcarce",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-balcarce.webp?v=1791194402",
+                "city": "Salta",
+                "province": "Salta",
+                "stream": "https://emisora.radiosplay.com.ar/8476/;",
+                "categories": [
+                    "folklore"
+                ]
+            },
+            {
+                "id": "salta-radio-ceibo",
+                "name": "Radio Ceibo",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-ceibo.webp?v=1791194402",
+                "city": "Salta",
+                "province": "Salta",
+                "stream": "https://sc.netradiofm.com/p/8212/stream",
+                "categories": [
+                    "folklore",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "salta-radio-creciente",
+                "name": "Radio Creciente",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-creciente.webp?v=1791194402",
+                "city": "Salta",
+                "province": "Salta",
+                "stream": "https://emisora.radiosplay.com.ar/8168/;",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "salta-radio-dinamo",
+                "name": "Radio Dinamo",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-dinamo.webp?v=1791194402",
+                "city": "Salta",
+                "province": "Salta",
+                "stream": "https://01.solumedia.com.ar:8144/stream?icy=http",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "salta-radio-fleming",
+                "name": "Radio Fleming",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-fleming.webp?v=1791194402",
+                "city": "Salta",
+                "province": "Salta",
+                "stream": "https://ssl.radiosnethosting.com/index.php?port=9910",
+                "categories": [
+                    "deportes",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "salta-radio-libertad-salta",
+                "name": "Radio Libertad Salta",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-libertad-salta.webp?v=1791194402",
+                "city": "Salta",
+                "province": "Salta",
+                "stream": "https://stream.zeno.fm/c5saeu8h7tzuv",
+                "categories": [
+                    "religion"
+                ]
+            },
+            {
+                "id": "salta-radio-lider-salta",
+                "name": "Radio Lider Salta",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-lider-salta.webp?v=1791194402",
+                "city": "Salta",
+                "province": "Salta",
+                "stream": "https://emisora.radiosplay.com.ar/8332/;",
+                "categories": [
+                    "musica",
+                    "tropical"
+                ]
+            },
+            {
+                "id": "salta-radio-mega-star",
+                "name": "Radio Mega Star",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-mega-star.webp?v=1791194402",
+                "city": "Salta",
+                "province": "Salta",
+                "stream": "https://server.laradio.online/proxy/alejandro_vivero?mp=/stream",
+                "categories": [
+                    "tropical"
+                ]
+            },
+            {
+                "id": "salta-radio-nuevo-tiempo",
+                "name": "Radio Nuevo Tiempo",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-nuevo-tiempo.webp?v=1797918823",
+                "city": "Aguaray",
+                "province": "Salta",
+                "stream": "https://streamradio.novotempo.com/CDN-RADIO-ES/smil:radionuevotiempo.smil/playlist.m3u8",
+                "categories": [
+                    "religion"
+                ]
+            },
+            {
+                "id": "salta-radio-pop-salta",
+                "name": "Radio Pop Salta",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-pop-salta.webp?v=1797875684",
+                "city": "Salta",
+                "province": "Salta",
+                "stream": "https://edge03.radiohdvivo.com/saltaonline/pop",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "salta-radio-profesional",
+                "name": "Radio Profesional",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-profesional.webp?v=1791194402",
+                "city": "Salta",
+                "province": "Salta",
+                "stream": "https://vps-c0159cbc.vps.ovh.ca/10006/;",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "salta-radio-sagitario-100-7",
+                "name": "Radio Sagitario 100.7",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-sagitario-1007.webp?v=1791194402",
+                "city": "Las Lajitas",
+                "province": "Salta",
+                "stream": "https://stream.radioinfo.ar/5526/stream/?type=http&nocache=1",
+                "categories": [
+                    "musica",
+                    "folklore"
+                ]
+            },
+            {
+                "id": "salta-radio-san-martin-fm-98-7",
+                "name": "Radio San Martín FM 98.7",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-san-martin.webp?v=1791194402",
+                "city": "Rosario de la Frontera",
+                "province": "Salta",
+                "stream": "https://stream.radioinfo.ar/p/8048/;",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "salta-radio-santa-teresita",
+                "name": "Radio Santa Teresita",
+                "image": "https://cdn.radoxo.com/images/argentina/santa-teresita.webp?v=1791487089",
+                "city": "Salta",
+                "province": "Salta",
+                "stream": "https://a.tunzilla.com/http://streaming.escuchanosonline.com:8240/;",
+                "categories": [
+                    "religion"
+                ]
+            },
+            {
+                "id": "salta-radio-sensaciones",
+                "name": "Radio Sensaciones",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-sensaciones.webp?v=1791307250",
+                "city": "Salta",
+                "province": "Salta",
+                "stream": "https://streaming01.shockmedia.com.ar:8732/stream?icy=http",
+                "categories": [
+                    "folklore",
+                    "musica"
+                ]
             }
         ]
     }

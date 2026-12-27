@@ -1134,6 +1134,332 @@
                     "tropical",
                     "noticias"
                 ]
+            },
+            {
+                "id": "entrerios-pop-concordia-93-1-fm",
+                "name": "POP Concordia 93.1 FM",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-pop-concordia.webp?v=1791194402",
+                "city": "Concordia",
+                "province": "Entre Ríos",
+                "stream": "https://sc.host-live.com:8730/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "entrerios-power-parana-fm",
+                "name": "Power Paraná FM",
+                "image": "https://cdn.radoxo.com/images/argentina/power-parana-fm.webp?v=1795610832",
+                "city": "Paraná",
+                "province": "Entre Ríos",
+                "stream": "https://radiostreaming.pro/8486/stream",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "entrerios-radio-12",
+                "name": "Radio 12",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-12.webp?v=1790197201",
+                "city": "Colón",
+                "province": "Entre Ríos",
+                "stream": "https://a.tunzilla.com/http://radio01.ferozo.com:9438/stream",
+                "categories": [
+                    "otros"
+                ]
+            },
+            {
+                "id": "entrerios-radio-autentica",
+                "name": "Radio Autentica",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-autentica-villaguay.webp?v=1797874133",
+                "city": "Villaguay",
+                "province": "Entre Ríos",
+                "stream": "https://edge03.radiohdvivo.com/autentica1005",
+                "categories": [
+                    "religion"
+                ]
+            },
+            {
+                "id": "entrerios-radio-bovril",
+                "name": "Radio Bovril",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-bovril-1035.webp?v=1797916343",
+                "city": "Bovril",
+                "province": "Entre Ríos",
+                "stream": "https://stm18.voxhd.com.br:11398/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "entrerios-radio-buen-anuncio-95-7",
+                "name": "Radio Buen Anuncio 95.7",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-buen-anuncio-957.webp?v=1791194402",
+                "city": "Concepción del Uruguay",
+                "province": "Entre Ríos",
+                "stream": "https://vps-c0159cbc.vps.ovh.ca/10404/;",
+                "categories": [
+                    "religion"
+                ]
+            },
+            {
+                "id": "entrerios-radio-centro-107-3",
+                "name": "Radio Centro 107.3",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-centro-1073.webp?v=1791305370",
+                "city": "Diamante FM",
+                "province": "Entre Ríos",
+                "stream": "https://stream.zeno.fm/ntmhsqke2qxuv",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "entrerios-radio-cero",
+                "name": "Radio Cero",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-cero-1041.webp?v=1791194402",
+                "city": "Gualeguaychú",
+                "province": "Entre Ríos",
+                "stream": "https://streaming01.shockmedia.com.ar:10383/stream",
+                "categories": [
+                    "musica",
+                    "folklore",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "entrerios-radio-chajari-940-am",
+                "name": "Radio Chajarí 940 AM",
+                "image": "https://cdn.radoxo.com/images/argentina/chajari-al-dia-940-am.webp?v=1791194402",
+                "city": "Chajarí",
+                "province": "Entre Ríos",
+                "stream": "https://mmc-am.ingeniosolutions.ar/AM940",
+                "categories": [
+                    "deportes",
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "entrerios-radio-ciudad-89-3",
+                "name": "Radio Ciudad 89.3",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-ciudad-chajari.webp?v=1789134657",
+                "city": "Chajarí",
+                "province": "Entre Ríos",
+                "stream": "https://streaming5.locucionar.com/proxy/fmdelpueblo883?mp=/stream",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "entrerios-radio-costa-parana",
+                "name": "Radio Costa Paraná",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-costa-parana.webp?v=1796236452",
+                "city": "Paraná",
+                "province": "Entre Ríos",
+                "stream": "https://stm9.xcast.com.br:12136/;stream.mp3",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "entrerios-radio-cristal",
+                "name": "Radio Cristal",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-cristal.webp?v=1791194402",
+                "city": "Urdinarrain",
+                "province": "Entre Ríos",
+                "stream": "https://ssl.radiosnethosting.com/index.php?port=8040",
+                "categories": [
+                    "deportes",
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "entrerios-radio-fly",
+                "name": "Radio FLY",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-fly-gualeguaychu.webp?v=1797896560",
+                "city": "Gualeguaychú",
+                "province": "Entre Ríos",
+                "stream": "https://stream.zeno.fm/hq5212yqhk0vv",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "entrerios-radio-folk",
+                "name": "Radio Folk",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-folk.webp?v=1791194402",
+                "city": "Concepción del Uruguay",
+                "province": "Entre Ríos",
+                "stream": "https://miestacion.turadioonline.com.ar:7009/stream",
+                "categories": [
+                    "folklore"
+                ]
+            },
+            {
+                "id": "entrerios-radio-franca",
+                "name": "Radio Franca",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-franca.webp?v=1790254802",
+                "city": "Concepción del Uruguay",
+                "province": "Entre Ríos",
+                "stream": "https://stream.radioservice.org:7032/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "entrerios-radio-impacto-s",
+                "name": "Radio Impacto's",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-impactos.webp?v=1797855726",
+                "city": "Concepción del Uruguay",
+                "province": "Entre Ríos",
+                "stream": "https://streaming.radiosenlinea.com.ar:10729/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "entrerios-radio-luve",
+                "name": "Radio Luve",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-luve.webp?v=1795619968",
+                "city": "María Grande",
+                "province": "Entre Ríos",
+                "stream": "https://luveradio.com:7443/listen/radio_luve/radio.aac",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "entrerios-radio-max-93-3",
+                "name": "Radio Max 93.3",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-max-segui.webp?v=1791194402",
+                "city": "Seguí",
+                "province": "Entre Ríos",
+                "stream": "https://radio.arcast.cloud:1640/stream",
+                "categories": [
+                    "musica",
+                    "tropical"
+                ]
+            },
+            {
+                "id": "entrerios-radio-mega-91-5",
+                "name": "Radio Mega 91.5",
+                "image": "https://cdn.radoxo.com/images/argentina/mega-915.webp?v=1791194402",
+                "city": "Santa Ana",
+                "province": "Entre Ríos",
+                "stream": "https://stream.zeno.fm/usp10qf4ckhvv",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "entrerios-radio-montieleros",
+                "name": "Radio Montieleros",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-montieleros.webp?v=1797917529",
+                "city": "Gualeguaychú",
+                "province": "Entre Ríos",
+                "stream": "https://stream.zeno.fm/m2qudvnuh6nvv",
+                "categories": [
+                    "folklore"
+                ]
+            },
+            {
+                "id": "entrerios-radio-norte-concordia",
+                "name": "Radio Norte Concordia",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-norte-concordia.webp?v=1789909201",
+                "city": "Concordia",
+                "province": "Entre Ríos",
+                "stream": "https://stream.zeno.fm/wvjv0trwwg2tv",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "entrerios-radio-nuevo-mundo",
+                "name": "Radio Nuevo Mundo",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-nuevo-mundo.webp?v=1797288514",
+                "city": "Colón",
+                "province": "Entre Ríos",
+                "stream": "https://a.tunzilla.com/http://server.laradio.online:8677/stream/",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "entrerios-radio-ocho",
+                "name": "Radio Ocho",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-ocho.webp?v=1791306778",
+                "city": "Colonia Avellaneda",
+                "province": "Entre Ríos",
+                "stream": "https://s1.free-shoutcast.com/stream/18380",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "entrerios-radio-online-parana",
+                "name": "Radio Online Paraná",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-online-parana.webp?v=1791194402",
+                "city": "Paraná",
+                "province": "Entre Ríos",
+                "stream": "https://stm19.xcast.com.br:10466/;",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "entrerios-radio-popular-aranguren",
+                "name": "Radio Popular Aranguren",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-popular-aranguren.webp?v=1791194402",
+                "city": "Aranguren",
+                "province": "Entre Ríos",
+                "stream": "https://radiolinksmedia.net.ar/8130",
+                "categories": [
+                    "musica",
+                    "folklore",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "entrerios-radio-sensacion-90-5",
+                "name": "Radio Sensación 90.5",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-sensacion-905.webp?v=1790686801",
+                "city": "Oro Verde",
+                "province": "Entre Ríos",
+                "stream": "https://streaming.escuchanosonline.com/8674/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "entrerios-radio-show-chajari",
+                "name": "Radio Show Chajarí",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-show-chajari.webp?v=1789128388",
+                "city": "Chajarí",
+                "province": "Entre Ríos",
+                "stream": "https://a.tunzilla.com/http://streaming2.locucionar.com:8546/stream",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "entrerios-radio-siglo-21",
+                "name": "Radio Siglo 21",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-siglo-21.webp?v=1791194402",
+                "city": "Hasenkamp",
+                "province": "Entre Ríos",
+                "stream": "https://sonic.host-live.com/8424/;",
+                "categories": [
+                    "deportes",
+                    "noticias"
+                ]
             }
         ]
     }

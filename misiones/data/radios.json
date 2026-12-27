@@ -934,6 +934,210 @@
                 "categories": [
                     "musica"
                 ]
+            },
+            {
+                "id": "misiones-posadasradio-online",
+                "name": "PosadasRadio.online",
+                "image": "https://cdn.radoxo.com/images/argentina/posadas-radioonline.webp?v=1790931602",
+                "city": "Posadas",
+                "province": "Misiones",
+                "stream": "https://server6.hostradios.com/8014/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "misiones-radio-5-estrellas",
+                "name": "Radio 5 Estrellas",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-5-estrellas.webp?v=1791194402",
+                "city": "Posadas",
+                "province": "Misiones",
+                "stream": "https://radios.streamingdha.com.ar/8006/stream",
+                "categories": [
+                    "musica",
+                    "folklore"
+                ]
+            },
+            {
+                "id": "misiones-radio-a",
+                "name": "Radio A",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-a-posadas.webp?v=1789087575",
+                "city": "Posadas",
+                "province": "Misiones",
+                "stream": "https://server.laradio.online/proxy/omar_alberto_closs?mp=/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "misiones-radio-alfa-90-7-garupa",
+                "name": "Radio Alfa 90.7 Garupá",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-alfa-907-garupa.webp?v=1791194402",
+                "city": "Garupá",
+                "province": "Misiones",
+                "stream": "https://radiohd.net:3468/stream",
+                "categories": [
+                    "religion"
+                ]
+            },
+            {
+                "id": "misiones-radio-ce-multimedios",
+                "name": "Radio CE Multimedios",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-ce-multimedios.webp?v=1789358401",
+                "city": "San Vicente",
+                "province": "Misiones",
+                "stream": "https://sc.netradiofm.com/p/6030/",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "misiones-radio-ciudad-de-dios-100-1-fm",
+                "name": "Radio Ciudad de Dios 100.1 FM",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-exito-1001.webp?v=1791194402",
+                "city": "Bernardo de Irigoyen",
+                "province": "Misiones",
+                "stream": "https://emisora.radiosplay.com.ar/8422/stream",
+                "categories": [
+                    "religion"
+                ]
+            },
+            {
+                "id": "misiones-radio-crisol-93-5",
+                "name": "Radio Crisol 93.5",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-crisol-935-obera.webp?v=1791194402",
+                "city": "Oberá",
+                "province": "Misiones",
+                "stream": "https://radio02.ferozo.com/proxy/ra02001336?mp=/stream",
+                "categories": [
+                    "religion"
+                ]
+            },
+            {
+                "id": "misiones-radio-cristo-viene",
+                "name": "Radio Cristo Viene",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-cristo-viene.webp?v=1791194402",
+                "city": "Wanda",
+                "province": "Misiones",
+                "stream": "https://stream.zeno.fm/bqvjgktnt0svv",
+                "categories": [
+                    "religion"
+                ]
+            },
+            {
+                "id": "misiones-radio-genesis-91-3",
+                "name": "Radio Genesis 91.3",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-genesis-91-3.webp?v=1791194402",
+                "city": "Eldorado",
+                "province": "Misiones",
+                "stream": "https://streaming2.locucionar.com/proxy/fmgenesis913?mp=/stream",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "misiones-radio-libertad",
+                "name": "Radio Libertad",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-libertad-posadas.webp?v=1790935201",
+                "city": "Posadas",
+                "province": "Misiones",
+                "stream": "https://streamall.alsolnet.com/fmradiol",
+                "categories": [
+                    "deportes",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "misiones-radio-noticias-posadas",
+                "name": "Radio Noticias Posadas",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-noticias-posadas.webp?v=1791194402",
+                "city": "Posadas",
+                "province": "Misiones",
+                "stream": "https://stream.zeno.fm/znecohtmr5tuv",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "misiones-radio-pluss-88-3",
+                "name": "Radio Pluss 88.3",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-pluss-883.webp?v=1790539202",
+                "city": "Posadas",
+                "province": "Misiones",
+                "stream": "https://streaming.escuchanosonline.com:7100/stream",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "misiones-radio-show-obera",
+                "name": "Radio Show Oberá",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-show-obera.webp?v=1791194402",
+                "city": "Oberá",
+                "province": "Misiones",
+                "stream": "https://streaming5.locucionar.com/proxy/showradio?mp=/stream",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "misiones-radio-sol-naciente",
+                "name": "Radio Sol Naciente",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-sol-naciente.webp?v=1791194402",
+                "city": "Posadas",
+                "province": "Misiones",
+                "stream": "https://streamconex.com:8176/stream",
+                "categories": [
+                    "religion"
+                ]
+            },
+            {
+                "id": "misiones-radio-suceso-94-9",
+                "name": "Radio Suceso 94.9",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-suceso-949.webp?v=1791194402",
+                "city": "Puerto Iguazú",
+                "province": "Misiones",
+                "stream": "https://stream.zeno.fm/rmvzers3fietv",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "misiones-radio-tiempo-de-fe",
+                "name": "Radio Tiempo de Fe",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-tiempo-de-fe.webp?v=1791194402",
+                "city": "Posadas",
+                "province": "Misiones",
+                "stream": "https://stream.zeno.fm/523zsad6fwzuv",
+                "categories": [
+                    "religion"
+                ]
+            },
+            {
+                "id": "misiones-radio-tottal-88-7",
+                "name": "Radio Tottal 88.7",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-tottal-887.webp?v=1791194402",
+                "city": "Garupá",
+                "province": "Misiones",
+                "stream": "https://streaming.escuchanosonline.com:7389/stream",
+                "categories": [
+                    "musica",
+                    "folklore"
+                ]
+            },
+            {
+                "id": "misiones-radio-tupambae",
+                "name": "Radio Tupambaé",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-tupambae.webp?v=1791194402",
+                "city": "Posadas",
+                "province": "Misiones",
+                "stream": "https://streaming3.locucionar.com/proxy/radiotupambae?mp=/stream",
+                "categories": [
+                    "noticias"
+                ]
             }
         ]
     }
