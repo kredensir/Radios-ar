@@ -602,6 +602,59 @@
                     "musica"
                 ],
                 "web": "https://streaminglocucionar.com/portal/?p=9365"
+            },
+            {
+                "id": "neuquen-cadena-sur",
+                "name": "Cadena Sur",
+                "image": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fserviciowebdigital.com&size=128",
+                "city": "San Martín de los Andes",
+                "province": "Neuquén",
+                "stream": "https://stream.serviciowebdigital.com/8860/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ],
+                "web": "https://serviciowebdigital.com/"
+            },
+            {
+                "id": "neuquen-fm-del-lago-102-5",
+                "name": "FM del Lago 102.5",
+                "image": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fradiofmdellago.com.ar&size=128",
+                "city": "San Martín de los Andes",
+                "province": "Neuquén",
+                "stream": "https://stream.radiofmdellago.com.ar/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ],
+                "web": "https://radiofmdellago.com.ar/"
+            },
+            {
+                "id": "neuquen-lra-17-radio-nacional-zapala",
+                "name": "LRA 17 Radio Nacional Zapala",
+                "image": "https://admin.auto-messenger.ru/storage/city_radio/10606/24255/conversions/GiN424oQatcpZqNUjgVprSMep4WFrP-metabmFjaW9uYWwtemFwYWxhLnBuZw==--lg.webp",
+                "city": "Zapala 93.9 FM -",
+                "province": "Neuquén",
+                "stream": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad17",
+                "categories": [
+                    "deportes",
+                    "musica",
+                    "noticias"
+                ],
+                "web": "https://radioarg.net/nacional-zapala"
+            },
+            {
+                "id": "neuquen-lra-53-radio-nacional-san-martin-de-los-andes",
+                "name": "LRA 53 Radio Nacional San Martín de los Andes",
+                "image": "https://admin.auto-messenger.ru/storage/city_radio/10607/24212/conversions/Tzr9uzQhTR5qdAuxcl7oqYasBMJicT-metabmFjaW9uYWwtc2FuLW1hcnRpbi1kZS1sb3MtYW5kZXMucG5n--lg.webp",
+                "city": "San Martín de los Andes 92.5 FM -",
+                "province": "Neuquén",
+                "stream": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad53",
+                "categories": [
+                    "deportes",
+                    "noticias"
+                ],
+                "web": "https://radioarg.net/nacional-san-martin-de-los-andes"
             }
         ]
     }

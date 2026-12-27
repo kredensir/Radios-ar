@@ -254,6 +254,31 @@
                     "noticias"
                 ],
                 "web": "https://radioarg.net/nacional-calafate"
+            },
+            {
+                "id": "santacruz-radio-news-fm",
+                "name": "Radio News FM",
+                "image": "https://ui-avatars.com/api/?name=Radio+News+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+                "city": "Río Gallegos",
+                "province": "Santa Cruz",
+                "stream": "https://streaming01.radiosenlinea.com.ar/8418/stream",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "santacruz-fm-el-portal-89-1",
+                "name": "FM El Portal 89.1",
+                "image": "https://streaminglocucionar.com/portal/images/logos/fmelportal965.png",
+                "city": "Río Turbio",
+                "province": "Santa Cruz",
+                "stream": "https://streaming2.locucionar.com/proxy/fmelportal965?mp=/stream",
+                "categories": [
+                    "musica",
+                    "folklore",
+                    "noticias"
+                ],
+                "web": "http://www.fmelportal.com.ar/"
             }
         ]
     }

@@ -511,6 +511,31 @@
                 "categories": [
                     "religion"
                 ]
+            },
+            {
+                "id": "misiones-cadena-express-88-1-fm",
+                "name": "Cadena Express 88.1 FM",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-express.webp?v=1791194402",
+                "city": "Posadas",
+                "province": "Misiones",
+                "stream": "https://streamall.alsolnet.com/cadenaexpress",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ],
+                "web": "http://www.cadenaexpress.com/"
+            },
+            {
+                "id": "misiones-fm-street-101-5",
+                "name": "FM Street 101.5",
+                "image": "https://radioarg.net/storage/radios/7663/9785/conversions/street-lg.webp",
+                "city": "Misiones",
+                "province": "Misiones",
+                "stream": "https://ipanel.instream.audio:7006/stream",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://radioarg.net/fm-street-1015"
             }
         ]
     }

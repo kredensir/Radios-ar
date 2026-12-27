@@ -153,6 +153,19 @@
                     "noticias"
                 ],
                 "web": "https://radioarg.net/panorama-fm"
+            },
+            {
+                "id": "santiago-fm-exclusiva",
+                "name": "FM Exclusiva",
+                "image": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fsslstream.online&size=128",
+                "city": "Santiago del Estero",
+                "province": "Santiago del Estero",
+                "stream": "https://sslstream.online/8144/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ],
+                "web": "https://sslstream.online/"
             }
         ]
     }

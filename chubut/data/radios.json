@@ -382,6 +382,57 @@
                     "noticias"
                 ],
                 "web": "https://radioarg.net/radio-fm-sol"
+            },
+            {
+                "id": "chubut-cadena-de-los-andes-cholila-96-1-fm",
+                "name": "Cadena de los Andes Cholila 96.1 FM",
+                "image": "https://radioarg.net/storage/radios/8088/10210/conversions/cadena-de-los-andes-961-lg.webp",
+                "city": "Cholila",
+                "province": "Chubut",
+                "stream": "https://sonic.host-live.com:10860/;type=mp3",
+                "categories": [
+                    "noticias",
+                    "musica"
+                ],
+                "web": "https://radioarg.net/cadena-de-los-andes"
+            },
+            {
+                "id": "chubut-estacion-21-103-9-fm",
+                "name": "Estacion 21 103.9 FM",
+                "image": "https://radioarg.net/storage/radios/23639/65048/conversions/vh0h9gNR3XbK5OddoJy0GmFGv3k6vk-metaZXN0YWNpb24yMS5wbmc=--lg.webp",
+                "city": "Chubut",
+                "province": "Chubut",
+                "stream": "https://streaming01.shockmedia.com.ar:10557/stream?icy=http",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://radioarg.net/estacion21"
+            },
+            {
+                "id": "chubut-la-noche-repentina",
+                "name": "La Noche Repentina",
+                "image": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fradios.solumedia.com&size=128",
+                "city": "Comodoro Rivadavia",
+                "province": "Chubut",
+                "stream": "https://radios.solumedia.com:6626/stream?icy=http",
+                "categories": [
+                    "deportes",
+                    "musica",
+                    "noticias"
+                ],
+                "web": "https://radios.solumedia.com/"
+            },
+            {
+                "id": "chubut-lra-11-radio-nacional-comodoro-rivadavia",
+                "name": "LRA 11 Radio Nacional Comodoro Rivadavia",
+                "image": "https://admin.auto-messenger.ru/storage/city_radio/10627/57061/conversions/TC8c5ZSJDpFzWvM4bsg2rU8UwII7SI-metaYWNpb25hbC1jb21vZG9yby1yaXZhZGF2aWEuanBn--lg.webp",
+                "city": "Comodoro Rivadavia 94.7 FM -",
+                "province": "Chubut",
+                "stream": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad11",
+                "categories": [
+                    "noticias"
+                ],
+                "web": "https://radioarg.net/nacional-comodoro-rivadavia"
             }
         ]
     }

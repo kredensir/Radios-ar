@@ -2283,6 +2283,149 @@
                     "musica"
                 ],
                 "web": "https://palaciolibertad.gob.ar/radio/"
+            },
+            {
+                "id": "caba-los40-argentina",
+                "name": "LOS40 Argentina",
+                "image": "https://lh3.googleusercontent.com/pw/AP1GczP6A5fU61BwITJ4aQjxjgjwh-8_Q_la-53jBYgq2TILGKYotr5Xc1t7VjReeGkZnCjGzWumgwOAZecpgLyd31kgoqQO9bptT7onkonCDqq1Q_3fzGcHNm5AMexuyOL5bczFy1wc35Pa5bfF5p28j0Gy=w1024-h1024-s-no-gm?authuser=0",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://frontend.radiohdvivo.com/los40/live?dist=los40-web-live_streaming_play",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://www.los40.com.ar/"
+            },
+            {
+                "id": "caba-los40str",
+                "name": "LOS40STR",
+                "image": "https://lh3.googleusercontent.com/pw/AP1GczOsgoH-saeC-gLWhZaNsw6ZRQO4kqFU6E5PA6_QxLKu6f-GX_H03dI-_Lx0yzLwerQzWXLstJZwyqmeLg6078pgs1uqDe-Z4tAO1EtHcBBQ88AHI0m-_CBDZOX-o-txyviptA01cUc8g8TyOjhiuHsW=w960-h960-s-no-gm?authuser=0",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://frontend.radiohdvivo.com/los40/live?dist=los40-web-live_streaming_play?",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://los40.com.ar/"
+            },
+            {
+                "id": "caba-dna-radio-fm",
+                "name": "DNA radio FM",
+                "image": "https://cdn.radoxo.com/images/argentina/dna-radio-fm.webp?v=1790539202",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://usa13.fastcast4u.com/proxy/dnaradiofm?mp=/;",
+                "categories": [
+                    "musica"
+                ],
+                "web": "https://dnaradiofm.com/"
+            },
+            {
+                "id": "caba-en-onda",
+                "name": "En Onda",
+                "image": "https://ui-avatars.com/api/?name=En+Onda&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://stream.zeno.fm/7ae2pg9y1bruv",
+                "categories": [
+                    "tropical",
+                    "musica"
+                ]
+            },
+            {
+                "id": "caba-hola-radio",
+                "name": "Hola Radio",
+                "image": "https://ui-avatars.com/api/?name=Hola+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://sonic.cloudstreaming.eu:10987/",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "caba-horizonte-bs-as",
+                "name": "Horizonte Bs.as",
+                "image": "https://ui-avatars.com/api/?name=Horizonte+Bs.as&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://playerservices.streamtheworld.com/api/livestream-redirect/SAM06AAC243_SC",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "caba-in-radio",
+                "name": "in.radio",
+                "image": "https://www.ciccus.org.ar/wp-content/uploads/2019/04/cropped-suri-para-sitio-180x180.png",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://stream.zeno.fm/n1f4vputgqbuv",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://www.ciccus.org.ar/radio/"
+            },
+            {
+                "id": "caba-infodance-com",
+                "name": "infodance.com",
+                "image": "https://ui-avatars.com/api/?name=infodance.com&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://radio.infodance.com/8378/stream",
+                "categories": [
+                    "musica"
+                ],
+                "web": "https://radio.infodance.com/"
+            },
+            {
+                "id": "caba-ipersonica",
+                "name": "Ipersonica",
+                "image": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fzenolive.com&size=128",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://stream.zenolive.com/qug105bhk0quv",
+                "categories": [
+                    "musica"
+                ],
+                "web": "https://zenolive.com/"
+            },
+            {
+                "id": "caba-la-colectiva",
+                "name": "La Colectiva",
+                "image": "https://i0.wp.com/lacolectiva.org.ar/wp-content/uploads/2017/08/logo512.jpg?resize=170%2C170&ssl=1",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://radios.solumedia.com/6198/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ],
+                "web": "https://lacolectiva.org.ar/maria-sabaidini-el-pueblo-ranquel-nos-abrio-sus-casas-y-sus-corazones/#"
+            },
+            {
+                "id": "caba-la-rocka-90",
+                "name": "La Rocka 90",
+                "image": "https://radioarg.net/storage/radios/24379/67215/conversions/9LcIWWqw0KdpYAsj3jGfZZzUAbfa1e-metabGEtcm9ja2EtOTAucG5n--lg.webp",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://audiopanel.com.ar:8020/radio.aac",
+                "categories": [
+                    "musica"
+                ],
+                "web": "https://radioarg.net/la-rocka-90"
+            },
+            {
+                "id": "caba-larz",
+                "name": "Larz",
+                "image": "https://cdn.radoxo.com/images/argentina/la-rz-radio.webp?v=1790539202",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://streamlky.alsolnet.com/larz",
+                "categories": [
+                    "musica"
+                ],
+                "web": "https://larz.com.ar/"
             }
         ]
     }

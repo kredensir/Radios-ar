@@ -710,6 +710,18 @@
                     "tropical"
                 ],
                 "web": "https://ariesfmsalta.com.ar/es/"
+            },
+            {
+                "id": "salta-glam-fm",
+                "name": "GLAM FM",
+                "image": "https://glamfm.com.ar/wp-content/uploads/2024/06/cropped-android-icon-192x192-1-180x180.png",
+                "city": "Salta",
+                "province": "Salta",
+                "stream": "https://streaming2.locucionar.com/proxy/glam963?mp=/stream",
+                "categories": [
+                    "musica"
+                ],
+                "web": "https://www.glamfm.com.ar/main.php"
             }
         ]
     }

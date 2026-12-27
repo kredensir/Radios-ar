@@ -475,6 +475,68 @@
                     "otros"
                 ],
                 "web": "https://pre-nicene.org/PreNicene-Radio.html"
+            },
+            {
+                "id": "rionegro-eclipse-fm-101-5-mhz",
+                "name": "Eclipse FM 101.5 MHz",
+                "image": "https://eclipseradiofm.com.ar/logo.png",
+                "city": "Villa Regina",
+                "province": "Río Negro",
+                "stream": "https://01.solumedia.com.ar:8746/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ],
+                "web": "https://eclipseradiofm.com.ar/"
+            },
+            {
+                "id": "rionegro-emociones-102-5-fm",
+                "name": "Emociones 102.5 FM",
+                "image": "https://radioarg.net/storage/radios/25311/69942/conversions/wc7jVuqDX6f10Va6efhvg55J4NzkO2-metaZW1vY2lvbmVzLTEwMjUtZm0ucG5n--lg.webp",
+                "city": "Río Negro",
+                "province": "Río Negro",
+                "stream": "https://sonicpanel.hostradios.com:7167/",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://radioarg.net/emociones-1025-fm"
+            },
+            {
+                "id": "rionegro-en-vivo-radio-70",
+                "name": "En Vivo Radio 70",
+                "image": "https://radioarg.net/storage/radios/25309/69929/conversions/vZng4yqrP7UDt4uKR85Bx8FVU0F91A-metaZW4tdml2by1yYWRpby03MC5qcGc=--lg.webp",
+                "city": "Río Negro",
+                "province": "Río Negro",
+                "stream": "https://stream.zeno.fm/th2othplrestv",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://radioarg.net/en-vivo-radio-70"
+            },
+            {
+                "id": "rionegro-fm-paraiso-42",
+                "name": "FM Paraíso 42",
+                "image": "https://ui-avatars.com/api/?name=FM+Para%C3%ADso+42&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+                "city": "El Bolsón",
+                "province": "Río Negro",
+                "stream": "https://streaming6.locucionar.com:24140/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "rionegro-lra-2-radio-nacional-viedma",
+                "name": "LRA 2 Radio Nacional Viedma",
+                "image": "https://admin.auto-messenger.ru/storage/city_radio/10691/24250/conversions/rkgKjDVXX5ntxmEsI9hjxCEgUMPzhZ-metabmFjaW9uYWwtdmllZG1hLmpwZw==--lg.webp",
+                "city": "Viedma 93.5 FM -",
+                "province": "Río Negro",
+                "stream": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad2",
+                "categories": [
+                    "deportes",
+                    "noticias"
+                ],
+                "web": "https://radioarg.net/nacional-viedma"
             }
         ]
     }
