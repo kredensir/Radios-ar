@@ -655,6 +655,99 @@
                     "noticias"
                 ],
                 "web": "https://radioarg.net/nacional-san-martin-de-los-andes"
+            },
+            {
+                "id": "neuquen-radio-7-de-la-noche-a-la-manana",
+                "name": "Radio 7: De La Noche A La Mañana",
+                "image": "https://www.eduneu.eu/logo_radio_eduneuradio.png",
+                "city": "Neuquén",
+                "province": "Neuquén",
+                "stream": "https://radio.eduneu.eu:8060/radio.mp3",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://radio.eduneu.eu/public/radio7"
+            },
+            {
+                "id": "neuquen-chos-malal-radio-nacional",
+                "name": "Chos Malal - Radio Nacional",
+                "image": "https://myradioenvivo.ar/public/uploads/radio_img/radio-nacional/list_45.jpg",
+                "city": "Chos Malal 92.3 FM -",
+                "province": "Neuquén",
+                "stream": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad103",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "neuquen-albatros-fm",
+                "name": "Albatros FM",
+                "image": "https://cdn.radoxo.com/images/argentina/albatros-fm.webp?v=1791194402",
+                "city": "Zapala",
+                "province": "Neuquén",
+                "stream": "https://fmalbatros.com.ar/p/6012/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "neuquen-cadena-ritmo-101-1-nqn",
+                "name": "Cadena Ritmo 101.1 NQN",
+                "image": "https://cdn.radoxo.com/images/argentina/cadena-ritmo-1011-nqn.webp?v=1797850102",
+                "city": "Neuquén",
+                "province": "Neuquén",
+                "stream": "https://streaming01.shockmedia.com.ar:10467/stream",
+                "categories": [
+                    "tropical",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "neuquen-capital-88-5",
+                "name": "Capital 88.5",
+                "image": "https://cdn.radoxo.com/images/argentina/capital-885.webp?v=1791194402",
+                "city": "Neuquén",
+                "province": "Neuquén",
+                "stream": "https://live.capital885.com.ar/fmcapital/885/playlist.m3u8",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "neuquen-cnn-radio-neuquen",
+                "name": "CNN Radio Neuquén",
+                "image": "https://cdn.radoxo.com/images/argentina/cnn-radio-neuquen.webp?v=1791072002",
+                "city": "Neuquén",
+                "province": "Neuquén",
+                "stream": "https://a.tunzilla.com/http://live.cnnradioneuquen.com:8000/cnn",
+                "categories": [
+                    "deportes",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "neuquen-conecta2-radio",
+                "name": "Conecta2 Radio",
+                "image": "https://cdn.radoxo.com/images/argentina/conecta2.webp?v=1791194402",
+                "city": "Neuquén",
+                "province": "Neuquén",
+                "stream": "https://streaming.criterioonline.com.ar/proxy/conecta2/stream",
+                "categories": [
+                    "religion",
+                    "musica"
+                ]
+            },
+            {
+                "id": "neuquen-epic-radio",
+                "name": "Epic Radio",
+                "image": "https://cdn.radoxo.com/images/argentina/epic-radio.webp?v=1789722002",
+                "city": "Neuquén",
+                "province": "Neuquén",
+                "stream": "https://radiohost.com.ar/8004/stream",
+                "categories": [
+                    "musica"
+                ]
             }
         ]
     }

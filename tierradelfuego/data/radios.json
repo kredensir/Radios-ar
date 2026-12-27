@@ -192,6 +192,52 @@
                     "noticias"
                 ],
                 "web": "https://streamall.alsolnet.com/"
+            },
+            {
+                "id": "tierradelfuego-91-1-fm-infinito",
+                "name": "91.1 FM Infinito",
+                "image": "https://cdn.radoxo.com/images/argentina/infinito-radio.webp?v=1791194402",
+                "city": "Río Grande",
+                "province": "Tierra del Fuego",
+                "stream": "https://server.streamcasthd.com:8214/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "tierradelfuego-azul-100-9",
+                "name": "Azul 100.9",
+                "image": "https://cdn.radoxo.com/images/argentina/azul-1009.webp?v=1791194402",
+                "city": "Tolhuin",
+                "province": "Tierra del Fuego",
+                "stream": "https://streaming01.radiosenlinea.com.ar/9418/stream",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "tierradelfuego-djuliosh-radio",
+                "name": "DJuliosh Radio",
+                "image": "https://cdn.radoxo.com/images/argentina/djuliosh-radio.webp?v=1791296500",
+                "city": "Ushuaia",
+                "province": "Tierra del Fuego",
+                "stream": "https://radio.posteaiastudio.com.ar/listen/djuliosh/stream",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "tierradelfuego-espectaculo-fm",
+                "name": "Espectaculo FM",
+                "image": "https://cdn.radoxo.com/images/argentina/espectaculo-fm.webp?v=1791194402",
+                "city": "Ushuaia",
+                "province": "Tierra del Fuego",
+                "stream": "https://emisorasdigitales2.com:8058/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
             }
         ]
     }

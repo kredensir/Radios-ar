@@ -459,6 +459,112 @@
                     "noticias"
                 ],
                 "web": "https://www.fmgualamba.com.ar/"
+            },
+            {
+                "id": "chaco-radio-cristiana",
+                "name": "Radio Cristiana",
+                "image": "https://ui-avatars.com/api/?name=Radio+Cristiana&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+                "city": "Resistencia",
+                "province": "Chaco",
+                "stream": "https://cristianafm.com.ar:8006/",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://cristianafm.com.ar/"
+            },
+            {
+                "id": "chaco-radio-croma-87-5-fm-resistencia",
+                "name": "Radio Croma 87.5 FM Resistencia",
+                "image": "https://radioarg.net/storage/radios/27308/82257/conversions/bV9BuWRNqcreY9iL8I5rcPenF6xUam-metacmFkaW8tY3JvbWEucG5n--lg.webp",
+                "city": "Resistencia",
+                "province": "Chaco",
+                "stream": "https://stream.zeno.fm/zmfc8fg22yzuv",
+                "categories": [
+                    "musica"
+                ],
+                "web": "https://radioarg.net/radio-croma"
+            },
+            {
+                "id": "chaco-radio-facundo-quiroga-99-5-fm",
+                "name": "Radio Facundo Quiroga 99.5 FM",
+                "image": "https://radioarg.net/storage/radios/27309/82258/conversions/irzbNeSQPL0KQX1a25ela5djiyOAJj-metaZmFjdW5kby1xdWlyb2dhLTk5NS1mbS5wbmc=--lg.webp",
+                "city": "Resistencia",
+                "province": "Chaco",
+                "stream": "https://01.solumedia.com.ar:9038/stream",
+                "categories": [
+                    "folklore",
+                    "noticias"
+                ],
+                "web": "https://radioarg.net/radio-facundo-quiroga-995-fm"
+            },
+            {
+                "id": "chaco-radio-upcp",
+                "name": "Radio UPCP",
+                "image": "https://radioarg.net/storage/radios/27311/82276/conversions/nd0JMaQWguTdX4DEcYYWPCOm4wMDkH-metacmFkaW8tdXBjcC5wbmc=--lg.webp",
+                "city": "Chaco",
+                "province": "Chaco",
+                "stream": "https://stream.zeno.fm/sdehum3c3v8uv",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://radioarg.net/radio-upcp"
+            },
+            {
+                "id": "chaco-cadena-federal",
+                "name": "Cadena Federal",
+                "image": "https://cdn.radoxo.com/images/argentina/cadena-federal.webp?v=1791194402",
+                "city": "Resistencia",
+                "province": "Chaco",
+                "stream": "https://turadioenvivo.com/proxy/cadenafederal/stream",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "chaco-cadena-jees",
+                "name": "Cadena JEES",
+                "image": "https://cdn.radoxo.com/images/argentina/cadena-jees.webp?v=1790704801",
+                "city": "Presidencia Roque Sáenz Peña",
+                "province": "Chaco",
+                "stream": "https://a.tunzilla.com/http://server.laradio.online:27412/live",
+                "categories": [
+                    "otros"
+                ]
+            },
+            {
+                "id": "chaco-centro-cristiano-de-avivamiento",
+                "name": "Centro Cristiano de Avivamiento",
+                "image": "https://cdn.radoxo.com/images/argentina/centro-cristiano-de-avivamiento.webp?v=1791194402",
+                "city": "Resistencia",
+                "province": "Chaco",
+                "stream": "https://stream.cca.consultoragomez.com/;",
+                "categories": [
+                    "religion"
+                ]
+            },
+            {
+                "id": "chaco-class-fm-91-9",
+                "name": "Class FM 91.9",
+                "image": "https://cdn.radoxo.com/images/argentina/class-fm-919.webp?v=1797012148",
+                "city": "Presidencia Roque Sáenz Peña",
+                "province": "Chaco",
+                "stream": "https://server.radiostreaming.com.ar:7127/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "chaco-datachaco-radio",
+                "name": "DataChaco Radio",
+                "image": "https://cdn.radoxo.com/images/argentina/cerrito-fm.webp?v=1795694738",
+                "city": "Resistencia",
+                "province": "Chaco",
+                "stream": "https://live-ar1.cdnrad.com/hls/datachaco/master.m3u8",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
             }
         ]
     }

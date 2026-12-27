@@ -218,6 +218,88 @@
                     "noticias"
                 ],
                 "web": "https://radioarg.net/nacional-santa-rosa"
+            },
+            {
+                "id": "lapampa-patagonia-dinamica-105-5",
+                "name": "Patagonia Dinámica 105.5",
+                "image": "https://play-lh.googleusercontent.com/o1O9pV7ydR1vAX9DKmcb03cVdkbJX6wyFqfVrB_lB4bbtYWEUrN6UVh0ITlRIfn4TwkQ",
+                "city": "La Pampa",
+                "province": "La Pampa",
+                "stream": "https://chino.republicahosting.com:2311/live",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://www.patagoniadinamica.com.ar/"
+            },
+            {
+                "id": "lapampa-power-fm-103-7",
+                "name": "Power FM 103.7",
+                "image": "https://radioarg.net/storage/radios/7814/9936/conversions/power-fm-1037-lg.webp",
+                "city": "Santa Rosa",
+                "province": "La Pampa",
+                "stream": "https://01.solumedia.com.ar:8298/stream",
+                "categories": [
+                    "musica"
+                ],
+                "web": "https://radioarg.net/power"
+            },
+            {
+                "id": "lapampa-radio-contacto-104-1-fm",
+                "name": "Radio Contacto 104.1 FM",
+                "image": "https://radioarg.net/storage/radios/27202/81597/conversions/GkgsbSfwK8P3GVTdZrm8CuP16dkfni-metacmFkaW8tY29udGFjdG8tMTA0MS1mbS5wbmc=--lg.webp",
+                "city": "La Pampa",
+                "province": "La Pampa",
+                "stream": "https://ohradio.cc:7010/stream",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://radioarg.net/radio-contacto-1041-fm"
+            },
+            {
+                "id": "lapampa-radio-popular-la-pampa",
+                "name": "Radio Popular La Pampa",
+                "image": "https://radioarg.net/storage/radios/27209/81605/conversions/2Ge0S3y9l8iN52QyQ2KmuNrfclSF69-metacmFkaW8tcG9wdWxhci1sYS1wYW1wYS5wbmc=--lg.webp",
+                "city": "La Pampa",
+                "province": "La Pampa",
+                "stream": "https://01.solumedia.com.ar:8418/stream",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://radioarg.net/radio-popular-la-pampa"
+            },
+            {
+                "id": "lapampa-beat-radio-argentina",
+                "name": "Beat Radio Argentina",
+                "image": "https://cdn.radoxo.com/images/argentina/beat-radio-argentina.webp?v=1790683202",
+                "city": "General Pico",
+                "province": "La Pampa",
+                "stream": "https://streaming6.locucionar.com:24160/stream",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "lapampa-blend-104-7",
+                "name": "Blend 104.7",
+                "image": "https://cdn.radoxo.com/images/argentina/blend-1047.webp?v=1791295073",
+                "city": "General Pico",
+                "province": "La Pampa",
+                "stream": "https://radio01.ferozo.com/proxy/ra01001118?mp=/stream",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "lapampa-cadena-energy",
+                "name": "Cadena Energy",
+                "image": "https://cdn.radoxo.com/images/argentina/cadena-enegy.webp?v=1791194402",
+                "city": "Alta Italia",
+                "province": "La Pampa",
+                "stream": "https://streaming4.audiopro.com.ar/energyai.mp3",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
             }
         ]
     }

@@ -397,6 +397,89 @@
                     "noticias"
                 ],
                 "web": "https://radioarg.net/nacional-jachal"
+            },
+            {
+                "id": "sanjuan-radio-103-7-fm-horizonte",
+                "name": "RADIO 103.7 FM Horizonte",
+                "image": "https://radioarg.net/storage/radios/24392/83698/conversions/9RvR6VoKtZu0Mhbtm59sB9NxoUOp8A-metacmFkaW8tMTAzcHVudG83LnBuZw==--lg.webp",
+                "city": "San Juan",
+                "province": "San Juan",
+                "stream": "https://radio.arcast.cloud:1060/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ],
+                "web": "https://radioarg.net/con-voz"
+            },
+            {
+                "id": "sanjuan-radio-activa-san-juan-fm-88-7",
+                "name": "Radio Activa San Juan FM 88.7",
+                "image": "https://ui-avatars.com/api/?name=Radio+Activa+San+Juan+FM+88.7&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+                "city": "San Juan",
+                "province": "San Juan",
+                "stream": "https://streaming.radiosenlinea.com.ar/9088/stream",
+                "categories": [
+                    "folklore",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "sanjuan-radio-atomika",
+                "name": "Radio Atómika",
+                "image": "https://radioarg.net/storage/radios/8109/10231/conversions/radio-atomika-1061-fm-lg.webp",
+                "city": "San Juan",
+                "province": "San Juan",
+                "stream": "https://streaming.radiosenlinea.com.ar:10672/",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://radioarg.net/radio-atomika"
+            },
+            {
+                "id": "sanjuan-radio-cadena-vida",
+                "name": "Radio Cadena Vida",
+                "image": "https://radioarg.net/storage/radios/7785/9907/conversions/cadena-vida-lg.webp",
+                "city": "San Juan",
+                "province": "San Juan",
+                "stream": "https://host.serviceinfinito.com.ar:7006/;stream/;stream/1",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://radioarg.net/cadena-vida"
+            },
+            {
+                "id": "sanjuan-107-pop-life",
+                "name": "107 Pop Life",
+                "image": "https://cdn.radoxo.com/images/argentina/107-pop-life.webp?v=1791194402",
+                "city": "San Juan",
+                "province": "San Juan",
+                "stream": "https://a.tunzilla.com/http://streaming1.locucionar.com:14835/stream/;",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "sanjuan-bohemia-fm",
+                "name": "Bohemia FM",
+                "image": "https://cdn.radoxo.com/images/argentina/bohemia-fm.webp?v=1791194402",
+                "city": "San Juan",
+                "province": "San Juan",
+                "stream": "https://streaming.gostreaming.com.ar/8172/;",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "sanjuan-estacion-cero-san-juan",
+                "name": "Estación Cero San Juan",
+                "image": "https://cdn.radoxo.com/images/argentina/estacion-cero-san-juan.webp?v=1791054002",
+                "city": "San Juan",
+                "province": "San Juan",
+                "stream": "https://streaming01.shockmedia.com.ar:10741/stream",
+                "categories": [
+                    "musica"
+                ]
             }
         ]
     }

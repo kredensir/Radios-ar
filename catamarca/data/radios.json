@@ -282,6 +282,18 @@
                     "comunidad"
                 ],
                 "web": "https://radio.unca.edu.ar/"
+            },
+            {
+                "id": "catamarca-catamarca-a-diario-radio",
+                "name": "Catamarca a Diario Radio",
+                "image": "https://cdn.radoxo.com/images/argentina/catamarca-a-diario-radio.webp?v=1791194402",
+                "city": "San Fernando del Valle de Catamarca",
+                "province": "Catamarca",
+                "stream": "https://01.solumedia.com.ar:8970/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
             }
         ]
     }

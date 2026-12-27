@@ -322,6 +322,91 @@
                     "musica"
                 ],
                 "web": "https://www.fmsensaciones.com.ar/"
+            },
+            {
+                "id": "tucuman-radio-del-plata-tucuman-93-9-fm",
+                "name": "Radio Del Plata Tucumán 93.9 FM",
+                "image": "https://radioarg.net/storage/radios/27363/83086/conversions/hDT0sNAMBu2HpauaJlHCX3RctdKirR-metaZGVsLXBsYXRhLXR1Y3VtYW4tOTM5LWZtLnBuZw==--lg.webp",
+                "city": "Tucumán",
+                "province": "Tucumán",
+                "stream": "https://streaming.tucumanradio.com.ar:7066/",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://radioarg.net/radio-del-plata-tucuman-939-fm"
+            },
+            {
+                "id": "tucuman-radio-famailla",
+                "name": "Radio Famaillá",
+                "image": "https://radioarg.net/storage/radios/8157/10279/conversions/radio-famailla-lg.webp",
+                "city": "San Miguel de Tucumán",
+                "province": "Tucumán",
+                "stream": "https://streaming.tucumanradio.com.ar:7069/",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ],
+                "web": "https://radioarg.net/famailla"
+            },
+            {
+                "id": "tucuman-radio-la-companera",
+                "name": "Radio La Compañera",
+                "image": "https://radioarg.net/storage/radios/7772/9894/conversions/la-companera-1071-lg.webp",
+                "city": "San Miguel de Tucumán",
+                "province": "Tucumán",
+                "stream": "https://tolkien.republicahosting.net:2361/live",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ],
+                "web": "https://radioarg.net/la-companera-1071"
+            },
+            {
+                "id": "tucuman-97-3-radio-uno-la-folk",
+                "name": "97.3 RADIO UNO LA FOLK",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-uno-la-folk.webp?v=1796986906",
+                "city": "San Miguel de Tucumán",
+                "province": "Tucumán",
+                "stream": "https://tus.radios.ar/8028/stream",
+                "categories": [
+                    "noticias",
+                    "folklore"
+                ]
+            },
+            {
+                "id": "tucuman-antena-ocho",
+                "name": "Antena Ocho",
+                "image": "https://cdn.radoxo.com/images/argentina/antena-ocho.webp?v=1791190802",
+                "city": "San Miguel de Tucumán",
+                "province": "Tucumán",
+                "stream": "https://streaming.tucumanradio.com.ar:7037/;",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "tucuman-comunidad-streaming-97-7",
+                "name": "Comunidad Streaming 97.7",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-comunidad-famailla.webp?v=1791194402",
+                "city": "Famaillá",
+                "province": "Tucumán",
+                "stream": "https://streaming3.locucionar.com/proxy/comunidad977?mp=/stream",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "tucuman-conciencia-fm",
+                "name": "Conciencia FM",
+                "image": "https://cdn.radoxo.com/images/argentina/conciencia-fm.webp?v=1797873817",
+                "city": "Los Ralos",
+                "province": "Tucumán",
+                "stream": "https://streaming3.locucionar.com/proxy/concienciafm1049?mp=/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
             }
         ]
     }

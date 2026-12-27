@@ -536,6 +536,133 @@
                     "otros"
                 ],
                 "web": "https://radioarg.net/fm-street-1015"
+            },
+            {
+                "id": "misiones-lrh-713-la-radio-89-9",
+                "name": "LRH 713, La Radio 89.9",
+                "image": "https://radioarg.net/storage/radios/25780/73985/conversions/aWKbAKxnYoCjBeC7QPVofIVodZcZhN-metabGEtcmFkaW8tODk5LnBuZw==--lg.webp",
+                "city": "Oberá",
+                "province": "Misiones",
+                "stream": "https://stream.obercom.com.ar:8020/radio.mp3",
+                "categories": [
+                    "deportes"
+                ],
+                "web": "https://radioarg.net/la-radio-899"
+            },
+            {
+                "id": "misiones-radio-estacion-fm",
+                "name": "Radio Estacion FM",
+                "image": "https://ui-avatars.com/api/?name=Radio+Estacion+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+                "city": "Candelaria",
+                "province": "Misiones",
+                "stream": "https://stream.zeno.fm/0y34bwce508uv",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "misiones-radio-light-fm-posadas-88-9",
+                "name": "Radio Light FM Posadas 88.9",
+                "image": "https://radioarg.net/storage/radios/8124/10246/conversions/light-fm-88-9-lg.webp",
+                "city": "Posadas",
+                "province": "Misiones",
+                "stream": "https://streamall.alsolnet.com/radiolightfm",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ],
+                "web": "https://radioarg.net/889-radio-light"
+            },
+            {
+                "id": "misiones-radio-mision",
+                "name": "Radio Misión",
+                "image": "https://ui-avatars.com/api/?name=Radio+Misi%C3%B3n&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+                "city": "Wanda",
+                "province": "Misiones",
+                "stream": "https://stream.zeno.fm/rld0bszbroauv",
+                "categories": [
+                    "religion"
+                ]
+            },
+            {
+                "id": "misiones-abc-radio-94-7",
+                "name": "ABC Radio 94.7",
+                "image": "https://cdn.radoxo.com/images/argentina/abc-radio-947.webp?v=1791194402",
+                "city": "Puerto Rico",
+                "province": "Misiones",
+                "stream": "https://stream.zeno.fm/n03jc4xoy63tv",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "misiones-antena-misiones",
+                "name": "Antena Misiones",
+                "image": "https://cdn.radoxo.com/images/argentina/antena-misiones.webp?v=1791194402",
+                "city": "Posadas",
+                "province": "Misiones",
+                "stream": "https://radios.solumedia.com:10818/stream?icy=http",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "misiones-cadena-alcazar-fm",
+                "name": "Cadena Alcázar FM",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-cadena-alcazar.webp?v=1791194402",
+                "city": "Oberá",
+                "province": "Misiones",
+                "stream": "https://cast.erg.ar/listen/cadenaalcazar/stream",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "misiones-cadena-master",
+                "name": "Cadena Master",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-cadena-master.webp?v=1790557201",
+                "city": "San Vicente",
+                "province": "Misiones",
+                "stream": "https://streaming.escuchanosonline.com:7188/stream",
+                "categories": [
+                    "musica",
+                    "folklore"
+                ]
+            },
+            {
+                "id": "misiones-cielo-fm-95-3",
+                "name": "Cielo FM 95.3",
+                "image": "https://cdn.radoxo.com/images/argentina/cielo-fm-953.webp?v=1791194402",
+                "city": "Posadas",
+                "province": "Misiones",
+                "stream": "https://radios.solumedia.com/6220/stream",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "misiones-difusora-zeta",
+                "name": "Difusora Zeta",
+                "image": "https://cdn.radoxo.com/images/argentina/difusora-zeta.webp?v=1790539202",
+                "city": "Leandro N. Alem",
+                "province": "Misiones",
+                "stream": "https://www.zeta-home.online/listen",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "misiones-eben-ezer-107-7-fm",
+                "name": "Eben Ezer 107.7 FM",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-radio-ebenezer-1077-fm.webp?v=1791194402",
+                "city": "Leandro N. Alem",
+                "province": "Misiones",
+                "stream": "https://stream.zeno.fm/4tystdfp3zhvv",
+                "categories": [
+                    "religion"
+                ]
             }
         ]
     }

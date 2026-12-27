@@ -433,6 +433,97 @@
                     "noticias"
                 ],
                 "web": "https://radioarg.net/nacional-comodoro-rivadavia"
+            },
+            {
+                "id": "chubut-lra-55-radio-nacional-alto-rio-senguer",
+                "name": "LRA 55 Radio Nacional Alto Rio Senguer",
+                "image": "https://admin.auto-messenger.ru/storage/city_radio/10687/24059/conversions/BxnVlZuOx1idkHSK6F0XQvTWXkAhE1-metabmFjaW9uYWwtcmlvLXNlbmd1ZXIucG5n--lg.webp",
+                "city": "Alto Río Senguer 740 AM -",
+                "province": "Chubut",
+                "stream": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad55",
+                "categories": [
+                    "deportes",
+                    "noticias"
+                ],
+                "web": "https://radioarg.net/nacional-rio-senguer"
+            },
+            {
+                "id": "chubut-lra-9-radio-nacional-esquel",
+                "name": "LRA 9 Radio Nacional Esquel",
+                "image": "https://radioarg.net/storage/radios/27374/83152/conversions/g02t0fx4BJLgEEaGtI3tnyeDKkmvsO-metabmFjaW9uYWwtZXNxdWVsLndlYnA=--lg.webp",
+                "city": "Esquel 88.7 FM -",
+                "province": "Chubut",
+                "stream": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad9",
+                "categories": [
+                    "deportes",
+                    "musica",
+                    "folklore",
+                    "noticias"
+                ],
+                "web": "https://radioarg.net/nacional-esquel"
+            },
+            {
+                "id": "chubut-lu-17-am-540",
+                "name": "Lu 17 AM 540",
+                "image": "https://radioarg.net/storage/radios/23601/64898/conversions/TlR2esrMiJjZMdTzDwjnpyOyv3ReBH-metabHUtMTctYW0tNTQwLnBuZw==--lg.webp",
+                "city": "Puerto Madryn",
+                "province": "Chubut",
+                "stream": "https://radios.lu17.com:8401/lu17",
+                "categories": [
+                    "deportes",
+                    "noticias"
+                ],
+                "web": "https://radioarg.net/lu-17-am-540"
+            },
+            {
+                "id": "chubut-radio-cristal-107-1",
+                "name": "Radio Cristal 107.1",
+                "image": "https://radioarg.net/storage/radios/23742/65275/conversions/3f4EvtfIiRNA7bXCwoBTqp9oRL6rZa-metacmFkaW8tY3Jpc3RhbC0xMDcxLmpwZw==--lg.webp",
+                "city": "Puerto Madryn",
+                "province": "Chubut",
+                "stream": "https://stream.zeno.fm/2cg12xpx2e0vv",
+                "categories": [
+                    "folklore",
+                    "noticias"
+                ],
+                "web": "https://radioarg.net/radio-cristal-1071"
+            },
+            {
+                "id": "chubut-patagonia-argentina-comodoro-rivadavia",
+                "name": "Patagonia Argentina Comodoro Rivadavia",
+                "image": "https://myradioenvivo.ar/public/uploads/radio_img/radio-nacional/list_45.jpg",
+                "city": "Comodoro Rivadavia",
+                "province": "Chubut",
+                "stream": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad42",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "chubut-carolina-fm",
+                "name": "Carolina FM",
+                "image": "https://cdn.radoxo.com/images/argentina/carolina-fm.webp?v=1791194402",
+                "city": "Comodoro Rivadavia",
+                "province": "Chubut",
+                "stream": "https://sslstream.online/8494/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "chubut-ecos-del-mar-y-del-viento",
+                "name": "Ecos del mar y del viento",
+                "image": "https://cdn.radoxo.com/images/argentina/ecos-del-mar-y-del-viento.webp?v=1791384416",
+                "city": "Puerto Madryn",
+                "province": "Chubut",
+                "stream": "https://s3.servicioderadio.com/8148/stream",
+                "categories": [
+                    "musica",
+                    "tropical",
+                    "noticias"
+                ]
             }
         ]
     }

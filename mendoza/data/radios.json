@@ -616,6 +616,230 @@
                     "religion"
                 ],
                 "web": "https://radio.jtamendoza.com/"
+            },
+            {
+                "id": "mendoza-el-camino",
+                "name": "El Camino",
+                "image": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fmiestacion.turadioonline.com.ar&size=128",
+                "city": "Maipú",
+                "province": "Mendoza",
+                "stream": "https://miestacion.turadioonline.com.ar/8018/stream",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://miestacion.turadioonline.com.ar/"
+            },
+            {
+                "id": "mendoza-lv18-radio-municipal",
+                "name": "LV18 Radio Municipal",
+                "image": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2F01.solumedia.com.ar&size=128",
+                "city": "San Rafael",
+                "province": "Mendoza",
+                "stream": "https://01.solumedia.com.ar:7265/stream",
+                "categories": [
+                    "musica",
+                    "folklore",
+                    "noticias"
+                ],
+                "web": "https://01.solumedia.com.ar/"
+            },
+            {
+                "id": "mendoza-m-sport-radio-101-9",
+                "name": "M SPORT RADIO 101.9",
+                "image": "https://radioarg.net/storage/radios/25142/69315/conversions/qfrt8JDeSyN9ypslvxn4l1TrUkpkTr-metabS1zcG9ydC1yYWRpby0xMDE5LnBuZw==--lg.webp",
+                "city": "Mendoza",
+                "province": "Mendoza",
+                "stream": "https://streaming.radiosenlinea.com.ar:10923/",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://radioarg.net/m-sport-radio-1019"
+            },
+            {
+                "id": "mendoza-mdz-radio",
+                "name": "MDZ Radio",
+                "image": "https://radioarg.net/storage/radios/8004/10126/conversions/mdz-1055-lg.webp",
+                "city": "Mendoza",
+                "province": "Mendoza",
+                "stream": "https://streaming6.locucionar.com:24110/stream",
+                "categories": [
+                    "noticias"
+                ],
+                "web": "https://radioarg.net/mdz"
+            },
+            {
+                "id": "mendoza-radio-joven-alvear",
+                "name": "Radio Joven Alvear",
+                "image": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fsc.host-live.com&size=128",
+                "city": "General Alvear",
+                "province": "Mendoza",
+                "stream": "https://sc.host-live.com/8222/stream",
+                "categories": [
+                    "musica"
+                ],
+                "web": "https://sc.host-live.com/"
+            },
+            {
+                "id": "mendoza-radio-joven-mendoza",
+                "name": "Radio Joven Mendoza",
+                "image": "https://ui-avatars.com/api/?name=Radio+Joven+Mendoza&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+                "city": "Las Heras",
+                "province": "Mendoza",
+                "stream": "https://streaming.escuchanosonline.com:7001/stream",
+                "categories": [
+                    "tropical",
+                    "musica"
+                ]
+            },
+            {
+                "id": "mendoza-tu-radio",
+                "name": "Tu Radio",
+                "image": "https://ui-avatars.com/api/?name=Tu+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+                "city": "Mendoza",
+                "province": "Mendoza",
+                "stream": "https://stream.zeno.fm/433hkvr6d3quv",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "mendoza-radio-comunitaria-cuyum",
+                "name": "Radio Comunitaria Cuyum",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-comunitaria-cuyum.webp?v=1791194402",
+                "city": "Godoy Cruz",
+                "province": "Mendoza",
+                "stream": "https://radios.liberaturadio.org/Cuyum",
+                "categories": [
+                    "folklore",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "mendoza-radio-nacional-argentina-am-780",
+                "name": "Radio Nacional Argentina AM 780",
+                "image": "https://myradioenvivo.ar/public/uploads/radio_img/radio-nacional/list_45.jpg",
+                "city": "Mendoza",
+                "province": "Mendoza",
+                "stream": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad48",
+                "categories": [
+                    "deportes",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "mendoza-fm-una",
+                "name": "FM UNA",
+                "image": "https://myradioenvivo.ar/public/uploads/radio_img/fm-una/list_45.jpg",
+                "city": "Mendoza",
+                "province": "Mendoza",
+                "stream": "https://icecast.grupoamericainterior.com.ar/una",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "mendoza-radio-1-alvear",
+                "name": "Radio 1 Alvear",
+                "image": "https://myradioenvivo.ar/public/uploads/radio_img/radio-1-alvear/list_45.jpg",
+                "city": "General Alvear",
+                "province": "Mendoza",
+                "stream": "https://sonando-us.digitalproserver.com/unoalvear",
+                "categories": [
+                    "deportes",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "mendoza-777-radio-cristiana-online",
+                "name": "777 Radio Cristiana Online",
+                "image": "https://cdn.radoxo.com/images/argentina/777-radio-cristiana-online.webp?v=1791194402",
+                "city": "General Alvear",
+                "province": "Mendoza",
+                "stream": "https://stream.zeno.fm/u8ara5hmvy8uv",
+                "categories": [
+                    "religion"
+                ]
+            },
+            {
+                "id": "mendoza-antena-uno-radio",
+                "name": "Antena Uno Radio",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-antena-uno.webp?v=1797940970",
+                "city": "Mendoza",
+                "province": "Mendoza",
+                "stream": "https://streaming.escuchanosonline.com/8268/;",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "mendoza-aurora-argentina",
+                "name": "Aurora Argentina",
+                "image": "https://cdn.radoxo.com/images/argentina/aurora-argentina.webp?v=1789174801",
+                "city": "Mendoza",
+                "province": "Mendoza",
+                "stream": "https://edge.enhdtv.com/auroraradio/index.m3u8",
+                "categories": [
+                    "deportes",
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "mendoza-cuyonoticias",
+                "name": "CuyoNoticias",
+                "image": "https://cdn.radoxo.com/images/argentina/cuyonoticias.webp?v=1791194402",
+                "city": "Mendoza",
+                "province": "Mendoza",
+                "stream": "https://chino.republicahosting.com:2202/live",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "mendoza-dial-radio-tv",
+                "name": "Dial Radio TV",
+                "image": "https://cdn.radoxo.com/images/argentina/dial-radio-tv.webp?v=1797936539",
+                "city": "San Rafael",
+                "province": "Mendoza",
+                "stream": "https://streamyes.alsolnet.com/dialradiotv/live/playlist.m3u8",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "mendoza-el-faro-del-amor-de-dios",
+                "name": "El Faro del amor de Dios",
+                "image": "https://cdn.radoxo.com/images/argentina/el-faro-del-amor-de-dios.webp?v=1791378006",
+                "city": "Rivadavia",
+                "province": "Mendoza",
+                "stream": "https://az03.streaminghd.net.ar/8230/;",
+                "categories": [
+                    "otros"
+                ]
+            },
+            {
+                "id": "mendoza-estacion-del-valle-96-3",
+                "name": "Estación del Valle 96.3",
+                "image": "https://cdn.radoxo.com/images/argentina/estacion-del-valle-963.webp?v=1795972893",
+                "city": "Uspallata",
+                "province": "Mendoza",
+                "stream": "https://streamconex.com:8106/stream",
+                "categories": [
+                    "deportes",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "mendoza-estacion-luz-fm",
+                "name": "Estación Luz FM",
+                "image": "https://cdn.radoxo.com/images/argentina/estacion-luz-fm.webp?v=1791194402",
+                "city": "San Rafael",
+                "province": "Mendoza",
+                "stream": "https://sonic.host-live.com:10890/stream",
+                "categories": [
+                    "noticias"
+                ]
             }
         ]
     }
