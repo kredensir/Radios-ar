@@ -1138,6 +1138,97 @@
                 "categories": [
                     "noticias"
                 ]
+            },
+            {
+                "id": "misiones-radio-urbana-iguazu",
+                "name": "Radio Urbana Iguazú",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-urbana-iguazu.webp?v=1791194402",
+                "city": "Puerto Iguazú",
+                "province": "Misiones",
+                "stream": "https://streaming3.locucionar.com/proxy/urbanaiguazu969?mp=/stream/;",
+                "categories": [
+                    "otros"
+                ]
+            },
+            {
+                "id": "misiones-radioactiva-100-7",
+                "name": "Radioactiva 100.7",
+                "image": "https://cdn.radoxo.com/images/argentina/1007-radioactiva.webp?v=1790539202",
+                "city": "Posadas",
+                "province": "Misiones",
+                "stream": "https://a.tunzilla.com/http://sh4.radioonlinehd.com:8533/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "misiones-red-ciudadana",
+                "name": "Red Ciudadana",
+                "image": "https://cdn.radoxo.com/images/argentina/red-ciudadana.webp?v=1796214607",
+                "city": "Posadas",
+                "province": "Misiones",
+                "stream": "https://live-ar1.cdnrad.com/hls/radio-1777/live.m3u8",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "misiones-retro-hit-iguazu",
+                "name": "Retro Hit Iguazú",
+                "image": "https://cdn.radoxo.com/images/argentina/retrohit-1027-fm.webp?v=1790539202",
+                "city": "Puerto Iguazú",
+                "province": "Misiones",
+                "stream": "https://radiohd.net/retrohit/stream",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "misiones-social-club-97-7",
+                "name": "Social Club 97.7",
+                "image": "https://cdn.radoxo.com/images/argentina/social-club-977.webp?v=1791194402",
+                "city": "Apóstoles",
+                "province": "Misiones",
+                "stream": "https://streaming01.shockmedia.com.ar:10929/stream",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "misiones-radio-express-posadas-88-1-fm",
+                "name": "Radio Express Posadas 88.1 FM",
+                "image": "https://radioarg.net/storage/radios/7754/9876/conversions/radio-express-881-fm-lg.webp",
+                "city": "Misiones",
+                "province": "Misiones",
+                "stream": "http://streamall.alsolnet.com:443/cadenaexpress",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://radioarg.net/radio-express"
+            },
+            {
+                "id": "misiones-radiactiva-100-7",
+                "name": "Radiactiva 100.7",
+                "image": "https://www.elterritorio.com.ar/images/custom/favicon/favicon-32x32.png?_v=282",
+                "city": "Misiones",
+                "province": "Misiones",
+                "stream": "http://sh4.radioonlinehd.com:8533/stream",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://www.elterritorio.com.ar/radio.htm"
+            },
+            {
+                "id": "misiones-radio-uno-89-7",
+                "name": "Radio Uno 89.7",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-uno-897.webp?v=1789131082",
+                "city": "Puerto Rico",
+                "province": "Misiones",
+                "stream": "https://radios.tecnosoul.com.ar:8001/radio1",
+                "categories": [
+                    "otros"
+                ]
             }
         ]
     }

@@ -398,6 +398,28 @@
                 "categories": [
                     "religion"
                 ]
+            },
+            {
+                "id": "tierradelfuego-the-cabinn-radio",
+                "name": "The Cabinn Radio",
+                "image": "https://cdn.radoxo.com/images/argentina/the-cabinn-radio.webp?v=1797896735",
+                "city": "Ushuaia",
+                "province": "Tierra del Fuego",
+                "stream": "https://live-ar1.cdnrad.com/listen/thecabinnradio",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "tierradelfuego-yo-argentino-radio",
+                "name": "Yo Argentino Radio",
+                "image": "https://cdn.radoxo.com/images/argentina/yo-argentino-radio.webp?v=1791194402",
+                "city": "Ushuaia",
+                "province": "Tierra del Fuego",
+                "stream": "https://server6.hostradios.com/8386/stream",
+                "categories": [
+                    "musica"
+                ]
             }
         ]
     }

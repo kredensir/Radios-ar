@@ -439,6 +439,62 @@
                     "tropical",
                     "noticias"
                 ]
+            },
+            {
+                "id": "formosa-radio-uno-formosa",
+                "name": "Radio Uno Formosa",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-uno-formosa.webp?v=1794767557",
+                "city": "Formosa",
+                "province": "Formosa",
+                "stream": "https://a.tunzilla.com/http://streamingraddios.online:10522/stream",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "formosa-radmeli-online",
+                "name": "Radmeli OnLine",
+                "image": "https://cdn.radoxo.com/images/argentina/radmeli-online.webp?v=1791194402",
+                "city": "Formosa",
+                "province": "Formosa",
+                "stream": "https://stream.zeno.fm/tund9f1c3k0uv",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "formosa-setenta-siete",
+                "name": "Setenta Siete",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-sublime-gracia-tv.webp?v=1795695575",
+                "city": "Formosa",
+                "province": "Formosa",
+                "stream": "https://live-ar1.cdnrad.com/listen/setentasiete",
+                "categories": [
+                    "religion"
+                ]
+            },
+            {
+                "id": "formosa-show-musical-de-alberto-beto-sanchez",
+                "name": "Show Musical De Alberto Beto Sánchez",
+                "image": "https://cdn.radoxo.com/images/argentina/show-musical-de-alberto-beto-sanchez.webp?v=1791194402",
+                "city": "Laguna Naineck",
+                "province": "Formosa",
+                "stream": "https://radiohd.net/3620/,",
+                "categories": [
+                    "tropical",
+                    "musica"
+                ]
+            },
+            {
+                "id": "formosa-show-musical-la-kachaquera",
+                "name": "Show Musical La Kachaquera",
+                "image": "https://cdn.radoxo.com/images/argentina/show-musical-la-kachaquera.webp?v=1791194402",
+                "city": "Laguna Naineck",
+                "province": "Formosa",
+                "stream": "https://server.streamcasthd.com/8602/stream",
+                "categories": [
+                    "musica"
+                ]
             }
         ]
     }

@@ -2895,6 +2895,235 @@
                 "categories": [
                     "musica"
                 ]
+            },
+            {
+                "id": "santafe-radiofonica",
+                "name": "Radiofonica",
+                "image": "https://myradioenvivo.ar/public/uploads/radio_img/radiofonica/list_45.jpg",
+                "city": "Rosario",
+                "province": "Santa Fe",
+                "stream": "https://frontend.radiohdvivo.com/radiofonica",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "santafe-net-classic-90-3",
+                "name": "Net Classic 90.3",
+                "image": "https://cdn.radoxo.com/images/argentina/net-classic-903.webp?v=1791194402",
+                "city": "San Lorenzo",
+                "province": "Santa Fe",
+                "stream": "https://frontend.radiohdvivo.com/netclassic903/live",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "santafe-radio-uruguay",
+                "name": "Radio Uruguay",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-uruguay.webp?v=1791194402",
+                "city": "Rosario",
+                "province": "Santa Fe",
+                "stream": "https://a.tunzilla.com/http://argentina.republicahosting.com:8081/live/;stream/1",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "santafe-radio-vector",
+                "name": "Radio Vector",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-vector.webp?v=1791194402",
+                "city": "Rafaela",
+                "province": "Santa Fe",
+                "stream": "https://streaming.mv-comunicaciones.online:8100/radiovector",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "santafe-radio-verde-ceres",
+                "name": "Radio Verde Ceres",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-verde-ceres.webp?v=1788613201",
+                "city": "Ceres",
+                "province": "Santa Fe",
+                "stream": "https://server.laradio.online/proxy/anibal_farias?mp=/stream",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "santafe-red-tl",
+                "name": "Red TL",
+                "image": "https://cdn.radoxo.com/images/argentina/red-tl.webp?v=1791194402",
+                "city": "Rosario",
+                "province": "Santa Fe",
+                "stream": "https://sonic.host-live.com:10920/stream",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "santafe-renacer-regional",
+                "name": "Renacer Regional",
+                "image": "https://cdn.radoxo.com/images/argentina/renacer-regional.webp?v=1791194402",
+                "city": "Las Rosas",
+                "province": "Santa Fe",
+                "stream": "https://streaming2.locucionar.com/proxy/renacerregional?mp=/stream",
+                "categories": [
+                    "deportes",
+                    "folklore",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "santafe-roldan-fm-92",
+                "name": "Roldán FM 92",
+                "image": "https://cdn.radoxo.com/images/argentina/roldan-fm.webp?v=1788814801",
+                "city": "Roldán",
+                "province": "Santa Fe",
+                "stream": "https://server.laradio.online/proxy/delcia_karamoschon?mp=/stream",
+                "categories": [
+                    "musica",
+                    "folklore",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "santafe-sol-music-radio",
+                "name": "Sol Music Radio",
+                "image": "https://cdn.radoxo.com/images/argentina/sol-music-radio.webp?v=1791309662",
+                "city": "Rosario",
+                "province": "Santa Fe",
+                "stream": "https://radios.solumedia.com:6226/stream/",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "santafe-sonorama-electronic-music-radio",
+                "name": "Sonorama Electronic Music Radio",
+                "image": "https://cdn.radoxo.com/images/argentina/sonorama-electronic-music-radio.webp?v=1791086401",
+                "city": "Rosario",
+                "province": "Santa Fe",
+                "stream": "https://streaming6.locucionar.com:24000/stream",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "santafe-soundbox-radio",
+                "name": "SoundBox Radio",
+                "image": "https://cdn.radoxo.com/images/argentina/soundbox-radio.webp?v=1791194402",
+                "city": "Santa Fe",
+                "province": "Santa Fe",
+                "stream": "https://server.laradio.online/proxy/marcelo_ferraro?mp=/stream",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "santafe-studio-341",
+                "name": "Studio 341",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-studio-341.webp?v=1796209430",
+                "city": "Rosario",
+                "province": "Santa Fe",
+                "stream": "https://stream.dani.ar/listen/studio/live",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "santafe-tardenoche-radio-streaming",
+                "name": "TardeNoche Radio Streaming",
+                "image": "https://cdn.radoxo.com/images/argentina/tardenoche-radio-streaming.webp?v=1791194402",
+                "city": "Villa Gobernador Gálvez",
+                "province": "Santa Fe",
+                "stream": "https://stream.zeno.fm/12pcru68d2zuv",
+                "categories": [
+                    "tropical"
+                ]
+            },
+            {
+                "id": "santafe-todos-pasan",
+                "name": "Todos Pasan",
+                "image": "https://cdn.radoxo.com/images/argentina/todos-pasan.webp?v=1797852422",
+                "city": "Rosario",
+                "province": "Santa Fe",
+                "stream": "https://https.nvradios.com/radio/9368/radio.mp3",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "santafe-twk-fm",
+                "name": "TWK FM",
+                "image": "https://cdn.radoxo.com/images/argentina/twk.webp?v=1790082001",
+                "city": "Funes",
+                "province": "Santa Fe",
+                "stream": "https://server.streamcasthd.com/8240/stream",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "santafe-wox-radio",
+                "name": "Wox Radio",
+                "image": "https://cdn.radoxo.com/images/argentina/wox-radio.webp?v=1788017947",
+                "city": "Rosario",
+                "province": "Santa Fe",
+                "stream": "https://vivo.solumedia.com:19360/woxfm/woxfm.m3u8",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "santafe-x3m-radio-argentina",
+                "name": "X3M Radio Argentina",
+                "image": "https://cdn.radoxo.com/images/argentina/x3m.webp?v=1791194402",
+                "city": "Santa Fe",
+                "province": "Santa Fe",
+                "stream": "https://stream.zeno.fm/cut4zsfdwp8tv",
+                "categories": [
+                    "deportes",
+                    "musica"
+                ]
+            },
+            {
+                "id": "santafe-lt8-am830",
+                "name": "LT8 AM830",
+                "image": "https://i0.wp.com/www.lt8.com.ar/wp-content/uploads/2020/06/cropped-android-chrome-512x512-1.png?fit=180%2c180&ssl=1",
+                "city": "Santa Fe",
+                "province": "Santa Fe",
+                "stream": "http://stream.lt8.com.ar:8080/lt8radio.mp3",
+                "categories": [
+                    "otros"
+                ],
+                "web": "http://www.lt8.com.ar/"
+            },
+            {
+                "id": "santafe-radio-uno-chabas-99-1",
+                "name": "Radio Uno Chabas 99.1",
+                "image": "https://radioarg.net/storage/radios/7996/10118/conversions/radio-uno-hits-99-1-lg.webp",
+                "city": "Santa Fe",
+                "province": "Santa Fe",
+                "stream": "https://radios.solumedia.com:6380/stream?icy=http",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://radioarg.net/radio-uno-hits"
+            },
+            {
+                "id": "santafe-radio-rosario-clasica",
+                "name": "Radio Rosario Clásica",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-rosario-clasica.webp?v=1791194402",
+                "city": "Rosario",
+                "province": "Santa Fe",
+                "stream": "https://streaming1.locucionar.com/proxy/clasicarosario?mp=/stream",
+                "categories": [
+                    "musica"
+                ]
             }
         ]
     }

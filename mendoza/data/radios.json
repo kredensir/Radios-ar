@@ -1543,6 +1543,152 @@
                 "categories": [
                     "religion"
                 ]
+            },
+            {
+                "id": "mendoza-radio-digital-catolica",
+                "name": "Radio Digital Católica",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-murialdo.webp?v=1790719201",
+                "city": "Mendoza",
+                "province": "Mendoza",
+                "stream": "https://stream.zeno.fm/2egthdyu3lftv",
+                "categories": [
+                    "religion"
+                ]
+            },
+            {
+                "id": "mendoza-radio-urbana-88-3",
+                "name": "Radio Urbana 88.3",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-883-urbana.webp?v=1791057601",
+                "city": "Maipú",
+                "province": "Mendoza",
+                "stream": "https://streaming01.radiosenlinea.com.ar/8502/stream",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "mendoza-radium-hq",
+                "name": "Radium HQ",
+                "image": "https://cdn.radoxo.com/images/argentina/radium-fm.webp?v=1791194402",
+                "city": "Mendoza",
+                "province": "Mendoza",
+                "stream": "https://streaming3.locucionar.com/proxy/radium?mp=/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "mendoza-red-101-fm",
+                "name": "RED 101 FM",
+                "image": "https://cdn.radoxo.com/images/argentina/red101.webp?v=1791194402",
+                "city": "Mendoza",
+                "province": "Mendoza",
+                "stream": "https://stm4.srvif.com:7434/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "mendoza-rock-station-fm",
+                "name": "ROCK STATION FM",
+                "image": "https://cdn.radoxo.com/images/argentina/rock-station-fm.webp?v=1797863842",
+                "city": "Mendoza",
+                "province": "Mendoza",
+                "stream": "https://stream.zeno.fm/n18u8647qy8uv",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "mendoza-rockar",
+                "name": "ROCKAR",
+                "image": "https://cdn.radoxo.com/images/argentina/rockar.webp?v=1791194402",
+                "city": "Mendoza",
+                "province": "Mendoza",
+                "stream": "https://stream.zeno.fm/v9z58bnsfg0uv",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "mendoza-siente-radio",
+                "name": "Siente Radio",
+                "image": "https://cdn.radoxo.com/images/argentina/siente-mendoza-radio.webp?v=1791057601",
+                "city": "Malargüe",
+                "province": "Mendoza",
+                "stream": "https://sienteme.radioca.st/;",
+                "categories": [
+                    "musica",
+                    "tropical"
+                ]
+            },
+            {
+                "id": "mendoza-signo-fm",
+                "name": "Signo FM",
+                "image": "https://cdn.radoxo.com/images/argentina/signo.webp?v=1791194402",
+                "city": "Mendoza",
+                "province": "Mendoza",
+                "stream": "https://a.tunzilla.com/http://uk2freenew.listen2myradio.com:38452/;",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "mendoza-sintoniauno",
+                "name": "SintoniaUNO",
+                "image": "https://cdn.radoxo.com/images/argentina/sintoniauno.webp?v=1791194402",
+                "city": "Rivadavia",
+                "province": "Mendoza",
+                "stream": "https://stm4.xcast.com.br:8006/stream",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "mendoza-sonido-virtual",
+                "name": "Sonido Virtual",
+                "image": "https://cdn.radoxo.com/images/argentina/sonido-virtual.webp?v=1791194402",
+                "city": "Mendoza",
+                "province": "Mendoza",
+                "stream": "https://stream.islahostingla.com:8092/stream",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "mendoza-soomba-88-7",
+                "name": "Soomba 88.7",
+                "image": "https://cdn.radoxo.com/images/argentina/soomba-887.webp?v=1791194402",
+                "city": "Mendoza",
+                "province": "Mendoza",
+                "stream": "https://masservidor.net:7182/stream",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "mendoza-soplo-de-bendicion-radio",
+                "name": "Soplo de Bendición Radio",
+                "image": "https://cdn.radoxo.com/images/argentina/soplo-de-bendicion-radio.webp?v=1791194402",
+                "city": "Mendoza",
+                "province": "Mendoza",
+                "stream": "https://stream.zeno.fm/zkbtmkgkechuv",
+                "categories": [
+                    "otros"
+                ]
+            },
+            {
+                "id": "mendoza-unidos-en-libertad",
+                "name": "Unidos en Libertad",
+                "image": "https://cdn.radoxo.com/images/argentina/unidos-en-libertad.webp?v=1791194402",
+                "city": "Maipú",
+                "province": "Mendoza",
+                "stream": "https://server.laradio.online/proxy/luz_cabalieri?mp=/stream",
+                "categories": [
+                    "religion"
+                ]
             }
         ]
     }

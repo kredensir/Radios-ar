@@ -590,6 +590,29 @@
                 "categories": [
                     "noticias"
                 ]
+            },
+            {
+                "id": "lapampa-radio-uno-toay",
+                "name": "Radio Uno Toay",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-uno-toay.webp?v=1791194402",
+                "city": "Toay",
+                "province": "La Pampa",
+                "stream": "https://radios.solumedia.com:6072/stream/",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "lapampa-vorterix-santa-rosa",
+                "name": "Vorterix Santa Rosa",
+                "image": "https://cdn.radoxo.com/images/argentina/vorterix-santa-rosa.webp?v=1791194402",
+                "city": "Santa Rosa",
+                "province": "La Pampa",
+                "stream": "https://sonic.host-live.com:10893/stream",
+                "categories": [
+                    "musica"
+                ]
             }
         ]
     }

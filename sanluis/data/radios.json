@@ -603,6 +603,63 @@
                     "musica",
                     "noticias"
                 ]
+            },
+            {
+                "id": "sanluis-radio-rebelde",
+                "name": "Radio Rebelde",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-rebelde.webp?v=1789185236",
+                "city": "San Luis",
+                "province": "San Luis",
+                "stream": "https://frontend.radiohdvivo.com/rebelde1041/live",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "sanluis-sanluis24radio",
+                "name": "SanLuis24Radio",
+                "image": "https://cdn.radoxo.com/images/argentina/sanluis24radio.webp?v=1789135046",
+                "city": "San Luis",
+                "province": "San Luis",
+                "stream": "https://streaming.gostreaming.com.ar:10974/stream",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "sanluis-terra-fm",
+                "name": "Terra FM",
+                "image": "https://cdn.radoxo.com/images/argentina/terra-fm.webp?v=1790262001",
+                "city": "San Luis",
+                "province": "San Luis",
+                "stream": "https://radio02.ferozo.com/proxy/ra02001507?mp=/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "sanluis-tiempo-radio",
+                "name": "Tiempo Radio",
+                "image": "https://cdn.radoxo.com/images/argentina/tiempo-radio-891.webp?v=1790539202",
+                "city": "Villa Mercedes",
+                "province": "San Luis",
+                "stream": "https://stream.zeno.fm/6v6wmf2sivevv",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "sanluis-vorterix-san-luis",
+                "name": "Vorterix San Luis",
+                "image": "https://cdn.radoxo.com/images/argentina/vorterix-san-luis.webp?v=1791194402",
+                "city": "Villa de Merlo",
+                "province": "San Luis",
+                "stream": "https://streamall.alsolnet.com/vorterixaudio",
+                "categories": [
+                    "musica"
+                ]
             }
         ]
     }
