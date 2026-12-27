@@ -186,6 +186,18 @@
                 "categories": [
                     "comunidad"
                 ]
+            },
+            {
+                "id": "larioja-fm-horizonte-106-3",
+                "name": "FM HORIZONTE 106.3",
+                "image": "https://radioarg.net/storage/radios/21463/58099/conversions/NJnxxmmZyZgHmzc8gegC0zaNMCBtg8-metaZm0taG9yaXpvbnRlLTEwNjMuanBn--lg.webp",
+                "city": "La Rioja",
+                "province": "La Rioja",
+                "stream": "https://streaming01.shockmedia.com.ar:10517/stream?icy=http",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://radioarg.net/fm-horizonte-1063"
             }
         ]
     }

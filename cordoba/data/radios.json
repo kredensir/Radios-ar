@@ -897,6 +897,95 @@
                     "musica"
                 ],
                 "web": "https://www.noventaradio.com/"
+            },
+            {
+                "id": "cordoba-el-club-de-la-pluma",
+                "name": "EL CLUB DE LA PLUMA",
+                "image": "https://elclubdelapluma.esenvivo.com.ar/imagenes/logo.jpg",
+                "city": "Villa Carlos Paz",
+                "province": "Córdoba",
+                "stream": "https://streaming01.shockmedia.com.ar:10728/stream",
+                "categories": [
+                    "folklore",
+                    "comunidad",
+                    "noticias"
+                ],
+                "web": "https://elclubdelapluma.wordpress.com/"
+            },
+            {
+                "id": "cordoba-92-5-fm-radio-2000",
+                "name": "92.5 FM Radio 2000",
+                "image": "https://i0.wp.com/radio2000camilo.com.ar/wp-content/uploads/2023/09/Screenshot-2023-09-29-at-14-14-03-Radio2000-92.5Mhz.-CAMILO-ALDAO.png?w=319&ssl=1",
+                "city": "Camilo Aldao",
+                "province": "Córdoba",
+                "stream": "https://server6.hostradios.com/8390/stream",
+                "categories": [
+                    "tropical",
+                    "musica",
+                    "deportes",
+                    "noticias"
+                ],
+                "web": "https://radio2000camilo.com.ar/"
+            },
+            {
+                "id": "cordoba-pobre-johnny",
+                "name": "Pobre Johnny",
+                "image": "https://static.wixstatic.com/media/3e84df_ec590205fae242a7b22feb981c2e1114%7Emv2.png/v1/fill/w_32%2Ch_32%2Clg_1%2Cusm_0.66_1.00_0.01/3e84df_ec590205fae242a7b22feb981c2e1114%7Emv2.png",
+                "city": "Córdoba",
+                "province": "Córdoba",
+                "stream": "https://stream4.suenas.net/pobrejohnny",
+                "categories": [
+                    "musica"
+                ],
+                "web": "https://www.pobrejohnny.com.ar/"
+            },
+            {
+                "id": "cordoba-golandpop",
+                "name": "GOLANDPOP",
+                "image": "https://cdn.radoxo.com/images/argentina/gol-amp-pop.webp?v=1791194402",
+                "city": "Córdoba",
+                "province": "Córdoba",
+                "stream": "https://media.nexxisgroup.com.ar:8441/stream",
+                "categories": [
+                    "deportes"
+                ],
+                "web": "https://golandpop.com/"
+            },
+            {
+                "id": "cordoba-auto-radio",
+                "name": "Auto Radio",
+                "image": "https://ui-avatars.com/api/?name=Auto+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+                "city": "Córdoba",
+                "province": "Córdoba",
+                "stream": "https://stream.zeno.fm/oqboe43uturtv",
+                "categories": [
+                    "deportes",
+                    "tropical",
+                    "musica"
+                ]
+            },
+            {
+                "id": "cordoba-radio-mitre-cordoba",
+                "name": "Radio Mitre Córdoba",
+                "image": "https://radioarg.net/storage/radios/7991/10113/conversions/mitre-cordoba-lg.webp",
+                "city": "Córdoba",
+                "province": "Córdoba",
+                "stream": "https://playerservices.streamtheworld.com/api/livestream-redirect/AM810_56AAC.aac",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://radioarg.net/mitre-cordoba"
+            },
+            {
+                "id": "cordoba-musica-cristiana",
+                "name": "Musica Cristiana",
+                "image": "https://ui-avatars.com/api/?name=Musica+Cristiana&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+                "city": "Córdoba",
+                "province": "Córdoba",
+                "stream": "https://stream.zeno.fm/efy4auvgp9duv",
+                "categories": [
+                    "religion"
+                ]
             }
         ]
     }

@@ -187,6 +187,34 @@
                 "categories": [
                     "musica"
                 ]
+            },
+            {
+                "id": "santacruz-la-radio-de-la-gente-lu12-am-680-rio-gallegos",
+                "name": "La Radio de la Gente LU12 AM 680 Rio Gallegos",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-rio-gallegos.webp?v=1791194402",
+                "city": "Río Gallegos",
+                "province": "Santa Cruz",
+                "stream": "https://sa.mp3.icecast.magma.edge-access.net/LOA_LaOpinionAustral",
+                "categories": [
+                    "noticias",
+                    "musica",
+                    "deportes",
+                    "folklore"
+                ],
+                "web": "https://lu12.com.ar/"
+            },
+            {
+                "id": "santacruz-lra-18-radio-nacional-rio-turbio",
+                "name": "LRA 18 Radio Nacional Río Turbio",
+                "image": "https://admin.auto-messenger.ru/storage/city_radio/10689/24188/conversions/NevDI7Lon5YK0sp2aX87ZwjRZr3NXN-metabmFjaW9uYWwtcmlvLXR1cmJpby5qcGc=--lg.webp",
+                "city": "Río Turbio 620 AM,",
+                "province": "Santa Cruz",
+                "stream": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad18",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ],
+                "web": "https://radioarg.net/nacional-rio-turbio"
             }
         ]
     }
