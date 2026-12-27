@@ -840,6 +840,259 @@
                 "categories": [
                     "noticias"
                 ]
+            },
+            {
+                "id": "mendoza-lu30-radio-maipu",
+                "name": "LU30 Radio Maipú",
+                "image": "https://cdn.radoxo.com/images/argentina/lu30-radio-maipu.webp?v=1791194402",
+                "city": "Maipú",
+                "province": "Mendoza",
+                "stream": "https://radio.plandos.com:7006/stream?icy=http",
+                "categories": [
+                    "folklore",
+                    "noticias",
+                    "musica"
+                ],
+                "web": "https://lu30radiomaipu.com.ar/"
+            },
+            {
+                "id": "mendoza-fm-94-5-malargue",
+                "name": "FM 94.5 Malargüe",
+                "image": "https://cdn.radoxo.com/images/argentina/municipal-malargue.webp?v=1791057601",
+                "city": "Malargüe",
+                "province": "Mendoza",
+                "stream": "https://server.laradio.online/proxy/municipalfm945?mp=/stream",
+                "categories": [
+                    "tropical",
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "mendoza-fm-alternativa",
+                "name": "FM Alternativa",
+                "image": "https://cdn.radoxo.com/images/argentina/alternativa.webp?v=1791194402",
+                "city": "San Rafael",
+                "province": "Mendoza",
+                "stream": "https://streaming01.shockmedia.com.ar:10441/stream",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "mendoza-fm-always",
+                "name": "FM Always",
+                "image": "https://cdn.radoxo.com/images/argentina/always-fm.webp?v=1795636045",
+                "city": "General Alvear",
+                "province": "Mendoza",
+                "stream": "https://live-ar1.cdnrad.com/hls/radio-1729/live.m3u8",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "mendoza-fm-amadeus",
+                "name": "FM Amadeus",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-amadeus.webp?v=1791194402",
+                "city": "Rivadavia",
+                "province": "Mendoza",
+                "stream": "https://01.solumedia.com.ar:8756/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "mendoza-fm-atuel",
+                "name": "FM ATUEL",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-atuel.webp?v=1791194402",
+                "city": "Villa Atuel",
+                "province": "Mendoza",
+                "stream": "https://radios.solumedia.com:6620/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "mendoza-fm-barrancas-98-7",
+                "name": "FM Barrancas 98.7",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-barrancas.webp?v=1796274313",
+                "city": "San Rafael",
+                "province": "Mendoza",
+                "stream": "https://streaming.sonando.online:8086/stream",
+                "categories": [
+                    "musica",
+                    "folklore",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "mendoza-fm-carrodilla",
+                "name": "FM Carrodilla",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-carrodilla.webp?v=1791057601",
+                "city": "Luján de Cuyo",
+                "province": "Mendoza",
+                "stream": "https://vps-c0159cbc.vps.ovh.ca/4852/;",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "mendoza-fm-del-condado",
+                "name": "FM Del Condado",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-del-condado.webp?v=1789066553",
+                "city": "Luján de Cuyo",
+                "province": "Mendoza",
+                "stream": "https://streamserver-2.xyz:8100/radio.aac",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "mendoza-fm-eolica",
+                "name": "FM Eolica",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-eolica.webp?v=1797858208",
+                "city": "Malargüe",
+                "province": "Mendoza",
+                "stream": "https://streaming1.locucionar.com/proxy/fmeolica?mp=/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "mendoza-fm-exitos",
+                "name": "FM Éxitos",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-exitos.webp?v=1791194402",
+                "city": "Mendoza",
+                "province": "Mendoza",
+                "stream": "https://radio.plandos.com:7001/stream",
+                "categories": [
+                    "tropical",
+                    "musica"
+                ]
+            },
+            {
+                "id": "mendoza-fm-imperio-99-5",
+                "name": "FM Imperio 99.5",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-imperio.webp?v=1791194402",
+                "city": "Mendoza",
+                "province": "Mendoza",
+                "stream": "https://miestacion.turadioonline.com.ar/8244/stream",
+                "categories": [
+                    "deportes",
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "mendoza-fm-latinos",
+                "name": "FM Latinos",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-latinos.webp?v=1797293484",
+                "city": "Mendoza",
+                "province": "Mendoza",
+                "stream": "https://streaming3.locucionar.com/proxy/radiolatinos?mp=/stream",
+                "categories": [
+                    "musica",
+                    "tropical"
+                ]
+            },
+            {
+                "id": "mendoza-fm-libertad-92-3-tunuyan",
+                "name": "FM Libertad 92.3 Tunuyán",
+                "image": "https://cdn.radoxo.com/images/argentina/libertad-tunuyan.webp?v=1789232303",
+                "city": "Tunuyán",
+                "province": "Mendoza",
+                "stream": "https://server.laradio.online/proxy/fm_libertad?mp=/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "mendoza-fm-luz",
+                "name": "FM Luz",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-luz.webp?v=1791194402",
+                "city": "Mendoza",
+                "province": "Mendoza",
+                "stream": "https://radios.solumedia.com:6760/stream",
+                "categories": [
+                    "otros"
+                ]
+            },
+            {
+                "id": "mendoza-fm-mendosur",
+                "name": "FM Mendosur",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-mendosur-1013.webp?v=1797952426",
+                "city": "General Alvear",
+                "province": "Mendoza",
+                "stream": "https://stream.zeno.fm/0gm8nu7q9bhvv",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "mendoza-fm-otras-voces",
+                "name": "FM Otras Voces",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-otras-voces.webp?v=1791194402",
+                "city": "Mendoza",
+                "province": "Mendoza",
+                "stream": "https://streaming.dainusradio.com:9972/stream",
+                "categories": [
+                    "noticias",
+                    "musica"
+                ]
+            },
+            {
+                "id": "mendoza-fm-pehuenche",
+                "name": "FM Pehuenche",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-pehuenche-989.webp?v=1791194402",
+                "city": "General Alvear",
+                "province": "Mendoza",
+                "stream": "https://radio01.ferozo.com/proxy/ra01000765?mp=/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "mendoza-fm-radio-musikera",
+                "name": "FM RADIO MUSIKERA",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-radio-musikera.webp?v=1791194402",
+                "city": "Mendoza",
+                "province": "Mendoza",
+                "stream": "https://stream.zeno.fm/nobc2xvfzqwvv",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "mendoza-fm-raices-alvear",
+                "name": "Fm Raices Alvear",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-raices-alvear.webp?v=1791194402",
+                "city": "General Alvear",
+                "province": "Mendoza",
+                "stream": "https://stream.zeno.fm/hx5p31ge0d0uv",
+                "categories": [
+                    "folklore",
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "mendoza-fm-shalom",
+                "name": "FM Shalom",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-shalom.webp?v=1791194402",
+                "city": "Mendoza",
+                "province": "Mendoza",
+                "stream": "https://nexoradio.xyz:8154/stream",
+                "categories": [
+                    "religion"
+                ]
             }
         ]
     }

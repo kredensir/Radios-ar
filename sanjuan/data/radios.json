@@ -480,6 +480,17 @@
                 "categories": [
                     "musica"
                 ]
+            },
+            {
+                "id": "sanjuan-fm-del-sol-91-9",
+                "name": "FM Del Sol 91.9",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-del-sol-919.webp?v=1791151201",
+                "city": "Villa Krause",
+                "province": "San Juan",
+                "stream": "https://streaming3.locucionar.com/proxy/diariodelsol?mp=/stream",
+                "categories": [
+                    "noticias"
+                ]
             }
         ]
     }

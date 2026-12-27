@@ -748,6 +748,88 @@
                 "categories": [
                     "musica"
                 ]
+            },
+            {
+                "id": "neuquen-fm-de-la-montana",
+                "name": "FM de la Montaña",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-de-la-montana.webp?v=1791194402",
+                "city": "San Martín de los Andes",
+                "province": "Neuquén",
+                "stream": "https://01.solumedia.com.ar:8824/stream",
+                "categories": [
+                    "deportes",
+                    "noticias"
+                ],
+                "web": "https://fmdelamontana.com.ar/"
+            },
+            {
+                "id": "neuquen-fm-cordillerana-99-5",
+                "name": "FM Cordillerana 99.5",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-cordillerana-995.webp?v=1791194402",
+                "city": "Junín de los Andes",
+                "province": "Neuquén",
+                "stream": "https://ssl.radiosnethosting.com/index.php?port=9696",
+                "categories": [
+                    "folklore",
+                    "deportes",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "neuquen-fm-cosmos-90-1",
+                "name": "FM Cosmos 90.1",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-cosmos.webp?v=1790337601",
+                "city": "Neuquén",
+                "province": "Neuquén",
+                "stream": "https://streaming6.locucionar.com:24076/stream",
+                "categories": [
+                    "noticias",
+                    "musica"
+                ]
+            },
+            {
+                "id": "neuquen-fm-del-sol-98-5",
+                "name": "FM Del Sol 98.5",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-del-sol-985.webp?v=1791194402",
+                "city": "Cutral Có",
+                "province": "Neuquén",
+                "stream": "https://streaming01.shockmedia.com.ar:10284/stream",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "neuquen-fm-estilo-94-7",
+                "name": "FM Estilo 94.7",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-estilo-947-fm.webp?v=1789729202",
+                "city": "Villa La Angostura",
+                "province": "Neuquén",
+                "stream": "https://streaming.escuchanosonline.com:7109/stream",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "neuquen-fm-mix-100-5",
+                "name": "FM MIX 100.5",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-mix-1005.webp?v=1796275568",
+                "city": "Neuquén",
+                "province": "Neuquén",
+                "stream": "https://a.tunzilla.com/http://190.114.137.2:8001/mp3",
+                "categories": [
+                    "folklore"
+                ]
+            },
+            {
+                "id": "neuquen-fm-pocahullo",
+                "name": "FM Pocahullo",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-pocahullo-911.webp?v=1791194402",
+                "city": "San Martín de los Andes",
+                "province": "Neuquén",
+                "stream": "https://server.radiostreaming.com.ar/8454/stream",
+                "categories": [
+                    "noticias"
+                ]
             }
         ]
     }

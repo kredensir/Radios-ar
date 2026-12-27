@@ -710,6 +710,265 @@
                     "musica",
                     "tropical"
                 ]
+            },
+            {
+                "id": "entrerios-europa-fm",
+                "name": "Europa FM",
+                "image": "https://cdn.radoxo.com/images/argentina/europa-fm.webp?v=1797308656",
+                "city": "Paraná",
+                "province": "Entre Ríos",
+                "stream": "https://streaming6.locucionar.com:24388/stream",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "entrerios-fm-aries-103-7",
+                "name": "FM Aries 103.7",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-aries-1037.webp?v=1790521201",
+                "city": "Gualeguay",
+                "province": "Entre Ríos",
+                "stream": "https://streaming.radiosenlinea.com.ar:10905/stream",
+                "categories": [
+                    "musica",
+                    "folklore"
+                ]
+            },
+            {
+                "id": "entrerios-fm-campo-y-ciudad",
+                "name": "FM Campo y Ciudad",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-campo-y-ciudad.webp?v=1791194402",
+                "city": "Villaguay",
+                "province": "Entre Ríos",
+                "stream": "https://sonic.host-live.com/8594/;",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "entrerios-fm-cielo-103-3",
+                "name": "FM Cielo 103.3",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-cielo-chajari.webp?v=1791194402",
+                "city": "Chajarí",
+                "province": "Entre Ríos",
+                "stream": "https://a.tunzilla.com/http://66.128.32.105:8006/;",
+                "categories": [
+                    "musica",
+                    "noticias",
+                    "folklore"
+                ]
+            },
+            {
+                "id": "entrerios-fm-cien-federal",
+                "name": "FM Cien Federal",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-cien-federal.webp?v=1789696802",
+                "city": "Federal",
+                "province": "Entre Ríos",
+                "stream": "https://radios.solumedia.com:6548/stream",
+                "categories": [
+                    "musica",
+                    "tropical"
+                ]
+            },
+            {
+                "id": "entrerios-fm-del-este-100-5",
+                "name": "FM del Este 100.5",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-del-este.webp?v=1791194402",
+                "city": "Chajarí",
+                "province": "Entre Ríos",
+                "stream": "https://a.tunzilla.com/http://66.128.32.105:8008/;stream/1",
+                "categories": [
+                    "musica",
+                    "folklore",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "entrerios-fm-del-este-98-1",
+                "name": "FM DEL ESTE 98.1",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-del-este-981.webp?v=1790550002",
+                "city": "San Salvador",
+                "province": "Entre Ríos",
+                "stream": "https://a.tunzilla.com/http://streaming.radiosenlinea.com.ar:8008/stream/",
+                "categories": [
+                    "tropical"
+                ]
+            },
+            {
+                "id": "entrerios-fm-del-sol-99-5",
+                "name": "FM Del Sol 99.5",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-del-sol-995.webp?v=1791194402",
+                "city": "Villaguay",
+                "province": "Entre Ríos",
+                "stream": "https://streaming3.locucionar.com/proxy/delsol995?mp=/stream",
+                "categories": [
+                    "deportes",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "entrerios-fm-eclipse",
+                "name": "FM Eclipse",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-eclipse.webp?v=1790773202",
+                "city": "Valle María",
+                "province": "Entre Ríos",
+                "stream": "https://sonic.host-live.com/8422/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "entrerios-fm-evolution",
+                "name": "FM Evolution",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-evolution.webp?v=1791194402",
+                "city": "Villaguay",
+                "province": "Entre Ríos",
+                "stream": "https://sonic.host-live.com/8194/stream",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "entrerios-fm-genesis-91-3",
+                "name": "FM Genesis 91.3",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-genesis-913.webp?v=1791194402",
+                "city": "San José",
+                "province": "Entre Ríos",
+                "stream": "https://streaming2.locucionar.com/proxy/fmgenesis971?mp=/stream",
+                "categories": [
+                    "otros"
+                ]
+            },
+            {
+                "id": "entrerios-fm-imagenes",
+                "name": "FM Imágenes",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-imagenes.webp?v=1791144001",
+                "city": "San Salvador",
+                "province": "Entre Ríos",
+                "stream": "https://streaming.radiosenlinea.com.ar/8442/stream",
+                "categories": [
+                    "deportes",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "entrerios-fm-impacto",
+                "name": "FM Impacto",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-impacto.webp?v=1791194402",
+                "city": "San Salvador",
+                "province": "Entre Ríos",
+                "stream": "https://streaming.radiosenlinea.com.ar/8766/stream",
+                "categories": [
+                    "musica",
+                    "tropical"
+                ]
+            },
+            {
+                "id": "entrerios-fm-meeting",
+                "name": "FM Meeting",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-meeting.webp?v=1791194402",
+                "city": "Colón",
+                "province": "Entre Ríos",
+                "stream": "https://stream.zeno.fm/ktcsxx48vv8uv",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "entrerios-fm-melodia-100-7",
+                "name": "FM Melodía 100.7",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-melodia-viale.webp?v=1791140402",
+                "city": "Viale",
+                "province": "Entre Ríos",
+                "stream": "https://ssl3.veemesoft.com.ar/68c1b369cffc358345ac",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "entrerios-fm-orion-diamante",
+                "name": "FM Orión Diamante",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-orion-diamante.webp?v=1791194402",
+                "city": "Diamante",
+                "province": "Entre Ríos",
+                "stream": "https://sonic.host-live.com:8028/stream",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "entrerios-fm-paisaje",
+                "name": "FM Paisaje",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-paisaje.webp?v=1797015367",
+                "city": "Puerto Algarrobo",
+                "province": "Entre Ríos",
+                "stream": "https://stream.zeno.fm/7fkpnd1504zuv",
+                "categories": [
+                    "folklore",
+                    "tropical"
+                ]
+            },
+            {
+                "id": "entrerios-fm-posta-concordia",
+                "name": "FM Posta Concordia",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-posta-concordia.webp?v=1797197478",
+                "city": "Concordia",
+                "province": "Entre Ríos",
+                "stream": "https://streaming01.radiosenlinea.com.ar:8374/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "entrerios-fm-rio-diamante",
+                "name": "FM Rio Diamante",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-rio-diamante.webp?v=1791194402",
+                "city": "Diamante",
+                "province": "Entre Ríos",
+                "stream": "https://streaming.radiosenlinea.com.ar/9432/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "entrerios-fm-sensaciones-mansilla",
+                "name": "FM Sensaciones Mansilla",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-sensaciones-mansilla.webp?v=1791194402",
+                "city": "Gobernador Mansilla",
+                "province": "Entre Ríos",
+                "stream": "https://ohradio.cc:9630/stream",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "entrerios-fm-sol-93-3",
+                "name": "FM Sol 93.3",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-sol-1079.webp?v=1791194402",
+                "city": "Crespo",
+                "province": "Entre Ríos",
+                "stream": "https://01.solumedia.com.ar:8148/stream",
+                "categories": [
+                    "deportes",
+                    "folklore",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "entrerios-fm-tradicion-gualeguay-97-1",
+                "name": "FM Tradición Gualeguay 97.1",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-tradicion-gualeguay-971.webp?v=1791194402",
+                "city": "Gualeguay",
+                "province": "Entre Ríos",
+                "stream": "https://stream.zeno.fm/mtxx1dnora2vv",
+                "categories": [
+                    "musica",
+                    "folklore"
+                ]
             }
         ]
     }

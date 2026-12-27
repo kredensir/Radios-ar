@@ -723,6 +723,112 @@
                 "categories": [
                     "musica"
                 ]
+            },
+            {
+                "id": "corrientes-fm-che-reta-87-9",
+                "name": "FM Che Retá 87.9",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-che-reta-879.webp?v=1797293141",
+                "city": "Saladas",
+                "province": "Corrientes",
+                "stream": "https://a.tunzilla.com/http://turadioenvivo.com:11018/stream",
+                "categories": [
+                    "tropical",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "corrientes-fm-distinta",
+                "name": "FM Distinta",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-distinta.webp?v=1790539202",
+                "city": "Corrientes",
+                "province": "Corrientes",
+                "stream": "https://streaming01.shockmedia.com.ar:10802/stream",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "corrientes-fm-fenix-94-9",
+                "name": "FM Fénix 94.9",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-fenix-monte-caseros.webp?v=1789740002",
+                "city": "Monte Caseros",
+                "province": "Corrientes",
+                "stream": "https://stream.zeno.fm/xs0emmvf5a0uv",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "corrientes-fm-horizonte-96-3",
+                "name": "FM Horizonte 96.3",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-horizonte-963.webp?v=1791158402",
+                "city": "Goya",
+                "province": "Corrientes",
+                "stream": "https://a.tunzilla.com/http://streaming.radiosenlinea.com.ar:8960/stream/;",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "corrientes-fm-la-cueva",
+                "name": "FM La Cueva",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-la-cueva.webp?v=1797335918",
+                "city": "Saladas",
+                "province": "Corrientes",
+                "stream": "https://turadioenvivo.com/proxy/lacueva/stream",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "corrientes-fm-laser-disc",
+                "name": "FM Laser Disc",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-laserdisc.webp?v=1797345821",
+                "city": "Corrientes",
+                "province": "Corrientes",
+                "stream": "https://stream.zeno.fm/vpk5s4ijisjuv",
+                "categories": [
+                    "folklore",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "corrientes-fm-pasion-98-7",
+                "name": "FM Pasión 98.7",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-pasion-corrientes.webp?v=1795585389",
+                "city": "Corrientes",
+                "province": "Corrientes",
+                "stream": "https://live-ar1.cdnrad.com/hls/radio-2009/live.m3u8",
+                "categories": [
+                    "musica",
+                    "tropical"
+                ]
+            },
+            {
+                "id": "corrientes-fm-rural",
+                "name": "FM Rural",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-rural.webp?v=1797900072",
+                "city": "Goya",
+                "province": "Corrientes",
+                "stream": "https://radios.streamingdha.com.ar:8094/stream/;",
+                "categories": [
+                    "deportes",
+                    "folklore",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "corrientes-fm-san-cayetano",
+                "name": "FM San Cayetano",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-san-cayetano.webp?v=1789696802",
+                "city": "Corrientes",
+                "province": "Corrientes",
+                "stream": "https://media.nexxisgroup.com.ar/listen/sancayetano/stream",
+                "categories": [
+                    "religion"
+                ]
             }
         ]
     }

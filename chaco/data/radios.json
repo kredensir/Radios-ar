@@ -565,6 +565,18 @@
                     "musica",
                     "noticias"
                 ]
+            },
+            {
+                "id": "chaco-fm-norte",
+                "name": "FM Norte",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-norte.webp?v=1795523592",
+                "city": "Juan José Castelli",
+                "province": "Chaco",
+                "stream": "https://streaming2.locucionar.com/proxy/fmnorte?mp=/stream",
+                "categories": [
+                    "folklore",
+                    "noticias"
+                ]
             }
         ]
     }

@@ -300,6 +300,124 @@
                     "musica",
                     "noticias"
                 ]
+            },
+            {
+                "id": "lapampa-radio-noticias-99-5-fm",
+                "name": "Radio Noticias 99.5 FM",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-noticias-995-fm.webp?v=1797891431",
+                "city": "Santa Rosa",
+                "province": "La Pampa",
+                "stream": "https://radio02.ferozo.com/proxy/ra02001611?mp=/stream",
+                "categories": [
+                    "folklore",
+                    "noticias"
+                ],
+                "web": "http://www.laarena.com.ar/radionoticias"
+            },
+            {
+                "id": "lapampa-lu33-emisora-pampeana",
+                "name": "LU33 Emisora Pampeana",
+                "image": "https://cdn.radoxo.com/images/argentina/lu33-emisora-pampeana.webp?v=1791194402",
+                "city": "Santa Rosa",
+                "province": "La Pampa",
+                "stream": "https://01.solumedia.com.ar:8324/stream",
+                "categories": [
+                    "noticias"
+                ],
+                "web": "https://radiospampeanas.com.ar/"
+            },
+            {
+                "id": "lapampa-fm-cristal",
+                "name": "FM Cristal",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-cristal.webp?v=1791194402",
+                "city": "Ingeniero Luiggi",
+                "province": "La Pampa",
+                "stream": "https://streaming2.audiopro.com.ar/cristal",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "lapampa-fm-full",
+                "name": "FM Full",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-full.webp?v=1791194402",
+                "city": "Santa Rosa",
+                "province": "La Pampa",
+                "stream": "https://streaming2.locucionar.com/proxy/lafull?mp=/stream",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "lapampa-fm-guatrache-96-1",
+                "name": "FM Guatraché 96.1",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-guatrache-961.webp?v=1791194402",
+                "city": "Guatraché",
+                "province": "La Pampa",
+                "stream": "https://radios.solumedia.com/6120/stream",
+                "categories": [
+                    "tropical",
+                    "folklore"
+                ]
+            },
+            {
+                "id": "lapampa-fm-la-96-radio-latina",
+                "name": "FM La 96 Radio Latina",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-la-96-radio-latina.webp?v=1797889785",
+                "city": "Santa Rosa",
+                "province": "La Pampa",
+                "stream": "https://latina96.mooo.com/la96",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "lapampa-fm-la-voz-trenel",
+                "name": "FM La Voz Trenel",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-la-voz-trenel-965.webp?v=1791194402",
+                "city": "Trenel",
+                "province": "La Pampa",
+                "stream": "https://streaming.radiosenlinea.com.ar/8372/stream",
+                "categories": [
+                    "folklore",
+                    "noticias",
+                    "musica"
+                ]
+            },
+            {
+                "id": "lapampa-fm-libre",
+                "name": "FM Libre",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-libre.webp?v=1795561569",
+                "city": "Intendente Alvear",
+                "province": "La Pampa",
+                "stream": "https://radio01.ferozo.com/proxy/ra01001293?mp=/stream",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "lapampa-fm-lider-94-1-mhz",
+                "name": "FM Líder 94.1 MHz",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-lider-941-mhz.webp?v=1791194402",
+                "city": "Rancul",
+                "province": "La Pampa",
+                "stream": "https://radio02.ferozo.com/proxy/ra01000384?mp=/stream",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "lapampa-fm-plus-toay",
+                "name": "FM Plus Toay",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-plus-toay.webp?v=1789556402",
+                "city": "Toay",
+                "province": "La Pampa",
+                "stream": "https://radios.solumedia.com:6536/stream?icy=http",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
             }
         ]
     }

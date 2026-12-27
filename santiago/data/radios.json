@@ -188,6 +188,112 @@
                 "categories": [
                     "otros"
                 ]
+            },
+            {
+                "id": "santiago-al-aire-24-7",
+                "name": "Al Aire 24/7",
+                "image": "https://cdn.radoxo.com/images/argentina/al-aire-247.webp?v=1791194402",
+                "city": "Termas de Río Hondo",
+                "province": "Santiago del Estero",
+                "stream": "https://stream.zeno.fm/cktlm06d2lhvv",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "santiago-estudio-uno",
+                "name": "Estudio Uno",
+                "image": "https://cdn.radoxo.com/images/argentina/estudio-uno.webp?v=1791194402",
+                "city": "Santiago del Estero",
+                "province": "Santiago del Estero",
+                "stream": "https://a.tunzilla.com/http://200.58.101.247:8182/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "santiago-fm-anatuya",
+                "name": "FM Añatuya",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-anatuya.webp?v=1791194402",
+                "city": "Añatuya",
+                "province": "Santiago del Estero",
+                "stream": "https://a.tunzilla.com/http://streaming01.shockmedia.com.ar:8606/stream/",
+                "categories": [
+                    "musica",
+                    "tropical"
+                ]
+            },
+            {
+                "id": "santiago-fm-britos",
+                "name": "FM Britos",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-britos.webp?v=1791194402",
+                "city": "Quimilí",
+                "province": "Santiago del Estero",
+                "stream": "https://a.tunzilla.com/http://server2.veemesoft.com.ar:12370/;",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "santiago-fm-de-la-ciudad-107-7",
+                "name": "FM De La Ciudad 107.7",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-de-la-ciudad-1077.webp?v=1791194402",
+                "city": "Santiago del Estero",
+                "province": "Santiago del Estero",
+                "stream": "https://streaming01.shockmedia.com.ar:10812/stream",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "santiago-fm-potencia",
+                "name": "FM Potencia",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-potencia.webp?v=1797850046",
+                "city": "Termas de Río Hondo",
+                "province": "Santiago del Estero",
+                "stream": "https://radio02.ferozo.com/proxy/ra02001406?mp=/stream",
+                "categories": [
+                    "tropical",
+                    "musica"
+                ]
+            },
+            {
+                "id": "santiago-fm-pozuelos",
+                "name": "FM Pozuelos",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-pozuelos.webp?v=1791194402",
+                "city": "Termas de Río Hondo",
+                "province": "Santiago del Estero",
+                "stream": "https://stream.zeno.fm/vql1wqfrkmxtv",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "santiago-fm-termas-digital",
+                "name": "FM Termas Digital",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-termas-digital.webp?v=1791126001",
+                "city": "Santiago del Estero",
+                "province": "Santiago del Estero",
+                "stream": "https://masservidor.net:7068/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "santiago-fm-tradicion-anatuya",
+                "name": "FM Tradición Añatuya",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-tradicion-anatuya.webp?v=1791194402",
+                "city": "Añatuya",
+                "province": "Santiago del Estero",
+                "stream": "https://streaming01.shockmedia.com.ar:10409/;",
+                "categories": [
+                    "folklore",
+                    "noticias"
+                ]
             }
         ]
     }
