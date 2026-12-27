@@ -205,7 +205,7 @@ Reglas de aplicación:
   "myradioenvivo": { "enabled": true, "max_pages": 3, "delay": 0.4, "timeout": 20 },
   "generic_html": { "enabled": true, "timeout": 20, "sites": [] },
   "radoxo": { "enabled": true, "base_url": "https://radoxo.com/argentina", "provinces": [], "max_pages": 0, "delay": 1.0, "timeout": 25 },
-  "streema": { "enabled": true, "base_url": "https://streema.com/radios/country/Argentina", "provinces": [], "max_pages": 0, "max_stations": 200, "skip_known": true, "delay": 1.0, "timeout": 25 },
+  "streema": { "enabled": false, "base_url": "https://streema.com/radios/country/Argentina", "provinces": [], "max_pages": 0, "max_stations": 200, "skip_known": true, "delay": 1.0, "timeout": 25 },
   "radios_argentinas": { "enabled": false, "limit_radios": 50, "limit_provinces": 0, "max_pages": 20, "timeout": 40, "settle_delay": 2.0, "concurrency": 2, "headless": true }
 }
 ```
@@ -315,6 +315,14 @@ carpetas del catálogo), `max_pages` (por estado; `0` = todas las páginas),
 no recomendado), `skip_known` (por defecto `true`: omite estaciones cuyo nombre
 ya existe en la misma provincia/AMBA para avanzar con las nuevas en cada
 corrida), `delay` y `timeout`.
+
+En GitHub Actions el CDN de Streema responde `405 Not Allowed` a las IPs de
+los runners (mientras que desde una conexión local el mismo request devuelve
+`200`). Por eso la fuente queda **deshabilitada por defecto** en
+`tools/sources.json`: se puede habilitar localmente (`"enabled": true` o un
+`--config` aparte) o en un runner con IP residencial, pero no se insiste desde
+el workflow para no generar requests bloqueados ni errores en cada corrida. Si
+falla el listado país, la fuente aborta sin recorrer los estados/provincias.
 
 ### `radios_argentinas` (opcional, Playwright)
 

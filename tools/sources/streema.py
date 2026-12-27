@@ -381,16 +381,19 @@ def discover(config: dict) -> list[dict]:
         return text
 
     errors: list[str] = []
-    state_slugs: list[str] = []
     try:
         country_html = get_page(base_url)
         state_slugs = list(dict.fromkeys(_STATE_LINK_RE.findall(country_html)))
     except Exception as exc:  # noqa: BLE001
         message = f"listado país: {type(exc).__name__}: {exc}"
-        errors.append(message)
         print(f"[streema] {message}")
+        # Si el listado país falla (p. ej. 403/405 de su CDN), no se insiste
+        # con cada estado/provincia.
+        raise RuntimeError(message) from exc
     if not state_slugs:
-        state_slugs = list(STATE_PROVINCES.keys())
+        message = "listado país: no se encontraron estados/provincias"
+        print(f"[streema] {message}")
+        raise RuntimeError(message)
 
     selected_states: list[tuple[str, str]] = []
     for slug in state_slugs:
