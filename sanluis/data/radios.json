@@ -229,6 +229,40 @@
                     "noticias"
                 ],
                 "web": "https://radioarg.net/nacional-san-luis"
+            },
+            {
+                "id": "sanluis-radio-digital-san-luis-101-1-fm",
+                "name": "Radio Digital San Luis 101.1 FM",
+                "image": "https://cdn.radoxo.com/images/argentina/digital-san-luis.webp?v=1789696802",
+                "city": "San Luis",
+                "province": "San Luis",
+                "stream": "https://streamconex.com:8062/;",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "sanluis-cadena-lider",
+                "name": "Cadena Líder",
+                "image": "https://cdn.radoxo.com/images/argentina/cadena-lider.webp?v=1791194402",
+                "city": "San Luis",
+                "province": "San Luis",
+                "stream": "https://genexservicios.com:8062/stream",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "sanluis-doctor-rock-fm",
+                "name": "Doctor Rock FM",
+                "image": "https://cdn.radoxo.com/images/argentina/doctor-rock-fm.webp?v=1791194402",
+                "city": "Villa Mercedes",
+                "province": "San Luis",
+                "stream": "https://streaming01.shockmedia.com.ar/9484/stream",
+                "categories": [
+                    "musica"
+                ]
             }
         ]
     }

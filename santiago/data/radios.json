@@ -166,6 +166,28 @@
                     "noticias"
                 ],
                 "web": "https://sslstream.online/"
+            },
+            {
+                "id": "santiago-mujer-fm",
+                "name": "Mujer FM",
+                "image": "https://myradioenvivo.ar/public/uploads/radio_img/mujer-fm/list_45.jpg",
+                "city": "Santiago del Estero",
+                "province": "Santiago del Estero",
+                "stream": "https://radio01.ferozo.com/proxy/ra01001141?mp=/stream",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "santiago-bunker-vision",
+                "name": "Bunker Vision",
+                "image": "https://cdn.radoxo.com/images/argentina/bunker-vision.webp?v=1791194402",
+                "city": "La Banda",
+                "province": "Santiago del Estero",
+                "stream": "https://streaming01.radiosenlinea.com.ar:8624/stream",
+                "categories": [
+                    "otros"
+                ]
             }
         ]
     }

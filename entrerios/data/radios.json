@@ -490,6 +490,226 @@
                     "noticias"
                 ],
                 "web": "https://radioarg.net/fm-litoral"
+            },
+            {
+                "id": "entrerios-fm-digital-100-1",
+                "name": "FM Digital 100.1",
+                "image": "https://www.fmdigital.onlineradio.com.ar/img/logo.jpg?16095",
+                "city": "Federación",
+                "province": "Entre Ríos",
+                "stream": "https://streaming01.radiosenlinea.com.ar:10346/stream",
+                "categories": [
+                    "musica",
+                    "deportes",
+                    "noticias"
+                ],
+                "web": "https://www.fmdigital.onlineradio.com.ar/"
+            },
+            {
+                "id": "entrerios-maxima-fm-94-5",
+                "name": "Maxima FM 94.5",
+                "image": "https://radioarg.net/storage/radios/7776/9898/conversions/Screenshot_2-lg.webp",
+                "city": "Gualeguaychú",
+                "province": "Entre Ríos",
+                "stream": "https://mediapanel.siglocero.net:8002/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ],
+                "web": "https://radioarg.net/maxima-fm-945"
+            },
+            {
+                "id": "entrerios-radio-pim",
+                "name": "Radio Pim",
+                "image": "https://ui-avatars.com/api/?name=Radio+Pim&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+                "city": "Gualeguaychú",
+                "province": "Entre Ríos",
+                "stream": "https://stream.zeno.fm/3viof8io3astv",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "entrerios-radio-rd-99-1",
+                "name": "Radio RD 99.1",
+                "image": "https://radioarg.net/storage/radios/7696/9818/conversions/rd-lg.webp",
+                "city": "Entre Ríos",
+                "province": "Entre Ríos",
+                "stream": "https://stm6.xcast.com.br:9666/stream/1/",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://radioarg.net/rd"
+            },
+            {
+                "id": "entrerios-stop-fm-89-1",
+                "name": "Stop FM 89.1",
+                "image": "https://radioarg.net/storage/radios/25645/71688/conversions/VTDN5DBZlRamr1WYDBwqMs0vwrnJjy-metac3RvcC1mbS04OTEuanBn--lg.webp",
+                "city": "Entre Ríos",
+                "province": "Entre Ríos",
+                "stream": "https://streaming.escuchanosonline.com:7003/",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://radioarg.net/stop-fm-891"
+            },
+            {
+                "id": "entrerios-gral-ramirez-concepcion-del-uruguay",
+                "name": "Gral Ramírez Concepción Del Uruguay",
+                "image": "https://myradioenvivo.ar/public/uploads/radio_img/radio-nacional/list_45.jpg",
+                "city": "Concepción del Uruguay 1560 AM -",
+                "province": "Entre Ríos",
+                "stream": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad45",
+                "categories": [
+                    "deportes",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "entrerios-aries-classic",
+                "name": "Aries Classic",
+                "image": "https://cdn.radoxo.com/images/argentina/aries-classic.webp?v=1791194402",
+                "city": "Gualeguay",
+                "province": "Entre Ríos",
+                "stream": "https://streaming.radiosenlinea.com.ar:10556/stream",
+                "categories": [
+                    "musica",
+                    "folklore"
+                ]
+            },
+            {
+                "id": "entrerios-beat-991",
+                "name": "Beat 991",
+                "image": "https://cdn.radoxo.com/images/argentina/beat.webp?v=1790344801",
+                "city": "Gualeguaychú",
+                "province": "Entre Ríos",
+                "stream": "https://a.tunzilla.com/http://radio02.ferozo.com:8850/stream?type=http&nocache=95",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "entrerios-box-fm-94-3",
+                "name": "Box FM 94.3",
+                "image": "https://cdn.radoxo.com/images/argentina/box-fm-943.webp?v=1791194402",
+                "city": "Colón",
+                "province": "Entre Ríos",
+                "stream": "https://streaming2.locucionar.com/proxy/boxfm1045?mp=/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "entrerios-box-fm-concepcion",
+                "name": "Box FM Concepción",
+                "image": "https://cdn.radoxo.com/images/argentina/box-fm-concepcion.webp?v=1791194402",
+                "city": "Concepción del Uruguay",
+                "province": "Entre Ríos",
+                "stream": "https://stream.zeno.fm/rhpbyw63qbxvv",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "entrerios-brillante-manantial",
+                "name": "Brillante Manantial",
+                "image": "https://cdn.radoxo.com/images/argentina/el-brillante-manantial.webp?v=1791194402",
+                "city": "San José",
+                "province": "Entre Ríos",
+                "stream": "https://tus.radios.ar/8044/stream",
+                "categories": [
+                    "religion",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "entrerios-cdelu-sports",
+                "name": "CdelU Sports",
+                "image": "https://cdn.radoxo.com/images/argentina/cdelu-sports.webp?v=1789930801",
+                "city": "Concepción del Uruguay",
+                "province": "Entre Ríos",
+                "stream": "https://playerservices.streamtheworld.com/api/livestream-redirect/C3CUCONCDELU.mp3",
+                "categories": [
+                    "deportes",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "entrerios-chajari-al-dia-107-7",
+                "name": "Chajarí al Día 107.7",
+                "image": "https://cdn.radoxo.com/images/argentina/chajari-al-dia-1077.webp?v=1788602402",
+                "city": "Chajarí",
+                "province": "Entre Ríos",
+                "stream": "https://mmc-fm.ingeniosolutions.ar/FM107.7",
+                "categories": [
+                    "deportes",
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "entrerios-concordia24-radio",
+                "name": "Concordia24 Radio",
+                "image": "https://cdn.radoxo.com/images/argentina/concordia24-radio.webp?v=1791194402",
+                "city": "Concordia",
+                "province": "Entre Ríos",
+                "stream": "https://streaming01.radiosenlinea.com.ar:8510/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "entrerios-conexion-tropical",
+                "name": "Conexión Tropical",
+                "image": "https://cdn.radoxo.com/images/argentina/conexion-tropical.webp?v=1791194402",
+                "city": "Colón",
+                "province": "Entre Ríos",
+                "stream": "https://stream.zeno.fm/ezyg3g28fc9uv",
+                "categories": [
+                    "musica",
+                    "tropical"
+                ]
+            },
+            {
+                "id": "entrerios-del-sol-viale-fm-89-9",
+                "name": "Del Sol Viale FM 89.9",
+                "image": "https://cdn.radoxo.com/images/argentina/899-del-sol-fm.webp?v=1797918791",
+                "city": "Viale",
+                "province": "Entre Ríos",
+                "stream": "https://streaming2.locucionar.com/proxy/delsolfm?mp=/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "entrerios-estacion-plus-94-3",
+                "name": "Estación Plus 94.3",
+                "image": "https://cdn.radoxo.com/images/argentina/estacion-plus-943.webp?v=1791194402",
+                "city": "Crespo",
+                "province": "Entre Ríos",
+                "stream": "https://sonic.host-live.com/8270/stream",
+                "categories": [
+                    "deportes",
+                    "musica",
+                    "folklore",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "entrerios-estudio-dos-fm-rdt",
+                "name": "Estudio Dos FM RdT",
+                "image": "https://cdn.radoxo.com/images/argentina/estudio-dos-fm-rdt.webp?v=1791194402",
+                "city": "Rosario del Tala",
+                "province": "Entre Ríos",
+                "stream": "https://stm4.xcast.com.br:11878/stream",
+                "categories": [
+                    "musica",
+                    "tropical"
+                ]
             }
         ]
     }

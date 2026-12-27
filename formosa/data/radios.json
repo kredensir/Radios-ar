@@ -260,6 +260,67 @@
                     "otros"
                 ],
                 "web": "https://radioarg.net/del-sol-formosa"
+            },
+            {
+                "id": "formosa-radio-parque",
+                "name": "Radio Parque",
+                "image": "https://ui-avatars.com/api/?name=Radio+Parque&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+                "city": "Formosa",
+                "province": "Formosa",
+                "stream": "https://ssl.radiosnethosting.com/index.php?port=8114",
+                "categories": [
+                    "musica",
+                    "folklore",
+                    "noticias"
+                ],
+                "web": "https://ssl.radiosnethosting.com/"
+            },
+            {
+                "id": "formosa-las-lomitas-radio-nacional",
+                "name": "Las Lomitas - Radio Nacional",
+                "image": "https://myradioenvivo.ar/public/uploads/radio_img/radio-nacional/list_45.jpg",
+                "city": "Las Lomitas 93.5 FM -",
+                "province": "Formosa",
+                "stream": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad20",
+                "categories": [
+                    "deportes",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "formosa-aliento-de-vida-formosa",
+                "name": "Aliento de Vida Formosa",
+                "image": "https://cdn.radoxo.com/images/argentina/aliento-de-vida-formosa.webp?v=1791194402",
+                "city": "Formosa",
+                "province": "Formosa",
+                "stream": "https://radio.plandos.com:7034/stream",
+                "categories": [
+                    "religion"
+                ]
+            },
+            {
+                "id": "formosa-am990-formosa",
+                "name": "AM990 Formosa",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-formosa.webp?v=1793090354",
+                "city": "Formosa",
+                "province": "Formosa",
+                "stream": "https://live-ar1.cdnrad.com/hls/radio-1780/live.m3u8",
+                "categories": [
+                    "deportes",
+                    "folklore",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "formosa-erm",
+                "name": "ERM",
+                "image": "https://cdn.radoxo.com/images/argentina/erm.webp?v=1791194402",
+                "city": "El Colorado",
+                "province": "Formosa",
+                "stream": "https://stream.zeno.fm/j1roordcrgdvv",
+                "categories": [
+                    "musica"
+                ]
             }
         ]
     }

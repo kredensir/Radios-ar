@@ -2362,6 +2362,17 @@
                     "otros"
                 ],
                 "web": "https://radioarg.net/mitre-san-salvador-de-jujuy"
+            },
+            {
+                "id": "jujuy-amateur-radio",
+                "name": "Amateur Radio",
+                "image": "https://cdn.radoxo.com/images/argentina/amateur-radio.webp?v=1791194402",
+                "city": "San Salvador de Jujuy",
+                "province": "Jujuy",
+                "stream": "https://stream.zeno.fm/regxsdb0rzzuv",
+                "categories": [
+                    "musica"
+                ]
             }
         ]
     }

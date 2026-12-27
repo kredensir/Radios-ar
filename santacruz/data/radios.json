@@ -279,6 +279,71 @@
                     "noticias"
                 ],
                 "web": "http://www.fmelportal.com.ar/"
+            },
+            {
+                "id": "santacruz-lra-59-radio-nacional-gobernador-gregores",
+                "name": "LRA 59 Radio Nacional Gobernador Gregores",
+                "image": "https://admin.auto-messenger.ru/storage/city_radio/10685/23783/conversions/lMXCoLhR7yvSDmyJV4P1Ddz8nXggWu-metabmFjaW9uYWwtZ29iZXJuYWRvci1ncmVnb3Jlcy1hbTcyMC5wbmc=--lg.webp",
+                "city": "Gobernador Gregores",
+                "province": "Santa Cruz",
+                "stream": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad59",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ],
+                "web": "https://radioarg.net/nacional-gobernador-gregores"
+            },
+            {
+                "id": "santacruz-radio-actual-93-5",
+                "name": "Radio Actual 93.5",
+                "image": "https://radioarg.net/storage/radios/21464/58108/conversions/rnVZaXqg7I7GPd8AmxwLSaJ3tNLy9r-metacmFkaW8tYWN0dWFsLTkzNS5qcGc=--lg.webp",
+                "city": "Río Gallegos",
+                "province": "Santa Cruz",
+                "stream": "https://stream.zeno.fm/fh68vgu6echvv",
+                "categories": [
+                    "deportes",
+                    "musica",
+                    "noticias"
+                ],
+                "web": "https://radioarg.net/radio-actual-935"
+            },
+            {
+                "id": "santacruz-tiempo-97-5-fm",
+                "name": "Tiempo 97.5 FM",
+                "image": "https://www.tiempofm.com.ar/imagenes/tiempofm/logotiempofm3.png",
+                "city": "Río Gallegos",
+                "province": "Santa Cruz",
+                "stream": "https://sc.host-live.com/8166/stream",
+                "categories": [
+                    "deportes",
+                    "noticias"
+                ],
+                "web": "https://www.tiempofm.com.ar/"
+            },
+            {
+                "id": "santacruz-bravo-victor-fm-96-7",
+                "name": "Bravo Víctor FM 96.7",
+                "image": "https://cdn.radoxo.com/images/argentina/bravo-victor.webp?v=1789173226",
+                "city": "Las Heras",
+                "province": "Santa Cruz",
+                "stream": "https://stream.zeno.fm/mvhzb626ay8uv",
+                "categories": [
+                    "deportes",
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "santacruz-ecos-del-sur",
+                "name": "Ecos del Sur",
+                "image": "https://cdn.radoxo.com/images/argentina/ecos-del-sur.webp?v=1791194402",
+                "city": "Caleta Olivia",
+                "province": "Santa Cruz",
+                "stream": "https://server.radiostreaming.com.ar/8752/stream",
+                "categories": [
+                    "deportes",
+                    "noticias"
+                ]
             }
         ]
     }

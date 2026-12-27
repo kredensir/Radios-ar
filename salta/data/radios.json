@@ -722,6 +722,64 @@
                     "musica"
                 ],
                 "web": "https://www.glamfm.com.ar/main.php"
+            },
+            {
+                "id": "salta-radio-mixer-zone",
+                "name": "Radio Mixer Zone",
+                "image": "https://radioarg.net/storage/radios/7778/9900/conversions/649-lg.webp",
+                "city": "Salta",
+                "province": "Salta",
+                "stream": "https://sonic.streamingchilenos.com:8138/",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://radioarg.net/mixer-zone"
+            },
+            {
+                "id": "salta-fm-anta-96-1",
+                "name": "FM Anta 96.1",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-anta.webp?v=1790632802",
+                "city": "Joaquín V. González",
+                "province": "Salta",
+                "stream": "https://stream.radioinfo.ar/p/8092/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "salta-salta-radio-nacional",
+                "name": "Salta - Radio Nacional",
+                "image": "https://myradioenvivo.ar/public/uploads/radio_img/radio-nacional/list_45.jpg",
+                "city": "Salta 102.7 FM -",
+                "province": "Salta",
+                "stream": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad4",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "salta-cielo-fm",
+                "name": "Cielo FM",
+                "image": "https://cdn.radoxo.com/images/argentina/cielo-fm.webp?v=1791194402",
+                "city": "San Ramón de la Nueva Orán",
+                "province": "Salta",
+                "stream": "https://streaming.escuchanosonline.com:7180/stream",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "salta-en-el-borde-radio-classic",
+                "name": "En El Borde Radio Classic",
+                "image": "https://cdn.radoxo.com/images/argentina/en-el-borde-radio-classic.webp?v=1791194402",
+                "city": "Salta",
+                "province": "Salta",
+                "stream": "https://streaming01.shockmedia.com.ar:9464/stream",
+                "categories": [
+                    "musica"
+                ]
             }
         ]
     }

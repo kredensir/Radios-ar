@@ -537,6 +537,191 @@
                     "noticias"
                 ],
                 "web": "https://radioarg.net/nacional-viedma"
+            },
+            {
+                "id": "rionegro-radio-rivadavia-bariloche-101-3-fm",
+                "name": "Radio Rivadavia Bariloche 101.3 FM",
+                "image": "https://radioarg.net/storage/radios/27338/82488/conversions/xzvf5jEpbzauRtYDrj2Dyj0QBJ75A8-metacml2YWRhdmlhLWJhcmlsb2NoZS5qcGc=--lg.webp",
+                "city": "Río Negro",
+                "province": "Río Negro",
+                "stream": "https://01.solumedia.com.ar:8180/stream?icy=http",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://radioarg.net/rivadavia-bariloche"
+            },
+            {
+                "id": "rionegro-lra-54-radio-nacional-ingeniero-jacobacci",
+                "name": "LRA 54 Radio Nacional Ingeniero Jacobacci",
+                "image": "https://admin.auto-messenger.ru/storage/city_radio/10615/23785/conversions/pS3vlovtsMlXXOT7keawvLTriUD4eW-metabmFjaW9uYWwtaW5nZW5pZXJvLWphY29iYWNjaS1hbTEzNzAuanBn--lg.webp",
+                "city": "Ingeniero Jacobacci 93.5 FM -",
+                "province": "Río Negro",
+                "stream": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad54",
+                "categories": [
+                    "deportes",
+                    "noticias"
+                ],
+                "web": "https://radioarg.net/nacional-ingeniero-jacobacci"
+            },
+            {
+                "id": "rionegro-max-classic-fm-103-9",
+                "name": "Max Classic FM 103.9",
+                "image": "https://radioarg.net/storage/radios/25310/69930/conversions/FGLI9LgALSvHsTUlxaRDf7PNd1VqZe-metabWF4LWNsYXNzaWMtMTAzOS5wbmc=--lg.webp",
+                "city": "Río Negro",
+                "province": "Río Negro",
+                "stream": "https://sonicpanel.hostradios.com:7278/",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://radioarg.net/max-classic-1039"
+            },
+            {
+                "id": "rionegro-radio-arul-online",
+                "name": "Radio Arul Online",
+                "image": "https://scontent.fnqn6-1.fna.fbcdn.net/v/t39.30808-1/618935308_1467305082065599_76087234157153681_n.jpg?stp=c80.80.864.864a_dst-jpg_s200x200_tt6&_nc_cat=103&ccb=1-7&_nc_sid=2d3e12&_nc_ohc=wVJw3kKGhcgQ7kNvwGADSWx&_nc_oc=AdqnoupMAcx1r_-fxNJOkABLCSInJcvNzxMoWaRzZ4NScMC-Wwt3l-y1PEDdk9ZUnkE&_nc_zt=24&_nc_ht=scontent.fnqn6-1.fna&_nc_gid=hR-ZrsMC2ze8sV8qtRR2Bw&oh=00_Af1YqrZjRuqQKmg6PEfaw9iJBG2KchlMxKo44I6j9oJvfg&oe=69F082ED",
+                "city": "Río Negro",
+                "province": "Río Negro",
+                "stream": "https://s11.myradiostream.com/24752/listen.mp3",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://radioarulonline.on-air.fm/"
+            },
+            {
+                "id": "rionegro-radio-del-sol-93-7",
+                "name": "Radio del Sol 93.7",
+                "image": "https://radioarg.net/storage/radios/25307/69924/conversions/WVFVsQIjDPo81pPtF8LMoVi1lTjU78-metaZGVsLXNvbC05MzcuanBn--lg.webp",
+                "city": "Río Negro",
+                "province": "Río Negro",
+                "stream": "https://stream.hego.com.ar/listen/radio_del_sol/radio.mp3",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://radioarg.net/del-sol-937"
+            },
+            {
+                "id": "rionegro-radio-latina-100-9-general-roca",
+                "name": "Radio Latina 100.9 (General Roca)",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-latina-1009.webp?v=1791194402",
+                "city": "General Roca",
+                "province": "Río Negro",
+                "stream": "https://streamingraddios.online/proxy/luradioe?mp=/stream",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "rionegro-am880-sierra-colorada",
+                "name": "AM880 Sierra Colorada",
+                "image": "https://cdn.radoxo.com/images/argentina/am880-sierra-colorada.webp?v=1796991692",
+                "city": "Sierra Colorada",
+                "province": "Río Negro",
+                "stream": "https://sonic.host-live.com/8056/stream",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "rionegro-an-allen",
+                "name": "AN Allen",
+                "image": "https://cdn.radoxo.com/images/argentina/an-allen.webp?v=1790164801",
+                "city": "Allen",
+                "province": "Río Negro",
+                "stream": "https://streaming01.shockmedia.com.ar:10246/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "rionegro-antena-libre",
+                "name": "Antena Libre",
+                "image": "https://cdn.radoxo.com/images/argentina/antena-libre.webp?v=1797885835",
+                "city": "General Roca",
+                "province": "Río Negro",
+                "stream": "https://live-ar1.cdnrad.com/hls/radio-1757/live.m3u8",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "rionegro-cadena-100-sierra-grande",
+                "name": "Cadena 100 Sierra Grande",
+                "image": "https://cdn.radoxo.com/images/argentina/cadena-100-sierra-grande.webp?v=1790776802",
+                "city": "Sierra Grande",
+                "province": "Río Negro",
+                "stream": "https://a.tunzilla.com/http://centova1.veemesoft.com.ar:9366/;",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "rionegro-cadena-integracion",
+                "name": "Cadena Integración",
+                "image": "https://cdn.radoxo.com/images/argentina/cadena-integracion.webp?v=1790866802",
+                "city": "Viedma",
+                "province": "Río Negro",
+                "stream": "https://streaming1.locucionar.com/proxy/cadintegracion?mp=/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "rionegro-cnn-radio-general-roca",
+                "name": "CNN Radio General Roca",
+                "image": "https://cdn.radoxo.com/images/argentina/cnn-radio-general-roca.webp?v=1791194402",
+                "city": "General Roca",
+                "province": "Río Negro",
+                "stream": "https://live.cnnradioneuquen.com:8443/cnn-roca",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "rionegro-demontre-radio",
+                "name": "Demontre Radio",
+                "image": "https://cdn.radoxo.com/images/argentina/demontre-radio.webp?v=1791194402",
+                "city": "General Roca",
+                "province": "Río Negro",
+                "stream": "https://server.streamcasthd.com:8478/stream",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "rionegro-desert-tracks-radio",
+                "name": "Desert Tracks Radio",
+                "image": "https://cdn.radoxo.com/images/argentina/desert-tracks-radio.webp?v=1791349691",
+                "city": "Las Grutas",
+                "province": "Río Negro",
+                "stream": "https://a.tunzilla.com/http://streaming1.locucionar.com:14747/stream",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "rionegro-el-atalaya-radio-evangelica-pentecostal",
+                "name": "EL ATALAYA RADIO EVANGELICA PENTECOSTAL",
+                "image": "https://cdn.radoxo.com/images/argentina/el-atalaya-radio-evangelica-pentecostal.webp?v=1791194402",
+                "city": "Cipolletti",
+                "province": "Río Negro",
+                "stream": "https://server6.hostradios.com/8426/stream",
+                "categories": [
+                    "religion"
+                ]
+            },
+            {
+                "id": "rionegro-el-evangelio-eterno",
+                "name": "El Evangelio Eterno",
+                "image": "https://cdn.radoxo.com/images/argentina/el-evangelio-eterno.webp?v=1789664402",
+                "city": "General Roca",
+                "province": "Río Negro",
+                "stream": "https://elevangelioeterno.com.ar/p/6024/",
+                "categories": [
+                    "religion"
+                ]
             }
         ]
     }

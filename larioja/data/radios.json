@@ -222,6 +222,17 @@
                     "otros"
                 ],
                 "web": "https://radioarg.net/radio-libertad"
+            },
+            {
+                "id": "larioja-estacion-palacios",
+                "name": "Estación Palacios",
+                "image": "https://cdn.radoxo.com/images/argentina/estacion-palacios.webp?v=1791194402",
+                "city": "Los Molinos",
+                "province": "La Rioja",
+                "stream": "https://https.nvradios.com/radio/9304/radio.mp3",
+                "categories": [
+                    "musica"
+                ]
             }
         ]
     }

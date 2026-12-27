@@ -563,6 +563,166 @@
                     "otros"
                 ],
                 "web": "https://fmlider937.com.ar/"
+            },
+            {
+                "id": "corrientes-lt-12-radio-nacional-paso-de-los-libres",
+                "name": "LT 12 Radio Nacional Paso de los Libres",
+                "image": "https://admin.auto-messenger.ru/storage/city_radio/10684/24043/conversions/U8VpjXQYfCWPLijZL5hFCNPZCC9jUk-metabmFjaW9uYWwtcGFzby1kZS1sb3MtbGlicmVzLWFtODQwLnBuZw==--lg.webp",
+                "city": "Corrientes",
+                "province": "Corrientes",
+                "stream": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad43",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://radioarg.net/nacional-paso-de-los-libres"
+            },
+            {
+                "id": "corrientes-zero-fm",
+                "name": "Zero FM",
+                "image": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fradiozero.com.ar&size=128",
+                "city": "Goya",
+                "province": "Corrientes",
+                "stream": "https://stream.radiozero.com.ar/default",
+                "categories": [
+                    "musica"
+                ],
+                "web": "https://radiozero.com.ar/"
+            },
+            {
+                "id": "corrientes-radio-bella-vista-ctes-92-1",
+                "name": "Radio Bella Vista Ctes 92.1",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-bella-vista.webp?v=1789696802",
+                "city": "Bella Vista",
+                "province": "Corrientes",
+                "stream": "https://radio02.ferozo.com/proxy/ra02001485?mp=/stream",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "corrientes-acontecer-radio",
+                "name": "Acontecer Radio",
+                "image": "https://cdn.radoxo.com/images/argentina/acontecer-radio.webp?v=1791194402",
+                "city": "Corrientes",
+                "province": "Corrientes",
+                "stream": "https://stream.zeno.fm/txh2zmhkp2zuv",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "corrientes-adrenalina-fm",
+                "name": "Adrenalina FM",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-adrenalina.webp?v=1791194402",
+                "city": "Corrientes",
+                "province": "Corrientes",
+                "stream": "https://server6.hostradios.com:7110/;",
+                "categories": [
+                    "deportes",
+                    "tropical"
+                ]
+            },
+            {
+                "id": "corrientes-alma-de-radio-fm-89-9",
+                "name": "Alma de Radio FM 89.9",
+                "image": "https://cdn.radoxo.com/images/argentina/alma-de-radio-fm-89-9.webp?v=1791194402",
+                "city": "Corrientes",
+                "province": "Corrientes",
+                "stream": "https://streaming3.locucionar.com/proxy/almafm?mp=/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "corrientes-alvear-fm-96-3",
+                "name": "Alvear FM 96.3",
+                "image": "https://cdn.radoxo.com/images/argentina/alvear-fm-963.webp?v=1791194402",
+                "city": "Alvear",
+                "province": "Corrientes",
+                "stream": "https://autodj.nvradios.com/radio/8296/radio.mp3",
+                "categories": [
+                    "folklore",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "corrientes-avivamiento-fm",
+                "name": "Avivamiento FM",
+                "image": "https://cdn.radoxo.com/images/argentina/avivamiento-fm.webp?v=1788007317",
+                "city": "Juan Pujol",
+                "province": "Corrientes",
+                "stream": "https://stream.zeno.fm/cm7v2ahmzeruv",
+                "categories": [
+                    "otros"
+                ]
+            },
+            {
+                "id": "corrientes-cv-fm-93-5",
+                "name": "CV FM 93.5",
+                "image": "https://cdn.radoxo.com/images/argentina/cv-fm-935.webp?v=1790247602",
+                "city": "Corrientes",
+                "province": "Corrientes",
+                "stream": "https://a.tunzilla.com/http://centova1.veemesoft.com.ar:8081/live",
+                "categories": [
+                    "otros"
+                ]
+            },
+            {
+                "id": "corrientes-dorado-fm",
+                "name": "Dorado FM",
+                "image": "https://cdn.radoxo.com/images/argentina/dorado-fm.webp?v=1791194402",
+                "city": "Corrientes",
+                "province": "Corrientes",
+                "stream": "https://sslstream.online:7269/stream",
+                "categories": [
+                    "folklore"
+                ]
+            },
+            {
+                "id": "corrientes-dsports",
+                "name": "DSports",
+                "image": "https://cdn.radoxo.com/images/argentina/dsports.webp?v=1791194402",
+                "city": "Corrientes",
+                "province": "Corrientes",
+                "stream": "https://live-ar1.cdnrad.com/hls/radio-2007/live.m3u8",
+                "categories": [
+                    "deportes",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "corrientes-e-m-sports-radio",
+                "name": "E&M Sports Radio",
+                "image": "https://cdn.radoxo.com/images/argentina/em-sports-radio.webp?v=1791297546",
+                "city": "Corrientes",
+                "province": "Corrientes",
+                "stream": "https://chino.republicahosting.com:2361/live",
+                "categories": [
+                    "deportes"
+                ]
+            },
+            {
+                "id": "corrientes-el-baul-de-los-recuerdos",
+                "name": "El Baúl de los Recuerdos",
+                "image": "https://cdn.radoxo.com/images/argentina/el-baul-de-los-recuerdos.webp?v=1791194402",
+                "city": "Corrientes",
+                "province": "Corrientes",
+                "stream": "https://streaming01.shockmedia.com.ar:8472/stream",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "corrientes-emora-web-radio",
+                "name": "Émora Web Radio",
+                "image": "https://cdn.radoxo.com/images/argentina/arai-radio.webp?v=1790787601",
+                "city": "Corrientes",
+                "province": "Corrientes",
+                "stream": "https://radios03.audiostreaming.ar/9350/stream",
+                "categories": [
+                    "musica"
+                ]
             }
         ]
     }
