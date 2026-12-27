@@ -371,6 +371,32 @@
                     "noticias"
                 ],
                 "web": "https://radioarg.net/nacional-san-juan"
+            },
+            {
+                "id": "sanjuan-fm-actitud-91-7",
+                "name": "FM Actitud 91.7",
+                "image": "https://radioarg.net/storage/radios/7879/10001/conversions/fm-actitud-917-lg.webp",
+                "city": "San Juan",
+                "province": "San Juan",
+                "stream": "https://streaming.hotmixradio.fr/hotmixradio-dance-128.mp3",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://radioarg.net/fm-actitud"
+            },
+            {
+                "id": "sanjuan-lra-51-radio-nacional-jachal",
+                "name": "LRA 51 Radio Nacional Jáchal",
+                "image": "https://admin.auto-messenger.ru/storage/city_radio/10616/23786/conversions/Ixsd7Fd37xhaJIl6ODm9q02BB9Mkqs-metabmFjaW9uYWwtamFjaGFsLWFtLTExNTAucG5n--lg.webp",
+                "city": "San José de Jáchal 102.1 FM -",
+                "province": "San Juan",
+                "stream": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad102",
+                "categories": [
+                    "deportes",
+                    "musica",
+                    "noticias"
+                ],
+                "web": "https://radioarg.net/nacional-jachal"
             }
         ]
     }

@@ -517,6 +517,105 @@
                     "noticias"
                 ],
                 "web": "https://radioarg.net/mitre-mendoza"
+            },
+            {
+                "id": "mendoza-aconcagua-radio",
+                "name": "Aconcagua Radio",
+                "image": "https://www.aconcaguaradio.com/wp-content/uploads/2025/04/Recurso-22-150x150.png",
+                "city": "San Rafael",
+                "province": "Mendoza",
+                "stream": "https://server.streamcasthd.com/8756/stream",
+                "categories": [
+                    "noticias",
+                    "musica"
+                ],
+                "web": "https://www.aconcaguaradio.com/"
+            },
+            {
+                "id": "mendoza-condor-fm-107-5",
+                "name": "Condor FM 107.5",
+                "image": "https://radioarg.net/storage/radios/8208/10330/conversions/condor-fm-lg.webp",
+                "city": "Mendoza",
+                "province": "Mendoza",
+                "stream": "https://emisora.zonasinergia.com:7087/stream",
+                "categories": [
+                    "deportes",
+                    "musica",
+                    "noticias"
+                ],
+                "web": "https://radioarg.net/condor-fm"
+            },
+            {
+                "id": "mendoza-cordillera-fm-103-7",
+                "name": "Cordillera FM 103.7",
+                "image": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fsslstream.online&size=128",
+                "city": "Mendoza",
+                "province": "Mendoza",
+                "stream": "https://sslstream.online/8140/stream",
+                "categories": [
+                    "musica"
+                ],
+                "web": "https://sslstream.online/"
+            },
+            {
+                "id": "mendoza-estacion-del-sol",
+                "name": "Estación del Sol",
+                "image": "https://ui-avatars.com/api/?name=Estaci%C3%B3n+del+Sol&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+                "city": "Mendoza",
+                "province": "Mendoza",
+                "stream": "https://estaciondelsolonline.com.ar:8000/radio.aac",
+                "categories": [
+                    "musica"
+                ],
+                "web": "https://estaciondelsolonline.com.ar/"
+            },
+            {
+                "id": "mendoza-estacion-zafiro-89-5-fm",
+                "name": "Estación Zafiro 89.5 FM",
+                "image": "https://radioarg.net/storage/radios/7681/9803/conversions/estacion-zafiro-lg.webp",
+                "city": "Mendoza",
+                "province": "Mendoza",
+                "stream": "https://01.solumedia.com.ar:9030/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ],
+                "web": "https://radioarg.net/estacion-zafiro-895"
+            },
+            {
+                "id": "mendoza-fm-brava-94-9",
+                "name": "FM Brava 94.9",
+                "image": "https://radioarg.net/storage/radios/8055/10177/conversions/fm-brava-949-lg.webp",
+                "city": "Mendoza",
+                "province": "Mendoza",
+                "stream": "https://playerservices.streamtheworld.com/api/livestream-redirect/BRAVA_FM949.mp3",
+                "categories": [
+                    "musica"
+                ],
+                "web": "https://radioarg.net/fm-brava-949"
+            },
+            {
+                "id": "mendoza-genesis-retro",
+                "name": "Genesis Retro",
+                "image": "https://ui-avatars.com/api/?name=Genesis+Retro&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+                "city": "Mendoza",
+                "province": "Mendoza",
+                "stream": "https://streaming01.radiosenlinea.com.ar/8428/stream",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "mendoza-jta-mendoza",
+                "name": "JTA Mendoza",
+                "image": "https://ui-avatars.com/api/?name=JTA+Mendoza&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+                "city": "Mendoza",
+                "province": "Mendoza",
+                "stream": "https://radio.jtamendoza.com/fm879",
+                "categories": [
+                    "religion"
+                ],
+                "web": "https://radio.jtamendoza.com/"
             }
         ]
     }

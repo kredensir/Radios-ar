@@ -527,6 +527,42 @@
                     "otros"
                 ],
                 "web": "https://www.ellitoral.com.ar/"
+            },
+            {
+                "id": "corrientes-fm-uno-corrientes",
+                "name": "Fm Uno Corrientes",
+                "image": "https://www.fmuno.com/img/player.webp",
+                "city": "Corrientes",
+                "province": "Corrientes",
+                "stream": "https://srv10.streamingradio.ar/8062/stream",
+                "categories": [
+                    "musica"
+                ],
+                "web": "https://www.fmuno.com/"
+            },
+            {
+                "id": "corrientes-frecuencia-z",
+                "name": "Frecuencia Z",
+                "image": "https://radioarg.net/storage/radios/22471/62484/conversions/MQ9ygtahJ1fRKsmv566iGJmFtUiT9b-metaZnJlY3VlbmNpYS16LTEwMTEuanBn--lg.webp",
+                "city": "Corrientes",
+                "province": "Corrientes",
+                "stream": "https://radios.streamingdha.com.ar:8102/",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://radioarg.net/frecuencia-z"
+            },
+            {
+                "id": "corrientes-lider-93-7-bella-vista-ctes",
+                "name": "Lider 93.7 Bella Vista ctes",
+                "image": "https://fmlider937.com.ar/imagenes/300.png",
+                "city": "Corrientes",
+                "province": "Corrientes",
+                "stream": "https://radiosar.com:8016/stream",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://fmlider937.com.ar/"
             }
         ]
     }

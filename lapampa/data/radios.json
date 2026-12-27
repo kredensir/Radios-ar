@@ -168,6 +168,56 @@
                     "noticias"
                 ],
                 "web": "https://latidosnoticias.com.ar/"
+            },
+            {
+                "id": "lapampa-radio-libre-93-5-general-pico",
+                "name": "Radio Libre 93.5 General Pico",
+                "image": "https://streaminglocucionar.com/portal/images/logos/libre935.png",
+                "city": "La Pampa",
+                "province": "La Pampa",
+                "stream": "https://streaming1.locucionar.com/proxy/libre935?mp=/stream",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://streaminglocucionar.com/portal/?p=14245"
+            },
+            {
+                "id": "lapampa-fm-santa-rosa-100-9",
+                "name": "FM Santa Rosa 100.9",
+                "image": "https://radioarg.net/storage/radios/26525/78330/conversions/5y9xqLDSnUeimdW9Q4fzpUW4w8pXiq-metaU2NyZWVuc2hvdF81NS5wbmc=--lg.webp",
+                "city": "La Pampa",
+                "province": "La Pampa",
+                "stream": "https://radiosar.com:10982/stream",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://radioarg.net/fm-santa-rosa-1009"
+            },
+            {
+                "id": "lapampa-la-100-santa-rosa-fm-105-3",
+                "name": "La 100 Santa Rosa FM 105.3",
+                "image": "https://radioarg.net/storage/radios/26822/82075/conversions/f2dfkae1w4m5ce9Ev0NSqVXB4az7Cw-metabGEtMTAwLXNhbnRhLXJvc2EuamZpZg==--lg.webp",
+                "city": "Santa Rosa",
+                "province": "La Pampa",
+                "stream": "https://01.solumedia.com.ar:8566/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ],
+                "web": "https://radioarg.net/la-100-santa-rosa"
+            },
+            {
+                "id": "lapampa-lra-3-radio-nacional-santa-rosa",
+                "name": "LRA 3 Radio Nacional Santa Rosa",
+                "image": "https://admin.auto-messenger.ru/storage/city_radio/10620/24226/conversions/pVgU8Tr2oIBY82WYAg6cprkXbOYlox-metabmFjaW9uYWwtc2FudGEtcm9zYS5qcGc=--lg.webp",
+                "city": "Santa Rosa 730 AM -",
+                "province": "La Pampa",
+                "stream": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad3",
+                "categories": [
+                    "deportes",
+                    "noticias"
+                ],
+                "web": "https://radioarg.net/nacional-santa-rosa"
             }
         ]
     }

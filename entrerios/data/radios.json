@@ -463,6 +463,33 @@
                     "noticias"
                 ],
                 "web": "https://plazaweb.com.ar/"
+            },
+            {
+                "id": "entrerios-cadena-entrerriana",
+                "name": "Cadena Entrerriana",
+                "image": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fradiosar.com&size=128",
+                "city": "Concordia",
+                "province": "Entre Ríos",
+                "stream": "https://radiosar.com/8114/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ],
+                "web": "https://radiosar.com/"
+            },
+            {
+                "id": "entrerios-fm-litoral-parana-103-1-fm",
+                "name": "FM Litoral Paraná 103.1 FM",
+                "image": "https://radioarg.net/storage/radios/7970/10092/conversions/fm-litoral-lg.webp",
+                "city": "Paraná",
+                "province": "Entre Ríos",
+                "stream": "https://stm18.xcast.com.br:7798/stream",
+                "categories": [
+                    "deportes",
+                    "musica",
+                    "noticias"
+                ],
+                "web": "https://radioarg.net/fm-litoral"
             }
         ]
     }

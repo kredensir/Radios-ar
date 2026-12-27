@@ -298,6 +298,30 @@
                     "noticias"
                 ],
                 "web": "https://radio.unt.edu.ar/"
+            },
+            {
+                "id": "tucuman-rock-and-pop-tucuman-106-9-fm",
+                "name": "Rock and Pop Tucumán 106.9 FM",
+                "image": "https://radioarg.net/storage/radios/27364/83087/conversions/hW2kTjOj3VVYlSDhvYsbbK6LRwVZ0J-metacm9jay1pLXBvcC10dWN1bWFuLnBuZw==--lg.webp",
+                "city": "Tucumán",
+                "province": "Tucumán",
+                "stream": "https://streaming.tucumanradio.com.ar:7066/stream",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://radioarg.net/rock-i-pop-tucuman"
+            },
+            {
+                "id": "tucuman-fm-sensaciones-95-1",
+                "name": "FM Sensaciones 95.1",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-sensaciones.webp?v=1791194402",
+                "city": "San Miguel de Tucumán",
+                "province": "Tucumán",
+                "stream": "https://chino.republicahosting.com:2318/live",
+                "categories": [
+                    "musica"
+                ],
+                "web": "https://www.fmsensaciones.com.ar/"
             }
         ]
     }

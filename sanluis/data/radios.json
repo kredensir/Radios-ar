@@ -190,6 +190,45 @@
                 "categories": [
                     "comunidad"
                 ]
+            },
+            {
+                "id": "sanluis-la-red-san-luis-88-3-fm",
+                "name": "La Red San Luis 88.3 FM",
+                "image": "https://admin.auto-messenger.ru/storage/city_radio/15166/16264/conversions/leDNWwczSq3wfa7lXM0ADPCHXZLbvO-metabGEtcmVkLTg4LTMuanBn--lg.webp",
+                "city": "San Luis",
+                "province": "San Luis",
+                "stream": "https://streamconex.com:8056/",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://radioarg.net/la-red-san-luis"
+            },
+            {
+                "id": "sanluis-la-red-villa-mercedes-99-1-fm",
+                "name": "La Red Villa Mercedes 99.1 FM",
+                "image": "https://radioarg.net/storage/radios/27428/83734/conversions/qfsBbDiXU4qApY39kZ61iyk0EFYABI-metabGEtcmVkLXZpbGxhLW1lcmNlZGVzLndlYnA=--lg.webp",
+                "city": "San Luis",
+                "province": "San Luis",
+                "stream": "https://sonic.host-live.com:8032/stream",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://radioarg.net/la-red-villa-mercedes"
+            },
+            {
+                "id": "sanluis-lra-29-radio-nacional-san-luis",
+                "name": "LRA 29 Radio Nacional San Luis",
+                "image": "https://radioarg.net/storage/radios/7779/73049/conversions/aXSgNjsj7szqxEyoUhlLgA5Be0Qvdk-metabmFjaW9uYWwtYW0tODcwLmpwZw==--lg.webp",
+                "city": "San Luis 96.7 FM -",
+                "province": "San Luis",
+                "stream": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad29",
+                "categories": [
+                    "deportes",
+                    "musica",
+                    "folklore",
+                    "noticias"
+                ],
+                "web": "https://radioarg.net/nacional-san-luis"
             }
         ]
     }

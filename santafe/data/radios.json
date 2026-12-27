@@ -782,6 +782,143 @@
                     "otros"
                 ],
                 "web": "https://radioarg.net/rosario-3"
+            },
+            {
+                "id": "santafe-aqui-cosquin-radio",
+                "name": "AquI CosquÍn Radio",
+                "image": "https://ui-avatars.com/api/?name=AquI+Cosqu%C3%8Dn+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+                "city": "Cañada Rosquín",
+                "province": "Santa Fe",
+                "stream": "https://frontend.radiohdvivo.com/aquicosquin/live",
+                "categories": [
+                    "folklore"
+                ],
+                "web": "https://frontend.radiohdvivo.com/"
+            },
+            {
+                "id": "santafe-blend-radio",
+                "name": "Blend Radio",
+                "image": "https://www.blendradio.ar/images/logo.png",
+                "city": "Rafaela",
+                "province": "Santa Fe",
+                "stream": "https://sysmedia.com.ar:8100/blendradio_web",
+                "categories": [
+                    "musica"
+                ],
+                "web": "https://www.blendradio.ar/english.html"
+            },
+            {
+                "id": "santafe-cn-radio-rosario-88-1-fm",
+                "name": "CN Radio Rosario 88.1 FM",
+                "image": "https://radioarg.net/storage/radios/23975/66090/conversions/2xlRvYoHEYe6JW2KwWKBeEWiAuDeur-metaY24tcmFkaW8tcm9zYXJpby5wbmc=--lg.webp",
+                "city": "Santa Fe",
+                "province": "Santa Fe",
+                "stream": "https://stmv7.voxtvhd.com.br/elsignofish/elsignofish/playlist.m3u8",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://radioarg.net/cn-radio-rosario"
+            },
+            {
+                "id": "santafe-del-siglo-99-5",
+                "name": "Del Siglo 99.5",
+                "image": "https://radioarg.net/storage/radios/8151/10273/conversions/fm-del-siglo-995-lg.webp",
+                "city": "Rosario",
+                "province": "Santa Fe",
+                "stream": "https://stream.lt8.com.ar:8443/delsiglo995.mp3",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ],
+                "web": "https://radioarg.net/del-siglo-995"
+            },
+            {
+                "id": "santafe-disney-junior-latinoamerica",
+                "name": "Disney Junior Latinoamérica",
+                "image": "https://ui-avatars.com/api/?name=Disney+Junior+Latinoam%C3%A9rica&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+                "city": "Santa Fe",
+                "province": "Santa Fe",
+                "stream": "https://stream.zeno.fm/blfeb95ewkjvv",
+                "categories": [
+                    "otros"
+                ]
+            },
+            {
+                "id": "santafe-fm-97-9-vida",
+                "name": "FM 97.9 Vida",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-vida.webp?v=1794315667",
+                "city": "Rosario",
+                "province": "Santa Fe",
+                "stream": "https://streaming450tb.locucionar.com/proxy/fmvida979?mp=/stream",
+                "categories": [
+                    "musica",
+                    "tropical"
+                ]
+            },
+            {
+                "id": "santafe-fm-alas-93-9-correa-sf",
+                "name": "FM Alas 93.9 (Correa, SF)",
+                "image": "https://myradioenvivo.ar/public/uploads/radio_img/fm-alas/list_45.jpg",
+                "city": "Correa",
+                "province": "Santa Fe",
+                "stream": "https://radio.fmalas93.com/listen/fm_alas_93.9/radio.mp3",
+                "categories": [
+                    "musica",
+                    "folklore"
+                ],
+                "web": "https://www.fmalas93.com/"
+            },
+            {
+                "id": "santafe-fm-uno-102-9-rufino",
+                "name": "FM UNO 102.9 Rufino",
+                "image": "https://radioarg.net/storage/radios/25640/71675/conversions/xEaQrIs10gCfSL8P8eKaaxbjh0wsdH-metaZm0tdW5vLTEwMjktcnVmaW5vLnBuZw==--lg.webp",
+                "city": "Santa Fe",
+                "province": "Santa Fe",
+                "stream": "https://streaming01.radiosenlinea.com.ar:9442/stream",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://radioarg.net/fm-uno-1029-rufino"
+            },
+            {
+                "id": "santafe-la-radio-93-5",
+                "name": "La Radio 93.5",
+                "image": "https://cdn.radoxo.com/images/argentina/la-radio-935.webp?v=1791194402",
+                "city": "Puerto General San Martín",
+                "province": "Santa Fe",
+                "stream": "https://01.solumedia.com.ar:8494/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ],
+                "web": "https://laradio.com.ar/"
+            },
+            {
+                "id": "santafe-la-radio-de-los-lentos",
+                "name": "La Radio De Los Lentos",
+                "image": "https://cdn.radoxo.com/images/argentina/lentos-de-todos-los-tiempos.webp?v=1797016872",
+                "city": "CABA",
+                "province": "Santa Fe",
+                "stream": "https://audio.conectarmedia.net/stream/lentosdtlt",
+                "categories": [
+                    "musica"
+                ],
+                "web": "https://lentosdetodoslostiempos.com/"
+            },
+            {
+                "id": "santafe-lra-5-radio-nacional-rosario",
+                "name": "LRA 5 Radio Nacional Rosario",
+                "image": "https://admin.auto-messenger.ru/storage/city_radio/10622/24062/conversions/51BgaoJKLds7VRcpR2rm0Rrpsd16nH-metabmFjaW9uYWwtcm9zYXJpby5wbmc=--lg.webp",
+                "city": "Rosario 104.5 FM -",
+                "province": "Santa Fe",
+                "stream": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad5",
+                "categories": [
+                    "deportes",
+                    "musica",
+                    "folklore",
+                    "noticias"
+                ],
+                "web": "https://radioarg.net/nacional-rosario"
             }
         ]
     }

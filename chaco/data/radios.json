@@ -446,6 +446,19 @@
                     "otros"
                 ],
                 "web": "https://www.radiotopresistencia.com/"
+            },
+            {
+                "id": "chaco-fm-gualamba-resistencia",
+                "name": "Fm Gualamba Resistencia",
+                "image": "https://fmgualamba.com.ar/07-2026/c0cff559042f1e10fcfd32b0a12539f0.jpg",
+                "city": "Resistencia",
+                "province": "Chaco",
+                "stream": "https://ssl.radiosnethosting.com/?port=9072",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ],
+                "web": "https://www.fmgualamba.com.ar/"
             }
         ]
     }
