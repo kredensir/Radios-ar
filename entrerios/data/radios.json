@@ -969,6 +969,171 @@
                     "musica",
                     "folklore"
                 ]
+            },
+            {
+                "id": "entrerios-fm-region",
+                "name": "FM Región",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-region.webp?v=1797943765",
+                "city": "Chajarí",
+                "province": "Entre Ríos",
+                "stream": "https://stream.zeno.fm/l82lsg7etyouv",
+                "categories": [
+                    "folklore"
+                ]
+            },
+            {
+                "id": "entrerios-fm-tropi-106-5",
+                "name": "FM Tropi 106.5",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-tropi-1065.webp?v=1790121602",
+                "city": "Gualeguay",
+                "province": "Entre Ríos",
+                "stream": "https://streaming01.shockmedia.com.ar:10782/stream",
+                "categories": [
+                    "musica",
+                    "tropical"
+                ]
+            },
+            {
+                "id": "entrerios-fm-urbana-nogoya",
+                "name": "FM Urbana Nogoyá",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-urbana-nogoya.webp?v=1790953202",
+                "city": "Nogoyá",
+                "province": "Entre Ríos",
+                "stream": "https://stream.zeno.fm/46pn3uaq01zuv",
+                "categories": [
+                    "musica",
+                    "tropical",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "entrerios-fm-vida-chajari",
+                "name": "FM Vida Chajari",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-vida-chajari.webp?v=1788346802",
+                "city": "Chajarí",
+                "province": "Entre Ríos",
+                "stream": "https://radios.solumedia.com:6558/stream?icy=http",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "entrerios-fm-vida-parana",
+                "name": "FM Vida Paraná",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-vida.webp?v=1791194402",
+                "city": "Paraná",
+                "province": "Entre Ríos",
+                "stream": "https://radio.arcast.cloud:1420/stream",
+                "categories": [
+                    "musica",
+                    "tropical"
+                ]
+            },
+            {
+                "id": "entrerios-fm-zurich",
+                "name": "FM Zurich",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-zurich.webp?v=1790290802",
+                "city": "Nogoyá",
+                "province": "Entre Ríos",
+                "stream": "https://server.streamcasthd.com/8350/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "entrerios-full-moon-radio-online",
+                "name": "Full Moon Radio Online",
+                "image": "https://cdn.radoxo.com/images/argentina/full-moon-radio-online.webp?v=1797868360",
+                "city": "Paraná",
+                "province": "Entre Ríos",
+                "stream": "https://stream.zeno.fm/0ht4v2pt83duv",
+                "categories": [
+                    "folklore",
+                    "musica"
+                ]
+            },
+            {
+                "id": "entrerios-la-colonia-fm-99-1",
+                "name": "La Colonia FM 99.1",
+                "image": "https://cdn.radoxo.com/images/argentina/la-colonia-fm-991.webp?v=1791194402",
+                "city": "Santa Anita",
+                "province": "Entre Ríos",
+                "stream": "https://01.solumedia.com.ar:8080/stream/",
+                "categories": [
+                    "folklore",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "entrerios-latidos-fm-larroque",
+                "name": "Latidos FM Larroque",
+                "image": "https://cdn.radoxo.com/images/argentina/latidos-fm-larroque.webp?v=1789121570",
+                "city": "Larroque",
+                "province": "Entre Ríos",
+                "stream": "https://streaming1.locucionar.com/proxy/latidosfm885?mp=/stream",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "entrerios-mas-alla-del-horizonte",
+                "name": "Más Allá del Horizonte",
+                "image": "https://cdn.radoxo.com/images/argentina/mas-alla-del-horizonte.webp?v=1791194402",
+                "city": "Federal",
+                "province": "Entre Ríos",
+                "stream": "https://streamconex.com:8168/stream",
+                "categories": [
+                    "religion"
+                ]
+            },
+            {
+                "id": "entrerios-neo-net-music",
+                "name": "Neo Net Music",
+                "image": "https://cdn.radoxo.com/images/argentina/neo-net-music.webp?v=1791194402",
+                "city": "Diamante",
+                "province": "Entre Ríos",
+                "stream": "https://sonic.host-live.com:8670/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "entrerios-oid-mortales-radio",
+                "name": "Oíd Mortales Radio",
+                "image": "https://cdn.radoxo.com/images/argentina/oid-mortales-radio.webp?v=1791194402",
+                "city": "Concordia",
+                "province": "Entre Ríos",
+                "stream": "https://streamingraddios.online/proxy/oidmo?mp=/stream?",
+                "categories": [
+                    "deportes",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "entrerios-omega-90-1",
+                "name": "Omega 90.1",
+                "image": "https://cdn.radoxo.com/images/argentina/omega-901.webp?v=1794770454",
+                "city": "Federación",
+                "province": "Entre Ríos",
+                "stream": "https://streaming01.shockmedia.com.ar:8448/stream",
+                "categories": [
+                    "deportes",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "entrerios-pasion-litoral-94-7",
+                "name": "Pasión Litoral 94.7",
+                "image": "https://cdn.radoxo.com/images/argentina/pasion-litoral-947.webp?v=1791194402",
+                "city": "Villaguay",
+                "province": "Entre Ríos",
+                "stream": "https://sonic.host-live.com/8084/stream;",
+                "categories": [
+                    "tropical",
+                    "noticias"
+                ]
             }
         ]
     }

@@ -6654,6 +6654,882 @@
                     "noticias",
                     "deportes"
                 ]
+            },
+            {
+                "id": "buenosaires-radio-fenix",
+                "name": "Radio Fenix",
+                "image": "https://myradioenvivo.ar/public/uploads/radio_img/radio-fenix/list_45.jpg",
+                "city": "Buenos Aires",
+                "province": "Buenos Aires",
+                "stream": "https://server4.hostradios.com/8058/stream",
+                "categories": [
+                    "otros"
+                ]
+            },
+            {
+                "id": "buenosaires-fm-latina-tropical",
+                "name": "FM Latina Tropical",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-latina-tropical.webp?v=1797886916",
+                "city": "José Mármol",
+                "province": "Buenos Aires",
+                "stream": "https://server.laradio.online/proxy/jonatan_leriche?mp=/stream/;/;",
+                "categories": [
+                    "tropical"
+                ]
+            },
+            {
+                "id": "buenosaires-fm-sensaciones-del-recuerdo",
+                "name": "FM Sensaciones DEL Recuerdo",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-sensaciones-del-recuerdo.webp?v=1791194402",
+                "city": "La Plata",
+                "province": "Buenos Aires",
+                "stream": "https://radios.solumedia.com:6572/stream/;",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "buenosaires-fm-trujui",
+                "name": "FM Trujui",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-trujui.webp?v=1791194402",
+                "city": "San Miguel",
+                "province": "Buenos Aires",
+                "stream": "https://server4.hostradios.com:8040/stream",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "buenosaires-fm-vinculos",
+                "name": "FM Vínculos",
+                "image": "https://cdn.radoxo.com/images/argentina/vinculos.webp?v=1789235578",
+                "city": "San Carlos de Bolívar",
+                "province": "Buenos Aires",
+                "stream": "https://streaming5.locucionar.com/proxy/fmvinculos?mp=/stream",
+                "categories": [
+                    "otros"
+                ]
+            },
+            {
+                "id": "buenosaires-fm-vision-102-7",
+                "name": "FM Visión 102.7",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-vision-1027.webp?v=1791194402",
+                "city": "Bahía Blanca",
+                "province": "Buenos Aires",
+                "stream": "https://streaming.escuchanosonline.com:7236/stream",
+                "categories": [
+                    "religion"
+                ]
+            },
+            {
+                "id": "buenosaires-fm-viva-96-9",
+                "name": "FM VIVA 96.9",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-viva-969.webp?v=1790784001",
+                "city": "General Rodríguez",
+                "province": "Buenos Aires",
+                "stream": "https://streaming.lantalks.com/listen/viva_96.9/alta.mp3",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "buenosaires-fm-voces-107-7",
+                "name": "FM Voces 107.7",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-voces-1077.webp?v=1797349774",
+                "city": "Lomas de Zamora",
+                "province": "Buenos Aires",
+                "stream": "https://server.laradio.online/proxy/emiliano_piaggio?mp=/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "buenosaires-fm-volver-95-3",
+                "name": "FM Volver 95.3",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-volver-953.webp?v=1797328860",
+                "city": "Chascomús",
+                "province": "Buenos Aires",
+                "stream": "https://radio02.ferozo.com/proxy/ra02001259?mp=/;",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "buenosaires-fm-welcome-105-9",
+                "name": "FM Welcome 105.9",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-welcome.webp?v=1791194402",
+                "city": "Temperley",
+                "province": "Buenos Aires",
+                "stream": "https://streaming2.locucionar.com/proxy/fmwelcome?mp=/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "buenosaires-fm-wen",
+                "name": "Fm Wen",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-wen.webp?v=1791194402",
+                "city": "Quilmes",
+                "province": "Buenos Aires",
+                "stream": "https://a.tunzilla.com/http://streaming01.shockmedia.com.ar:9164/;",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "buenosaires-fm-zeta-radio",
+                "name": "FM Zeta Radio",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-zeta-radio.webp?v=1789686001",
+                "city": "Quilmes",
+                "province": "Buenos Aires",
+                "stream": "https://ohradio.cc/9502/stream",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "buenosaires-frecuencia-esperanza",
+                "name": "Frecuencia Esperanza",
+                "image": "https://cdn.radoxo.com/images/argentina/frecuencia-esperanza.webp?v=1791194402",
+                "city": "Verónica",
+                "province": "Buenos Aires",
+                "stream": "https://a.tunzilla.com/http://centova2.veemesoft.com.ar:8507/live",
+                "categories": [
+                    "religion"
+                ]
+            },
+            {
+                "id": "buenosaires-frecuencia-fm-rio-89-7",
+                "name": "Frecuencia FM Río 89.7",
+                "image": "https://cdn.radoxo.com/images/argentina/frecuencia-fm-rio-897.webp?v=1788631202",
+                "city": "Ensenada",
+                "province": "Buenos Aires",
+                "stream": "https://ohradio.cc/8040/stream",
+                "categories": [
+                    "deportes",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "buenosaires-frecuencia-origen",
+                "name": "Frecuencia Origen",
+                "image": "https://cdn.radoxo.com/images/argentina/frecuencia-origen.webp?v=1791194402",
+                "city": "San Nicolás de los Arroyos",
+                "province": "Buenos Aires",
+                "stream": "https://tolkien.republicahosting.net:1864/live",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "buenosaires-galactica-fm",
+                "name": "Galáctica FM",
+                "image": "https://cdn.radoxo.com/images/argentina/galactica-fm.webp?v=1789581602",
+                "city": "Junín",
+                "province": "Buenos Aires",
+                "stream": "https://streaming.radiosenlinea.com.ar:10947/stream",
+                "categories": [
+                    "otros"
+                ]
+            },
+            {
+                "id": "buenosaires-geminis-fm",
+                "name": "Géminis FM",
+                "image": "https://cdn.radoxo.com/images/argentina/geminis-fm-941.webp?v=1791140402",
+                "city": "Tornquist",
+                "province": "Buenos Aires",
+                "stream": "https://icecast.hostingbahia.com.ar:8018/live",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "buenosaires-genesis-102-5-fm",
+                "name": "Génesis 102.5 FM",
+                "image": "https://cdn.radoxo.com/images/argentina/genesis-1025-fm.webp?v=1797352661",
+                "city": "Caseros",
+                "province": "Buenos Aires",
+                "stream": "https://streaming01.shockmedia.com.ar:8092/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "buenosaires-global-beat-radio",
+                "name": "Global Beat Radio",
+                "image": "https://cdn.radoxo.com/images/argentina/global-beat-radio.webp?v=1789678802",
+                "city": "Bahía Blanca",
+                "province": "Buenos Aires",
+                "stream": "https://stream.zeno.fm/4sc9qusfs2zuv",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "buenosaires-horizonte-103",
+                "name": "Horizonte 103",
+                "image": "https://cdn.radoxo.com/images/argentina/horizonte-103.webp?v=1789682401",
+                "city": "Pinamar",
+                "province": "Buenos Aires",
+                "stream": "https://a.tunzilla.com/http://horizonte103.ddns.net:8000/;",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "buenosaires-identia-comunitaria",
+                "name": "Identia Comunitaria",
+                "image": "https://cdn.radoxo.com/images/argentina/identia-comunitaria.webp?v=1791194402",
+                "city": "Merlo",
+                "province": "Buenos Aires",
+                "stream": "https://server.streamcasthd.com:7125/stream",
+                "categories": [
+                    "musica",
+                    "folklore",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "buenosaires-infinito-radio",
+                "name": "Infinito Radio",
+                "image": "https://cdn.radoxo.com/images/argentina/infinito-radio-pilar.webp?v=1795972513",
+                "city": "Pilar",
+                "province": "Buenos Aires",
+                "stream": "https://miradio.infinitostream.com.ar/8236/stream",
+                "categories": [
+                    "musica",
+                    "tropical"
+                ]
+            },
+            {
+                "id": "buenosaires-infocabildo-on-line",
+                "name": "InfoCabildo On-Line",
+                "image": "https://cdn.radoxo.com/images/argentina/infocabildo-on-line.webp?v=1789056076",
+                "city": "Bahía Blanca",
+                "province": "Buenos Aires",
+                "stream": "https://centova.servidoraweb.net:9121/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "buenosaires-koa-radio-tv",
+                "name": "KOA Radio & TV",
+                "image": "https://cdn.radoxo.com/images/argentina/koa-radio.webp?v=1791194402",
+                "city": "Rafael Castillo",
+                "province": "Buenos Aires",
+                "stream": "https://radio.koaradio.net/koa",
+                "categories": [
+                    "folklore",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "buenosaires-la-106-siempre-una-cancion",
+                "name": "La 106 Siempre una Canción",
+                "image": "https://cdn.radoxo.com/images/argentina/la-106-siempre-una-cancion.webp?v=1789999201",
+                "city": "Saladillo",
+                "province": "Buenos Aires",
+                "stream": "https://streamconex.com:8118/;",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "buenosaires-la-90",
+                "name": "La 90",
+                "image": "https://cdn.radoxo.com/images/argentina/la-90-fm.webp?v=1790942402",
+                "city": "Olavarría",
+                "province": "Buenos Aires",
+                "stream": "https://streaming2.locucionar.com/proxy/la90olavarria?mp=/stream",
+                "categories": [
+                    "deportes",
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "buenosaires-la-93-radio",
+                "name": "La 93 Radio",
+                "image": "https://cdn.radoxo.com/images/argentina/la-93-radio.webp?v=1788351609",
+                "city": "San Carlos de Bolívar",
+                "province": "Buenos Aires",
+                "stream": "https://streaming.escuchanosonline.com/8152/stream",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "buenosaires-la-95",
+                "name": "La 95",
+                "image": "https://cdn.radoxo.com/images/argentina/la-95.webp?v=1797015793",
+                "city": "Ayacucho",
+                "province": "Buenos Aires",
+                "stream": "https://sonic.cloudstreaming.eu:10989/;",
+                "categories": [
+                    "folklore",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "buenosaires-la-96-5",
+                "name": "La 96.5",
+                "image": "https://cdn.radoxo.com/images/argentina/la-965.webp?v=1791194402",
+                "city": "La Plata",
+                "province": "Buenos Aires",
+                "stream": "https://radios.solumedia.com:6466/stream",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "buenosaires-la-98-radio",
+                "name": "La 98 Radio",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-la-98.webp?v=1791194402",
+                "city": "Coronel Suárez",
+                "province": "Buenos Aires",
+                "stream": "https://radios.solumedia.com:6562/stream?icy=http",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "buenosaires-la-99-5",
+                "name": "La 99.5",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-verdad-fm-995.webp?v=1791194402",
+                "city": "Pergamino",
+                "province": "Buenos Aires",
+                "stream": "https://radios.yanapak.org/RadioVerdad995",
+                "categories": [
+                    "deportes",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "buenosaires-la-cien-pellegrini",
+                "name": "La Cien Pellegrini",
+                "image": "https://cdn.radoxo.com/images/argentina/la-cien-pellegrini.webp?v=1791194402",
+                "city": "Pellegrini",
+                "province": "Buenos Aires",
+                "stream": "https://vivo.solumedia.com:19360/lrm379/lrm379.m3u8",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "buenosaires-la-cinco-fm-105-1",
+                "name": "La CINCO FM 105.1",
+                "image": "https://cdn.radoxo.com/images/argentina/la-cinco-fm-1051.webp?v=1791194402",
+                "city": "San Nicolás de los Arroyos",
+                "province": "Buenos Aires",
+                "stream": "https://a.tunzilla.com/http://37.157.242.101:28062/;",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "buenosaires-la-fanta-radio-106-1-balcarce",
+                "name": "La Fanta Radio 106.1 Balcarce",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-fantastica-1061-fm.webp?v=1790683202",
+                "city": "Balcarce",
+                "province": "Buenos Aires",
+                "stream": "https://streaming01.shockmedia.com.ar:10572/stream",
+                "categories": [
+                    "tropical",
+                    "musica"
+                ]
+            },
+            {
+                "id": "buenosaires-la-folk-argentina",
+                "name": "La Folk Argentina",
+                "image": "https://cdn.radoxo.com/images/argentina/la-folk-argentina.webp?v=1791194402",
+                "city": "Tigre",
+                "province": "Buenos Aires",
+                "stream": "https://ssl.radiosnethosting.com/index.php?port=9996",
+                "categories": [
+                    "folklore"
+                ]
+            },
+            {
+                "id": "buenosaires-la-radio-97-1",
+                "name": "La Radio 97.1",
+                "image": "https://cdn.radoxo.com/images/argentina/la-radio-983.webp?v=1791194402",
+                "city": "Carhué",
+                "province": "Buenos Aires",
+                "stream": "https://a.tunzilla.com/http://server.laradio.online:26406/live",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "buenosaires-la-radio-viajera",
+                "name": "La Radio Viajera",
+                "image": "https://cdn.radoxo.com/images/argentina/la-radio-viajera.webp?v=1791194402",
+                "city": "Ingeniero Maschwitz",
+                "province": "Buenos Aires",
+                "stream": "https://streaming01.radiosenlinea.com.ar:8910/stream",
+                "categories": [
+                    "noticias",
+                    "musica"
+                ]
+            },
+            {
+                "id": "buenosaires-la-sala-del-gordo-radio",
+                "name": "La Sala del Gordo Radio",
+                "image": "https://cdn.radoxo.com/images/argentina/la-sala-del-gordo-radio.webp?v=1791194402",
+                "city": "General Las Heras",
+                "province": "Buenos Aires",
+                "stream": "https://streaming01.radiosenlinea.com.ar:10762/stream",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "buenosaires-la-vitrola-radio-fm",
+                "name": "La Vitrola Radio FM",
+                "image": "https://cdn.radoxo.com/images/argentina/la-vitrola-radio-fm.webp?v=1789675201",
+                "city": "San Justo",
+                "province": "Buenos Aires",
+                "stream": "https://streaming01.radiosenlinea.com.ar/8838/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "buenosaires-la-voz-amiga",
+                "name": "La Voz Amiga",
+                "image": "https://cdn.radoxo.com/images/argentina/la-voz-amiga.webp?v=1791194402",
+                "city": "Mar del Plata",
+                "province": "Buenos Aires",
+                "stream": "https://server.laradio.online/proxy/ariel_sorensen?mp=/stream",
+                "categories": [
+                    "religion"
+                ]
+            },
+            {
+                "id": "buenosaires-la-voz-del-sur",
+                "name": "La Voz del Sur",
+                "image": "https://cdn.radoxo.com/images/argentina/la-voz-del-sur.webp?v=1796229412",
+                "city": "Luis Guillón",
+                "province": "Buenos Aires",
+                "stream": "https://streaming2.locucionar.com/proxy/lavozdelsur1520?mp=/stream/",
+                "categories": [
+                    "folklore",
+                    "tropical",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "buenosaires-la9-fm",
+                "name": "La9 FM",
+                "image": "https://cdn.radoxo.com/images/argentina/la9-fm.webp?v=1791194402",
+                "city": "9 de Julio",
+                "province": "Buenos Aires",
+                "stream": "https://server.radiostreaming.com.ar:7243/stream",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "buenosaires-laser-fm",
+                "name": "Laser FM",
+                "image": "https://cdn.radoxo.com/images/argentina/laser-fm.webp?v=1791194402",
+                "city": "Necochea",
+                "province": "Buenos Aires",
+                "stream": "https://a.tunzilla.com/http://177.23.128.67:8000/laserfm;",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "buenosaires-life-music-radio",
+                "name": "Life Music Radio",
+                "image": "https://cdn.radoxo.com/images/argentina/life-music-radio.webp?v=1790308802",
+                "city": "San Isidro",
+                "province": "Buenos Aires",
+                "stream": "https://stream.zeno.fm/2azmr4qh31zuv",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "buenosaires-lu-24-radio",
+                "name": "LU 24 Radio",
+                "image": "https://cdn.radoxo.com/images/argentina/lu-24-radio.webp?v=1791194402",
+                "city": "Tres Arroyos",
+                "province": "Buenos Aires",
+                "stream": "https://streaming01.shockmedia.com.ar:10889/stream",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "buenosaires-lu3-radio-del-sur",
+                "name": "LU3 Radio del Sur",
+                "image": "https://cdn.radoxo.com/images/argentina/lu3-radio-del-sur.webp?v=1791194402",
+                "city": "Bahía Blanca",
+                "province": "Buenos Aires",
+                "stream": "https://masservidor.net:7194/stream",
+                "categories": [
+                    "deportes",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "buenosaires-lu36-radio-coronel-suarez",
+                "name": "LU36 Radio Coronel Suárez",
+                "image": "https://cdn.radoxo.com/images/argentina/lu36-radio-coronel-suarez.webp?v=1791194402",
+                "city": "Coronel Suárez",
+                "province": "Buenos Aires",
+                "stream": "https://01.solumedia.com.ar:8014/stream",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "buenosaires-malvinas-fm",
+                "name": "Malvinas FM",
+                "image": "https://cdn.radoxo.com/images/argentina/malvinas-fm.webp?v=1791194402",
+                "city": "Monte Grande",
+                "province": "Buenos Aires",
+                "stream": "https://server.radiostreaming.com.ar/8658/stream",
+                "categories": [
+                    "musica",
+                    "folklore"
+                ]
+            },
+            {
+                "id": "buenosaires-malvinas-rock",
+                "name": "Malvinas Rock",
+                "image": "https://cdn.radoxo.com/images/argentina/malvinas-rock.webp?v=1791194402",
+                "city": "Bahía Blanca",
+                "province": "Buenos Aires",
+                "stream": "https://streamconex.com:8112/stream",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "buenosaires-mangialsonic-radio",
+                "name": "Mangialsonic Radio",
+                "image": "https://cdn.radoxo.com/images/argentina/mangialsonic-radio.webp?v=1788544802",
+                "city": "Veinticinco de Mayo",
+                "province": "Buenos Aires",
+                "stream": "https://www.mangialsonic.com.ar/chm",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "buenosaires-matias-fm",
+                "name": "Matias.FM",
+                "image": "https://cdn.radoxo.com/images/argentina/matiasfm.webp?v=1791194402",
+                "city": "San Pedro",
+                "province": "Buenos Aires",
+                "stream": "https://streaming.rf.com.ar/listen/matiasfmonline/radio.mp3",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "buenosaires-mbc-radio-online",
+                "name": "MBC Radio Online",
+                "image": "https://cdn.radoxo.com/images/argentina/mbc-radio.webp?v=1791194402",
+                "city": "González Catán",
+                "province": "Buenos Aires",
+                "stream": "https://stream.zeno.fm/7eg00hhhw4zuv",
+                "categories": [
+                    "tropical",
+                    "musica"
+                ]
+            },
+            {
+                "id": "buenosaires-mega-90-9",
+                "name": "MEGA 90.9",
+                "image": "https://cdn.radoxo.com/images/argentina/mega-909.webp?v=1790993454",
+                "city": "Azul",
+                "province": "Buenos Aires",
+                "stream": "https://stream.arcast.com.ar/la90fm/la90fm/playlist.m3u8",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "buenosaires-mega-berisso",
+                "name": "Mega Berisso",
+                "image": "https://cdn.radoxo.com/images/argentina/mega-berisso.webp?v=1797914853",
+                "city": "Berisso",
+                "province": "Buenos Aires",
+                "stream": "https://tolkien.republicahosting.net:2507/live",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "buenosaires-mega-san-bernardo",
+                "name": "Mega San Bernardo",
+                "image": "https://cdn.radoxo.com/images/argentina/pop-san-bernardo.webp?v=1791194402",
+                "city": "San Bernardo del Tuyú",
+                "province": "Buenos Aires",
+                "stream": "https://radios.streamingdha.com.ar/8008/;",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "buenosaires-mega-san-clemente",
+                "name": "Mega San Clemente",
+                "image": "https://cdn.radoxo.com/images/argentina/pop-san-clemente.webp?v=1791194402",
+                "city": "San Clemente del Tuyú",
+                "province": "Buenos Aires",
+                "stream": "https://radios.streamingdha.com.ar/8126/;",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "buenosaires-mega-stereo-100-9",
+                "name": "Mega Stereo 100.9",
+                "image": "https://cdn.radoxo.com/images/argentina/mega-stereo-1009.webp?v=1789082441",
+                "city": "Tandil",
+                "province": "Buenos Aires",
+                "stream": "https://streamall.alsolnet.com/megastereo",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "buenosaires-megalatina-fm",
+                "name": "MegaLatina FM",
+                "image": "https://cdn.radoxo.com/images/argentina/megalatina-fm.webp?v=1797883784",
+                "city": "Bella Vista",
+                "province": "Buenos Aires",
+                "stream": "https://a.tunzilla.com/http://turadioenvivo.com:11013/stream",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "buenosaires-meta-fm-94-1",
+                "name": "Meta FM 94.1",
+                "image": "https://cdn.radoxo.com/images/argentina/meta-fm-941.webp?v=1791194402",
+                "city": "Villa Ramallo",
+                "province": "Buenos Aires",
+                "stream": "https://radio01.ferozo.com/proxy/ra01001192?mp=/stream",
+                "categories": [
+                    "deportes",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "buenosaires-metal-bahia-srl",
+                "name": "Metal Bahía SRL",
+                "image": "https://cdn.radoxo.com/images/argentina/metal-bahia-srl.webp?v=1797342575",
+                "city": "Bahía Blanca",
+                "province": "Buenos Aires",
+                "stream": "https://stm2.painelaudiocast.com.br:9024/stream",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "buenosaires-metro-pinamar",
+                "name": "Metro Pinamar",
+                "image": "https://cdn.radoxo.com/images/argentina/metro-pinamar.webp?v=1791194402",
+                "city": "Pinamar",
+                "province": "Buenos Aires",
+                "stream": "https://radios.solumedia.com:6614/;",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "buenosaires-metro-power-hits-89-9-san-pedro",
+                "name": "Metro Power Hits 89.9 San Pedro",
+                "image": "https://cdn.radoxo.com/images/argentina/metro-power-hits-899-san-pedro.webp?v=1791194402",
+                "city": "San Pedro",
+                "province": "Buenos Aires",
+                "stream": "https://streaming01.shockmedia.com.ar:9480/stream",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "buenosaires-miradio-san-justo",
+                "name": "Miradio San Justo",
+                "image": "https://cdn.radoxo.com/images/argentina/miradio-san-justo.webp?v=1791194402",
+                "city": "San Justo",
+                "province": "Buenos Aires",
+                "stream": "https://str01-prod-par-ar.siglocero.net:8020/stream",
+                "categories": [
+                    "deportes",
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "buenosaires-mix-102-7",
+                "name": "Mix 102.7",
+                "image": "https://cdn.radoxo.com/images/argentina/mix-1027.webp?v=1792482135",
+                "city": "La Plata",
+                "province": "Buenos Aires",
+                "stream": "https://masservidor.net/8092/stream",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "buenosaires-ndr-radio-fm-103-9",
+                "name": "NdR Radio FM 103.9",
+                "image": "https://cdn.radoxo.com/images/argentina/ndr-radio-fm-1039.webp?v=1790953202",
+                "city": "Bahía Blanca",
+                "province": "Buenos Aires",
+                "stream": "https://streamconex.com:8096/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "buenosaires-nec-radio-98-3",
+                "name": "NEC Radio 98.3",
+                "image": "https://cdn.radoxo.com/images/argentina/nec-radio-983.webp?v=1796997427",
+                "city": "Necochea",
+                "province": "Buenos Aires",
+                "stream": "https://vivo.solumedia.com:19360/necradio/necradio.m3u8",
+                "categories": [
+                    "deportes",
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "buenosaires-nqp-radio",
+                "name": "NQP Radio",
+                "image": "https://cdn.radoxo.com/images/argentina/nqp-radio.webp?v=1796256361",
+                "city": "Bahía Blanca",
+                "province": "Buenos Aires",
+                "stream": "https://streaming01.shockmedia.com.ar:8656/stream",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "buenosaires-nube-musica-infinita",
+                "name": "NUBE Música Infinita",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-nube-1017-mdp.webp?v=1791194402",
+                "city": "Mar del Plata",
+                "province": "Buenos Aires",
+                "stream": "https://streaming01.shockmedia.com.ar/8546/stream",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "buenosaires-nueva-vida-radio",
+                "name": "Nueva Vida Radio",
+                "image": "https://cdn.radoxo.com/images/argentina/nueva-vida-radio.webp?v=1789083445",
+                "city": "José Mármol",
+                "province": "Buenos Aires",
+                "stream": "https://stream.zeno.fm/9eeiumn0n1bvv",
+                "categories": [
+                    "musica",
+                    "religion"
+                ]
+            },
+            {
+                "id": "buenosaires-nuevo-tiempo-casares",
+                "name": "Nuevo Tiempo Casares",
+                "image": "https://cdn.radoxo.com/images/argentina/nuevo-tiempo-casares.webp?v=1789686001",
+                "city": "Carlos Casares",
+                "province": "Buenos Aires",
+                "stream": "https://stream.zeno.fm/vjjy3yytnt7tv",
+                "categories": [
+                    "religion"
+                ]
+            },
+            {
+                "id": "buenosaires-odisea-online",
+                "name": "ODISEA online",
+                "image": "https://cdn.radoxo.com/images/argentina/odisea-online.webp?v=1791057601",
+                "city": "Lomas de Zamora",
+                "province": "Buenos Aires",
+                "stream": "https://srv10.streamingradio.ar:7020/stream",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "buenosaires-om-radio",
+                "name": "Om Radio",
+                "image": "https://cdn.radoxo.com/images/argentina/om-radio.webp?v=1790938802",
+                "city": "San Clemente del Tuyú",
+                "province": "Buenos Aires",
+                "stream": "https://stream.radioservice.org:7001/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "buenosaires-onda-uno",
+                "name": "Onda Uno",
+                "image": "https://cdn.radoxo.com/images/argentina/onda-uno.webp?v=1791194402",
+                "city": "Tres Arroyos",
+                "province": "Buenos Aires",
+                "stream": "https://streaming01.shockmedia.com.ar/9478/stream",
+                "categories": [
+                    "deportes",
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "buenosaires-open-99-3",
+                "name": "Open 99.3",
+                "image": "https://cdn.radoxo.com/images/argentina/open-radio.webp?v=1791108002",
+                "city": "Tigre",
+                "province": "Buenos Aires",
+                "stream": "https://streaming01.shockmedia.com.ar:10469/stream",
+                "categories": [
+                    "deportes",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "buenosaires-ots-radio-99-7-fm-la-99-suipacha",
+                "name": "OTS Radio 99.7 FM \"LA 99\" Suipacha",
+                "image": "https://cdn.radoxo.com/images/argentina/ots-radio-997-fm-la-99-suipacha.webp?v=1791194402",
+                "city": "Suipacha",
+                "province": "Buenos Aires",
+                "stream": "https://fpsnew1.listen2myradio.com:2199/listenAll.php?ip=108.59.9.147&port=8422&type=s2&mount=1",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "buenosaires-paraiso",
+                "name": "Paraiso",
+                "image": "https://cdn.radoxo.com/images/argentina/paraiso.webp?v=1791194402",
+                "city": "Villa Gesell",
+                "province": "Buenos Aires",
+                "stream": "https://server6.hostradios.com/8088/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
             }
         ]
     }

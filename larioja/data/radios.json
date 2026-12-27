@@ -317,6 +317,73 @@
                     "musica",
                     "tropical"
                 ]
+            },
+            {
+                "id": "larioja-fm-vida-rioja",
+                "name": "FM Vida Rioja",
+                "image": "https://cdn.radoxo.com/images/argentina/vida-la-rioja.webp?v=1791194402",
+                "city": "La Rioja",
+                "province": "La Rioja",
+                "stream": "https://radio01.ferozo.com/proxy/ra01001022?mp=/stream",
+                "categories": [
+                    "religion"
+                ]
+            },
+            {
+                "id": "larioja-la-city-fm",
+                "name": "La City FM",
+                "image": "https://cdn.radoxo.com/images/argentina/la-city-fm.webp?v=1791194402",
+                "city": "Chamical",
+                "province": "La Rioja",
+                "stream": "https://a.tunzilla.com/http://radio.plandos.com:8022/stream/;",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "larioja-la-red-fm-la-rioja",
+                "name": "La Red FM La Rioja",
+                "image": "https://cdn.radoxo.com/images/argentina/la-red-fm-la-rioja.webp?v=1791194402",
+                "city": "La Rioja",
+                "province": "La Rioja",
+                "stream": "https://streaming3.locucionar.com/proxy/laredlarioja?mp=/stream",
+                "categories": [
+                    "deportes",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "larioja-mas-radio-103-3",
+                "name": "Mas Radio 103.3",
+                "image": "https://cdn.radoxo.com/images/argentina/la-radio-chilecito.webp?v=1791194402",
+                "city": "Chilecito",
+                "province": "La Rioja",
+                "stream": "https://01.solumedia.com.ar:8088/stream",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "larioja-medios-rioja-fm-96-9",
+                "name": "Medios Rioja FM 96.9",
+                "image": "https://cdn.radoxo.com/images/argentina/medios-rioja-fm-969.webp?v=1791194402",
+                "city": "La Rioja",
+                "province": "La Rioja",
+                "stream": "https://server.streamcasthd.com/8718/stream",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "larioja-paloma",
+                "name": "Paloma",
+                "image": "https://cdn.radoxo.com/images/argentina/paloma.webp?v=1791194402",
+                "city": "La Rioja",
+                "province": "La Rioja",
+                "stream": "https://streaming01.shockmedia.com.ar:10908/;",
+                "categories": [
+                    "noticias"
+                ]
             }
         ]
     }

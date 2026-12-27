@@ -577,6 +577,62 @@
                     "folklore",
                     "noticias"
                 ]
+            },
+            {
+                "id": "chaco-fm-vida-97-9",
+                "name": "FM Vida 97.9",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-vida-979.webp?v=1791194402",
+                "city": "San Bernardo",
+                "province": "Chaco",
+                "stream": "https://emisoras.fmbrother.com/8228/;/",
+                "categories": [
+                    "religion"
+                ]
+            },
+            {
+                "id": "chaco-los-protagonistas-tv-radio-90-3",
+                "name": "Los Protagonistas TV - Radio 90.3",
+                "image": "https://cdn.radoxo.com/images/argentina/los-protagonistas-tv-radio-903.webp?v=1791194402",
+                "city": "Resistencia",
+                "province": "Chaco",
+                "stream": "https://tv.streamcasthd.com:3330/live/losprotagonistastvlive.m3u8",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "chaco-maxima-fm-chaco",
+                "name": "Maxima FM Chaco",
+                "image": "https://cdn.radoxo.com/images/argentina/maxima-fm-chaco.webp?v=1791194402",
+                "city": "General José de San Martín",
+                "province": "Chaco",
+                "stream": "https://server3.livecastradio.com:7372/stream",
+                "categories": [
+                    "tropical",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "chaco-nogaradio-streaming",
+                "name": "Nogaradio Streaming",
+                "image": "https://cdn.radoxo.com/images/argentina/nogaradio-streaming.webp?v=1797889459",
+                "city": "Resistencia",
+                "province": "Chaco",
+                "stream": "https://stream.zeno.fm/bj13fhmfhivvv",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "chaco-pena-nativa-martin-fierro",
+                "name": "Peña Nativa Martin Fierro",
+                "image": "https://cdn.radoxo.com/images/argentina/pena-nativa-martin-fierro.webp?v=1791194402",
+                "city": "Resistencia",
+                "province": "Chaco",
+                "stream": "https://streaming01.radiosenlinea.com.ar/8122/stream",
+                "categories": [
+                    "folklore"
+                ]
             }
         ]
     }
