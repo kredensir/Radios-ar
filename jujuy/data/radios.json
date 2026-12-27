@@ -2373,6 +2373,29 @@
                 "categories": [
                     "musica"
                 ]
+            },
+            {
+                "id": "jujuy-radio-2",
+                "name": "Radio 2",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-2.webp?v=1790884801",
+                "city": "San Salvador de Jujuy",
+                "province": "Jujuy",
+                "stream": "https://a.tunzilla.com/http://181.177.20.20:8000/radio2",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "jujuy-radio-sonica-jujuy",
+                "name": "Radio Sonica Jujuy",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-sonica-jujuy.webp?v=1791194402",
+                "city": "San Salvador de Jujuy",
+                "province": "Jujuy",
+                "stream": "https://streaming3.locucionar.com/proxy/sonicaprog?mp=/stream",
+                "categories": [
+                    "musica"
+                ]
             }
         ]
     }

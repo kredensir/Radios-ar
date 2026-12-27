@@ -450,6 +450,79 @@
                     "musica",
                     "noticias"
                 ]
+            },
+            {
+                "id": "santacruz-radio-21-caleta-olivia",
+                "name": "Radio 21 Caleta Olivia",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-21-caleta-olivia.webp?v=1797337477",
+                "city": "Caleta Olivia",
+                "province": "Santa Cruz",
+                "stream": "https://live-ar1.cdnrad.com/hls/radio-1761/live.m3u8",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "santacruz-radio-argentina",
+                "name": "Radio Argentina",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-argentina-las-heras.webp?v=1789088625",
+                "city": "Las Heras",
+                "province": "Santa Cruz",
+                "stream": "https://genexservicios.com:8124/;",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "santacruz-radio-bangkok-103-5",
+                "name": "Radio Bangkok 103.5",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-bangkok.webp?v=1791194402",
+                "city": "Río Gallegos",
+                "province": "Santa Cruz",
+                "stream": "https://streaming2.locucionar.com/proxy/bangkok?mp=/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "santacruz-radio-imagen-fm-99-5",
+                "name": "Radio Imagen FM 99.5",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-imagen-fm-995.webp?v=1790607601",
+                "city": "Comandante Luis Piedrabuena",
+                "province": "Santa Cruz",
+                "stream": "https://ssl3.veemesoft.com.ar/0e1868a5f5aa9a4fbc05",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "santacruz-radio-nuevo-dia",
+                "name": "Radio Nuevo Día",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-nuevo-dia.webp?v=1791194402",
+                "city": "Río Gallegos",
+                "province": "Santa Cruz",
+                "stream": "https://streaming01.shockmedia.com.ar:10791/stream",
+                "categories": [
+                    "deportes",
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "santacruz-radio-san-jorge",
+                "name": "Radio San Jorge",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-san-jorge.webp?v=1789085611",
+                "city": "Caleta Olivia",
+                "province": "Santa Cruz",
+                "stream": "https://01.solumedia.com.ar:8846/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
             }
         ]
     }

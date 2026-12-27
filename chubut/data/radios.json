@@ -736,6 +736,120 @@
                     "musica",
                     "noticias"
                 ]
+            },
+            {
+                "id": "chubut-radio-amanecer-100-5",
+                "name": "Radio Amanecer 100.5",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-amanecer-1005.webp?v=1791194402",
+                "city": "Las Golondrinas",
+                "province": "Chubut",
+                "stream": "https://radio.plandos.com:7003/stream",
+                "categories": [
+                    "tropical",
+                    "folklore"
+                ]
+            },
+            {
+                "id": "chubut-radio-antuen-107-7",
+                "name": "Radio Antuen 107.7",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-antuen.webp?v=1791194402",
+                "city": "Trelew",
+                "province": "Chubut",
+                "stream": "https://a.tunzilla.com/http://server.laradio.online:8159/stream/;",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "chubut-radio-d-101-3",
+                "name": "Radio D 101.3",
+                "image": "https://cdn.radoxo.com/images/argentina/radiod-1013.webp?v=1791144001",
+                "city": "Comodoro Rivadavia",
+                "province": "Chubut",
+                "stream": "https://server.laradio.online/proxy/dafne_ledesma?mp=/stream",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "chubut-radio-del-sur-97-1",
+                "name": "Radio del Sur 97.1",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-del-sur-971.webp?v=1797941471",
+                "city": "Comodoro Rivadavia",
+                "province": "Chubut",
+                "stream": "https://live-ar1.cdnrad.com/hls/radio-1932/live.m3u8",
+                "categories": [
+                    "deportes",
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "chubut-radio-emanuel-jireh",
+                "name": "Radio Emanuel Jireh",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-emanuel-jireh.webp?v=1791194402",
+                "city": "Trelew",
+                "province": "Chubut",
+                "stream": "https://stream.zeno.fm/70gvzr70338uv",
+                "categories": [
+                    "religion"
+                ]
+            },
+            {
+                "id": "chubut-radio-escalante",
+                "name": "Radio Escalante",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-escalante.webp?v=1797935435",
+                "city": "Comodoro Rivadavia",
+                "province": "Chubut",
+                "stream": "https://aire.radioenvivo.net.ar:8002/stream",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "chubut-radio-impacto-cfc",
+                "name": "Radio Impacto CFC",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-impacto-cfc.webp?v=1791194402",
+                "city": "Puerto Madryn",
+                "province": "Chubut",
+                "stream": "https://a.tunzilla.com/http://138.36.96.199:8000/cfc",
+                "categories": [
+                    "religion",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "chubut-radio-manantial-de-vida",
+                "name": "Radio Manantial de Vida",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-manantial-de-vida.webp?v=1791194402",
+                "city": "Trelew",
+                "province": "Chubut",
+                "stream": "https://genexservicios.com:8300/;",
+                "categories": [
+                    "religion"
+                ]
+            },
+            {
+                "id": "chubut-radio-proezas",
+                "name": "Radio Proezas",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-proezas.webp?v=1789930801",
+                "city": "Comodoro Rivadavia",
+                "province": "Chubut",
+                "stream": "https://a.tunzilla.com/http://streaming.radiosenlinea.com.ar:8364/stream/",
+                "categories": [
+                    "religion"
+                ]
+            },
+            {
+                "id": "chubut-radio-sudaca",
+                "name": "Radio Sudaca",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-sudaca.webp?v=1791032401",
+                "city": "Trelew",
+                "province": "Chubut",
+                "stream": "https://enelaire.ar/sudaca",
+                "categories": [
+                    "noticias"
+                ]
             }
         ]
     }

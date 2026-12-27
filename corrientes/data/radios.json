@@ -908,6 +908,87 @@
                 "categories": [
                     "musica"
                 ]
+            },
+            {
+                "id": "corrientes-radio-activa-99-1",
+                "name": "Radio Activa 99.1",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-activa-991.webp?v=1791144001",
+                "city": "Saladas",
+                "province": "Corrientes",
+                "stream": "https://radios.solumedia.com:10891/stream",
+                "categories": [
+                    "tropical",
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "corrientes-radio-barcelona",
+                "name": "Radio Barcelona",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-barcelona.webp?v=1790197201",
+                "city": "Curuzú Cuatiá",
+                "province": "Corrientes",
+                "stream": "https://streaming2.locucionar.com/proxy/barcelona?mp=/stream",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "corrientes-radio-curuzu-en-linea",
+                "name": "Radio Curuzú en Línea",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-curuzu-en-linea.webp?v=1791194402",
+                "city": "Curuzú Cuatiá",
+                "province": "Corrientes",
+                "stream": "https://www.cadenacuruzuenlineanacional.com.ar/p/6052/stream",
+                "categories": [
+                    "folklore"
+                ]
+            },
+            {
+                "id": "corrientes-radio-exito-la-cruz-corrientes",
+                "name": "Radio Éxito La Cruz Corrientes",
+                "image": "https://cdn.radoxo.com/images/argentina/exito-la-cruz-corrientes.webp?v=1797913791",
+                "city": "La Cruz",
+                "province": "Corrientes",
+                "stream": "https://ssl2026.radiosnethosting.com/?port=9748",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "corrientes-radio-fenix-95-9-fm",
+                "name": "Radio Fénix 95.9 FM",
+                "image": "https://cdn.radoxo.com/images/argentina/fenix-fm-959.webp?v=1791194402",
+                "city": "Paso de los Libres",
+                "province": "Corrientes",
+                "stream": "https://stream.zeno.fm/mgmfr75xwhhvv",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "corrientes-radio-fm-total",
+                "name": "Radio FM Total",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-total-909-fm.webp?v=1791194402",
+                "city": "Curuzú Cuatiá",
+                "province": "Corrientes",
+                "stream": "https://streaming1.locucionar.com/proxy/radiofmtotalcuruzu?mp=/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "corrientes-radio-jees-90-7",
+                "name": "Radio JeeS 90.7",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-jees-90-7.webp?v=1791194402",
+                "city": "Corrientes",
+                "province": "Corrientes",
+                "stream": "https://ssl3.veemesoft.com.ar/9dc9376e30dda2e425b1",
+                "categories": [
+                    "religion"
+                ]
             }
         ]
     }

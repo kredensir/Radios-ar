@@ -384,6 +384,147 @@
                 "categories": [
                     "noticias"
                 ]
+            },
+            {
+                "id": "larioja-radio-ciudad-fm-96-9",
+                "name": "Radio Ciudad FM 96.9",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-ciudad-fm-969.webp?v=1791194402",
+                "city": "Olta",
+                "province": "La Rioja",
+                "stream": "https://ohradio.cc/8024/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "larioja-radio-del-sur-91-9",
+                "name": "Radio del Sur 91.9",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-del-sur-919.webp?v=1791194402",
+                "city": "Chepes",
+                "province": "La Rioja",
+                "stream": "https://streaming01.shockmedia.com.ar/9516/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "larioja-radio-gama-97-3",
+                "name": "Radio Gama 97.3",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-gama-973.webp?v=1791194402",
+                "city": "Villa Unión",
+                "province": "La Rioja",
+                "stream": "https://a.tunzilla.com/http://uk3freenew.listen2myradio.com:29759/;",
+                "categories": [
+                    "tropical",
+                    "musica"
+                ]
+            },
+            {
+                "id": "larioja-radio-imagen-chepes",
+                "name": "Radio Imagen Chepes",
+                "image": "https://cdn.radoxo.com/images/argentina/imagen.webp?v=1791194402",
+                "city": "Chepes",
+                "province": "La Rioja",
+                "stream": "https://streaming01.shockmedia.com.ar:10878/stream?icy=http",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "larioja-radio-independiente-99-1",
+                "name": "Radio Independiente 99.1",
+                "image": "https://cdn.radoxo.com/images/argentina/991-radio-independiente.webp?v=1791194402",
+                "city": "La Rioja",
+                "province": "La Rioja",
+                "stream": "https://streaming2.locucionar.com/proxy/elindependiente?mp=/stream",
+                "categories": [
+                    "deportes",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "larioja-radio-jntc-jesus-no-te-condena",
+                "name": "Radio JNTC - Jesús no te condena",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-jntc-jesus-no-te-condena.webp?v=1791360772",
+                "city": "La Rioja",
+                "province": "La Rioja",
+                "stream": "https://stream.zeno.fm/yflt5bcw1g4uv",
+                "categories": [
+                    "religion"
+                ]
+            },
+            {
+                "id": "larioja-radio-la-torre",
+                "name": "Radio La Torre",
+                "image": "https://cdn.radoxo.com/images/argentina/la-torre.webp?v=1791194402",
+                "city": "La Rioja",
+                "province": "La Rioja",
+                "stream": "https://streaming5.locucionar.com/proxy/rytriojana?mp=/stream",
+                "categories": [
+                    "deportes",
+                    "folklore",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "larioja-radio-municipal-chilecito-fm",
+                "name": "Radio Municipal Chilecito FM",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-municipal-chilecito-fm.webp?v=1791194402",
+                "city": "Chilecito",
+                "province": "La Rioja",
+                "stream": "https://radio01.ferozo.com/proxy/ra01001135?mp=/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "larioja-radio-municipal-ulapes-88-1",
+                "name": "Radio Municipal Ulapes 88.1",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-municipal-ulapes-881.webp?v=1790251202",
+                "city": "Ulapes",
+                "province": "La Rioja",
+                "stream": "https://radiosar.com:8062/stream?sid=1",
+                "categories": [
+                    "tropical",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "larioja-radio-provincia",
+                "name": "Radio Provincia",
+                "image": "https://cdn.radoxo.com/images/argentina/provincia.webp?v=1791194402",
+                "city": "Chamical",
+                "province": "La Rioja",
+                "stream": "https://a.tunzilla.com/http://radio01.ferozo.com:8104/;",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "larioja-radio-san-blas-99-7",
+                "name": "Radio San Blas 99.7",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-san-blas-997.webp?v=1797862556",
+                "city": "San Blas de los Sauces",
+                "province": "La Rioja",
+                "stream": "https://streaming1.locucionar.com/proxy/radiosanblas?mp=/stream",
+                "categories": [
+                    "folklore",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "larioja-radio-unica-102-7",
+                "name": "Radio UNICA 102.7",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-unica-1027.webp?v=1791194402",
+                "city": "La Rioja",
+                "province": "La Rioja",
+                "stream": "https://streaming2.locucionar.com/proxy/unica1033?mp=/stream",
+                "categories": [
+                    "musica"
+                ]
             }
         ]
     }

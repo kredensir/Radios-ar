@@ -3724,6 +3724,576 @@
                 "categories": [
                     "musica"
                 ]
+            },
+            {
+                "id": "caba-petrus-media",
+                "name": "Petrus Media",
+                "image": "https://cdn.radoxo.com/images/argentina/petrus-media-radio.webp?v=1790330401",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://streaming6.locucionar.com:2020/24038/stream",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "caba-placer-online",
+                "name": "Placer Online",
+                "image": "https://cdn.radoxo.com/images/argentina/placer-online.webp?v=1791194402",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://stream.zeno.fm/x5rkh2be8f0uv",
+                "categories": [
+                    "musica",
+                    "tropical"
+                ]
+            },
+            {
+                "id": "caba-planeta-fans-radio",
+                "name": "Planeta Fans Radio",
+                "image": "https://cdn.radoxo.com/images/argentina/planeta-fans-radio.webp?v=1791194402",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://s2.servicioderadio.com:7246/stream",
+                "categories": [
+                    "musica",
+                    "tropical"
+                ]
+            },
+            {
+                "id": "caba-plux-radio",
+                "name": "Plux Radio",
+                "image": "https://cdn.radoxo.com/images/argentina/plux-radio.webp?v=1791194402",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://streaming.lantalks.com/listen/plux/plux_256",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "caba-poetic-radio-with-varieties",
+                "name": "Poetic Radio with varieties",
+                "image": "https://cdn.radoxo.com/images/argentina/poetic-radio-with-varieties.webp?v=1791194402",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://listen.radioking.com/radio/466073/stream/528620",
+                "categories": [
+                    "musica",
+                    "religion"
+                ]
+            },
+            {
+                "id": "caba-por-siempre-clasicos",
+                "name": "Por Siempre Clasicos",
+                "image": "https://cdn.radoxo.com/images/argentina/por-siempre-clasicos.webp?v=1791194402",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://a4.asurahosting.com:8930/radio.mp3",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "caba-radio-4-de-junio-r4j",
+                "name": "Radio 4 de Junio (R4J)",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-4-de-junio-r4j.webp?v=1789086736",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://streaming1.locucionar.com/proxy/radio4dejunio?mp=/stream",
+                "categories": [
+                    "deportes",
+                    "noticias",
+                    "folklore"
+                ]
+            },
+            {
+                "id": "caba-radio-adictos-a-la-musica",
+                "name": "Radio Adictos A La Musica",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-adictos-a-la-musica.webp?v=1791194402",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://stream.zeno.fm/3pdnphr5sm0uv",
+                "categories": [
+                    "musica",
+                    "tropical"
+                ]
+            },
+            {
+                "id": "caba-radio-biblica",
+                "name": "Radio Bíblica",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-bibilica.webp?v=1789088734",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://www.radiobiblica.org/radio/stream/",
+                "categories": [
+                    "otros"
+                ]
+            },
+            {
+                "id": "caba-radio-britannia",
+                "name": "Radio Britannia",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-britannia.webp?v=1790078402",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://01.solumedia.com.ar:8472/stream?icy=http",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "caba-radio-camino-al-cielo-oficial",
+                "name": "Radio Camino al Cielo Oficial",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-camino-al-cielo-oficial.webp?v=1791194402",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://stream.zeno.fm/y4c3krnkns8uv",
+                "categories": [
+                    "religion"
+                ]
+            },
+            {
+                "id": "caba-radio-carbono",
+                "name": "Radio Carbono",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-carbono.webp?v=1791194402",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://stm.livecastradio.com:7046/stream",
+                "categories": [
+                    "musica",
+                    "folklore"
+                ]
+            },
+            {
+                "id": "caba-radio-chudas",
+                "name": "Radio Chudas",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-chudas.webp?v=1790128802",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://01.solumedia.com.ar:2020/7867/stream",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "caba-radio-claridad",
+                "name": "Radio Claridad",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-claridad.webp?v=1791194402",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://01.solumedia.com.ar:7253/stream",
+                "categories": [
+                    "folklore",
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "caba-radio-collection-88-3",
+                "name": "Radio Collection 88.3",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-sol-883.webp?v=1791194402",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://sonicpanel.hostradios.com/10060/stream",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "caba-radio-colmena",
+                "name": "Radio Colmena",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-colmena.webp?v=1789704001",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://radios.solumedia.com:10935/stream.mp3/;",
+                "categories": [
+                    "otros"
+                ]
+            },
+            {
+                "id": "caba-radio-constelacion",
+                "name": "Radio Constelación",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-constelacion.webp?v=1791194402",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://streaming.radiosenlinea.com.ar/8412/stream",
+                "categories": [
+                    "tropical",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "caba-radio-cracovia",
+                "name": "Radio Cracovia",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-cracovia.webp?v=1791194402",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://tolkien.republicahosting.net:1614/live",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "caba-radio-criptonita",
+                "name": "Radio Criptonita",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-criptonita.webp?v=1790539202",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://chino.republicahosting.com:2886/live",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "caba-radio-cristiana-argentina",
+                "name": "Radio Cristiana Argentina",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-cristiana-argentina.webp?v=1791194402",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://stream.zeno.fm/ne1x9zrxcfhvv",
+                "categories": [
+                    "religion"
+                ]
+            },
+            {
+                "id": "caba-radio-del-cielo",
+                "name": "Radio del Cielo",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-del-cielo.webp?v=1792497129",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://server.streamcasthd.com:8570/stream",
+                "categories": [
+                    "religion"
+                ]
+            },
+            {
+                "id": "caba-radio-dios-te-llama",
+                "name": "Radio Dios te llama",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-dios-te-esta-llamando.webp?v=1789137925",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://fenix-zikoxweb.radioca.st/stream",
+                "categories": [
+                    "religion"
+                ]
+            },
+            {
+                "id": "caba-radio-el-parque",
+                "name": "Radio El Parque",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-el-parque.webp?v=1790125201",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://radios.solumedia.com:10890/stream/;",
+                "categories": [
+                    "musica",
+                    "tropical"
+                ]
+            },
+            {
+                "id": "caba-radio-en-casa",
+                "name": "Radio En Casa",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-en-casa.webp?v=1788714001",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://streaming01.shockmedia.com.ar:10617/stream?icy=http",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "caba-radio-estambul",
+                "name": "Radio Estambul",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-estambul.webp?v=1791194402",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://tolkien.republicahosting.net:2229/live",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "caba-radio-fiesta-argentina",
+                "name": "Radio Fiesta Argentina",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-fiesta-argentina.webp?v=1795667784",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://stream.fiestaenvivo.live/listen/radio_fiesta/radio.mp3",
+                "categories": [
+                    "musica",
+                    "tropical"
+                ]
+            },
+            {
+                "id": "caba-radio-flow-flow-alternativo",
+                "name": "Radio Flow - Flow Alternativo",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-flow-flow-alternativo.webp?v=1797346106",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://stream.zeno.fm/7ua4a7k6dxhvv",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "caba-radio-flow-flow-enigma",
+                "name": "Radio Flow - Flow Enigma",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-flow-flow-enigma.webp?v=1791194402",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://stream.zeno.fm/pbvcuxr2uk8uv",
+                "categories": [
+                    "otros"
+                ]
+            },
+            {
+                "id": "caba-radio-flow-flow-nacionales",
+                "name": "Radio Flow - Flow Nacionales",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-flow-flow-nacionales.webp?v=1791194402",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://stream.zeno.fm/r2f6a7f1rxhvv",
+                "categories": [
+                    "musica",
+                    "tropical"
+                ]
+            },
+            {
+                "id": "caba-radio-futbol-y-musica",
+                "name": "Radio Fútbol y Musica",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-futbol-y-musica.webp?v=1791194402",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://chino.republicahosting.com:2035/live",
+                "categories": [
+                    "deportes",
+                    "tropical",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "caba-radio-gran-buenos-aires",
+                "name": "Radio Gran Buenos Aires",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-gran-buenos-aires.webp?v=1789380001",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://ohradio.cc:8308/stream",
+                "categories": [
+                    "deportes",
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "caba-radio-hacha-y-tiza",
+                "name": "Radio Hacha y Tiza",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-hacha-y-tiza.webp?v=1789151314",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://radio.r24.com.ar:8000/rht",
+                "categories": [
+                    "otros"
+                ]
+            },
+            {
+                "id": "caba-radio-hosanna-am-1640",
+                "name": "Radio Hosanna AM 1640",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-hosanna.webp?v=1797879528",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://streaming2.locucionar.com/proxy/hosanna?mp=/stream",
+                "categories": [
+                    "religion"
+                ]
+            },
+            {
+                "id": "caba-radio-iser",
+                "name": "Radio ISER",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-iser.webp?v=1791194402",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://server.streamcasthd.com:8396/stream",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "caba-radio-la-colifata",
+                "name": "Radio La Colifata",
+                "image": "https://cdn.radoxo.com/images/argentina/la-colifata-fm.webp?v=1791194402",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://radios.solumedia.com/6076/stream",
+                "categories": [
+                    "otros"
+                ]
+            },
+            {
+                "id": "caba-radio-la-mejor-online",
+                "name": "Radio La Mejor Online",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-la-mejor-online.webp?v=1789107381",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://stream.zeno.fm/ft9y65nseg0uv",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "caba-radio-la-turba",
+                "name": "Radio La Turba",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-la-turba.webp?v=1788991202",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://tus.radios.ar:8024/stream",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "caba-radio-malvinas-ciudad-88-7",
+                "name": "Radio Malvinas Ciudad 88.7",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-malvinas-ciudad-887.webp?v=1791061202",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://stream.radioinfo.ar/5536/stream/?type=http&nocache=1",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "caba-radio-manouche",
+                "name": "Radio Manouche",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-manouche.webp?v=1789520402",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://a.tunzilla.com/http://stream.radiomanouche.com:8118/listen",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "caba-radio-mixato",
+                "name": "Radio Mixato",
+                "image": "https://cdn.radoxo.com/images/argentina/mixato.webp?v=1790866802",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://01.solumedia.com.ar:8006/stream",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "caba-radio-monk",
+                "name": "Radio Monk",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-monk.webp?v=1789614002",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://a.tunzilla.com/http://streaming01.shockmedia.com.ar:9858/;",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "caba-radio-nipper",
+                "name": "Radio Nipper",
+                "image": "https://cdn.radoxo.com/images/argentina/nipper.webp?v=1790942402",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://server.laradio.online/proxy/ana_leguisamo?mp=/stream",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "caba-radio-orion",
+                "name": "Radio Orión",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-orion.webp?v=1789221602",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://01.solumedia.com.ar:7834/stream?icy=http",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "caba-radio-pan-y-trabajo",
+                "name": "Radio Pan y Trabajo",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-pan-y-trabajo.webp?v=1791194402",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://ssl.radiosnethosting.com/index.php?port=9628",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "caba-radio-parque-vida",
+                "name": "Radio Parque Vida",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-parque-vida.webp?v=1788014591",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://vivo.parquevida.com/radio/8000/radio.mp3",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "caba-radio-proyectiva-real",
+                "name": "Radio Proyectiva Real",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-proyectiva-real.webp?v=1795548184",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://stream.radiojar.com/2mzetfabxceuv",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "caba-radio-sur-fm-88-3",
+                "name": "Radio Sur FM 88.3",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-sur-fm-883.webp?v=1790546402",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://01.solumedia.com.ar:8020/stream",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "caba-radio-toas",
+                "name": "Radio TOAS",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-toas.webp?v=1790784001",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://streaming5.locucionar.com/proxy/radiotoas?mp=/stream",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "caba-radio-trend-topic",
+                "name": "Radio Trend Topic",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-tren-topic.webp?v=1788109326",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://sonic.host-live.com/8480/stream",
+                "categories": [
+                    "otros"
+                ]
+            },
+            {
+                "id": "caba-radio-ub",
+                "name": "Radio UB",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-ub.webp?v=1791194402",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://streaming5.locucionar.com/proxy/fmub909?mp=/stream",
+                "categories": [
+                    "musica"
+                ]
             }
         ]
     }

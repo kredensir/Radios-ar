@@ -633,6 +633,121 @@
                 "categories": [
                     "folklore"
                 ]
+            },
+            {
+                "id": "chaco-portico-fm",
+                "name": "Portico FM",
+                "image": "https://cdn.radoxo.com/images/argentina/portico-fm.webp?v=1795523610",
+                "city": "Juan José Castelli",
+                "province": "Chaco",
+                "stream": "https://srv7.streamingradio.ar:8400/stream/;",
+                "categories": [
+                    "folklore",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "chaco-radio-9-de-julio",
+                "name": "Radio 9 de Julio",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-9-de-julio.webp?v=1791194402",
+                "city": "Tres Isletas",
+                "province": "Chaco",
+                "stream": "https://streaming01.radiosenlinea.com.ar/9622/stream",
+                "categories": [
+                    "folklore",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "chaco-radio-argentina-fm",
+                "name": "Radio Argentina FM",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-argentina-fm.webp?v=1791194402",
+                "city": "Resistencia",
+                "province": "Chaco",
+                "stream": "https://ssl.radiosnethosting.com/index.php?port=9358",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "chaco-radio-de-las-estrellas",
+                "name": "Radio De Las Estrellas",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-de-las-estrellas.webp?v=1797879007",
+                "city": "Resistencia",
+                "province": "Chaco",
+                "stream": "https://server4.hostradios.com/9642/stream",
+                "categories": [
+                    "folklore"
+                ]
+            },
+            {
+                "id": "chaco-radio-l-g-live",
+                "name": "Radio L&G Live",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-lg-live.webp?v=1789160095",
+                "city": "Resistencia",
+                "province": "Chaco",
+                "stream": "https://stream.zeno.fm/207wmgk9rchvv.mp3",
+                "categories": [
+                    "religion"
+                ]
+            },
+            {
+                "id": "chaco-radio-libertad-99-1",
+                "name": "Radio Libertad 99.1",
+                "image": "https://cdn.radoxo.com/images/argentina/libertad-fm.webp?v=1796229335",
+                "city": "Resistencia",
+                "province": "Chaco",
+                "stream": "https://live-ar1.cdnrad.com/hls/radiolibertad/master.m3u8",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "chaco-radio-loly-101-3",
+                "name": "Radio Loly 101.3",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-loly-1013.webp?v=1790683202",
+                "city": "Pampa del Indio",
+                "province": "Chaco",
+                "stream": "https://streaming5.locucionar.com/proxy/loly1013?mp=/stream",
+                "categories": [
+                    "musica",
+                    "tropical"
+                ]
+            },
+            {
+                "id": "chaco-radio-sembradora",
+                "name": "Radio Sembradora",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-sembradora.webp?v=1786490083",
+                "city": "Colonia Benítez",
+                "province": "Chaco",
+                "stream": "https://a.tunzilla.com/http://stream.zeno.fm/vwtau7x7ytzuv",
+                "categories": [
+                    "otros"
+                ]
+            },
+            {
+                "id": "chaco-radio-sintonia-de-amistad",
+                "name": "Radio Sintonia de Amistad",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-sintonia-de-amistad.webp?v=1791194402",
+                "city": "Resistencia",
+                "province": "Chaco",
+                "stream": "https://radio02.ferozo.com/proxy/ra02001286/?mp=/stream",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "chaco-radio-universidad",
+                "name": "Radio Universidad",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-universidad-resistencia.webp?v=1787980289",
+                "city": "Resistencia",
+                "province": "Chaco",
+                "stream": "https://01.solumedia.com.ar:8336/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
             }
         ]
     }

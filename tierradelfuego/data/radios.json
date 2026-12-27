@@ -319,6 +319,85 @@
                 "categories": [
                     "musica"
                 ]
+            },
+            {
+                "id": "tierradelfuego-radio-blessing",
+                "name": "Radio Blessing",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-blessing.webp?v=1791194402",
+                "city": "Ushuaia",
+                "province": "Tierra del Fuego",
+                "stream": "https://stream.zeno.fm/zzt0tnzrcg8uv",
+                "categories": [
+                    "religion"
+                ]
+            },
+            {
+                "id": "tierradelfuego-radio-fm-artika",
+                "name": "Radio FM Ártika",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-fm-artika.webp?v=1791194402",
+                "city": "Ushuaia",
+                "province": "Tierra del Fuego",
+                "stream": "https://streamconex.com:8046/stream",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "tierradelfuego-radio-manantiales-fm",
+                "name": "Radio Manantiales FM",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-manantiales-fm.webp?v=1791194402",
+                "city": "Ushuaia",
+                "province": "Tierra del Fuego",
+                "stream": "https://sonicpanel.hostradios.com/8042/stream",
+                "categories": [
+                    "religion"
+                ]
+            },
+            {
+                "id": "tierradelfuego-radio-mi-pasion-ushuaia",
+                "name": "Radio Mi Pasión Ushuaia",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-mi-pasion-ushuaia.webp?v=1797348261",
+                "city": "Ushuaia",
+                "province": "Tierra del Fuego",
+                "stream": "https://ohradio.cc:8196/stream",
+                "categories": [
+                    "religion"
+                ]
+            },
+            {
+                "id": "tierradelfuego-radio-monumental",
+                "name": "Radio Monumental",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-monumental.webp?v=1791194402",
+                "city": "Ushuaia",
+                "province": "Tierra del Fuego",
+                "stream": "https://streaming01.shockmedia.com.ar:10729/stream?icy=http",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "tierradelfuego-radio-publica-fueguina",
+                "name": "Radio Pública Fueguina",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-publica-fueguina.webp?v=1791194402",
+                "city": "Ushuaia",
+                "province": "Tierra del Fuego",
+                "stream": "https://streaming6.locucionar.com:24074/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "tierradelfuego-radio-roca-de-paz-fm",
+                "name": "Radio Roca de Paz FM",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-roca-de-paz-fm.webp?v=1791194402",
+                "city": "Ushuaia",
+                "province": "Tierra del Fuego",
+                "stream": "https://server.streamcasthd.com/8412/stream",
+                "categories": [
+                    "religion"
+                ]
             }
         ]
     }

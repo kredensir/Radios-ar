@@ -526,6 +526,150 @@
                 "categories": [
                     "musica"
                 ]
+            },
+            {
+                "id": "sanjuan-radio-chimbas-106-1",
+                "name": "Radio Chimbas 106.1",
+                "image": "https://cdn.radoxo.com/images/argentina/chimbas-fm.webp?v=1791194402",
+                "city": "San Juan",
+                "province": "San Juan",
+                "stream": "https://streaming.radiosenlinea.com.ar/8368/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "sanjuan-radio-dj-albardon",
+                "name": "Radio DJ Albardón",
+                "image": "https://cdn.radoxo.com/images/argentina/radiodjalbardon.webp?v=1797718735",
+                "city": "San Juan",
+                "province": "San Juan",
+                "stream": "https://stream.zeno.fm/a9f2nemph48uv",
+                "categories": [
+                    "musica",
+                    "folklore"
+                ]
+            },
+            {
+                "id": "sanjuan-radio-folcloreando",
+                "name": "Radio Folcloreando",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-folcloreando.webp?v=1791194402",
+                "city": "San Juan",
+                "province": "San Juan",
+                "stream": "https://streaming.radiosenlinea.com.ar/9150/stream",
+                "categories": [
+                    "folklore"
+                ]
+            },
+            {
+                "id": "sanjuan-radio-guia",
+                "name": "Radio Guía",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-guia.webp?v=1790190001",
+                "city": "San Juan",
+                "province": "San Juan",
+                "stream": "https://streaming.radiosenlinea.com.ar/8650/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "sanjuan-radio-la-gente",
+                "name": "Radio La Gente",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-la-gente.webp?v=1791194402",
+                "city": "San Juan",
+                "province": "San Juan",
+                "stream": "https://streaming.radiosenlinea.com.ar/8680/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "sanjuan-radio-madre-de-dios-san-juan",
+                "name": "Radio Madre de Dios San Juan",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-madre-de-dios.webp?v=1791194402",
+                "city": "San Juan",
+                "province": "San Juan",
+                "stream": "https://01.solumedia.com.ar:8134/stream",
+                "categories": [
+                    "religion"
+                ]
+            },
+            {
+                "id": "sanjuan-radio-mix-san-juan",
+                "name": "Radio Mix San Juan",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-mix-san-juan.webp?v=1797355948",
+                "city": "San Juan",
+                "province": "San Juan",
+                "stream": "https://az03.streaminghd.net.ar/8192/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "sanjuan-radio-r93",
+                "name": "Radio R93",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-r93.webp?v=1791194402",
+                "city": "San Juan",
+                "province": "San Juan",
+                "stream": "https://streaming.radiosenlinea.com.ar/8518/stream",
+                "categories": [
+                    "deportes",
+                    "musica",
+                    "tropical",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "sanjuan-radio-sky-zonda",
+                "name": "Radio Sky Zonda",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-sky-zonda.webp?v=1790539202",
+                "city": "San Juan",
+                "province": "San Juan",
+                "stream": "https://streaming1.locucionar.com/proxy/radiosky?mp=/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "sanjuan-radio-sports-89-9",
+                "name": "Radio Sports 89.9",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-sports-899.webp?v=1791194402",
+                "city": "San Juan",
+                "province": "San Juan",
+                "stream": "https://streaming.gostreaming.com.ar/8004/;",
+                "categories": [
+                    "deportes",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "sanjuan-radio-total-san-juan",
+                "name": "Radio Total San Juan",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-total-san-juan.webp?v=1790992802",
+                "city": "San Juan",
+                "province": "San Juan",
+                "stream": "https://cdn4.onstream.audio/proxy/radiototal/stream",
+                "categories": [
+                    "deportes",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "sanjuan-radio-universidad",
+                "name": "Radio Universidad",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-universidad-san-juan.webp?v=1791194402",
+                "city": "San Juan",
+                "province": "San Juan",
+                "stream": "https://srs.unsj.edu.ar:8443/stream",
+                "categories": [
+                    "deportes",
+                    "noticias"
+                ]
             }
         ]
     }

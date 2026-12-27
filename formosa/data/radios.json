@@ -356,6 +356,89 @@
                     "musica",
                     "noticias"
                 ]
+            },
+            {
+                "id": "formosa-fm-dimension-88-5",
+                "name": "FM Dimensión 88.5",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-dimension-885.webp?v=1797875987",
+                "city": "Laguna Naineck",
+                "province": "Formosa",
+                "stream": "https://radiohd.net/3508/stream",
+                "categories": [
+                    "deportes",
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "formosa-qth-radio-101-9",
+                "name": "QTH Radio 101.9",
+                "image": "https://cdn.radoxo.com/images/argentina/qth-1019.webp?v=1791194402",
+                "city": "Formosa",
+                "province": "Formosa",
+                "stream": "https://cp9.serverse.com/proxy/qth/stream",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "formosa-radio-claudinha-on-line",
+                "name": "Radio Claudinha On Line",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-claudinha-on-line.webp?v=1791194402",
+                "city": "Formosa",
+                "province": "Formosa",
+                "stream": "https://server.streamcasthd.com/8282/stream",
+                "categories": [
+                    "tropical",
+                    "musica",
+                    "folklore"
+                ]
+            },
+            {
+                "id": "formosa-radio-latinoamericana-digital",
+                "name": "Radio Latinoamericana Digital",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-latinoamericana-digital.webp?v=1791194402",
+                "city": "Formosa",
+                "province": "Formosa",
+                "stream": "https://stream.zeno.fm/wif3gxqqiy9uv",
+                "categories": [
+                    "folklore"
+                ]
+            },
+            {
+                "id": "formosa-radio-manantial",
+                "name": "Radio Manantial",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-manantial.webp?v=1791194402",
+                "city": "Formosa",
+                "province": "Formosa",
+                "stream": "https://streaming3.locucionar.com/proxy/manantial973?mp=/stream",
+                "categories": [
+                    "religion"
+                ]
+            },
+            {
+                "id": "formosa-radio-mision-nacer-de-nuevo",
+                "name": "Rádio Misión Nacer de Nuevo",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-mision-nacer-de-nuevo.webp?v=1788613201",
+                "city": "Formosa",
+                "province": "Formosa",
+                "stream": "https://stream.zeno.fm/se8uf8k1vxquv",
+                "categories": [
+                    "religion"
+                ]
+            },
+            {
+                "id": "formosa-radio-panamericana-formosa",
+                "name": "Radio Panamericana Formosa",
+                "image": "https://cdn.radoxo.com/images/argentina/lrr-958-radio-panamericana-1057-fm-la-radio-de-coco-britos.webp?v=1789488002",
+                "city": "Formosa",
+                "province": "Formosa",
+                "stream": "https://streaming01.shockmedia.com.ar:10306/stream",
+                "categories": [
+                    "musica",
+                    "tropical",
+                    "noticias"
+                ]
             }
         ]
     }

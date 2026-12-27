@@ -328,6 +328,92 @@
                 "categories": [
                     "noticias"
                 ]
+            },
+            {
+                "id": "catamarca-portalfm",
+                "name": "PortalFM",
+                "image": "https://cdn.radoxo.com/images/argentina/portalfm.webp?v=1797106521",
+                "city": "San Fernando del Valle de Catamarca",
+                "province": "Catamarca",
+                "stream": "https://stream.zeno.fm/rngfhtyjvtytv",
+                "categories": [
+                    "tropical"
+                ]
+            },
+            {
+                "id": "catamarca-radio-de-clasicos-catamarca",
+                "name": "Radio de Clásicos Catamarca",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-de-clasicos-de-catamarca.webp?v=1791194402",
+                "city": "San Fernando del Valle de Catamarca",
+                "province": "Catamarca",
+                "stream": "https://a.tunzilla.com/http://server4.veemesoft.com.ar:27085/;",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "catamarca-radio-difusora-del-valle",
+                "name": "Radio Difusora del Valle",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-difusora-fm.webp?v=1791115201",
+                "city": "San Fernando del Valle de Catamarca",
+                "province": "Catamarca",
+                "stream": "https://streaming.rf.com.ar/listen/radiodelvalle/radio.mp3",
+                "categories": [
+                    "musica",
+                    "folklore",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "catamarca-radio-estilo-89-9",
+                "name": "Radio Estilo 89.9",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-estilo.webp?v=1791194402",
+                "city": "Fray Mamerto Esquiú",
+                "province": "Catamarca",
+                "stream": "https://server.radiostreaming.com.ar/8650/;",
+                "categories": [
+                    "folklore",
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "catamarca-radio-horizonte-95-3-andalgala",
+                "name": "Radio Horizonte 95.3 Andalgalá",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-horizonte-953-andalgala.webp?v=1791194402",
+                "city": "Andalgalá",
+                "province": "Catamarca",
+                "stream": "https://a.tunzilla.com/http://streaming01.shockmedia.com.ar:8440/stream/;",
+                "categories": [
+                    "noticias",
+                    "musica"
+                ]
+            },
+            {
+                "id": "catamarca-radio-mega-99-7",
+                "name": "Radio Mega 99.7",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-mega-997.webp?v=1790845201",
+                "city": "San Fernando del Valle de Catamarca",
+                "province": "Catamarca",
+                "stream": "https://streaming01.radiosenlinea.com.ar:9100/stream",
+                "categories": [
+                    "musica",
+                    "tropical",
+                    "folklore",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "catamarca-radio-soft-fm",
+                "name": "Radio Soft FM",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-soft.webp?v=1790679601",
+                "city": "San Fernando del Valle de Catamarca",
+                "province": "Catamarca",
+                "stream": "https://ssl3.veemesoft.com.ar/749f6505be5a1c36164c",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
             }
         ]
     }

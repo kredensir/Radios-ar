@@ -294,6 +294,88 @@
                     "folklore",
                     "noticias"
                 ]
+            },
+            {
+                "id": "santiago-fm-copo-106-7",
+                "name": "FM Copo 106.7",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-copo-1067.webp?v=1791194402",
+                "city": "Santiago del Estero",
+                "province": "Santiago del Estero",
+                "stream": "https://radiosar.com:8066/stream/;",
+                "categories": [
+                    "tropical",
+                    "folklore",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "santiago-radio-del-siglo",
+                "name": "Radio del Siglo",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-del-siglo.webp?v=1797347773",
+                "city": "Añatuya",
+                "province": "Santiago del Estero",
+                "stream": "https://radio02.ferozo.com/proxy/ra01000465?mp=/stream",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "santiago-radio-el-rayo",
+                "name": "Radio El Rayo",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-el-rayo.webp?v=1791194402",
+                "city": "Quimilí",
+                "province": "Santiago del Estero",
+                "stream": "https://a.tunzilla.com/http://server2.veemesoft.com.ar:12506/;",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "santiago-radio-lv11",
+                "name": "Radio LV11",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-lv11.webp?v=1796247259",
+                "city": "Santiago del Estero",
+                "province": "Santiago del Estero",
+                "stream": "https://streaming01.shockmedia.com.ar:9562/stream",
+                "categories": [
+                    "deportes",
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "santiago-radio-mediterra",
+                "name": "Radio Mediterra",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-mediterra.webp?v=1791194402",
+                "city": "Santiago del Estero",
+                "province": "Santiago del Estero",
+                "stream": "https://streamingraddios.online/proxy/mediterra?mp=/stream",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "santiago-radio-plenitud",
+                "name": "Radio Plenitud",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-plenitud.webp?v=1790251202",
+                "city": "Santiago del Estero",
+                "province": "Santiago del Estero",
+                "stream": "https://sc.sudacastream.com/fmplenitud",
+                "categories": [
+                    "otros"
+                ]
+            },
+            {
+                "id": "santiago-radio-universidad",
+                "name": "Radio Universidad",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-universidad-santiago-del-estero.webp?v=1791194402",
+                "city": "Santiago del Estero",
+                "province": "Santiago del Estero",
+                "stream": "https://streaming01.shockmedia.com.ar:10949/CHUMILLAS",
+                "categories": [
+                    "noticias"
+                ]
             }
         ]
     }

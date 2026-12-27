@@ -454,6 +454,142 @@
                 "categories": [
                     "noticias"
                 ]
+            },
+            {
+                "id": "lapampa-radio-3-santa-rosa",
+                "name": "Radio 3 Santa Rosa",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-3-santa-rosa.webp?v=1797889134",
+                "city": "Santa Rosa",
+                "province": "La Pampa",
+                "stream": "https://server8.emitironline.com:18677/stream/",
+                "categories": [
+                    "deportes",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "lapampa-radio-37",
+                "name": "Radio 37",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-37.webp?v=1794774389",
+                "city": "General Pico",
+                "province": "La Pampa",
+                "stream": "https://streaming3.locucionar.com/proxy/radio37?mp=/stream",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "lapampa-radio-7",
+                "name": "Radio 7",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-7.webp?v=1790690401",
+                "city": "General Pico",
+                "province": "La Pampa",
+                "stream": "https://server7.hostradios.com:7011/;",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "lapampa-radio-agenda",
+                "name": "Radio Agenda",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-agenda.webp?v=1791194402",
+                "city": "Santa Rosa",
+                "province": "La Pampa",
+                "stream": "https://server.streamcasthd.com/8322/stream",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "lapampa-radio-influencia",
+                "name": "Radio Influencia",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-influencia.webp?v=1789106175",
+                "city": "General Pico",
+                "province": "La Pampa",
+                "stream": "https://genexservicios.com:8134/;",
+                "categories": [
+                    "religion"
+                ]
+            },
+            {
+                "id": "lapampa-radio-kermes",
+                "name": "Radio Kermés",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-kermes-1061.webp?v=1789106422",
+                "city": "Toay",
+                "province": "La Pampa",
+                "stream": "https://server.laradio.online/proxy/radiokermes?mp=/stream",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "lapampa-radio-la-bendicion",
+                "name": "Radio La Bendición",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-la-bendicion.webp?v=1790773202",
+                "city": "General Pico",
+                "province": "La Pampa",
+                "stream": "https://stream.zeno.fm/qwfamng733duv",
+                "categories": [
+                    "religion"
+                ]
+            },
+            {
+                "id": "lapampa-radio-la-tosca",
+                "name": "Radio La Tosca",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-la-tosca.webp?v=1791194402",
+                "city": "Santa Rosa",
+                "province": "La Pampa",
+                "stream": "https://01.solumedia.com.ar:8632/stream",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "lapampa-radio-patagonia-107-1",
+                "name": "Radio Patagonia 107.1",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-patagonia-1071.webp?v=1789095602",
+                "city": "Realicó",
+                "province": "La Pampa",
+                "stream": "https://a.tunzilla.com/http://edge01.radiohdvivo.com/patagonia1071",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "lapampa-radio-prisma",
+                "name": "Radio Prisma",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-prisma.webp?v=1797900277",
+                "city": "Realicó",
+                "province": "La Pampa",
+                "stream": "https://stm2.livecastradio.com:9457/stream//",
+                "categories": [
+                    "musica",
+                    "folklore",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "lapampa-radio-sonar",
+                "name": "Radio Sonar",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-sonar.webp?v=1789556402",
+                "city": "Santa Rosa",
+                "province": "La Pampa",
+                "stream": "https://a.tunzilla.com/http://01.solumedia.com.ar:8574/stream",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "lapampa-radio-umati",
+                "name": "Radio Umati",
+                "image": "https://cdn.radoxo.com/images/argentina/umati.webp?v=1790960401",
+                "city": "Santa Rosa",
+                "province": "La Pampa",
+                "stream": "https://sonicpanel.streamsolutions.us:10990/stream",
+                "categories": [
+                    "noticias"
+                ]
             }
         ]
     }
