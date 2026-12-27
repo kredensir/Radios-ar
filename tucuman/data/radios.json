@@ -710,6 +710,43 @@
                     "musica",
                     "noticias"
                 ]
+            },
+            {
+                "id": "tucuman-radio-fm-joven",
+                "name": "Radio FM Joven",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-fm-joven.webp?v=1790618401",
+                "city": "San Miguel de Tucumán",
+                "province": "Tucumán",
+                "stream": "https://serverssl.deradios.stream:7042/;",
+                "categories": [
+                    "deportes",
+                    "musica"
+                ]
+            },
+            {
+                "id": "tucuman-rt-88-1",
+                "name": "RT 88.1",
+                "image": "https://cdn.radoxo.com/images/argentina/rt-881.webp?v=1790730001",
+                "city": "San Miguel de Tucumán",
+                "province": "Tucumán",
+                "stream": "https://streaming01.shockmedia.com.ar:10305/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "tucuman-sabelo-fm",
+                "name": "Sabelo FM",
+                "image": "https://cdn.radoxo.com/images/argentina/sabelo-fm.webp?v=1791194402",
+                "city": "San Miguel de Tucumán",
+                "province": "Tucumán",
+                "stream": "https://streaming3.locucionar.com/proxy/sabelo?mp=/stream",
+                "categories": [
+                    "musica",
+                    "tropical",
+                    "noticias"
+                ]
             }
         ]
     }

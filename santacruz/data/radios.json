@@ -523,6 +523,41 @@
                     "musica",
                     "noticias"
                 ]
+            },
+            {
+                "id": "santacruz-radio-vanguardia",
+                "name": "Radio Vanguardia",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-vanguardia.webp?v=1797873933",
+                "city": "Caleta Olivia",
+                "province": "Santa Cruz",
+                "stream": "https://server.laradio.online/proxy/gabriel_prieto?mp=/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "santacruz-soberania-104-1",
+                "name": "Soberania 104.1",
+                "image": "https://cdn.radoxo.com/images/argentina/soberania-1041.webp?v=1790715602",
+                "city": "Las Heras",
+                "province": "Santa Cruz",
+                "stream": "https://a.tunzilla.com/http://server3.veemesoft.com.ar:26493/;",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "santacruz-tuluz-del-sur-argentina",
+                "name": "Tuluz del Sur Argentina",
+                "image": "https://cdn.radoxo.com/images/argentina/tuluz-del-sur-argentina.webp?v=1791194402",
+                "city": "Río Gallegos",
+                "province": "Santa Cruz",
+                "stream": "https://ohradio.cc/9614/;",
+                "categories": [
+                    "musica"
+                ]
             }
         ]
     }

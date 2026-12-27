@@ -670,6 +670,17 @@
                     "deportes",
                     "noticias"
                 ]
+            },
+            {
+                "id": "sanjuan-sentimientos-radio",
+                "name": "Sentimientos Radio",
+                "image": "https://cdn.radoxo.com/images/argentina/sentimientos-radio.webp?v=1791194402",
+                "city": "San Juan",
+                "province": "San Juan",
+                "stream": "https://streaming.radiosenlinea.com.ar/8182/;",
+                "categories": [
+                    "musica"
+                ]
             }
         ]
     }

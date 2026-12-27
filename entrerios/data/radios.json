@@ -1460,6 +1460,122 @@
                     "deportes",
                     "noticias"
                 ]
+            },
+            {
+                "id": "entrerios-radio-vida-hasenkamp",
+                "name": "Radio Vida Hasenkamp",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-vida-hasenkamp.webp?v=1790539202",
+                "city": "Hasenkamp",
+                "province": "Entre Ríos",
+                "stream": "https://sonic.host-live.com/8434/stream",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "entrerios-radio-y-tv-villa-mantero-digital",
+                "name": "Radio y TV Villa Mantero Digital",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-y-tv-villa-mantero-digital.webp?v=1791194402",
+                "city": "Paraná",
+                "province": "Entre Ríos",
+                "stream": "https://stream.zeno.fm/kbet7xwpy1jvv",
+                "categories": [
+                    "musica",
+                    "folklore",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "entrerios-radio-z3",
+                "name": "Radio Z3",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-z3.webp?v=1791194402",
+                "city": "Gualeguaychú",
+                "province": "Entre Ríos",
+                "stream": "https://stream.zeno.fm/cfxira0fedttv",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "entrerios-regional-fm",
+                "name": "Regional FM",
+                "image": "https://cdn.radoxo.com/images/argentina/emisora-regional-973.webp?v=1789062305",
+                "city": "Oro Verde",
+                "province": "Entre Ríos",
+                "stream": "https://sonic.host-live.com/8052/stream",
+                "categories": [
+                    "deportes",
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "entrerios-retro-fm",
+                "name": "Retro FM",
+                "image": "https://cdn.radoxo.com/images/argentina/retro-fm.webp?v=1791194402",
+                "city": "San José",
+                "province": "Entre Ríos",
+                "stream": "https://videostream.shockmedia.com.ar/hls/retrofm/retrofm.m3u8",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "entrerios-retro-online",
+                "name": "RETRO ONLINE",
+                "image": "https://cdn.radoxo.com/images/argentina/retro-online.webp?v=1791194402",
+                "city": "San José",
+                "province": "Entre Ríos",
+                "stream": "https://argentina.shockmedia.com.ar:8018/stream",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "entrerios-rf-radio-concordia",
+                "name": "RF Radio Concordia",
+                "image": "https://cdn.radoxo.com/images/argentina/rf-radio-concordia.webp?v=1791194402",
+                "city": "Concordia",
+                "province": "Entre Ríos",
+                "stream": "https://01.solumedia.com.ar:8078/stream",
+                "categories": [
+                    "deportes",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "entrerios-sanjo-radio-105-9",
+                "name": "Sanjo Radio 105.9",
+                "image": "https://cdn.radoxo.com/images/argentina/sanjo-radio-1059.webp?v=1791308767",
+                "city": "San José",
+                "province": "Entre Ríos",
+                "stream": "https://radios.solumedia.com:6364/stream",
+                "categories": [
+                    "otros"
+                ]
+            },
+            {
+                "id": "entrerios-villa-del-rosario-fm",
+                "name": "Villa del Rosario Fm",
+                "image": "https://cdn.radoxo.com/images/argentina/villa-del-rosario-fm.webp?v=1791194402",
+                "city": "Villa del Rosario",
+                "province": "Entre Ríos",
+                "stream": "https://streaming5.locucionar.com/proxy/villadelrosariofm?mp=/stream",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "entrerios-chajari-al-dia-940-am",
+                "name": "Chajarí al Día 940 AM",
+                "image": "https://chajarialdia.com.ar/wp-content/uploads/2022/11/Chajari-Al-Dia-logo-1-1.png",
+                "city": "Entre Ríos",
+                "province": "Entre Ríos",
+                "stream": "http://190.185.128.226:8001/AM940",
+                "categories": [
+                    "otros"
+                ],
+                "web": "http://www.chajarialdia.com.ar/"
             }
         ]
     }

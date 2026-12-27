@@ -989,6 +989,62 @@
                 "categories": [
                     "religion"
                 ]
+            },
+            {
+                "id": "corrientes-azahares-fm",
+                "name": "Azahares FM",
+                "image": "https://cdn.radoxo.com/images/argentina/azahares-fm.webp?v=1789058152",
+                "city": "Juan Pujol",
+                "province": "Corrientes",
+                "stream": "https://streamyes.alsolnet.com/azaharesfm/live/playlist.m3u8",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "corrientes-radio-urbana",
+                "name": "Radio Urbana",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-urbana.webp?v=1791194402",
+                "city": "Saladas",
+                "province": "Corrientes",
+                "stream": "https://a.tunzilla.com/http://turadioenvivo.com:11033/stream",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "corrientes-radio-viva-la-pepa",
+                "name": "Radio Viva La Pepa",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-viva-la-pepa.webp?v=1789696802",
+                "city": "Corrientes",
+                "province": "Corrientes",
+                "stream": "https://chino.republicahosting.com:2384/live",
+                "categories": [
+                    "otros"
+                ]
+            },
+            {
+                "id": "corrientes-radionord",
+                "name": "RadioNord",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-continental-corrientes.webp?v=1791194402",
+                "city": "Corrientes",
+                "province": "Corrientes",
+                "stream": "https://s3.servicioderadio.com/8012/stream",
+                "categories": [
+                    "deportes",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "corrientes-revolucion-clau-max",
+                "name": "Revolución Clau-Max",
+                "image": "https://cdn.radoxo.com/images/argentina/revolucion-clau-max.webp?v=1791194402",
+                "city": "Corrientes",
+                "province": "Corrientes",
+                "stream": "https://streaming.escuchanosonline.com:7152/stream",
+                "categories": [
+                    "folklore"
+                ]
             }
         ]
     }

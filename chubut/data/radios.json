@@ -850,6 +850,77 @@
                 "categories": [
                     "noticias"
                 ]
+            },
+            {
+                "id": "chubut-radio-uno-95-5",
+                "name": "Radio Uno 95.5",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-uno-lago-puelo.webp?v=1791194402",
+                "city": "Lago Puelo",
+                "province": "Chubut",
+                "stream": "https://streaming01.shockmedia.com.ar:10846/stream?icy=http",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "chubut-radio-victoria-97-9",
+                "name": "Radio Victoria 97.9",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-victoria-979.webp?v=1790946001",
+                "city": "Puerto Madryn",
+                "province": "Chubut",
+                "stream": "https://streaming01.radiosenlinea.com.ar:8768/stream",
+                "categories": [
+                    "musica",
+                    "tropical"
+                ]
+            },
+            {
+                "id": "chubut-radiocracia",
+                "name": "Radiocracia",
+                "image": "https://cdn.radoxo.com/images/argentina/radiocracia.webp?v=1791194402",
+                "city": "Comodoro Rivadavia",
+                "province": "Chubut",
+                "stream": "https://server.laradio.online/proxy/infinito_04?mp=/stream",
+                "categories": [
+                    "deportes",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "chubut-radiosueno-trelew",
+                "name": "Radiosueño Trelew",
+                "image": "https://cdn.radoxo.com/images/argentina/radiosueno-trelew.webp?v=1791194402",
+                "city": "Trelew",
+                "province": "Chubut",
+                "stream": "https://streaming01.radiosenlinea.com.ar/8152/;",
+                "categories": [
+                    "folklore",
+                    "musica"
+                ]
+            },
+            {
+                "id": "chubut-universo-radio",
+                "name": "Universo Radio",
+                "image": "https://cdn.radoxo.com/images/argentina/universo-radio.webp?v=1789930801",
+                "city": "Comodoro Rivadavia",
+                "province": "Chubut",
+                "stream": "https://streaming01.shockmedia.com.ar:10824/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "chubut-variedad-mix",
+                "name": "Variedad Mix",
+                "image": "https://cdn.radoxo.com/images/argentina/variedad-mix.webp?v=1789930801",
+                "city": "Comodoro Rivadavia",
+                "province": "Chubut",
+                "stream": "https://stream.zeno.fm/oq9h1myoejzuv",
+                "categories": [
+                    "tropical",
+                    "musica"
+                ]
             }
         ]
     }

@@ -376,6 +376,17 @@
                 "categories": [
                     "noticias"
                 ]
+            },
+            {
+                "id": "santiago-radio-vida-nueva-en-jesus",
+                "name": "Radio Vida Nueva en Jesús",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-vida-nueva-en-jesus.webp?v=1797885203",
+                "city": "Santiago del Estero",
+                "province": "Santiago del Estero",
+                "stream": "https://streaming01.shockmedia.com.ar:10464/stream",
+                "categories": [
+                    "religion"
+                ]
             }
         ]
     }

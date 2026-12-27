@@ -1176,6 +1176,61 @@
                     "musica",
                     "folklore"
                 ]
+            },
+            {
+                "id": "neuquen-radio-universo",
+                "name": "Radio Universo",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-universo-989.webp?v=1790164801",
+                "city": "Cutral Có",
+                "province": "Neuquén",
+                "stream": "https://streaming01.shockmedia.com.ar:10936/stream/;",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "neuquen-radio-volcanica-92-5-fm",
+                "name": "Radio Volcánica 92.5 FM",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-volcanica-925-fm.webp?v=1797858818",
+                "city": "Caviahue-Copahue",
+                "province": "Neuquén",
+                "stream": "https://a.tunzilla.com/http://streaming01.radiosenlinea.com.ar:8064/stream/;",
+                "categories": [
+                    "tropical"
+                ]
+            },
+            {
+                "id": "neuquen-radio-wiki",
+                "name": "Radio Wiki",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-wiki.webp?v=1797935315",
+                "city": "San Martín de los Andes",
+                "province": "Neuquén",
+                "stream": "https://stream.zeno.fm/bums4m4xnwzuv",
+                "categories": [
+                    "otros"
+                ]
+            },
+            {
+                "id": "neuquen-sensation-radio",
+                "name": "Sensation Radio",
+                "image": "https://cdn.radoxo.com/images/argentina/sensation-radio.webp?v=1790539202",
+                "city": "Neuquén",
+                "province": "Neuquén",
+                "stream": "https://a.tunzilla.com/http://radio01.ferozo.com:8976/stream/",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "neuquen-vorterix-neuquen",
+                "name": "Vorterix Neuquén",
+                "image": "https://cdn.radoxo.com/images/argentina/vorterix-neuquen.webp?v=1791194402",
+                "city": "Neuquén",
+                "province": "Neuquén",
+                "stream": "https://server.laradio.online/proxy/rolando_martin?mp=/stream",
+                "categories": [
+                    "musica"
+                ]
             }
         ]
     }

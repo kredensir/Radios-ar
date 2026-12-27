@@ -748,6 +748,88 @@
                     "musica",
                     "noticias"
                 ]
+            },
+            {
+                "id": "chaco-radio-uno-88-5-mhz",
+                "name": "Radio Uno 88.5 Mhz",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-uno-885-mhz.webp?v=1797343074",
+                "city": "Presidencia Roque Sáenz Peña",
+                "province": "Chaco",
+                "stream": "https://az03.streaminghd.net.ar/8002/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "chaco-radio-venus",
+                "name": "Radio Venus",
+                "image": "https://cdn.radoxo.com/images/argentina/venus-fm-resistencia.webp?v=1791194402",
+                "city": "Resistencia",
+                "province": "Chaco",
+                "stream": "https://streaming2.locucionar.com/proxy/radiovenus1039?mp=/stream",
+                "categories": [
+                    "deportes",
+                    "noticias",
+                    "musica"
+                ]
+            },
+            {
+                "id": "chaco-radio-vision-saenz-pena",
+                "name": "Radio Visión Sáenz Peña",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-vision-saenz-pena.webp?v=1791194402",
+                "city": "Presidencia Roque Sáenz Peña",
+                "province": "Chaco",
+                "stream": "https://s30.myradiostream.com/28858/;?type=http",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "chaco-rck-fm-89-5",
+                "name": "RCK FM 89.5",
+                "image": "https://cdn.radoxo.com/images/argentina/rck-fm-895.webp?v=1796216034",
+                "city": "Resistencia",
+                "province": "Chaco",
+                "stream": "https://live-ar1.cdnrad.com/hls/radio-1732/live.m3u8",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "chaco-san-fernando-online",
+                "name": "San Fernando Online",
+                "image": "https://cdn.radoxo.com/images/argentina/san-fernando-online.webp?v=1789168436",
+                "city": "Resistencia",
+                "province": "Chaco",
+                "stream": "https://stream.zeno.fm/nh4m49s6rs8uv",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "chaco-sideral-fm",
+                "name": "Sideral FM",
+                "image": "https://cdn.radoxo.com/images/argentina/sideral-fm.webp?v=1791194402",
+                "city": "General Pinedo",
+                "province": "Chaco",
+                "stream": "https://srvcast.sanchezcolomb.com/listen/sideralfm/sideral",
+                "categories": [
+                    "folklore",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "chaco-tu-radio-fm",
+                "name": "Tu Radio FM",
+                "image": "https://cdn.radoxo.com/images/argentina/tu-radio-resistencia-889-fm.webp?v=1791194402",
+                "city": "Resistencia",
+                "province": "Chaco",
+                "stream": "https://stream.zeno.fm/pt1pap4uwk8uv",
+                "categories": [
+                    "musica",
+                    "tropical"
+                ]
             }
         ]
     }

@@ -525,6 +525,40 @@
                 "categories": [
                     "musica"
                 ]
+            },
+            {
+                "id": "larioja-radiomas-web",
+                "name": "RadioMas Web",
+                "image": "https://cdn.radoxo.com/images/argentina/radiomasweb.webp?v=1791194402",
+                "city": "San Blas de los Sauces",
+                "province": "La Rioja",
+                "stream": "https://streaming6.locucionar.com:24412/stream",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "larioja-rioja-virtual-radio",
+                "name": "Rioja Virtual Radio",
+                "image": "https://cdn.radoxo.com/images/argentina/rioja-virtual-905.webp?v=1797899566",
+                "city": "La Rioja",
+                "province": "La Rioja",
+                "stream": "https://edge03.radiohdvivo.com/riojavirtual",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "larioja-utopia-fm-89-9",
+                "name": "Utopía FM 89.9",
+                "image": "https://cdn.radoxo.com/images/argentina/utopia.webp?v=1797916771",
+                "city": "La Rioja",
+                "province": "La Rioja",
+                "stream": "https://stm.gmpro.top:7038/;",
+                "categories": [
+                    "noticias"
+                ]
             }
         ]
     }
