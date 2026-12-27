@@ -24,6 +24,7 @@ from tools.common import (
     map_categories,
     name_duplicate_reason,
     name_key,
+    normalize_text,
     province_city,
     resolve_province,
     slugify,
@@ -220,6 +221,47 @@ def _is_known(name: str, province_dir: str, index: dict | None) -> bool:
     return name_duplicate_reason(probe, index) is not None
 
 
+def _first_location_segment(value: object) -> str:
+    """Primer tramo de una línea de ubicación («Ciudad, Provincia, País»)."""
+    location = clean_text(value)
+    if not location:
+        return ""
+    segment = clean_text(location.split(",")[0])
+    if normalize_text(segment) in {"", "argentina"}:
+        return ""
+    return segment
+
+
+def _station_city(station: dict, listing: dict, province_dir: str) -> str:
+    """Devuelve la localidad real de la estación, nunca el estado/provincia.
+
+    En los listados de Streema `locationSub` es la provincia/estado; por eso
+    no se usa como ciudad. La página de la estación sí trae `city_name` /
+    `city_full` y `location_line` con la localidad concreta.
+    """
+    if province_dir == "caba":
+        return province_city("caba")
+    station_city = clean_text(station.get("city_name")) or clean_text(
+        station.get("city_full")
+    )
+    location_city = _first_location_segment(
+        station.get("location_line")
+    ) or _first_location_segment(listing.get("locationLine"))
+    state_key = normalize_text(
+        clean_text(station.get("state_name")) or clean_text(listing.get("locationSub"))
+    )
+    if (
+        station_city
+        and location_city
+        and normalize_text(station_city) == state_key
+        and normalize_text(location_city) != state_key
+    ):
+        # La ciudad informada repite el estado; la línea de ubicación tiene
+        # una localidad más específica (p. ej. Palermo en Buenos Aires).
+        return location_city
+    return station_city or location_city
+
+
 def _station_from_page(
     html_text: str,
     listing: dict,
@@ -265,18 +307,7 @@ def _station_from_page(
         )
     categories = map_categories(genre_text)
 
-    city = (
-        clean_text(station.get("city_name"))
-        or clean_text(station.get("city_full"))
-        or clean_text(listing.get("locationSub"))
-    )
-    if not city:
-        location = clean_text(station.get("location_line")) or clean_text(
-            listing.get("locationLine")
-        )
-        city = clean_text(location.split(",")[0]) if location else ""
-    if province_dir == "caba":
-        city = province_city("caba")
+    city = _station_city(station, listing, province_dir)
 
     province_name = PROVINCES.get(province_dir, ("", []))[0] if province_dir else ""
     raw_province = clean_text(station.get("state_name")) or state_name

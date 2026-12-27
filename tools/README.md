@@ -301,9 +301,11 @@ requests; no se usan `/api/` ni rutas deshabilitadas por `robots.txt`.
 De la página de estación se toman nombre, stream (comprimido en el payload de
 Nuxt y decodificado localmente), logo (`static-media.streema.com`), géneros
 (mapeados a las categorías de Argento), ciudad, provincia/estado y sitio web.
-Los estados que no son provincias (Rosario, La Matanza) se asignan a su
-provincia; los desconocidos quedan sin provincia y reciben el fallback
-`buenosaires`.
+La ciudad se toma de la localidad real de la estación (`city_name` /
+`city_full` o el primer tramo de `location_line`); no se usa `locationSub` del
+listado porque en Streema ese campo es el estado/provincia. Los estados que no
+son provincias (Rosario, La Matanza) se asignan a su provincia; los
+desconocidos quedan sin provincia y reciben el fallback `buenosaires`.
 
 Streema tiene ~5.000 radios argentinas y el stream sólo aparece en la página de
 cada estación, por lo que la fuente es más lenta que Radoxo. Claves de
