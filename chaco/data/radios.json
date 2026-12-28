@@ -832,5 +832,144 @@
                 ]
             }
         ]
+    },
+    {
+        "zone": "Otras_2",
+        "items": [
+            {
+                "id": "chaco-radio-provincia-chaco",
+                "name": "Radio provincia Chaco",
+                "image": "https://static-media.streema.com/media/cache/d0/00/d00032c04d4a58fe808c73ea10d1dc5a.jpg",
+                "city": "Resistencia",
+                "province": "Chaco",
+                "stream": "https://debred5.ecomchaco.com.ar:8443/radioecom",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://radioprovinciadelchaco.com.ar/"
+            },
+            {
+                "id": "chaco-libertad-fm",
+                "name": "Libertad FM",
+                "image": "https://static-media.streema.com/media/cache/c4/fe/c4fedb037b66ebe5d7592b62ac23f460.png",
+                "city": "Resistencia",
+                "province": "Chaco",
+                "stream": "https://live-ar1.cdnrad.com/hls/radiolibertad/live.m3u8",
+                "categories": [
+                    "musica"
+                ],
+                "web": "https://libertaddigital.com.ar/"
+            },
+            {
+                "id": "chaco-cadena-x5-radio",
+                "name": "Cadena X5 Radio",
+                "image": "https://static-media.streema.com/media/cache/71/f3/71f3187c97562178f460a4afaa9cc61b.png",
+                "city": "Resistencia",
+                "province": "Chaco",
+                "stream": "https://live-ar1.cdnrad.com/hls/cadena-x5/live.m3u8",
+                "categories": [
+                    "tropical"
+                ],
+                "web": "https://cadenax5.com/"
+            },
+            {
+                "id": "chaco-fm-los-angeles-radio-chaco",
+                "name": "Fm Los Angeles Radio Chaco",
+                "image": "https://static-media.streema.com/media/cache/8d/2d/8d2d8942662fc43fdf385dedb93872a0.png",
+                "city": "Juan José Castelli",
+                "province": "Chaco",
+                "stream": "https://streaming1.locucionar.com/proxy/fmlosangeles1011?mp=/stream",
+                "categories": [
+                    "musica"
+                ],
+                "web": "https://www.fmlosangeles.com.ar/"
+            },
+            {
+                "id": "chaco-radio-gualok",
+                "name": "Radio Gualok",
+                "image": "https://static-media.streema.com/media/cache/89/39/89391935f983912c09017be944c42f44.jpg",
+                "city": "Sáenz Peña",
+                "province": "Chaco",
+                "stream": "https://sslstream.online/8160/stream/;",
+                "categories": [
+                    "noticias",
+                    "musica"
+                ],
+                "web": "http://www.diariogualok.com.ar/"
+            },
+            {
+                "id": "chaco-fm-libertad-99-5-machagai",
+                "name": "FM LIBERTAD 99.5 Machagai",
+                "image": "https://static-media.streema.com/media/cache/57/ab/57ab9b07b34088938249c51cd4218214.jpg",
+                "city": "Machagai",
+                "province": "Chaco",
+                "stream": "https://streaming01.shockmedia.com.ar:10554/stream?icy=http/;",
+                "categories": [
+                    "tropical"
+                ],
+                "web": "https://libertadfm995.com.ar/"
+            },
+            {
+                "id": "chaco-radio-sol",
+                "name": "Radio Sol",
+                "image": "https://static-media.streema.com/media/cache/37/a3/37a31b9be7632b21718193792a99103c.png",
+                "city": "Sáenz Peña",
+                "province": "Chaco",
+                "stream": "http://serverssl.deradios.stream:8164/;",
+                "categories": [
+                    "folklore"
+                ],
+                "web": "https://lafabricacontenidos.com.ar/fmsol1075/"
+            },
+            {
+                "id": "chaco-radio-verdad-fm",
+                "name": "Radio Verdad FM",
+                "image": "https://static-media.streema.com/media/cache/2e/6a/2e6a5d92042e77df1df91bfce655ae21.jpg",
+                "city": "Miraflores",
+                "province": "Chaco",
+                "stream": "http://stm2.livecastradio.com:7352/;",
+                "categories": [
+                    "noticias"
+                ],
+                "web": "https://radioverdadfm.com.ar/"
+            },
+            {
+                "id": "chaco-cadena-total",
+                "name": "Cadena Total",
+                "image": "https://static-media.streema.com/media/cache/ec/7e/ec7e2ae235b3f5c071f8146fefb04947.jpg",
+                "city": "General Pinedo",
+                "province": "Chaco",
+                "stream": "http://streaming.radiosenlinea.com.ar:9124/stream/;",
+                "categories": [
+                    "noticias",
+                    "deportes"
+                ],
+                "web": "https://cadenatotal.com.ar/"
+            },
+            {
+                "id": "chaco-radio-atractiva-105-5",
+                "name": "Radio Atractiva 105.5",
+                "image": "https://static-media.streema.com/media/cache/a4/12/a412f91f7270fb66ef1e2a615a3b8d5d.jpg",
+                "city": "Presidencia de la Plaza",
+                "province": "Chaco",
+                "stream": "http://srv1.streamingradio.ar:8130/;",
+                "categories": [
+                    "otros"
+                ],
+                "web": "http://atractiva.fmmiradio.com/"
+            },
+            {
+                "id": "chaco-102-7-portico-bermejito",
+                "name": "102.7 Portico Bermejito",
+                "image": "https://static-media.streema.com/media/cache/79/86/7986a04721bdf2c1c4dd05072b1ae7c5.png",
+                "city": "Villa Río Bermejito",
+                "province": "Chaco",
+                "stream": "http://srv7.streamingradio.ar:8394/stream/;",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://porticoimpenetrable.com.ar/"
+            }
+        ]
     }
 ]

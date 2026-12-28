@@ -1233,5 +1233,192 @@
                 ]
             }
         ]
+    },
+    {
+        "zone": "Otras_2",
+        "items": [
+            {
+                "id": "neuquen-del-viento-fm",
+                "name": "Del Viento FM",
+                "image": "https://static-media.streema.com/media/cache/cd/1f/cd1ff3eb69540ea088ac63de87d54e6b.jpg",
+                "city": "Cutral Có",
+                "province": "Neuquén",
+                "stream": "https://01.solumedia.com.ar:7393/stream?icy=http/;",
+                "categories": [
+                    "comunidad",
+                    "noticias"
+                ],
+                "web": "https://www.facebook.com/p/Del-viento-1065-Una-radio-con-buen-aire-100064111028975/"
+            },
+            {
+                "id": "neuquen-radio-municipal-de-alumine",
+                "name": "Radio Municipal de Aluminé",
+                "image": "https://static-media.streema.com/media/cache/1f/b6/1fb6a691dfbf4e3499b21f9e9e81d976.jpg",
+                "city": "Aluminé",
+                "province": "Neuquén",
+                "stream": "https://streaming3.locucionar.com/proxy/municipalfm887?mp=/stream",
+                "categories": [
+                    "noticias"
+                ],
+                "web": "https://www.facebook.com/radiomunicipal.alumine/"
+            },
+            {
+                "id": "neuquen-angostura-estereo",
+                "name": "Angostura Estéreo",
+                "image": "https://static-media.streema.com/media/cache/ef/60/ef60481ba2b8c3013fce4e33ece2945f.jpg",
+                "city": "Villa La Angostura",
+                "province": "Neuquén",
+                "stream": "https://streamingmediaradio.live/8036/stream/;",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://angosturaestereo892.com/"
+            },
+            {
+                "id": "neuquen-radio-arenas",
+                "name": "Radio Arenas",
+                "image": "https://static-media.streema.com/media/cache/ae/e0/aee0fd40692f204902eed3ced22b4ac4.jpg",
+                "city": "Neuquén",
+                "province": "Neuquén",
+                "stream": "https://streaming3.locucionar.com/proxy/radioarenas?mp=/stream",
+                "categories": [
+                    "musica"
+                ],
+                "web": "http://www.radioarenas.com.ar/"
+            },
+            {
+                "id": "neuquen-los-40-neuquen",
+                "name": "Los 40 Neuquén",
+                "image": "https://static-media.streema.com/media/cache/64/54/64541bba9c84d7a06e694f3088d75979.jpg",
+                "city": "Neuquén",
+                "province": "Neuquén",
+                "stream": "https://edge03.radiohdvivo.com/los40",
+                "categories": [
+                    "musica"
+                ],
+                "web": "http://los40.com.ar/"
+            },
+            {
+                "id": "neuquen-radio-la-87-9-plottier",
+                "name": "Radio La 87.9 Plottier",
+                "image": "https://static-media.streema.com/media/cache/54/c8/54c8e9875869ac2724d616e1081591fc.jpg",
+                "city": "Plottier",
+                "province": "Neuquén",
+                "stream": "https://sonic.host-live.com:10762/;",
+                "categories": [
+                    "musica",
+                    "tropical"
+                ],
+                "web": "https://www.plottier.gob.ar/radio/"
+            },
+            {
+                "id": "neuquen-lu5-am600",
+                "name": "LU5 AM600",
+                "image": "https://static-media.streema.com/media/cache/bf/a8/bfa80a95f55e7b101f1330bd735ff276.png",
+                "city": "Neuquén",
+                "province": "Neuquén",
+                "stream": "http://live.lu5am.com:8000/LU5",
+                "categories": [
+                    "musica"
+                ],
+                "web": "https://www.lu5am.com/"
+            },
+            {
+                "id": "neuquen-radio-departamento-minas",
+                "name": "Radio Departamento Minas",
+                "image": "https://static-media.streema.com/media/cache/ea/0b/ea0b17239b8e4af7087d90546c2066af.jpg",
+                "city": "Andacollo",
+                "province": "Neuquén",
+                "stream": "http://server6.hostradios.com:8094/stream/;",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://nqnorte.com.ar/"
+            },
+            {
+                "id": "neuquen-fm-chos-malal-102-1",
+                "name": "FM Chos Malal 102.1",
+                "image": "https://static-media.streema.com/media/cache/d3/3f/d33f3dd508f76568fba6af86b63f20a1.jpg",
+                "city": "Chos Malal",
+                "province": "Neuquén",
+                "stream": "http://server6.hostradios.com:8384/stream",
+                "categories": [
+                    "noticias"
+                ],
+                "web": "https://linktr.ee/RADIOCHOSMALAL102.1"
+            },
+            {
+                "id": "neuquen-fm-punta",
+                "name": "FM Punta",
+                "image": "https://static-media.streema.com/media/cache/36/5f/365fd317284be901abd2ca294bf84a7a.png",
+                "city": "Neuquén",
+                "province": "Neuquén",
+                "stream": "http://server3.livecastradio.com:9020/;",
+                "categories": [
+                    "noticias"
+                ],
+                "web": "https://noticiasenpunta.com/"
+            },
+            {
+                "id": "neuquen-fm-municipal-anelo",
+                "name": "FM Municipal Anelo",
+                "image": "https://static-media.streema.com/media/cache/57/26/57262ae99ed9b9c2403985e3c9429ec3.jpg",
+                "city": "Añelo",
+                "province": "Neuquén",
+                "stream": "http://01.solumedia.com.ar:8802/stream",
+                "categories": [
+                    "noticias"
+                ],
+                "web": "https://radioenvivo.com.ar/municipal/"
+            },
+            {
+                "id": "neuquen-fm-municipal-93-9",
+                "name": "FM Municipal 93.9",
+                "image": "https://static-media.streema.com/media/cache/f7/bf/f7bf0d873b80d2a8d9888e0c8d8ccfa1.jpg",
+                "city": "Senillosa",
+                "province": "Neuquén",
+                "stream": "http://radiohost.com.ar:8014/stream/;",
+                "categories": [
+                    "comunidad"
+                ],
+                "web": "https://municipal939.com/"
+            },
+            {
+                "id": "neuquen-radio-r7-97-7-fm",
+                "name": "RADIO R7 97.7 FM",
+                "image": "https://static-media.streema.com/media/cache/62/5d/625dec48ec6265e75e4d88814e171664.png",
+                "city": "Neuquén",
+                "province": "Neuquén",
+                "stream": "http://stream.arcast.net:1935/radio7neuquen/ngrp:radio7neuquen_all/playlist.m3u8",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://www.radio7neuquen.com.ar/"
+            },
+            {
+                "id": "neuquen-nova-98-9-sma",
+                "name": "Nova 98.9 SMA",
+                "image": "https://static-media.streema.com/media/cache/80/32/8032cba017e0f103de8846743bda7084.jpg",
+                "city": "San Martin de los Andes",
+                "province": "Neuquén",
+                "stream": "http://01.solumedia.com.ar:8208/stream",
+                "categories": [
+                    "musica"
+                ],
+                "web": "http://novacontenidos.com/"
+            },
+            {
+                "id": "neuquen-radio-sayhueque",
+                "name": "Radio Sayhueque",
+                "image": "https://static-media.streema.com/media/cache/ac/5c/ac5c222e9ed7f1e617d2ffcb37198b28.jpg",
+                "city": "Centenario",
+                "province": "Neuquén",
+                "stream": "http://server.laradio.online:9300/stream",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://servicioinformativosayhueque.blogspot.com/"
+            }
+        ]
     }
 ]

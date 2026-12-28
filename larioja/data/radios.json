@@ -561,5 +561,36 @@
                 ]
             }
         ]
+    },
+    {
+        "zone": "Otras_2",
+        "items": [
+            {
+                "id": "larioja-radio-folclor",
+                "name": "Radio Folclor",
+                "image": "https://static-media.streema.com/media/cache/de/1e/de1ea4e2a9894eea51d331d2a6e891ed.png",
+                "city": "Milagro",
+                "province": "La Rioja",
+                "stream": "https://media.nexxisgroup.com.ar:9081/stream",
+                "categories": [
+                    "folklore",
+                    "musica",
+                    "tropical"
+                ],
+                "web": "https://radiofolclor.com.ar/"
+            },
+            {
+                "id": "larioja-radio-san-blas-997",
+                "name": "Radio San Blas 997",
+                "image": "https://static-media.streema.com/media/cache/c7/f4/c7f48b8dba4f6388f301c3090b1943b1.png",
+                "city": "La Rioja",
+                "province": "La Rioja",
+                "stream": "http://streaming1.locucionar.com:13713/stream/;",
+                "categories": [
+                    "otros"
+                ],
+                "web": "http://www.radiosanblas997.com.ar/"
+            }
+        ]
     }
 ]

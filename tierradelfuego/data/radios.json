@@ -422,5 +422,35 @@
                 ]
             }
         ]
+    },
+    {
+        "zone": "Otras_2",
+        "items": [
+            {
+                "id": "tierradelfuego-radio-argentina-ushuaia",
+                "name": "Radio Argentina Ushuaia",
+                "image": "https://static-media.streema.com/media/cache/60/73/607330841d9561045060dd1fcc5d84fe.png",
+                "city": "Ushuaia",
+                "province": "Tierra del Fuego",
+                "stream": "http://stream.radioinfo.ar:6334/stream/;",
+                "categories": [
+                    "folklore",
+                    "noticias"
+                ],
+                "web": "https://www.radioargentinaushuaia.com/"
+            },
+            {
+                "id": "tierradelfuego-radio-el-condor-ushuaia",
+                "name": "Radio El Cóndor Ushuaia",
+                "image": "https://static-media.streema.com/media/cache/52/ce/52ce2ebe493fab1c0d9ab2286d5a989e.png",
+                "city": "Ushuaia",
+                "province": "Tierra del Fuego",
+                "stream": "http://radio16.servidorderadio.net:8508/stream/;",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://suena.live/elcondorushuaia963"
+            }
+        ]
     }
 ]

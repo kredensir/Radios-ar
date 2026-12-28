@@ -1270,5 +1270,182 @@
                 ]
             }
         ]
+    },
+    {
+        "zone": "Otras_2",
+        "items": [
+            {
+                "id": "salta-radio-folcklorica-salta",
+                "name": "Radio Folcklorica Salta",
+                "image": "https://static-media.streema.com/media/cache/1d/b2/1db2bc9b580c9381db7cfcc2898aa4f0.jpg",
+                "city": "Salta",
+                "province": "Salta",
+                "stream": "https://stream.radioinfo.ar/p/8050/stream/?type=http&nocache=1;",
+                "categories": [
+                    "folklore"
+                ],
+                "web": "https://folcklorica.radioinfo.ar/"
+            },
+            {
+                "id": "salta-radio-salta-tropical",
+                "name": "Radio Salta Tropical",
+                "image": "https://static-media.streema.com/media/cache/10/4c/104c06eb1754f2f213f69bb43243d14c.jpg",
+                "city": "Salta",
+                "province": "Salta",
+                "stream": "https://stream.zeno.fm/vdcegs6c9zquv",
+                "categories": [
+                    "musica"
+                ],
+                "web": "http://www.saltatropical.com.ar/"
+            },
+            {
+                "id": "salta-radio-libertad-pichanal",
+                "name": "Radio Libertad Pichanal",
+                "image": "https://static-media.streema.com/media/cache/d7/e0/d7e0a40c50f644e262635281e20fa6b1.jpg",
+                "city": "Pichanal",
+                "province": "Salta",
+                "stream": "https://streaming01.shockmedia.com.ar:10447/stream/;",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://www.radiolibertad961.esenvivo.com.ar/"
+            },
+            {
+                "id": "salta-radio-san-jose-de-cachi",
+                "name": "Radio San Jose de Cachi",
+                "image": "https://static-media.streema.com/media/cache/a9/80/a98087aeb52504e09d47b90fc57b488a.jpg",
+                "city": "Cachi",
+                "province": "Salta",
+                "stream": "https://az03.streaminghd.net.ar:8018/live",
+                "categories": [
+                    "folklore"
+                ],
+                "web": "https://fmsanjosedecachi.blogspot.com/"
+            },
+            {
+                "id": "salta-fm-dimension-105-3",
+                "name": "FM Dimensión 105.3",
+                "image": "https://static-media.streema.com/media/cache/44/21/442189bfa90f27506e8552cd34952e44.jpg",
+                "city": "Hipólito Yrigoyen",
+                "province": "Salta",
+                "stream": "https://streaming2.locucionar.com/proxy/dimension?mp=/stream",
+                "categories": [
+                    "noticias"
+                ],
+                "web": "https://www.dimensionfmyrigoyen.com.ar/"
+            },
+            {
+                "id": "salta-radio-viva-pichanal",
+                "name": "Radio Viva Pichanal",
+                "image": "https://static-media.streema.com/media/cache/35/4e/354eed28033b8757d5fc2ffa6190dcee.jpg",
+                "city": "Pichanal",
+                "province": "Salta",
+                "stream": "https://server6.hostradios.com:7108/stream",
+                "categories": [
+                    "tropical"
+                ],
+                "web": "https://www.facebook.com/p/Radio-Viva-989-Mhz-100057214548956/"
+            },
+            {
+                "id": "salta-fm-san-lorenzo",
+                "name": "Fm San Lorenzo",
+                "image": "https://static-media.streema.com/media/cache/97/6e/976e73bfd10fbf4e78f627d1ebf10380.png",
+                "city": "Villa San Lorenzo",
+                "province": "Salta",
+                "stream": "https://stream.zeno.fm/fvfum6bcpcquv",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://www.fmsanlorenzo945.com.ar/"
+            },
+            {
+                "id": "salta-fm-cafayate-la-nueva-94-1",
+                "name": "Fm Cafayate La Nueva 94.1",
+                "image": "https://static-media.streema.com/media/cache/18/4e/184e4949261b47c39346ee1d181e0a9e.jpg",
+                "city": "Cafayate",
+                "province": "Salta",
+                "stream": "http://emisora.radiosplay.com.ar:8432/stream/;",
+                "categories": [
+                    "musica",
+                    "tropical"
+                ],
+                "web": "https://fmcafayate941lanueva.com.ar/"
+            },
+            {
+                "id": "salta-fm-latina-92-5",
+                "name": "FM Latina 92.5",
+                "image": "https://static-media.streema.com/media/cache/42/d3/42d3903ac7cfc18e1c45e93aae112ebd.jpg",
+                "city": "Salta",
+                "province": "Salta",
+                "stream": "http://streaming.radiosenlinea.com.ar:9640/stream/;",
+                "categories": [
+                    "musica"
+                ],
+                "web": "http://www.fmlatina925.com.ar/"
+            },
+            {
+                "id": "salta-radio-metro-noticias",
+                "name": "Radio Metro Noticias",
+                "image": "https://static-media.streema.com/media/cache/bf/be/bfbe6701e98bf5455aa553ed9651de70.jpg",
+                "city": "Orán",
+                "province": "Salta",
+                "stream": "http://srv1.streamingradio.ar:8368/stream",
+                "categories": [
+                    "noticias",
+                    "deportes"
+                ],
+                "web": "https://metronoticias.com.ar/"
+            },
+            {
+                "id": "salta-radio-autentica",
+                "name": "Radio Auténtica",
+                "image": "https://static-media.streema.com/media/cache/25/39/2539878cebddaee6f5655316ad918344.png",
+                "city": "Las Lajitas",
+                "province": "Salta",
+                "stream": "http://s2.netradiofm.com:5596/stream/;",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://fmautentica.turadioinfo.com/"
+            },
+            {
+                "id": "salta-radio-cadena-noa",
+                "name": "Radio Cadena NOA",
+                "image": "https://static-media.streema.com/media/cache/87/e4/87e465e581df7a48809a3c6ecd629be7.jpg",
+                "city": "Orán",
+                "province": "Salta",
+                "stream": "http://78.129.252.13:29033/stream",
+                "categories": [
+                    "comunidad",
+                    "noticias",
+                    "deportes"
+                ],
+                "web": "http://www.radiocadenanoa.com.ar/"
+            },
+            {
+                "id": "salta-fm-digital-93-7",
+                "name": "FM Digital 93.7",
+                "image": "https://static-media.streema.com/media/cache/95/66/9566a47f3e398099ab7e664ba40f6e07.jpg",
+                "city": "Joaquin V. Gonzalez",
+                "province": "Salta",
+                "stream": "http://s2.netradiofm.com:5336/stream/;",
+                "categories": [
+                    "musica"
+                ],
+                "web": "http://www.fmdigital937.com.ar/"
+            },
+            {
+                "id": "salta-radio-atlantida",
+                "name": "Radio Atlantida",
+                "image": "https://static-media.streema.com/media/cache/0d/f5/0df57772ef008cf6210e9347eb47228e.png",
+                "city": "Rivadavia",
+                "province": "Salta",
+                "stream": "http://01.solumedia.com.ar:7762/stream/;",
+                "categories": [
+                    "noticias"
+                ],
+                "web": "https://www.facebook.com/p/Atlantida-FM-935-salta-100063726198654/"
+            }
+        ]
     }
 ]

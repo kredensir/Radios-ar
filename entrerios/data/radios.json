@@ -1578,5 +1578,204 @@
                 "web": "http://www.chajarialdia.com.ar/"
             }
         ]
+    },
+    {
+        "zone": "Otras_2",
+        "items": [
+            {
+                "id": "entrerios-fm-centro-basavilbaso",
+                "name": "FM Centro Basavilbaso",
+                "image": "https://static-media.streema.com/media/cache/18/f5/18f53d110f91eac5f657121a1e577c98.png",
+                "city": "Basavilbaso",
+                "province": "Entre Ríos",
+                "stream": "https://streamconex.com:8030/stream/;",
+                "categories": [
+                    "noticias"
+                ],
+                "web": "https://periodismobasavilbaso.com/"
+            },
+            {
+                "id": "entrerios-fm-concepto",
+                "name": "FM Concepto",
+                "image": "https://static-media.streema.com/media/cache/29/ea/29eabd92f8f9ae436eeb60d8f6c5fa41.jpg",
+                "city": "Gualeguaychu",
+                "province": "Entre Ríos",
+                "stream": "https://radio.fmconcepto.com.ar/;",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://www.fmconcepto.com.ar/"
+            },
+            {
+                "id": "entrerios-radio-impacto-colon-90-1-fm",
+                "name": "Radio Impacto Colón 90.1 FM",
+                "image": "https://static-media.streema.com/media/cache/05/88/05883952f75638a9113a313e812a96d6.jpg",
+                "city": "Colon",
+                "province": "Entre Ríos",
+                "stream": "https://streaming3.locucionar.com/proxy/fmimpacto919?mp=/stream/;",
+                "categories": [
+                    "folklore",
+                    "musica"
+                ],
+                "web": "http://www.radioimpactocolon.com.ar/"
+            },
+            {
+                "id": "entrerios-el-delivery-tropical",
+                "name": "El Delivery Tropical",
+                "image": "https://static-media.streema.com/media/cache/a9/23/a9233b6f6211b073cc9f63cb118652d9.jpg",
+                "city": "Diamante",
+                "province": "Entre Ríos",
+                "stream": "https://stream.zeno.fm/vsqdnqvcgwzuv",
+                "categories": [
+                    "musica"
+                ],
+                "web": "https://eldeliverytropical.com.ar/"
+            },
+            {
+                "id": "entrerios-radio-genesis-102-5",
+                "name": "Radio Genesis 102.5",
+                "image": "https://static-media.streema.com/media/cache/0c/1b/0c1b6597242b20a446ffdf5436806a78.jpg",
+                "city": "Caseros",
+                "province": "Entre Ríos",
+                "stream": "https://streaming01.shockmedia.com.ar/8092/stream/;",
+                "categories": [
+                    "musica"
+                ],
+                "web": "http://genesishd.net/"
+            },
+            {
+                "id": "entrerios-radio-municipal-de-la-paz",
+                "name": "Radio Municipal de La Paz",
+                "image": "https://static-media.streema.com/media/cache/87/07/87073eb011f7713c841f931a8f6e845a.jpg",
+                "city": "La Paz",
+                "province": "Entre Ríos",
+                "stream": "https://streaming01.radiosenlinea.com.ar:10384/stream/;",
+                "categories": [
+                    "noticias"
+                ],
+                "web": "https://www.municipal1065.onlineradio.com.ar/"
+            },
+            {
+                "id": "entrerios-fm-universidad-105-7",
+                "name": "FM Universidad 105.7",
+                "image": "https://static-media.streema.com/media/cache/17/71/177154edcdd89909eede5ff73665c4bf.jpg",
+                "city": "Paraná",
+                "province": "Entre Ríos",
+                "stream": "https://sc.host-live.com:8206/stream",
+                "categories": [
+                    "noticias"
+                ],
+                "web": "http://fmuniversidad.com/web/"
+            },
+            {
+                "id": "entrerios-radio-lt-14-general-urquiza",
+                "name": "Radio LT 14 General Urquiza",
+                "image": "https://static-media.streema.com/media/cache/54/ce/54cea9bb4bcd8e55e755b8f8481c5e0e.png",
+                "city": "Paraná",
+                "province": "Entre Ríos",
+                "stream": "http://ea.mp3.icecast.magma.edge-access.net:7200/sc_rad44",
+                "categories": [
+                    "musica"
+                ],
+                "web": "http://www.radionacional.com.ar/"
+            },
+            {
+                "id": "entrerios-radio-cielo-chajari",
+                "name": "Radio Cielo Chajarí",
+                "image": "https://static-media.streema.com/media/cache/e0/db/e0dba7b5a399947d58e1987fad3bcf68.jpg",
+                "city": "Chajari",
+                "province": "Entre Ríos",
+                "stream": "http://66.128.32.105:8006/;",
+                "categories": [
+                    "otros"
+                ],
+                "web": "http://www.fmcielochajari.com.ar/"
+            },
+            {
+                "id": "entrerios-radio-palmares",
+                "name": "Radio Palmares",
+                "image": "https://static-media.streema.com/media/cache/27/b7/27b77e429c1b09408e6e8ba361622de4.png",
+                "city": "Colon",
+                "province": "Entre Ríos",
+                "stream": "http://server.laradio.online:8677/stream/;",
+                "categories": [
+                    "folklore",
+                    "noticias"
+                ],
+                "web": "https://www.facebook.com/lt26nuevomundo"
+            },
+            {
+                "id": "entrerios-riel-fm",
+                "name": "Riel FM",
+                "image": "https://static-media.streema.com/media/cache/e3/14/e314b8c5466aead6b7014fe7afa13db3.jpg",
+                "city": "Basavilbaso",
+                "province": "Entre Ríos",
+                "stream": "http://streamconex.com:8122/stream",
+                "categories": [
+                    "folklore"
+                ],
+                "web": "http://www.rielfm.com.ar/vivo"
+            },
+            {
+                "id": "entrerios-disco-fm",
+                "name": "Disco FM",
+                "image": "https://static-media.streema.com/media/cache/d5/5f/d55fe29dc84320612c7af0cccbea7281.jpg",
+                "city": "San José",
+                "province": "Entre Ríos",
+                "stream": "http://radios.streamingdha.com.ar:9960/stream/;",
+                "categories": [
+                    "musica"
+                ],
+                "web": "http://www.discofm.com.ar/"
+            },
+            {
+                "id": "entrerios-fm-sol-107-9",
+                "name": "FM SOL 107.9",
+                "image": "https://static-media.streema.com/media/cache/43/15/431564d4ebbf74263787c71093dee36b.png",
+                "city": "Crespo",
+                "province": "Entre Ríos",
+                "stream": "http://01.solumedia.com.ar:8148/stream",
+                "categories": [
+                    "folklore"
+                ],
+                "web": "http://www.sol1079.com.ar/"
+            },
+            {
+                "id": "entrerios-radio-factory-fm",
+                "name": "Radio Factory FM",
+                "image": "https://static-media.streema.com/media/cache/c2/56/c256102e223ad8a8a13ebe97a96ab37b.jpg",
+                "city": "Urdinarrain",
+                "province": "Entre Ríos",
+                "stream": "http://mediapanel.siglocero.net:8030/stream",
+                "categories": [
+                    "noticias"
+                ],
+                "web": "https://www.radiourdi.com.ar/"
+            },
+            {
+                "id": "entrerios-universo-fm",
+                "name": "Universo FM",
+                "image": "https://static-media.streema.com/media/cache/7a/63/7a63bcd87fad583bb8d414836b85f8b7.jpg",
+                "city": "Crespo",
+                "province": "Entre Ríos",
+                "stream": "http://servidor1.hostradios.com:18070/stream",
+                "categories": [
+                    "musica"
+                ],
+                "web": "https://www.desdecrespo.com.ar/"
+            },
+            {
+                "id": "entrerios-89-9-del-sol-fm",
+                "name": "89.9 Del Sol FM",
+                "image": "https://static-media.streema.com/media/cache/b5/e2/b5e263b7783b015e5d0c35e835db6226.jpg",
+                "city": "Viale",
+                "province": "Entre Ríos",
+                "stream": "http://streaming2.locucionar.com:8824/stream",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://delsolviale.com.ar/"
+            }
+        ]
     }
 ]

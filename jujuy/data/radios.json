@@ -2398,5 +2398,119 @@
                 ]
             }
         ]
+    },
+    {
+        "zone": "Otras_2",
+        "items": [
+            {
+                "id": "jujuy-radio-popular-jujuy",
+                "name": "Radio Popular Jujuy",
+                "image": "https://static-media.streema.com/media/cache/58/df/58df0321a9fe3618f7068c6cc63988b8.jpg",
+                "city": "San Salvador de Jujuy",
+                "province": "Jujuy",
+                "stream": "https://video.primis.tech/uploads/cn1/video/users/hls/29874/video_5ffd67c61a4a3816983584/vid667e3fa2e76e4373348639.mp4/chunklist_480.m3u8",
+                "categories": [
+                    "musica"
+                ],
+                "web": "https://radiopopularjujuy.com.ar/"
+            },
+            {
+                "id": "jujuy-radio-city-fm",
+                "name": "Radio City FM",
+                "image": "https://static-media.streema.com/media/cache/47/f1/47f10b728c79e34eb9de57d145cd2ae5.jpg",
+                "city": "San Salvador de Jujuy",
+                "province": "Jujuy",
+                "stream": "https://5cd577a3dd8ec.streamlock.net/radiocity/live_1/playlist.m3u8",
+                "categories": [
+                    "musica"
+                ],
+                "web": "http://www.radiocityfm.com/"
+            },
+            {
+                "id": "jujuy-radio-recuerdos-jujuy",
+                "name": "Radio Recuerdos Jujuy",
+                "image": "https://static-media.streema.com/media/cache/9d/ac/9daccea00a4a3c13e7ac0e19647fc46c.jpg",
+                "city": "San Salvador de Jujuy",
+                "province": "Jujuy",
+                "stream": "https://streaming7.locucionar.com:26112/stream",
+                "categories": [
+                    "musica"
+                ],
+                "web": "http://www.radiorecuerdosjujuy.com/"
+            },
+            {
+                "id": "jujuy-fm-azul-95-5tilcara",
+                "name": "Fm Azul 95.5Tilcara",
+                "image": "https://static-media.streema.com/media/cache/38/20/38205d6f387a352b6877475b11e02220.jpg",
+                "city": "Tilcara",
+                "province": "Jujuy",
+                "stream": "https://sslstream.online/8264/;",
+                "categories": [
+                    "tropical"
+                ],
+                "web": "https://radioazultilcara.com.ar/"
+            },
+            {
+                "id": "jujuy-matias-fm",
+                "name": "Matias.FM",
+                "image": "https://static-media.streema.com/media/cache/46/23/4623cf8e02c5334de27f4dafcefae7bf.jpg",
+                "city": "San Pedro",
+                "province": "Jujuy",
+                "stream": "https://streaming.rf.com.ar/listen/matiasfmonline/radio.mp3",
+                "categories": [
+                    "musica"
+                ],
+                "web": "https://matiasfmonline.rfstreaming.com/"
+            },
+            {
+                "id": "jujuy-radio-hacha-y-tiza",
+                "name": "Radio Hacha y Tiza",
+                "image": "https://static-media.streema.com/media/cache/63/5b/635bf303fe0e2f822e2b71c54cf52125.jpg",
+                "city": "San Pedro",
+                "province": "Jujuy",
+                "stream": "https://radio.r24.com.ar:8000/rht",
+                "categories": [
+                    "noticias"
+                ],
+                "web": "https://www.facebook.com/RadioHachayTiza"
+            },
+            {
+                "id": "jujuy-radio-nacional-argentina",
+                "name": "Radio Nacional Argentina",
+                "image": "https://static-media.streema.com/media/cache/9f/05/9f05f7cba4e0a43562e8c217d2f7f8e9.png",
+                "city": "La Quiaca",
+                "province": "Jujuy",
+                "stream": "http://sa.mp3.icecast.magma.edge-access.net:7200/sc_rad16",
+                "categories": [
+                    "noticias"
+                ],
+                "web": "http://www.radionacional.com.ar/"
+            },
+            {
+                "id": "jujuy-radio-el-camino-jujuy",
+                "name": "Radio El Camino Jujuy",
+                "image": "https://static-media.streema.com/media/cache/ea/b2/eab2339cb24e4b8ba11af8156074fc67.jpg",
+                "city": "San Salvador de Jujuy",
+                "province": "Jujuy",
+                "stream": "http://www.genexservicios.com:8090/stream/;",
+                "categories": [
+                    "religion"
+                ],
+                "web": "http://www.radioelcamino.com.ar/"
+            },
+            {
+                "id": "jujuy-urbana-perico",
+                "name": "Urbana Perico",
+                "image": "https://static-media.streema.com/media/cache/de/31/de31b0f5909a64d54201bacb03550460.png",
+                "city": "Perico",
+                "province": "Jujuy",
+                "stream": "http://radios.solumedia.com:6038/stream/;",
+                "categories": [
+                    "comunidad",
+                    "noticias"
+                ],
+                "web": "https://www.fmurbanaperico.com.ar/"
+            }
+        ]
     }
 ]

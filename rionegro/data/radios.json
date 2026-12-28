@@ -1240,5 +1240,132 @@
                 ]
             }
         ]
+    },
+    {
+        "zone": "Otras_2",
+        "items": [
+            {
+                "id": "rionegro-radio-lu19",
+                "name": "Radio LU19",
+                "image": "https://static-media.streema.com/media/cache/a3/72/a372b56c8d475f5d78c74b270fdc7dea.png",
+                "city": "Cipolletti",
+                "province": "Río Negro",
+                "stream": "https://sonic.host-live.com:8064/stream",
+                "categories": [
+                    "noticias"
+                ],
+                "web": "http://lu19.com.ar/"
+            },
+            {
+                "id": "rionegro-la-radio-de-la-cordillera-105-5fm",
+                "name": "La Radio De La Cordillera 105.5FM",
+                "image": "https://static-media.streema.com/media/cache/e0/db/e0dba1c0fc479755b7728b3eb984ba47.jpg",
+                "city": "El Bolsón",
+                "province": "Río Negro",
+                "stream": "https://streaming5.locucionar.com/proxy/delacordillera?mp=/stream",
+                "categories": [
+                    "noticias"
+                ],
+                "web": "https://www.facebook.com/p/La-Radio-De-La-Cordillera-1055FM-61557515649831/"
+            },
+            {
+                "id": "rionegro-prn-103-5",
+                "name": "PRN 103.5",
+                "image": "https://static-media.streema.com/media/cache/ba/87/ba8790139e321eab7cd7764e3234b09d.jpg",
+                "city": "San Carlos de Bariloche",
+                "province": "Río Negro",
+                "stream": "https://srv591.grupomultimedios.com.ar:9902/listen/radio_zeta/radio.mp3",
+                "categories": [
+                    "musica"
+                ],
+                "web": "https://www.purorocknacional.com.ar/"
+            },
+            {
+                "id": "rionegro-88-7-frecuencia-urbana",
+                "name": "88.7 Frecuencia Urbana",
+                "image": "https://static-media.streema.com/media/cache/2e/9d/2e9d0aa1834abc82348e42b2bc3db188.png",
+                "city": "General Roca",
+                "province": "Río Negro",
+                "stream": "http://streaming01.shockmedia.com.ar:8266/stream/;",
+                "categories": [
+                    "musica"
+                ],
+                "web": "https://frecuenciaurbana883.com.ar/"
+            },
+            {
+                "id": "rionegro-fm-la-costa-92-5",
+                "name": "FM La Costa 92.5",
+                "image": "https://static-media.streema.com/media/cache/fb/f4/fbf4c173742bda54af271595d84d2580.jpg",
+                "city": "Choele Choel",
+                "province": "Río Negro",
+                "stream": "http://server3.veemesoft.com.ar:26587/stream/;",
+                "categories": [
+                    "folklore",
+                    "musica"
+                ],
+                "web": "http://www.fmlacosta925.com.ar/"
+            },
+            {
+                "id": "rionegro-cnn-radio-argentina",
+                "name": "CNN Radio Argentina",
+                "image": "https://static-media.streema.com/media/cache/92/6f/926f2b62b0c493f43747b0e597631b50.jpg",
+                "city": "General Roca",
+                "province": "Río Negro",
+                "stream": "http://45.33.18.196:8000/cnn-roca",
+                "categories": [
+                    "noticias"
+                ],
+                "web": "https://cnnespanol.cnn.com/seccion/cnn-radio-argentina/"
+            },
+            {
+                "id": "rionegro-lu-16-radio",
+                "name": "LU 16 Radio",
+                "image": "https://static-media.streema.com/media/cache/89/28/8928fb00f0d48a2a3b046923e0503f1f.png",
+                "city": "Villa Regina",
+                "province": "Río Negro",
+                "stream": "http://server.radiostreaming.com.ar:8632/stream/;",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://lu16.com.ar/"
+            },
+            {
+                "id": "rionegro-la-super-radio-96-3",
+                "name": "La Super Radio 96.3",
+                "image": "https://static-media.streema.com/media/cache/5b/6d/5b6dd436ab781ce9b873bde24686f913.jpg",
+                "city": "General Roca",
+                "province": "Río Negro",
+                "stream": "http://sc.host-live.com:8070/stream",
+                "categories": [
+                    "noticias",
+                    "deportes"
+                ],
+                "web": "http://www.lasuperdigital.com.ar/"
+            },
+            {
+                "id": "rionegro-xradio-bariloche",
+                "name": "Xradio Bariloche",
+                "image": "https://static-media.streema.com/media/cache/04/8f/048f0cf363f002c1e176eaedf9b969ba.jpg",
+                "city": "San Carlos de Bariloche",
+                "province": "Río Negro",
+                "stream": "http://radios.streamingdha.com.ar:8004/stream/;",
+                "categories": [
+                    "musica"
+                ],
+                "web": "http://bariloche.xradio.com.ar/"
+            },
+            {
+                "id": "rionegro-horizonte-bariloche-fm",
+                "name": "Horizonte Bariloche FM",
+                "image": "https://static-media.streema.com/media/cache/ea/aa/eaaa8fc7f9678315a374d934669453a2.jpg",
+                "city": "San Carlos de Bariloche",
+                "province": "Río Negro",
+                "stream": "http://streaming01.radiosenlinea.com.ar:9676/stream/;",
+                "categories": [
+                    "noticias"
+                ],
+                "web": "https://horizontebariloche.com.ar/"
+            }
+        ]
     }
 ]

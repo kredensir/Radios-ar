@@ -923,5 +923,146 @@
                 ]
             }
         ]
+    },
+    {
+        "zone": "Otras_2",
+        "items": [
+            {
+                "id": "chubut-petroleros-jerarquicos-radio",
+                "name": "Petroleros Jerárquicos Radio",
+                "image": "https://static-media.streema.com/media/cache/ca/ba/cabaf727db3053b0e91b0af774d201bf.jpg",
+                "city": "Comodoro Rivadavia",
+                "province": "Chubut",
+                "stream": "https://live-ar1.cdnrad.com/hls/pjradio/live.m3u8",
+                "categories": [
+                    "noticias"
+                ],
+                "web": "https://petrolerosjerarquicosradio.org/"
+            },
+            {
+                "id": "chubut-cadena-total-trelew",
+                "name": "Cadena Total Trelew",
+                "image": "https://static-media.streema.com/media/cache/f3/0a/f30ae6e5d853ae118fc21e7fc0dc7c0b.png",
+                "city": "Trelew",
+                "province": "Chubut",
+                "stream": "https://streamall.alsolnet.com/aireurbano",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ],
+                "web": "https://cadenatotal.com/category/trelew/"
+            },
+            {
+                "id": "chubut-fm-genesis-101-5",
+                "name": "FM Génesis 101.5",
+                "image": "https://static-media.streema.com/media/cache/6e/96/6e963aa1fe55b0dac0cf1ee503b6ed47.jpg",
+                "city": "Sarmiento",
+                "province": "Chubut",
+                "stream": "https://streaming1.locucionar.com/proxy/fmgenesis1015?mp=/stream",
+                "categories": [
+                    "musica"
+                ],
+                "web": "https://www.fmgenesis.com.ar/"
+            },
+            {
+                "id": "chubut-fm-tropical",
+                "name": "FM Tropical",
+                "image": "https://static-media.streema.com/media/cache/88/25/882572a27260b084c560613a9f9d37d8.jpg",
+                "city": "Rawson",
+                "province": "Chubut",
+                "stream": "http://server.laradio.online:25060/live",
+                "categories": [
+                    "musica"
+                ],
+                "web": "https://fmtropicalradio.com/"
+            },
+            {
+                "id": "chubut-radio-carolina",
+                "name": "Radio Carolina",
+                "image": "https://static-media.streema.com/media/cache/f9/97/f9979ad077113da78c92a142405e1547.jpg",
+                "city": "Comodoro Rivadavia",
+                "province": "Chubut",
+                "stream": "http://server3.veemesoft.com.ar:26629/stream/;",
+                "categories": [
+                    "musica"
+                ],
+                "web": "http://www.fmcarolina1029.com.ar/web/"
+            },
+            {
+                "id": "chubut-radio-fm-patagonia-madryn",
+                "name": "Radio FM Patagonia Madryn",
+                "image": "https://static-media.streema.com/media/cache/85/30/8530b956c46c234bc8fcfee43a581b04.jpg",
+                "city": "Puerto Madryn",
+                "province": "Chubut",
+                "stream": "http://stream.servidorm24.net:7004/;",
+                "categories": [
+                    "folklore",
+                    "noticias",
+                    "deportes"
+                ],
+                "web": "http://www.fmpatagoniamadryn.com.ar/"
+            },
+            {
+                "id": "chubut-radio-nacional-argentina",
+                "name": "Radio Nacional Argentina",
+                "image": "https://static-media.streema.com/media/cache/77/72/77724f4657cf58cb0ffa0315e73f5c28.png",
+                "city": "Río Mayo",
+                "province": "Chubut",
+                "stream": "http://sa.mp3.icecast.magma.edge-access.net:7200/sc_rad58",
+                "categories": [
+                    "otros"
+                ],
+                "web": "http://www.radionacional.com.ar/"
+            },
+            {
+                "id": "chubut-fm-del-valle-trevelin",
+                "name": "Fm Del Valle Trevelin",
+                "image": "https://static-media.streema.com/media/cache/9a/21/9a212ed06d261e8aa15695a558bb2ef3.jpg",
+                "city": "Trevelin",
+                "province": "Chubut",
+                "stream": "http://01.solumedia.com.ar:8764/stream",
+                "categories": [
+                    "musica"
+                ],
+                "web": "https://fmdelvalletrevelin.com.ar/"
+            },
+            {
+                "id": "chubut-radio-tiempo",
+                "name": "Radio Tiempo",
+                "image": "https://static-media.streema.com/media/cache/2a/0b/2a0b7f08ebe96104e7dc4f18c68d1fd9.jpg",
+                "city": "Trelew",
+                "province": "Chubut",
+                "stream": "http://sc.host-live.com:8156/stream",
+                "categories": [
+                    "noticias",
+                    "deportes"
+                ],
+                "web": "https://www.diariojornada.com.ar/"
+            },
+            {
+                "id": "chubut-radiod-101-3",
+                "name": "RadioD 101.3",
+                "image": "https://static-media.streema.com/media/cache/17/e7/17e79024d3fa01e6f349314fb11e0275.png",
+                "city": "Comodoro Rivadavia",
+                "province": "Chubut",
+                "stream": "http://server.laradio.online:9003/live",
+                "categories": [
+                    "musica"
+                ],
+                "web": "https://www.radiod1013.com.ar/"
+            },
+            {
+                "id": "chubut-estacion-711",
+                "name": "Estación 711",
+                "image": "https://static-media.streema.com/media/cache/a2/bd/a2bd70db2a8309632a58060432bd8d98.jpg",
+                "city": "Comodoro Rivadavia",
+                "province": "Chubut",
+                "stream": "http://server.laradio.online:25330/live",
+                "categories": [
+                    "musica"
+                ],
+                "web": "https://estacion711.com/"
+            }
+        ]
     }
 ]

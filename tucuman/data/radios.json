@@ -749,5 +749,168 @@
                 ]
             }
         ]
+    },
+    {
+        "zone": "Otras_2",
+        "items": [
+            {
+                "id": "tucuman-aspen-93-1-fm",
+                "name": "Aspen 93.1 FM",
+                "image": "https://static-media.streema.com/media/cache/a2/73/a273502763d42f1e696a73fd269cd013.jpg",
+                "city": "Tucumán",
+                "province": "Tucumán",
+                "stream": "https://frontend.radiohdvivo.com/931tucuman/live",
+                "categories": [
+                    "musica"
+                ],
+                "web": "https://fmaspentucuman.com.ar/"
+            },
+            {
+                "id": "tucuman-radio-nuevo-tiempo",
+                "name": "Radio Nuevo Tiempo",
+                "image": "https://static-media.streema.com/media/cache/fc/be/fcbe3363902c07a9cf634553e8d5de4f.png",
+                "city": "San Miguel de Tucuman",
+                "province": "Tucumán",
+                "stream": "https://streamradio.novotempo.com/CDN-RADIO-ES/smil:radionuevotiempo.smil/playlist.m3u8",
+                "categories": [
+                    "noticias"
+                ],
+                "web": "https://www.nuevotiempo.org/argentina/"
+            },
+            {
+                "id": "tucuman-99-7-fm-power",
+                "name": "99.7 FM POWER",
+                "image": "https://static-media.streema.com/media/cache/13/ec/13ec61f7d3e67a762db38bac88402b47.jpg",
+                "city": "San Miguel de Tucuman",
+                "province": "Tucumán",
+                "stream": "https://streaming01.shockmedia.com.ar:10348/stream/;",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://fmpower.com.ar/"
+            },
+            {
+                "id": "tucuman-fm-latina",
+                "name": "FM Latina",
+                "image": "https://static-media.streema.com/media/cache/58/f2/58f24a2af2b81331acf3604da0a16ef1.jpg",
+                "city": "Concepcion",
+                "province": "Tucumán",
+                "stream": "https://streaming.escuchanosonline.com:7317/stream/;",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://latina967.com.ar/"
+            },
+            {
+                "id": "tucuman-tafiyork-radio-online-cumbia",
+                "name": "Tafiyork Radio online - Cumbia",
+                "image": "https://static-media.streema.com/media/cache/4f/e4/4fe44b22dab261bb7aec619dfa244023.png",
+                "city": "Tafí Viejo",
+                "province": "Tucumán",
+                "stream": "https://tafiyorkrstream.com.ar/listen/tafiyork_cumbia/radio.mp3",
+                "categories": [
+                    "tropical"
+                ],
+                "web": "https://tafiyorkradionline.github.io/tafiyorkradionline/"
+            },
+            {
+                "id": "tucuman-tafiyork-radio-online-electronica",
+                "name": "Tafiyork Radio online - Electronica",
+                "image": "https://static-media.streema.com/media/cache/2e/eb/2eeb9beace931c55997555e610e0a20d.png",
+                "city": "Tafí Viejo",
+                "province": "Tucumán",
+                "stream": "https://tafiyorkrstream.com.ar/listen/tafiyork_radio_online/radio.mp3",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://tafiyorkradionline.github.io/tafiyorkradionline/"
+            },
+            {
+                "id": "tucuman-lv12-radio-independencia",
+                "name": "LV12 Radio Independencia",
+                "image": "https://static-media.streema.com/media/cache/2a/7b/2a7bc145994cac837a61c825cf61d7be.png",
+                "city": "Tucumán",
+                "province": "Tucumán",
+                "stream": "http://stream.radiosnethosting.com:8032/;",
+                "categories": [
+                    "noticias",
+                    "musica"
+                ],
+                "web": "http://www.lv12.com.ar/"
+            },
+            {
+                "id": "tucuman-fm-amistad-103-7-mhz",
+                "name": "FM Amistad 103.7 MHz",
+                "image": "https://static-media.streema.com/media/cache/e9/32/e9326c90e4c1b6a00bb7a030009f7a76.jpg",
+                "city": "San Isidro de Lules",
+                "province": "Tucumán",
+                "stream": "http://stm6.veemesoft.com.ar:26816/stream/;",
+                "categories": [
+                    "religion"
+                ],
+                "web": "https://www.facebook.com/fmamistad1037/"
+            },
+            {
+                "id": "tucuman-radio-salvacion-107-3",
+                "name": "Radio Salvacion 107.3",
+                "image": "https://static-media.streema.com/media/cache/71/9c/719ca5029349042ade68cc6c4033c3a3.jpg",
+                "city": "Tafí Viejo",
+                "province": "Tucumán",
+                "stream": "http://stream1.305stream.com:8104/;",
+                "categories": [
+                    "religion"
+                ],
+                "web": "https://www.fmsalvacion.com/"
+            },
+            {
+                "id": "tucuman-fmi-radio-99-1-tucuman",
+                "name": "FMI Radio 99.1 Tucumán",
+                "image": "https://static-media.streema.com/media/cache/6e/27/6e279668f17052c86963ca2ebe7ffd09.jpg",
+                "city": "San Miguel de Tucuman",
+                "province": "Tucumán",
+                "stream": "http://s1.radiosnethosting.com:9808/stream/;",
+                "categories": [
+                    "musica"
+                ],
+                "web": "https://radiofmi.com.ar/"
+            },
+            {
+                "id": "tucuman-cnn-radio-argentina",
+                "name": "CNN Radio Argentina",
+                "image": "https://static-media.streema.com/media/cache/9e/37/9e37460608ee7d6faffad21f6ea81de8.png",
+                "city": "San Miguel de Tucuman",
+                "province": "Tucumán",
+                "stream": "http://s1.radiosnethosting.com:9260/stream/;",
+                "categories": [
+                    "noticias"
+                ],
+                "web": "https://cnnespanol.cnn.com/seccion/cnn-radio-argentina/"
+            },
+            {
+                "id": "tucuman-radio-el-fortin-91-9",
+                "name": "Radio El Fortin 91.9",
+                "image": "https://static-media.streema.com/media/cache/32/2c/322cd6de8c0adf0c3f4e9bffd319febe.png",
+                "city": "Tucumán",
+                "province": "Tucumán",
+                "stream": "http://streaming.tucumanradio.com.ar:8132/stream/;",
+                "categories": [
+                    "folklore",
+                    "musica"
+                ],
+                "web": "https://www.facebook.com/radioelfortin"
+            },
+            {
+                "id": "tucuman-dj-s-club",
+                "name": "DJ'S CLUB",
+                "image": "https://static-media.streema.com/media/cache/4a/29/4a29ca089917f8bbe946e48fb2e99586.jpg",
+                "city": "Tucumán",
+                "province": "Tucumán",
+                "stream": "http://radios.solumedia.com:6084/stream/;",
+                "categories": [
+                    "musica"
+                ],
+                "web": "https://djsclubradio.blogspot.com/"
+            }
+        ]
     }
 ]

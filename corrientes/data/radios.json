@@ -1047,5 +1047,181 @@
                 ]
             }
         ]
+    },
+    {
+        "zone": "Otras_2",
+        "items": [
+            {
+                "id": "corrientes-radio-del-ibera",
+                "name": "Radio del Iberá",
+                "image": "https://static-media.streema.com/media/cache/89/0f/890f1510afdd3b15394c85b67ee0f18c.jpg",
+                "city": "Mercedes",
+                "province": "Corrientes",
+                "stream": "https://stream.iberastreaming.com.ar/ibera",
+                "categories": [
+                    "musica"
+                ],
+                "web": "https://radiodelibera.com.ar/"
+            },
+            {
+                "id": "corrientes-feeling-fm-91-9",
+                "name": "Feeling FM 91.9",
+                "image": "https://static-media.streema.com/media/cache/73/33/73332e17d788cf4f8da7ffe5d3f73f2e.jpg",
+                "city": "Corrientes",
+                "province": "Corrientes",
+                "stream": "https://turadioenvivo.com/proxy/feelings/stream",
+                "categories": [
+                    "musica"
+                ],
+                "web": "http://www.fmfeeling.com/"
+            },
+            {
+                "id": "corrientes-radio-zonica",
+                "name": "Radio Zonica",
+                "image": "https://static-media.streema.com/media/cache/5c/63/5c634556aa17caba19b485e0392a1697.jpg",
+                "city": "Paso de los Libres",
+                "province": "Corrientes",
+                "stream": "https://streamlky.alsolnet.com/radiozonica",
+                "categories": [
+                    "noticias"
+                ],
+                "web": "https://www.radiosonica.com.ar/"
+            },
+            {
+                "id": "corrientes-radio-sudamericanana",
+                "name": "Radio Sudamericanana",
+                "image": "https://static-media.streema.com/media/cache/f6/60/f6600d0bb6f1afaee4b46ea971ff4d92.png",
+                "city": "Corrientes",
+                "province": "Corrientes",
+                "stream": "http://suda.coninfo.net:8530/stream",
+                "categories": [
+                    "noticias"
+                ],
+                "web": "http://www.radiosudamericana.com/"
+            },
+            {
+                "id": "corrientes-radio-adrenalina",
+                "name": "Radio Adrenalina",
+                "image": "https://static-media.streema.com/media/cache/6c/dd/6cdd8e8aa6388514aec9e0d813c2fec9.png",
+                "city": "Corrientes",
+                "province": "Corrientes",
+                "stream": "http://server6.hostradios.com:8206/stream/;",
+                "categories": [
+                    "tropical",
+                    "deportes"
+                ],
+                "web": "https://adrenalinafm.com.ar/"
+            },
+            {
+                "id": "corrientes-fm-la-disco",
+                "name": "FM La Disco",
+                "image": "https://static-media.streema.com/media/cache/00/4b/004b4568836b9041a6566c013b3f8b8f.jpg",
+                "city": "Santo Tomé",
+                "province": "Corrientes",
+                "stream": "http://streaming2.locucionar.com:8098/stream",
+                "categories": [
+                    "musica"
+                ],
+                "web": "https://www.facebook.com/FMLADISCO107.1mhz/"
+            },
+            {
+                "id": "corrientes-fm-la-cruz-103-9",
+                "name": "FM La Cruz 103.9",
+                "image": "https://static-media.streema.com/media/cache/bc/5b/bc5b6bb5a0dd9feefbc8e8c735d1ec4e.jpg",
+                "city": "La Cruz",
+                "province": "Corrientes",
+                "stream": "http://autodj.nvradios.com:8362/radio.mp3/;",
+                "categories": [
+                    "noticias"
+                ],
+                "web": "https://fmlacruz.com.ar/"
+            },
+            {
+                "id": "corrientes-citrux-fm-98-1",
+                "name": "Citrux FM 98.1",
+                "image": "https://static-media.streema.com/media/cache/2a/e1/2ae1022f4804cb64d8073a697eb9c64d.jpg",
+                "city": "Bella Vista",
+                "province": "Corrientes",
+                "stream": "http://radio01.ferozo.com:8346/stream/;",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://fmcitrux.com/"
+            },
+            {
+                "id": "corrientes-radio-show-saladas",
+                "name": "Radio Show Saladas",
+                "image": "https://static-media.streema.com/media/cache/74/73/74738703c578fdf8e376fa7148b511f3.jpg",
+                "city": "Saladas",
+                "province": "Corrientes",
+                "stream": "http://radiosar.com:9344/stream/;",
+                "categories": [
+                    "musica",
+                    "tropical"
+                ],
+                "web": "https://radioshowsaladas.com.ar/"
+            },
+            {
+                "id": "corrientes-radio-ciudad-de-sauce",
+                "name": "Radio Ciudad de Sauce",
+                "image": "https://static-media.streema.com/media/cache/98/0d/980deff89dcb66557cbeef13b669d1d0.jpg",
+                "city": "Sauce",
+                "province": "Corrientes",
+                "stream": "http://radios.solumedia.com:6780/stream/;",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://radiociudad905.com.ar/"
+            },
+            {
+                "id": "corrientes-paiubre-fm",
+                "name": "Paiubre FM",
+                "image": "https://static-media.streema.com/media/cache/42/36/42364db0083f33e724076a6abb5b6fa9.png",
+                "city": "Corrientes",
+                "province": "Corrientes",
+                "stream": "http://streaming1.locucionar.com:13222/stream/;",
+                "categories": [
+                    "noticias",
+                    "deportes"
+                ],
+                "web": "https://www.radiopaiubre.com.ar/"
+            },
+            {
+                "id": "corrientes-radio-zero-102-1",
+                "name": "Radio Zero 102.1",
+                "image": "https://static-media.streema.com/media/cache/6c/bc/6cbceaec6cd909360ea89ac4000f95b5.jpg",
+                "city": "Goya",
+                "province": "Corrientes",
+                "stream": "http://stream.radiozero.com.ar:8000/default",
+                "categories": [
+                    "musica"
+                ],
+                "web": "https://radiozero.com.ar/"
+            },
+            {
+                "id": "corrientes-radio-premium",
+                "name": "Radio Premium",
+                "image": "https://static-media.streema.com/media/cache/54/c3/54c309528b5c1172b1eab59ce7a0c8a5.jpg",
+                "city": "Corrientes",
+                "province": "Corrientes",
+                "stream": "http://centova2.veemesoft.com.ar:8505/live",
+                "categories": [
+                    "otros"
+                ],
+                "web": "http://www.reproface.com.ar/radiopremium.html"
+            },
+            {
+                "id": "corrientes-radio-melodias-musicales",
+                "name": "Radio Melodias Musicales",
+                "image": "https://static-media.streema.com/media/cache/01/7e/017ead24cc5ea5fc2efbf3102b9b68f8.jpg",
+                "city": "Ituzaingó",
+                "province": "Corrientes",
+                "stream": "http://streaming.radiosenlinea.com.ar:9560/stream/;",
+                "categories": [
+                    "tropical"
+                ],
+                "web": "https://www.melodiamusicalradio.radiosonlines.com/"
+            }
+        ]
     }
 ]

@@ -662,5 +662,109 @@
                 ]
             }
         ]
+    },
+    {
+        "zone": "Otras_2",
+        "items": [
+            {
+                "id": "sanluis-fm-radio-ciudad",
+                "name": "FM Radio Ciudad",
+                "image": "https://static-media.streema.com/media/cache/c6/73/c673b4457827f36b76d179a4db2955ea.jpg",
+                "city": "Merlo",
+                "province": "San Luis",
+                "stream": "https://vivo.solumedia.com:19360/radiociudad/radiociudad.m3u8",
+                "categories": [
+                    "comunidad",
+                    "noticias"
+                ],
+                "web": "http://www.fmradiociudad.com/"
+            },
+            {
+                "id": "sanluis-dellimite-fm-97-5",
+                "name": "Dellimite FM 97.5",
+                "image": "https://static-media.streema.com/media/cache/1f/7f/1f7fd83b2d9e3029ecc03edb1f9b416b.jpg",
+                "city": "Las Chacras",
+                "province": "San Luis",
+                "stream": "https://streaming.radiosenlinea.com.ar:10852/stream/;",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://www.dellimite975.onlineradio.com.ar/"
+            },
+            {
+                "id": "sanluis-radio-cadena-popular-san-luis",
+                "name": "Radio Cadena Popular San Luis",
+                "image": "https://static-media.streema.com/media/cache/25/ac/25ac11f105e72c283f867c1f5d91f19b.jpg",
+                "city": "San Luis",
+                "province": "San Luis",
+                "stream": "http://sonicpanel.hostradios.com:8094/stream/;",
+                "categories": [
+                    "musica"
+                ],
+                "web": "https://www.radiopopularsanluis.com.ar/"
+            },
+            {
+                "id": "sanluis-hot-100",
+                "name": "HOT 100",
+                "image": "https://static-media.streema.com/media/cache/da/80/da8020262b19f27b3f0c5be325336a86.png",
+                "city": "Villa Mercedes",
+                "province": "San Luis",
+                "stream": "http://centova.hostradios.com:8102/stream/;",
+                "categories": [
+                    "musica"
+                ],
+                "web": "http://hot100.com.ar/"
+            },
+            {
+                "id": "sanluis-puntana-fm",
+                "name": "Puntana FM",
+                "image": "https://static-media.streema.com/media/cache/56/dc/56dcbda95423f729f58aaf8f84e4c0b5.jpg",
+                "city": "San Luis",
+                "province": "San Luis",
+                "stream": "http://server.radiostreaming.com.ar:8606/stream/;",
+                "categories": [
+                    "tropical"
+                ],
+                "web": "https://www.fmpuntana.com.ar/"
+            },
+            {
+                "id": "sanluis-radio-universidad-nacional-de-san-luis",
+                "name": "Radio Universidad Nacional de San Luis",
+                "image": "https://static-media.streema.com/media/cache/e2/98/e298b8bd4a99694ed81d48f49f2b4cf1.png",
+                "city": "San Luis",
+                "province": "San Luis",
+                "stream": "http://01.solumedia.com.ar:8366/stream",
+                "categories": [
+                    "noticias"
+                ],
+                "web": "http://radiouniversidad.unsl.edu.ar/"
+            },
+            {
+                "id": "sanluis-fm-condor",
+                "name": "FM Cóndor",
+                "image": "https://static-media.streema.com/media/cache/9a/03/9a03cb895812001235f3eb265e940563.png",
+                "city": "Merlo",
+                "province": "San Luis",
+                "stream": "http://01.solumedia.com.ar:8384/stream/;",
+                "categories": [
+                    "comunidad",
+                    "cultura",
+                    "musica"
+                ],
+                "web": "https://fmcondor.com.ar/"
+            },
+            {
+                "id": "sanluis-radio-zeta",
+                "name": "Radio Zeta",
+                "image": "https://static-media.streema.com/media/cache/b0/f0/b0f04cc31fcc578a11921e0fa2fc9c21.jpg",
+                "city": "Villa Mercedes",
+                "province": "San Luis",
+                "stream": "http://sonic.mediatelekom.net:8456/stream/;",
+                "categories": [
+                    "noticias"
+                ],
+                "web": "https://www.radiozetasanluis.com.ar/"
+            }
+        ]
     }
 ]

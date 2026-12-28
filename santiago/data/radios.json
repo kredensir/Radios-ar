@@ -389,5 +389,95 @@
                 ]
             }
         ]
+    },
+    {
+        "zone": "Otras_2",
+        "items": [
+            {
+                "id": "santiago-fm-del-pueblo",
+                "name": "Fm Del Pueblo",
+                "image": "https://static-media.streema.com/media/cache/76/99/769945f61cb12060c9407e275a83f424.jpg",
+                "city": "Santiago del Estero",
+                "province": "Santiago del Estero",
+                "stream": "https://stream.zeno.fm/phk33sg87a0uv",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://fmdelpueblo.net.ar/"
+            },
+            {
+                "id": "santiago-fm-daniel-villalba-producciones",
+                "name": "Fm Daniel Villalba Producciones",
+                "image": "https://static-media.streema.com/media/cache/aa/3b/aa3bb6556e5d72b5b8c41fc507e3aedd.png",
+                "city": "Matara",
+                "province": "Santiago del Estero",
+                "stream": "https://stream.zeno.fm/ccu03173z4zuv",
+                "categories": [
+                    "tropical"
+                ],
+                "web": "https://zeno.fm/radio/fm-danielvillalbaproducciones/"
+            },
+            {
+                "id": "santiago-radio-nueva-francia",
+                "name": "Radio Nueva Francia",
+                "image": "https://static-media.streema.com/media/cache/0c/50/0c5055d529a13d67f43be5d2c47bde21.jpg",
+                "city": "Nueva Francia",
+                "province": "Santiago del Estero",
+                "stream": "http://server3.veemesoft.com.ar:26307/stream/;",
+                "categories": [
+                    "otros"
+                ],
+                "web": "http://www.reproface.com.ar/audio/player/radionuevafrancia"
+            },
+            {
+                "id": "santiago-radio-antena-98",
+                "name": "Radio Antena 98",
+                "image": "https://static-media.streema.com/media/cache/e4/9c/e49c57dca0da39ca5e1de89b848fc02f.png",
+                "city": "Villa Atamisqui",
+                "province": "Santiago del Estero",
+                "stream": "http://centova1.veemesoft.com.ar:8064/live",
+                "categories": [
+                    "otros"
+                ],
+                "web": "http://radioantena98.com.ar/"
+            },
+            {
+                "id": "santiago-fm-popular-95-5",
+                "name": "FM Popular 95.5",
+                "image": "https://static-media.streema.com/media/cache/3a/82/3a8263156e8ecda86e52dc0cfcb7d57e.jpg",
+                "city": "Santiago del Estero",
+                "province": "Santiago del Estero",
+                "stream": "http://centova2.veemesoft.com.ar:8494/live",
+                "categories": [
+                    "noticias"
+                ],
+                "web": "http://www.fmpopularpinto.com.ar/"
+            },
+            {
+                "id": "santiago-fm-pueblo-quimili",
+                "name": "FM Pueblo Quimili",
+                "image": "https://static-media.streema.com/media/cache/73/39/7339ee5287e7213a78ae60d722e5b113.png",
+                "city": "Quimili",
+                "province": "Santiago del Estero",
+                "stream": "http://server.laradio.online:8650/live",
+                "categories": [
+                    "musica",
+                    "tropical"
+                ],
+                "web": "https://fmpuebloquimili.argentinastream.com/"
+            },
+            {
+                "id": "santiago-chacarerandoi-radio-web",
+                "name": "Chacarerandoi Radio Web",
+                "image": "https://static-media.streema.com/media/cache/91/84/91847cbb82056d2f65a44b8a045910c6.png",
+                "city": "Santiago del Estero",
+                "province": "Santiago del Estero",
+                "stream": "http://streamconex.com:8212/stream/;",
+                "categories": [
+                    "folklore"
+                ],
+                "web": "https://chacarereandoi.com/"
+            }
+        ]
     }
 ]

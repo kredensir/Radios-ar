@@ -1691,5 +1691,96 @@
                 ]
             }
         ]
+    },
+    {
+        "zone": "Otras_2",
+        "items": [
+            {
+                "id": "mendoza-radio-nihuil-am",
+                "name": "Radio Nihuil AM",
+                "image": "https://static-media.streema.com/media/cache/cd/9e/cd9ef58e1bbe2844dafe95bb2c280003.png",
+                "city": "Las Heras",
+                "province": "Mendoza",
+                "stream": "https://playerservices.streamtheworld.com/api/livestream-redirect/NIHUIL_AM680.mp3",
+                "categories": [
+                    "deportes"
+                ],
+                "web": "http://www.radionihuil.com.ar/"
+            },
+            {
+                "id": "mendoza-lv-diez",
+                "name": "LV Diez",
+                "image": "https://static-media.streema.com/media/cache/b0/bd/b0bd9414951ded9864c472d88ae06f85.png",
+                "city": "Mendoza",
+                "province": "Mendoza",
+                "stream": "https://streamserver-2.xyz:8000/radio.aac",
+                "categories": [
+                    "noticias",
+                    "deportes"
+                ],
+                "web": "http://www.lvdiez.com.ar/"
+            },
+            {
+                "id": "mendoza-red-101-mendoza",
+                "name": "RED 101 Mendoza",
+                "image": "https://static-media.streema.com/media/cache/c4/7a/c47aa35b50d838a1ff6e747ab3ec4324.png",
+                "city": "Mendoza",
+                "province": "Mendoza",
+                "stream": "https://masservidor.net/8052/stream/;",
+                "categories": [
+                    "cultura"
+                ],
+                "web": "https://red101radio.com.ar/"
+            },
+            {
+                "id": "mendoza-la-lenera-radio-comunitaria",
+                "name": "La Leñera Radio Comunitaria",
+                "image": "https://static-media.streema.com/media/cache/90/6c/906c0f0e88a14f298093fd0d6118c650.jpg",
+                "city": "Potrerillos",
+                "province": "Mendoza",
+                "stream": "https://radios.liberaturadio.org/LaLe%C3%B1era",
+                "categories": [
+                    "comunidad",
+                    "noticias"
+                ],
+                "web": "https://www.comecuco.org/"
+            },
+            {
+                "id": "mendoza-msport-radio",
+                "name": "MSport Radio",
+                "image": "https://static-media.streema.com/media/cache/f8/a5/f8a5690bfe7b5b2f1d49d500a54fce73.jpg",
+                "city": "San Rafael",
+                "province": "Mendoza",
+                "stream": "http://streaming.radiosenlinea.com.ar:8084/stream/;",
+                "categories": [
+                    "deportes"
+                ],
+                "web": "https://www.facebook.com/msportmedios/"
+            },
+            {
+                "id": "mendoza-radio-maria-argentina",
+                "name": "Radio María Argentina",
+                "image": "https://static-media.streema.com/media/cache/3a/55/3a558b5140a804ecad2f29a8898ba5ee.png",
+                "city": "Las Heras",
+                "province": "Mendoza",
+                "stream": "http://dreamsiteradiocp6.com:8004/stream/;",
+                "categories": [
+                    "religion"
+                ],
+                "web": "https://radiomaria.org.ar/"
+            },
+            {
+                "id": "mendoza-news-radio-95-9",
+                "name": "News Radio 95.9",
+                "image": "https://static-media.streema.com/media/cache/29/63/2963d0c94ae40ed5c84a6340f8d5bd49.jpg",
+                "city": "Mendoza",
+                "province": "Mendoza",
+                "stream": "http://masservidor.net:8364/stream/;",
+                "categories": [
+                    "noticias"
+                ],
+                "web": "https://newsonline.com.ar/"
+            }
+        ]
     }
 ]

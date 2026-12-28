@@ -560,5 +560,46 @@
                 ]
             }
         ]
+    },
+    {
+        "zone": "Otras_2",
+        "items": [
+            {
+                "id": "santacruz-radio-noticias",
+                "name": "Radio Noticias",
+                "image": "https://static-media.streema.com/media/cache/51/32/5132f02b9881fef5c97547d498ae4e46.jpg",
+                "city": "Río Gallegos",
+                "province": "Santa Cruz",
+                "stream": "http://streaming2.mundoradio.com.ar:8418/stream/;",
+                "categories": [
+                    "noticias"
+                ],
+                "web": "http://www.radionoticias.com.ar/"
+            },
+            {
+                "id": "santacruz-fm-chalten-106-3",
+                "name": "FM Chaltén 106.3",
+                "image": "https://static-media.streema.com/media/cache/2a/ac/2aacef5bcc6ef4dc79de3c8cd4a79d0c.jpg",
+                "city": "Las Heras",
+                "province": "Santa Cruz",
+                "stream": "http://streaming1.locucionar.com:12870/stream/;",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://www.facebook.com/profile.php?id=100028027735050"
+            },
+            {
+                "id": "santacruz-tiempo-fm",
+                "name": "Tiempo FM",
+                "image": "https://static-media.streema.com/media/cache/0a/80/0a80e69ceef65f4d61c02226e38ca4b9.jpg",
+                "city": "Río Gallegos",
+                "province": "Santa Cruz",
+                "stream": "http://sc.host-live.com:8166/stream",
+                "categories": [
+                    "otros"
+                ],
+                "web": "http://www.tiempofm.com.ar/"
+            }
+        ]
     }
 ]

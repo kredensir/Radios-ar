@@ -497,5 +497,60 @@
                 ]
             }
         ]
+    },
+    {
+        "zone": "Otras_2",
+        "items": [
+            {
+                "id": "formosa-radio-gauchito-gil-fm-104-9",
+                "name": "Radio Gauchito Gil FM 104.9",
+                "image": "https://static-media.streema.com/media/cache/40/62/406234183cf0deb34f5a43499b9672f4.jpg",
+                "city": "Ibarreta",
+                "province": "Formosa",
+                "stream": "https://ohradio.cc:9432/stream/;",
+                "categories": [
+                    "folklore",
+                    "musica"
+                ],
+                "web": "https://radiotv.ar/gauchitogilibarreta"
+            },
+            {
+                "id": "formosa-radio-libertad-98-5",
+                "name": "Radio Libertad 98.5",
+                "image": "https://static-media.streema.com/media/cache/72/61/72610c53c9b5ec2e641a147c926922b1.jpg",
+                "city": "Formosa",
+                "province": "Formosa",
+                "stream": "http://radios.formosapp.com.ar:8012/stream/;",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://radiolibertadformosa.com.ar/"
+            },
+            {
+                "id": "formosa-radio-metropolis",
+                "name": "Radio Metrópolis",
+                "image": "https://static-media.streema.com/media/cache/e6/f8/e6f8849949c7dd27e165808d22f7dcd7.jpg",
+                "city": "Formosa",
+                "province": "Formosa",
+                "stream": "http://s1.radiosnethosting.com:9460/stream/;",
+                "categories": [
+                    "musica"
+                ],
+                "web": "http://www.radiometropolis.com.ar/"
+            },
+            {
+                "id": "formosa-radio-nacional-argentina",
+                "name": "Radio Nacional Argentina",
+                "image": "https://static-media.streema.com/media/cache/c3/7f/c37fd8e6d854afc67d327efa8183f1ee.png",
+                "city": "Formosa",
+                "province": "Formosa",
+                "stream": "http://sa.mp3.icecast.magma.edge-access.net:7200/sc_rad8",
+                "categories": [
+                    "cultura",
+                    "deportes"
+                ],
+                "web": "http://www.radionacional.com.ar/"
+            }
+        ]
     }
 ]

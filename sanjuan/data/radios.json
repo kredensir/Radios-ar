@@ -683,5 +683,130 @@
                 ]
             }
         ]
+    },
+    {
+        "zone": "Otras_2",
+        "items": [
+            {
+                "id": "sanjuan-radio-la-voz-fm",
+                "name": "Radio La Voz FM",
+                "image": "https://static-media.streema.com/media/cache/26/df/26df3d5d900b79a0fae290e58e086fe6.jpg",
+                "city": "San Juan",
+                "province": "San Juan",
+                "stream": "https://host.serviceinfinito.com.ar/8008/stream/;",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://www.radiolavoz.ar/"
+            },
+            {
+                "id": "sanjuan-radio-nueva-esperanza-jachal",
+                "name": "Radio Nueva Esperanza Jàchal",
+                "image": "https://static-media.streema.com/media/cache/c3/43/c3438318a923ebff3cbcfb0c8128f44e.jpg",
+                "city": "San Jose de Jachal",
+                "province": "San Juan",
+                "stream": "https://stream.zeno.fm/9sdusbgue1ntv",
+                "categories": [
+                    "religion"
+                ],
+                "web": "https://radionuevaesperanzaa.blogspot.com/"
+            },
+            {
+                "id": "sanjuan-fm-colonia-98-7",
+                "name": "Fm Colonia 98.7",
+                "image": "https://static-media.streema.com/media/cache/d0/60/d060ab4081e7bb89743bc24bd3c55770.jpg",
+                "city": "Chimbas",
+                "province": "San Juan",
+                "stream": "https://streaming.radiosenlinea.com.ar/8226/stream/;",
+                "categories": [
+                    "noticias"
+                ],
+                "web": "https://fmcolonia987.com.ar/"
+            },
+            {
+                "id": "sanjuan-ecos-fm-jachal",
+                "name": "Ecos FM Jàchal",
+                "image": "https://static-media.streema.com/media/cache/48/d2/48d296d1ad8b3552dd85b0d337e3e955.jpg",
+                "city": "San Jose de Jachal",
+                "province": "San Juan",
+                "stream": "https://stream.zeno.fm/n2uny7kft68uv",
+                "categories": [
+                    "noticias"
+                ],
+                "web": "https://ecosfmjachal.blogspot.com/"
+            },
+            {
+                "id": "sanjuan-fm-la-roca",
+                "name": "FM La Roca",
+                "image": "https://static-media.streema.com/media/cache/c6/7b/c67b0400715a4a4eec6393751ef0a7ec.jpg",
+                "city": "Barreal",
+                "province": "San Juan",
+                "stream": "http://streaming2.locucionar.com:8562/stream",
+                "categories": [
+                    "musica"
+                ],
+                "web": "http://fmlarocacalingasta.com.ar/"
+            },
+            {
+                "id": "sanjuan-radio-santa-cecilia-fm",
+                "name": "Radio Santa Cecilia FM",
+                "image": "https://static-media.streema.com/media/cache/c3/a4/c3a4045358a1dc26e0ccb2370abb67b8.jpg",
+                "city": "San Juan",
+                "province": "San Juan",
+                "stream": "http://01.solumedia.com.ar:8492/stream",
+                "categories": [
+                    "musica"
+                ],
+                "web": "http://www.santaceciliafm.com.ar/"
+            },
+            {
+                "id": "sanjuan-radio-la-red-clarin",
+                "name": "Radio La Red Clarin",
+                "image": "https://static-media.streema.com/media/cache/11/40/1140ee5609ff908a89ecebf6ba940af3.jpg",
+                "city": "San Juan",
+                "province": "San Juan",
+                "stream": "http://streaming.radiosenlinea.com.ar:8072/stream/;",
+                "categories": [
+                    "noticias"
+                ],
+                "web": "http://www.canal8sanjuan.com.ar/"
+            },
+            {
+                "id": "sanjuan-radio-la-uno",
+                "name": "Radio La Uno",
+                "image": "https://static-media.streema.com/media/cache/07/47/074786fff51db43e79ff790a795e39d2.png",
+                "city": "San Juan",
+                "province": "San Juan",
+                "stream": "http://az03.streaminghd.net.ar:8014/stream/;",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://radiolauno.com/"
+            },
+            {
+                "id": "sanjuan-antena1",
+                "name": "Antena1",
+                "image": "https://static-media.streema.com/media/cache/6b/d6/6bd6ff17715781456f06394b29b7556b.jpg",
+                "city": "San Juan",
+                "province": "San Juan",
+                "stream": "http://s3.netradiofm.com:9008/stream/;",
+                "categories": [
+                    "musica"
+                ],
+                "web": "http://antena1sj.com.ar/"
+            },
+            {
+                "id": "sanjuan-cosmos-fm-san-juan",
+                "name": "Cosmos FM San Juan",
+                "image": "https://static-media.streema.com/media/cache/69/97/6997013b3a318f51319bf58a5b93efa7.jpg",
+                "city": "San Juan",
+                "province": "San Juan",
+                "stream": "http://s28.myradiostream.com:28240/stream/;",
+                "categories": [
+                    "noticias"
+                ],
+                "web": "http://fmcosmos.com/"
+            }
+        ]
     }
 ]

@@ -416,5 +416,97 @@
                 ]
             }
         ]
+    },
+    {
+        "zone": "Otras_2",
+        "items": [
+            {
+                "id": "catamarca-radio-bbn-103-3-fm",
+                "name": "Radio BBN 103.3 FM",
+                "image": "https://static-media.streema.com/media/cache/1f/6e/1f6eaad26b46781f8ac800e52a4017fb.jpg",
+                "city": "Tinogasta",
+                "province": "Catamarca",
+                "stream": "https://audio-edge-5bkfj.fra.h.radiomast.io/475ebed1-595e-4717-b888-64fe8fc6b09f",
+                "categories": [
+                    "religion"
+                ],
+                "web": "https://bbn1.bbnradio.org/"
+            },
+            {
+                "id": "catamarca-el-esquiu-radio",
+                "name": "El Esquiu Radio",
+                "image": "https://static-media.streema.com/media/cache/c8/29/c8299fa13bed8b489c43c3ecc71e550a.jpg",
+                "city": "Catamarca",
+                "province": "Catamarca",
+                "stream": "https://frontend.radiohdvivo.com/elesquiu953/live",
+                "categories": [
+                    "noticias"
+                ],
+                "web": "https://www.elesquiu.com/"
+            },
+            {
+                "id": "catamarca-radio-mega-92-1",
+                "name": "Radio Mega 92.1",
+                "image": "https://static-media.streema.com/media/cache/46/76/46769dce18e494659abb0d53a75af29e.png",
+                "city": "Tinogasta",
+                "province": "Catamarca",
+                "stream": "https://streaming1.locucionar.com/proxy/megatinogasta?mp=/stream/;",
+                "categories": [
+                    "musica"
+                ],
+                "web": "https://streaminglocucionar.com/portal/?p=14261"
+            },
+            {
+                "id": "catamarca-radio-de-clasicos-de-catamarca",
+                "name": "Radio de Clasicos de Catamarca",
+                "image": "https://static-media.streema.com/media/cache/fa/bc/fabcf13e48d04a9e43ec8ebfa649133f.jpg",
+                "city": "San Fernando del Valle de Catamarca",
+                "province": "Catamarca",
+                "stream": "http://server4.veemesoft.com.ar:27085/stream/;",
+                "categories": [
+                    "musica"
+                ],
+                "web": "http://radiodeclasicos.blogspot.com.ar/"
+            },
+            {
+                "id": "catamarca-radio-alfa-97-5",
+                "name": "Radio Alfa 97.5",
+                "image": "https://static-media.streema.com/media/cache/43/c9/43c950d5e4a66dd0e438f3a8e185d901.jpg",
+                "city": "Tinogasta",
+                "province": "Catamarca",
+                "stream": "http://streaming01.shockmedia.com.ar:9498/stream/;",
+                "categories": [
+                    "comunidad",
+                    "noticias"
+                ],
+                "web": "https://www.facebook.com/fmalfatinogasta/"
+            },
+            {
+                "id": "catamarca-fm-acuario",
+                "name": "FM Acuario",
+                "image": "https://static-media.streema.com/media/cache/5a/91/5a9199f77d80d9cc95481b2be49837f4.jpg",
+                "city": "Tinogasta",
+                "province": "Catamarca",
+                "stream": "http://streaming1.locucionar.com:12668/stream/;",
+                "categories": [
+                    "folklore",
+                    "noticias",
+                    "musica"
+                ],
+                "web": "http://fmacuario.com.ar/"
+            },
+            {
+                "id": "catamarca-fm-enlace-tinogasta",
+                "name": "Fm Enlace Tinogasta",
+                "image": "https://static-media.streema.com/media/cache/ac/83/ac83725f5fffd8e4a8659df98cd33bd4.png",
+                "city": "Tinogasta",
+                "province": "Catamarca",
+                "stream": "http://radios03.audiostreaming.ar:9588/stream/;",
+                "categories": [
+                    "otros"
+                ],
+                "web": "http://fmenlacetinogasta.com/"
+            }
+        ]
     }
 ]

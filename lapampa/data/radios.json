@@ -615,5 +615,157 @@
                 ]
             }
         ]
+    },
+    {
+        "zone": "Otras_2",
+        "items": [
+            {
+                "id": "lapampa-lu-100-antena-10",
+                "name": "LU 100 Antena 10",
+                "image": "https://static-media.streema.com/media/cache/12/f6/12f63a2f0a52e2984334d2150388f777.jpg",
+                "city": "Santa Rosa",
+                "province": "La Pampa",
+                "stream": "https://radio.dscomunicaciones.com.ar:8094/live",
+                "categories": [
+                    "noticias"
+                ],
+                "web": "http://www.lu100.com.ar/"
+            },
+            {
+                "id": "lapampa-radio-5-fm",
+                "name": "Radio 5 FM",
+                "image": "https://static-media.streema.com/media/cache/04/dd/04ddf28255e65ff777c09a44d02eee3b.png",
+                "city": "General Pico",
+                "province": "La Pampa",
+                "stream": "https://streaming2.locucionar.com/proxy/radio5fm?mp=/stream",
+                "categories": [
+                    "musica"
+                ],
+                "web": "http://www.radio5fm.com/"
+            },
+            {
+                "id": "lapampa-radio-libertad",
+                "name": "Radio Libertad",
+                "image": "https://static-media.streema.com/media/cache/1f/a2/1fa23658c31c45406e697eb45dc8498d.jpg",
+                "city": "Rio Colorado",
+                "province": "La Pampa",
+                "stream": "https://icecast.hostingbahia.com.ar:8012/live",
+                "categories": [
+                    "noticias"
+                ],
+                "web": "https://www.liberred.com.ar/"
+            },
+            {
+                "id": "lapampa-maximo-radio",
+                "name": "Maximo Radio",
+                "image": "https://static-media.streema.com/media/cache/2f/7e/2f7e5e21732888615a98fecfda964dd3.png",
+                "city": "Santa Rosa",
+                "province": "La Pampa",
+                "stream": "https://radio.dscomunicaciones.com.ar:8426/live",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ],
+                "web": "https://fmmaximo.com.ar/"
+            },
+            {
+                "id": "lapampa-radio-unika-alvear",
+                "name": "Radio Unika Alvear",
+                "image": "https://static-media.streema.com/media/cache/50/ba/50ba9d888ba83b024167793af1749585.png",
+                "city": "Intendente Alvear",
+                "province": "La Pampa",
+                "stream": "https://media.nexxisgroup.com.ar:8811/stream",
+                "categories": [
+                    "tropical"
+                ],
+                "web": "https://unika1025.com.ar/"
+            },
+            {
+                "id": "lapampa-radiosonica-98-5",
+                "name": "Radiosonica 98.5",
+                "image": "https://static-media.streema.com/media/cache/d8/5e/d85e827376fe6414f64813798357bab8.png",
+                "city": "Alpachiri",
+                "province": "La Pampa",
+                "stream": "https://streaming6.locucionar.com:24016/stream.m3u/;",
+                "categories": [
+                    "musica",
+                    "tropical"
+                ],
+                "web": "http://www.lasonica.com.ar/"
+            },
+            {
+                "id": "lapampa-fm-laruta",
+                "name": "FM Laruta",
+                "image": "https://static-media.streema.com/media/cache/b5/04/b50459e1237bef35776fb889441343ff.jpg",
+                "city": "Santa Rosa",
+                "province": "La Pampa",
+                "stream": "http://server4.hostradios.com:8152/live",
+                "categories": [
+                    "musica"
+                ],
+                "web": "http://www.fmlaruta.com/noticias/index.php"
+            },
+            {
+                "id": "lapampa-radio-paraiso-mix",
+                "name": "Radio Paraíso Mix",
+                "image": "https://static-media.streema.com/media/cache/35/fa/35fada8e00275bb930fc685ad770dc03.jpg",
+                "city": "Jacinto Aráuz",
+                "province": "La Pampa",
+                "stream": "http://server3.veemesoft.com.ar:26383/stream/;",
+                "categories": [
+                    "musica"
+                ],
+                "web": "http://www.paraisomix.com.ar/"
+            },
+            {
+                "id": "lapampa-fm-laser-98-5",
+                "name": "FM Laser 98.5",
+                "image": "https://static-media.streema.com/media/cache/45/26/4526777efc0050c578379bfe252a9f72.jpg",
+                "city": "General Pico",
+                "province": "La Pampa",
+                "stream": "http://streamconex.com:8076/stream/;",
+                "categories": [
+                    "musica"
+                ],
+                "web": "http://www.fmlaser.com.ar/"
+            },
+            {
+                "id": "lapampa-fm-prisma-realico",
+                "name": "FM Prisma Realico",
+                "image": "https://static-media.streema.com/media/cache/6d/39/6d390840d8306dc574a84e31118a9a32.png",
+                "city": "Realicó",
+                "province": "La Pampa",
+                "stream": "http://stm2.livecastradio.com:9457/;",
+                "categories": [
+                    "musica"
+                ],
+                "web": "https://fmprismarealico.com.ar/"
+            },
+            {
+                "id": "lapampa-fm-pz-101-5-mhz",
+                "name": "Fm Pz 101.5 Mhz",
+                "image": "https://static-media.streema.com/media/cache/47/76/4776f5354c887cabb42a9a3b2bffaf72.jpg",
+                "city": "Veinticinco de Mayo",
+                "province": "La Pampa",
+                "stream": "http://centova.radiosnethosting.com:9054/;stream.mp3/;",
+                "categories": [
+                    "noticias",
+                    "musica"
+                ],
+                "web": "http://www.radiofmpz.com.ar/"
+            },
+            {
+                "id": "lapampa-radio-nacional-argentina",
+                "name": "Radio Nacional Argentina",
+                "image": "https://static-media.streema.com/media/cache/ec/69/ec6977a25863c7b0cda95de8e5abb714.png",
+                "city": "Santa Rosa",
+                "province": "La Pampa",
+                "stream": "http://sa.mp3.icecast.magma.edge-access.net:7200/sc_rad3",
+                "categories": [
+                    "noticias"
+                ],
+                "web": "http://www.radionacional.com.ar/"
+            }
+        ]
     }
 ]
