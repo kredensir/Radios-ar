@@ -1576,6 +1576,17 @@
                     "otros"
                 ],
                 "web": "http://www.chajarialdia.com.ar/"
+            },
+            {
+                "id": "entrerios-animal-fm",
+                "name": "Animal FM",
+                "image": "https://cdn.radoxo.com/images/argentina/animal-fm.webp?v=1797882247",
+                "city": "Concepción del Uruguay",
+                "province": "Entre Ríos",
+                "stream": "https://stream.animalfm.com.ar/animalfm",
+                "categories": [
+                    "musica"
+                ]
             }
         ]
     },

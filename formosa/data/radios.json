@@ -495,6 +495,18 @@
                 "categories": [
                     "musica"
                 ]
+            },
+            {
+                "id": "formosa-lra-8-radio-nacional-formosa",
+                "name": "LRA 8 Radio Nacional Formosa",
+                "image": "https://radioarg.net/storage/radios/7779/73049/conversions/aXSgNjsj7szqxEyoUhlLgA5Be0Qvdk-metabmFjaW9uYWwtYW0tODcwLmpwZw==--lg.webp",
+                "city": "Formosa 94.1 FM,",
+                "province": "Formosa",
+                "stream": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad8",
+                "categories": [
+                    "noticias"
+                ],
+                "web": "https://radioarg.net/nacional-formosa"
             }
         ]
     },

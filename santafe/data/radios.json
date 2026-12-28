@@ -3124,6 +3124,18 @@
                 "categories": [
                     "musica"
                 ]
+            },
+            {
+                "id": "santafe-fm-record",
+                "name": "FM Récord",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-record.webp?v=1791194402",
+                "city": "Santa Fe",
+                "province": "Santa Fe",
+                "stream": "https://server6.hostradios.com:7149/;",
+                "categories": [
+                    "deportes",
+                    "noticias"
+                ]
             }
         ]
     },

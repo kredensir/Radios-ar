@@ -4851,6 +4851,17 @@
                 "categories": [
                     "musica"
                 ]
+            },
+            {
+                "id": "caba-el-sr-bivachi",
+                "name": "EL SR BIVACHI",
+                "image": "https://cdn.radoxo.com/images/argentina/el-sr-bivachi.webp?v=1788714001",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://server.laradio.online/proxy/carlos_bivachi?mp=/stream",
+                "categories": [
+                    "musica"
+                ]
             }
         ]
     }

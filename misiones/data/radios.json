@@ -1229,6 +1229,29 @@
                 "categories": [
                     "otros"
                 ]
+            },
+            {
+                "id": "misiones-daga-radio-digital",
+                "name": "Daga Radio Digital",
+                "image": "https://cdn.radoxo.com/images/argentina/daga-radio-digital.webp?v=1791194402",
+                "city": "Eldorado",
+                "province": "Misiones",
+                "stream": "https://a.tunzilla.com/http://sonic1.veemesoft.com.ar:8066/stream",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "misiones-fm-el-gauchito",
+                "name": "FM El Gauchito",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-el-gauchito.webp?v=1791194402",
+                "city": "Eldorado",
+                "province": "Misiones",
+                "stream": "https://stream.zeno.fm/7yrm7ev2es8uv",
+                "categories": [
+                    "tropical",
+                    "musica"
+                ]
             }
         ]
     },

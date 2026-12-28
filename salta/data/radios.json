@@ -1268,6 +1268,29 @@
                     "musica",
                     "noticias"
                 ]
+            },
+            {
+                "id": "salta-diario-de-tartagal",
+                "name": "Diario de Tartagal",
+                "image": "https://cdn.radoxo.com/images/argentina/diario-de-tartagal.webp?v=1796239917",
+                "city": "Tartagal",
+                "province": "Salta",
+                "stream": "https://stream.arcast.ar/diariodetartagalvideo/diariodetartagalvideo/playlist.m3u8",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "salta-fm-voces",
+                "name": "FM Voces",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-voces.webp?v=1791194402",
+                "city": "Salta",
+                "province": "Salta",
+                "stream": "https://streaming01.shockmedia.com.ar:10331/stream",
+                "categories": [
+                    "musica"
+                ]
             }
         ]
     },

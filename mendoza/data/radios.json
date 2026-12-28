@@ -1689,6 +1689,18 @@
                 "categories": [
                     "religion"
                 ]
+            },
+            {
+                "id": "mendoza-fm-estilo",
+                "name": "FM Estilo",
+                "image": "https://cdn.radoxo.com/images/argentina/estilo-malargue.webp?v=1797018494",
+                "city": "Malargüe",
+                "province": "Mendoza",
+                "stream": "https://streaming01.shockmedia.com.ar:10285/stream?icy=http",
+                "categories": [
+                    "tropical",
+                    "noticias"
+                ]
             }
         ]
     },

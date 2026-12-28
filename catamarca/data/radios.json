@@ -414,6 +414,20 @@
                     "musica",
                     "noticias"
                 ]
+            },
+            {
+                "id": "catamarca-acuario-fm",
+                "name": "Acuario FM",
+                "image": "https://cdn.radoxo.com/images/argentina/acuario-fm.webp?v=1797886420",
+                "city": "Tinogasta",
+                "province": "Catamarca",
+                "stream": "https://streaming1.locucionar.com/proxy/acuariofm?mp=/stream",
+                "categories": [
+                    "deportes",
+                    "musica",
+                    "folklore",
+                    "noticias"
+                ]
             }
         ]
     },

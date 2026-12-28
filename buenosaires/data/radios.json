@@ -9994,6 +9994,41 @@
                 "categories": [
                     "otros"
                 ]
+            },
+            {
+                "id": "buenosaires-fm-98-1-perez-millan",
+                "name": "FM 98.1 Perez Millan",
+                "image": "https://laradiodelpueblo.com.ar/wp-content/uploads/2023/04/cropped-989cbea4-1246-443d-9e78-d1dfc483fb56.jpeg",
+                "city": "Buenos Aires",
+                "province": "Buenos Aires",
+                "stream": "https://server.radiostreaming.com.ar/8470/stream",
+                "categories": [
+                    "tropical"
+                ],
+                "web": "https://laradiodelpueblo.com.ar/"
+            },
+            {
+                "id": "buenosaires-fm-la-cueva",
+                "name": "Fm La Cueva",
+                "image": "https://ui-avatars.com/api/?name=Fm+La+Cueva&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+                "city": "Buenos Aires",
+                "province": "Buenos Aires",
+                "stream": "https://turadioenvivo.com/proxy/lacueva/stream?1755158908123=",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://turadioenvivo.com/"
+            },
+            {
+                "id": "buenosaires-apa-radio-san-pedro",
+                "name": "APA Radio San Pedro",
+                "image": "https://cdn.radoxo.com/images/argentina/apa-radio-san-pedro.webp?v=1791194402",
+                "city": "San Pedro",
+                "province": "Buenos Aires",
+                "stream": "https://vps-c0159cbc.vps.ovh.ca/10112/;",
+                "categories": [
+                    "noticias"
+                ]
             }
         ]
     },
