@@ -450,6 +450,67 @@
                     "otros"
                 ],
                 "web": "https://suena.live/elcondorushuaia963"
+            },
+            {
+                "id": "tierradelfuego-fm-compromiso-99-9",
+                "name": "FM Compromiso 99.9",
+                "image": "https://static-media.streema.com/media/cache/e7/b3/e7b32c9c476d8609a59ff9e6824e84a7.jpg",
+                "city": "Rio Grande",
+                "province": "Tierra del Fuego",
+                "stream": "https://streaming01.shockmedia.com.ar:10835/stream/;",
+                "categories": [
+                    "noticias"
+                ],
+                "web": "https://www.facebook.com/FM99.9yVosss/"
+            },
+            {
+                "id": "tierradelfuego-fm-espectaculo",
+                "name": "FM Espectáculo",
+                "image": "https://static-media.streema.com/media/cache/0a/44/0a4467eab3a473455725bb1ce731d2f6.png",
+                "city": "Ushuaia",
+                "province": "Tierra del Fuego",
+                "stream": "http://emisorasdigitales2.com:8058/stream/;",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://fmespectaculo.com.ar/"
+            },
+            {
+                "id": "tierradelfuego-radio-nacional-arcangel-san-gabriel",
+                "name": "Radio Nacional \"Arcángel San Gabriel\"",
+                "image": "https://static-media.streema.com/media/cache/a2/13/a213a73b5af2ca097cbd6e99e41f83ff.png",
+                "city": "Rio Grande",
+                "province": "Tierra del Fuego",
+                "stream": "http://sa.mp3.icecast.magma.edge-access.net:7200/sc_rad1",
+                "categories": [
+                    "noticias"
+                ],
+                "web": "https://www.radionacional.com.ar/tag/lra-36-arcangel-san-gabriel/"
+            },
+            {
+                "id": "tierradelfuego-radio-nacional-argentina",
+                "name": "Radio Nacional Argentina",
+                "image": "https://static-media.streema.com/media/cache/41/00/41004366d2aeece448147598d5155db3.png",
+                "city": "Rio Grande",
+                "province": "Tierra del Fuego",
+                "stream": "http://sa.mp3.icecast.magma.edge-access.net:7200/sc_rad24",
+                "categories": [
+                    "cultura",
+                    "noticias"
+                ],
+                "web": "http://www.radionacional.com.ar/"
+            },
+            {
+                "id": "tierradelfuego-ush-radio",
+                "name": "USH RADIO",
+                "image": "https://static-media.streema.com/media/cache/2b/c6/2bc6ebe7defe45a81dd83d4eb4a85bfa.jpg",
+                "city": "Ushuaia",
+                "province": "Tierra del Fuego",
+                "stream": "http://s2.suenalive.com:8506/stream/;",
+                "categories": [
+                    "noticias"
+                ],
+                "web": "https://ushradio.com.ar/"
             }
         ]
     }

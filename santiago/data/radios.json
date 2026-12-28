@@ -477,6 +477,18 @@
                     "folklore"
                 ],
                 "web": "https://chacarereandoi.com/"
+            },
+            {
+                "id": "santiago-nrg-dj",
+                "name": "NRG.DJ",
+                "image": "https://static-media.streema.com/media/cache/41/ec/41ec89361366a15b7b4550869d190ad8.jpg",
+                "city": "Santiago del Estero",
+                "province": "Santiago del Estero",
+                "stream": "http://stream.electroradio.fm/192k/live/;",
+                "categories": [
+                    "musica"
+                ],
+                "web": "http://www.nrg.dj/"
             }
         ]
     }

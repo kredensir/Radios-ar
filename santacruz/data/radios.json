@@ -599,6 +599,32 @@
                     "otros"
                 ],
                 "web": "http://www.tiempofm.com.ar/"
+            },
+            {
+                "id": "santacruz-fm-el-portal-96-5",
+                "name": "FM El Portal 96.5",
+                "image": "https://static-media.streema.com/media/cache/13/20/1320ea0088378d589a18459d98c4aa2f.png",
+                "city": "Rio Turbio",
+                "province": "Santa Cruz",
+                "stream": "http://streaming2.locucionar.com:8925/stream",
+                "categories": [
+                    "folklore",
+                    "noticias",
+                    "musica"
+                ],
+                "web": "http://www.fmelportal.com.ar/"
+            },
+            {
+                "id": "santacruz-fm-impacto",
+                "name": "FM Impacto",
+                "image": "https://static-media.streema.com/media/cache/2b/a3/2ba3be2c11f4decfd5520aef799e0f27.jpg",
+                "city": "Las Heras",
+                "province": "Santa Cruz",
+                "stream": "http://streaming.radiosenlinea.com.ar:8128/stream/;",
+                "categories": [
+                    "noticias"
+                ],
+                "web": "https://lasheras24.com.ar/"
             }
         ]
     }

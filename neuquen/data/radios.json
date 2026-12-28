@@ -1418,6 +1418,54 @@
                     "otros"
                 ],
                 "web": "https://servicioinformativosayhueque.blogspot.com/"
+            },
+            {
+                "id": "neuquen-radio-colihue-88-1",
+                "name": "Radio Colihue 88.1",
+                "image": "https://static-media.streema.com/media/cache/d7/31/d7317f9a5d29fa505d02b96dcea3fd0b.jpg",
+                "city": "San Martin de los Andes",
+                "province": "Neuquén",
+                "stream": "https://argentina.republicahosting.com:1354/live",
+                "categories": [
+                    "tropical"
+                ],
+                "web": "https://radiocolihuesma.republicaservers.com/index.html"
+            },
+            {
+                "id": "neuquen-radiomas-web",
+                "name": "RadioMas Web",
+                "image": "https://static-media.streema.com/media/cache/66/39/663987755d86d93a97ce9973f4fdc89e.jpg",
+                "city": "Añelo",
+                "province": "Neuquén",
+                "stream": "https://streaming6.locucionar.com:2020/stream/radiomasweb",
+                "categories": [
+                    "tropical"
+                ],
+                "web": "https://www.rmw.com.ar/"
+            },
+            {
+                "id": "neuquen-cnn-radio-argentina",
+                "name": "CNN Radio Argentina",
+                "image": "https://static-media.streema.com/media/cache/8b/ed/8bede24fa6bbc7a1e82f71315ab4f9c7.jpg",
+                "city": "Neuquén",
+                "province": "Neuquén",
+                "stream": "http://live.cnnradioneuquen.com:8000/cnn",
+                "categories": [
+                    "noticias"
+                ],
+                "web": "https://cnnespanol.cnn.com/"
+            },
+            {
+                "id": "neuquen-radio-fmruca-99-5",
+                "name": "Radio FmRuca 99.5",
+                "image": "https://static-media.streema.com/media/cache/3c/13/3c137775af37654bf72dfae732c2a020.jpg",
+                "city": "Las Lajas",
+                "province": "Neuquén",
+                "stream": "http://server.streamcasthd.com:8294/stream/;",
+                "categories": [
+                    "tropical"
+                ],
+                "web": "https://www.radiofmruca.com.ar/"
             }
         ]
     }

@@ -1365,6 +1365,19 @@
                     "noticias"
                 ],
                 "web": "https://horizontebariloche.com.ar/"
+            },
+            {
+                "id": "rionegro-ifdc-luis-beltran-radio",
+                "name": "IFDC Luis Beltrán Radio",
+                "image": "https://static-media.streema.com/media/cache/b8/91/b8911d22c2f928cbd3d9092f60ae8848.png",
+                "city": "Luis Beltrán",
+                "province": "Río Negro",
+                "stream": "http://liberaturadio.org:8000/luisbeltran",
+                "categories": [
+                    "comunidad",
+                    "noticias"
+                ],
+                "web": "https://ifdbeltran-rng.infd.edu.ar/sitio/"
             }
         ]
     }

@@ -1780,6 +1780,165 @@
                     "noticias"
                 ],
                 "web": "https://newsonline.com.ar/"
+            },
+            {
+                "id": "mendoza-fm-mega-3-beltran-98-3",
+                "name": "Fm Mega 3 Beltrán 98.3",
+                "image": "https://static-media.streema.com/media/cache/d9/87/d987cecc566a585460fd98aa94f14c8c.jpg",
+                "city": "Fray Luis Beltran",
+                "province": "Mendoza",
+                "stream": "https://frontend.radiohdvivo.com/fmmega3/live",
+                "categories": [
+                    "comunidad"
+                ],
+                "web": "https://www.mega3beltran.com/"
+            },
+            {
+                "id": "mendoza-fm-vinas",
+                "name": "FM Viñas",
+                "image": "https://static-media.streema.com/media/cache/ab/8f/ab8f1e3a86862e4be99553e7d852f19f.jpg",
+                "city": "General Alvear",
+                "province": "Mendoza",
+                "stream": "https://streaming7.locucionar.com:26118/stream",
+                "categories": [
+                    "musica",
+                    "noticias",
+                    "deportes"
+                ],
+                "web": "http://vinasfm.com/noticias/"
+            },
+            {
+                "id": "mendoza-radio-galileo-rivadavia-fm",
+                "name": "Radio Galileo Rivadavia FM",
+                "image": "https://static-media.streema.com/media/cache/60/be/60be5564cc42afbea5dbf224d59401ba.png",
+                "city": "Rivadavia",
+                "province": "Mendoza",
+                "stream": "https://s3.free-shoutcast.com/stream/18236/;",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://radiogalileorivadavia.blogspot.com/"
+            },
+            {
+                "id": "mendoza-cgsports-radio",
+                "name": "CgSports Radio",
+                "image": "https://static-media.streema.com/media/cache/f9/7b/f97b3bc92035a66a9f963ee266eb49ee.png",
+                "city": "San Martin",
+                "province": "Mendoza",
+                "stream": "https://srv3.streamingradio.ar/listen/cgsportsradio/stream",
+                "categories": [
+                    "musica"
+                ],
+                "web": "https://www.cgsports.com.ar/"
+            },
+            {
+                "id": "mendoza-dg-musica",
+                "name": "DG_Música",
+                "image": "https://static-media.streema.com/media/cache/dc/ab/dcab1c91cfac422ebc4b13e8a46cf209.jpg",
+                "city": "Las Heras",
+                "province": "Mendoza",
+                "stream": "https://stream.zenolive.com/433hkvr6d3quv",
+                "categories": [
+                    "musica"
+                ],
+                "web": "http://gdmusica.xyz/"
+            },
+            {
+                "id": "mendoza-radio-legislatura",
+                "name": "Radio Legislatura",
+                "image": "https://static-media.streema.com/media/cache/63/a8/63a8516812746ac15368df12743e11a0.png",
+                "city": "Mendoza",
+                "province": "Mendoza",
+                "stream": "https://radio.medioslegislaturamendoza.gob.ar/listen/radio_legislatura_mendoza/radio.mp3",
+                "categories": [
+                    "noticias"
+                ],
+                "web": "https://www.legislaturamendoza.gov.ar/radio/"
+            },
+            {
+                "id": "mendoza-radium-fm",
+                "name": "Radium FM",
+                "image": "https://static-media.streema.com/media/cache/c0/f0/c0f041397c0682387641bd927faa58b7.jpg",
+                "city": "Mendoza",
+                "province": "Mendoza",
+                "stream": "http://streaming3.locucionar.com:17818/stream/;",
+                "categories": [
+                    "musica"
+                ],
+                "web": "https://www.facebook.com/radiumfm"
+            },
+            {
+                "id": "mendoza-siente-mendoza-radio",
+                "name": "Siente Mendoza Radio",
+                "image": "https://static-media.streema.com/media/cache/f1/6e/f16e8519dfe9e95ae5f1d3f681a03afc.jpg",
+                "city": "Malargue",
+                "province": "Mendoza",
+                "stream": "http://sienteme.radioca.st:9147/stream/;",
+                "categories": [
+                    "musica",
+                    "tropical"
+                ],
+                "web": "https://sientemendoza.com.ar/"
+            },
+            {
+                "id": "mendoza-concepto-fm",
+                "name": "Concepto FM",
+                "image": "https://static-media.streema.com/media/cache/ca/87/ca8744ee8f87c5f8f7fbf009f090fc59.png",
+                "city": "Mendoza",
+                "province": "Mendoza",
+                "stream": "http://radios.solumedia.com:6002/stream/;",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://www.conceptofm.com.ar/"
+            },
+            {
+                "id": "mendoza-habita-radio",
+                "name": "Habita Radio",
+                "image": "https://static-media.streema.com/media/cache/25/84/25845668b0373349eac390277803d33d.jpg",
+                "city": "Mendoza",
+                "province": "Mendoza",
+                "stream": "http://radios.solumedia.com:6518/stream/;",
+                "categories": [
+                    "noticias"
+                ],
+                "web": "https://www.habitaradio.com.ar/"
+            },
+            {
+                "id": "mendoza-radio-belen",
+                "name": "Radio Belén",
+                "image": "https://static-media.streema.com/media/cache/6f/dc/6fdce921bf5e23d8926a8a4cf46d4747.png",
+                "city": "San José",
+                "province": "Mendoza",
+                "stream": "http://vps-c0159cbc.vps.ovh.ca:4766/;",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://www.radiobelen.com.ar/app/"
+            },
+            {
+                "id": "mendoza-radio-vox-online",
+                "name": "RADIO VOX ONLINE",
+                "image": "https://static-media.streema.com/media/cache/3d/f9/3df9b77fd0eb7508a73a49d4302f8d7b.jpg",
+                "city": "San Martin",
+                "province": "Mendoza",
+                "stream": "http://srv1.streamingradio.ar:8208/;",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://radiovox.enlaweb.com.ar/"
+            },
+            {
+                "id": "mendoza-lv-4-san-rafael",
+                "name": "LV 4 San Rafael",
+                "image": "https://static-media.streema.com/media/cache/43/55/4355583e38f04c251a873b15461aef58.png",
+                "city": "San Rafael",
+                "province": "Mendoza",
+                "stream": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad1",
+                "categories": [
+                    "noticias"
+                ],
+                "web": "http://www.radionacional.com.ar/"
             }
         ]
     }

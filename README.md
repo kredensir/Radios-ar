@@ -1,9 +1,7 @@
 # Radios-ar
 
-Catálogo de radios argentinas en JSON, organizado por provincia, que consume
-la app Flutter **Argento** vía jsDelivr
-(`https://cdn.jsdelivr.net/gh/kredensir/Radios-ar/<provincia>/data/radios.json`,
-con caché de ~24 h).
+Catálogo en JSON, vía jsDelivr
+(`https://cdn.jsdelivr.net/gh/kredensir/Radios-ar/<provincia>/data/radios.json`
 
 ## Estructura
 

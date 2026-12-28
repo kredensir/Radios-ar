@@ -590,6 +590,57 @@
                     "otros"
                 ],
                 "web": "http://www.radiosanblas997.com.ar/"
+            },
+            {
+                "id": "larioja-chacho-radio",
+                "name": "Chacho Radio",
+                "image": "https://static-media.streema.com/media/cache/68/70/687012bf066ffed7436c5f7cd6a66381.jpg",
+                "city": "La Rioja",
+                "province": "La Rioja",
+                "stream": "https://stream.zeno.fm/twnhcdn8a48uv",
+                "categories": [
+                    "comunidad",
+                    "noticias",
+                    "musica"
+                ],
+                "web": "https://chacho.com.ar/"
+            },
+            {
+                "id": "larioja-radio-nacional-argentina",
+                "name": "Radio Nacional Argentina",
+                "image": "https://static-media.streema.com/media/cache/49/c6/49c637b581ebedbea3411c11a10f2e38.jpg",
+                "city": "La Rioja",
+                "province": "La Rioja",
+                "stream": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad28",
+                "categories": [
+                    "noticias"
+                ],
+                "web": "http://www.radionacional.com.ar/category/lra-28-la-rioja/"
+            },
+            {
+                "id": "larioja-radio-orion",
+                "name": "Radio Orion",
+                "image": "https://static-media.streema.com/media/cache/5b/56/5b567326d7e29c494ae54bc0f8227e53.jpg",
+                "city": "Chepes",
+                "province": "La Rioja",
+                "stream": "http://server4.hostradios.com:9624/stream",
+                "categories": [
+                    "folklore",
+                    "musica"
+                ],
+                "web": "http://www.orionfmchepes.com.ar/"
+            },
+            {
+                "id": "larioja-la-primera",
+                "name": "La Primera",
+                "image": "https://static-media.streema.com/media/cache/24/f6/24f6f47e15f45250df5988facc46cfb6.png",
+                "city": "Campanas",
+                "province": "La Rioja",
+                "stream": "https://stream.zeno.fm/3u8ywufyxwzuv",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://zeno.fm/radio/la-primera-fm-965/"
             }
         ]
     }

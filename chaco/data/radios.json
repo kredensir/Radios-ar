@@ -969,6 +969,30 @@
                     "otros"
                 ],
                 "web": "https://porticoimpenetrable.com.ar/"
+            },
+            {
+                "id": "chaco-radio-cromafm",
+                "name": "Radio CROMAfm",
+                "image": "https://static-media.streema.com/media/cache/44/65/4465efb63eab2e6fba0acae9ab8d7576.png",
+                "city": "Resistencia",
+                "province": "Chaco",
+                "stream": "https://stream.zeno.fm/468snhg22yzuv",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://radioremixedd.wixsite.com/cromafm"
+            },
+            {
+                "id": "chaco-lmg-radio",
+                "name": "LMG Radio",
+                "image": "https://static-media.streema.com/media/cache/da/f6/daf6235c0dbf84317db865d542cf1028.jpg",
+                "city": "Resistencia",
+                "province": "Chaco",
+                "stream": "https://stream.zeno.fm/ddssppq0xp8uv",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://milmg.com/"
             }
         ]
     }

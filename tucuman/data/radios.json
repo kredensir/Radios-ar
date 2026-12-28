@@ -910,6 +910,44 @@
                     "musica"
                 ],
                 "web": "https://djsclubradio.blogspot.com/"
+            },
+            {
+                "id": "tucuman-antena-tropical-latina",
+                "name": "Antena Tropical Latina",
+                "image": "https://static-media.streema.com/media/cache/fc/b6/fcb67478428a5ef1d070bd0c0c4939cb.jpg",
+                "city": "Monteros",
+                "province": "Tucumán",
+                "stream": "https://srv3.streamingradio.ar/radio/8050/radio.mp3",
+                "categories": [
+                    "tropical",
+                    "musica"
+                ],
+                "web": "https://www.facebook.com/antenatropicallatina"
+            },
+            {
+                "id": "tucuman-radio-acapianta",
+                "name": "Radio Acapianta",
+                "image": "https://static-media.streema.com/media/cache/4f/84/4f84179703004322df2c5eef1f58f441.png",
+                "city": "Medinas",
+                "province": "Tucumán",
+                "stream": "http://streaming1.locucionar.com:14129/stream/;",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://www.fmacapianta.com.ar/"
+            },
+            {
+                "id": "tucuman-radio-dale-fm",
+                "name": "Radio Dale FM",
+                "image": "https://static-media.streema.com/media/cache/72/28/72285f7b00156941f63411900d26d0a2.png",
+                "city": "Tafí Viejo",
+                "province": "Tucumán",
+                "stream": "http://server9.veemesoft.com.ar:11704/stream/;",
+                "categories": [
+                    "noticias",
+                    "musica"
+                ],
+                "web": "http://www.dalefm.com.ar/"
             }
         ]
     }

@@ -765,6 +765,68 @@
                     "noticias"
                 ],
                 "web": "http://www.radionacional.com.ar/"
+            },
+            {
+                "id": "lapampa-radio7",
+                "name": "Radio7",
+                "image": "https://static-media.streema.com/media/cache/8f/63/8f63170a91bc285a94bfd788ebf4c0d0.jpg",
+                "city": "Santa Rosa",
+                "province": "La Pampa",
+                "stream": "https://server7.hostradios.com:7011/stream.mp3/;",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://www.radio725.com.ar/"
+            },
+            {
+                "id": "lapampa-radiosolidaria-gralpico",
+                "name": "RadioSolidaria GralPico",
+                "image": "https://static-media.streema.com/media/cache/06/c0/06c021e1894da7675360af6a2f1a8f92.jpg",
+                "city": "General Pico",
+                "province": "La Pampa",
+                "stream": "http://server6.hostradios.com:8736/stream/;",
+                "categories": [
+                    "tropical",
+                    "musica"
+                ],
+                "web": "https://www.radiosolidaria.rojocomunicaciones.com.ar/"
+            },
+            {
+                "id": "lapampa-fm-arco-iris",
+                "name": "FM Arco Iris",
+                "image": "https://static-media.streema.com/media/cache/bd/b8/bdb80d773c92f42b0e9681ae5774feb6.jpg",
+                "city": "General Pico",
+                "province": "La Pampa",
+                "stream": "http://arcoirisfm.com.ar:8000/arcoirisfm",
+                "categories": [
+                    "otros"
+                ],
+                "web": "http://www.arcoirisfm.com.ar/"
+            },
+            {
+                "id": "lapampa-fm-sonidos",
+                "name": "FM Sonidos",
+                "image": "https://static-media.streema.com/media/cache/7d/a6/7da640f7039f905e5b3abf0a14104820.jpg",
+                "city": "Guatraché",
+                "province": "La Pampa",
+                "stream": "http://s1.radiosnethosting.com:9844/stream/;",
+                "categories": [
+                    "noticias",
+                    "deportes"
+                ],
+                "web": "http://www.fmsonidos.com.ar/"
+            },
+            {
+                "id": "lapampa-nexus-radio",
+                "name": "Nexus Radio",
+                "image": "https://static-media.streema.com/media/cache/59/b3/59b345ba0e87b1aca0e2ba853ead6c32.png",
+                "city": "Santa Rosa",
+                "province": "La Pampa",
+                "stream": "https://streampanel.online/8587/stream",
+                "categories": [
+                    "musica"
+                ],
+                "web": "https://streampanel.online/radio/nexus-radio"
             }
         ]
     }

@@ -1062,6 +1062,103 @@
                     "musica"
                 ],
                 "web": "https://estacion711.com/"
+            },
+            {
+                "id": "chubut-fm-paraiso-42",
+                "name": "FM Paraiso 42",
+                "image": "https://static-media.streema.com/media/cache/0c/86/0c869c87529401bd96a7d4674a9b52f4.jpg",
+                "city": "El Hoyo",
+                "province": "Chubut",
+                "stream": "https://streaming6.locucionar.com:24140/stream",
+                "categories": [
+                    "musica"
+                ],
+                "web": "https://www.fmparaiso42.com.ar/"
+            },
+            {
+                "id": "chubut-fm-marea-la-radio-de-las-playas",
+                "name": "FM Marea La radio de las Playas",
+                "image": "https://static-media.streema.com/media/cache/fd/d5/fdd5a7b3aba9463b647fe5c81c2bc792.png",
+                "city": "Rawson",
+                "province": "Chubut",
+                "stream": "https://emisora.zonasinergia.com/8038/stream/;",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://fmmarea.com.ar/en-vivo/"
+            },
+            {
+                "id": "chubut-giros-96-3",
+                "name": "Giros 96 3",
+                "image": "https://static-media.streema.com/media/cache/65/58/6558012c164c3ef41e3dcc3fc8946038.jpg",
+                "city": "Comodoro Rivadavia",
+                "province": "Chubut",
+                "stream": "http://radios.solumedia.com:6360/stream/;",
+                "categories": [
+                    "musica"
+                ],
+                "web": "https://girosmedia.com.ar/"
+            },
+            {
+                "id": "chubut-radio-cracia-88-3",
+                "name": "Radio Cracia 88.3",
+                "image": "https://static-media.streema.com/media/cache/38/04/38043f55f7411ef9fa65afcd19e8d12f.jpg",
+                "city": "Comodoro Rivadavia",
+                "province": "Chubut",
+                "stream": "http://server.laradio.online:35355/live",
+                "categories": [
+                    "otros"
+                ],
+                "web": "http://radiocracia.com/"
+            },
+            {
+                "id": "chubut-estacion-21-digital",
+                "name": "Estacion 21 Digital",
+                "image": "https://static-media.streema.com/media/cache/14/59/145989f74f88c49000818eb11e3311a6.jpg",
+                "city": "Puerto Madryn",
+                "province": "Chubut",
+                "stream": "http://streaming01.shockmedia.com.ar:8378/stream/;",
+                "categories": [
+                    "musica"
+                ],
+                "web": "http://www.estacion21digital.com.ar/"
+            },
+            {
+                "id": "chubut-fm-capital-93-5",
+                "name": "FM Capital 93.5",
+                "image": "https://static-media.streema.com/media/cache/76/c7/76c754ed17ede46ee72b99a1819f8c9c.jpg",
+                "city": "Rawson",
+                "province": "Chubut",
+                "stream": "http://radios.solumedia.com:6092/stream/;",
+                "categories": [
+                    "otros"
+                ],
+                "web": "http://fmcapitalrw.com.ar/"
+            },
+            {
+                "id": "chubut-astronova-radio",
+                "name": "ASTRONOVA RADIO",
+                "image": "https://static-media.streema.com/media/cache/7d/a2/7da2fea11817f1700116c61c5d5f3cec.png",
+                "city": "Comodoro Rivadavia",
+                "province": "Chubut",
+                "stream": "http://streaming3.locucionar.com:16328/autodj",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://www.astronovaradio.com.ar/"
+            },
+            {
+                "id": "chubut-los40-argentina",
+                "name": "LOS40 Argentina",
+                "image": "https://static-media.streema.com/media/cache/f7/4e/f74ebc26f92ccb2dde1a047a224b1144.jpg",
+                "city": "Trelew",
+                "province": "Chubut",
+                "stream": "https://edge03.radiohdvivo.com/los40",
+                "categories": [
+                    "musica",
+                    "tropical"
+                ],
+                "web": "http://los40.com.ar/"
             }
         ]
     }

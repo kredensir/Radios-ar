@@ -1221,6 +1221,42 @@
                     "tropical"
                 ],
                 "web": "https://www.melodiamusicalradio.radiosonlines.com/"
+            },
+            {
+                "id": "corrientes-radio-infinito",
+                "name": "Radio Infinito",
+                "image": "https://static-media.streema.com/media/cache/55/04/5504b4795ba38dd5442ccac485c949aa.png",
+                "city": "Corrientes",
+                "province": "Corrientes",
+                "stream": "http://radiosar.com:8088/stream/;",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://radioinfinito.com.ar"
+            },
+            {
+                "id": "corrientes-reyfm-mercedes",
+                "name": "ReyFm Mercedes",
+                "image": "https://static-media.streema.com/media/cache/b9/9f/b99f11183389c9fa512a20bbfe432af3.jpg",
+                "city": "Mercedes",
+                "province": "Corrientes",
+                "stream": "http://masservidor.net:8452/stream/;",
+                "categories": [
+                    "tropical"
+                ],
+                "web": "http://www.reyfm.com.ar/"
+            },
+            {
+                "id": "corrientes-fm-la5",
+                "name": "FM LA5",
+                "image": "https://static-media.streema.com/media/cache/5c/6c/5c6cca9b0af89e4ac09aeed1a95c3816.jpg",
+                "city": "Corrientes",
+                "province": "Corrientes",
+                "stream": "http://stream.biszo.com:8326/stream/;",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://fmla5.biszo.com/"
             }
         ]
     }

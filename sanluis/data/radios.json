@@ -764,6 +764,30 @@
                     "noticias"
                 ],
                 "web": "https://www.radiozetasanluis.com.ar/"
+            },
+            {
+                "id": "sanluis-vorterix-villa-de-merlo",
+                "name": "Vorterix Villa de Merlo",
+                "image": "https://static-media.streema.com/media/cache/91/cb/91cbf60cd5593f63adb1809872329682.jpg",
+                "city": "Merlo",
+                "province": "San Luis",
+                "stream": "https://streamyes.alsolnet.com/vorterixvillademerlo/live/playlist.m3u8",
+                "categories": [
+                    "musica"
+                ],
+                "web": "http://vorterixvillademerlo.com.ar/"
+            },
+            {
+                "id": "sanluis-radio-nacional-argentina",
+                "name": "Radio Nacional Argentina",
+                "image": "https://static-media.streema.com/media/cache/de/89/de893a8ccb9413dbe3f8c74996cf2bdc.png",
+                "city": "San Luis",
+                "province": "San Luis",
+                "stream": "http://sa.mp3.icecast.magma.edge-access.net:7200/sc_rad29",
+                "categories": [
+                    "otros"
+                ],
+                "web": "http://www.radionacional.com.ar/"
             }
         ]
     }

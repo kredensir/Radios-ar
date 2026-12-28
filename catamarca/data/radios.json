@@ -506,6 +506,18 @@
                     "otros"
                 ],
                 "web": "http://fmenlacetinogasta.com/"
+            },
+            {
+                "id": "catamarca-studio-16-radio",
+                "name": "Studio 16 Radio",
+                "image": "https://static-media.streema.com/media/cache/93/17/9317917404ae95b4eae51ee3f4e13496.jpg",
+                "city": "Tinogasta",
+                "province": "Catamarca",
+                "stream": "http://server4.hostradios.com:8446/stream/;",
+                "categories": [
+                    "noticias"
+                ],
+                "web": "https://studio16tinogasta.com.ar/"
             }
         ]
     }

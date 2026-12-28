@@ -1775,6 +1775,176 @@
                     "otros"
                 ],
                 "web": "https://delsolviale.com.ar/"
+            },
+            {
+                "id": "entrerios-fm-argentina-91-9",
+                "name": "Fm argentina 91.9",
+                "image": "https://static-media.streema.com/media/cache/93/2c/932c5739227037b0ac1c3ac465191d02.jpg",
+                "city": "Viale",
+                "province": "Entre Ríos",
+                "stream": "https://sonic.host-live.com:8128/stream",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://www.radioargentinafm.com/"
+            },
+            {
+                "id": "entrerios-radio-colinas",
+                "name": "Radio Colinas",
+                "image": "https://static-media.streema.com/media/cache/7e/dc/7edc243d8b3890974ca26e060ce55e52.png",
+                "city": "Victoria",
+                "province": "Entre Ríos",
+                "stream": "https://radio.radiocolinas.com/listen/radio_colinas/radio.mp3",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ],
+                "web": "https://radiocolinas.com/"
+            },
+            {
+                "id": "entrerios-siruner-radio-online",
+                "name": "SIRUNER Radio Online",
+                "image": "https://static-media.streema.com/media/cache/8e/54/8e545741bcaff29ec3934cba18a68176.jpg",
+                "city": "Concepción del Uruguay",
+                "province": "Entre Ríos",
+                "stream": "https://streaming.uner.edu.ar/cedelu",
+                "categories": [
+                    "noticias"
+                ],
+                "web": "http://www.siruner.uner.edu.ar/"
+            },
+            {
+                "id": "entrerios-stream2840",
+                "name": "Stream2840",
+                "image": "https://static-media.streema.com/media/cache/06/51/065171837bc5156f65eca6d61a0d9609.jpg",
+                "city": "Gualeguay",
+                "province": "Entre Ríos",
+                "stream": "https://stream.zeno.fm/vznvt5iozbjvv",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ],
+                "web": "https://stream2840.com/"
+            },
+            {
+                "id": "entrerios-fm-irazusta",
+                "name": "FM Irazusta",
+                "image": "https://static-media.streema.com/media/cache/69/90/699002546667281454dba52e6eb4455c.jpg",
+                "city": "Irazusta",
+                "province": "Entre Ríos",
+                "stream": "https://stream.zeno.fm/br7mn6486p8uv",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://zeno.fm/radio/fm-irazusta-e-r/"
+            },
+            {
+                "id": "entrerios-radio-planet",
+                "name": "Radio Planet",
+                "image": "https://static-media.streema.com/media/cache/df/5f/df5f3a57431ca16c962577a760ca3547.jpg",
+                "city": "Paraná",
+                "province": "Entre Ríos",
+                "stream": "http://stm6.xcast.com.br:8884/;",
+                "categories": [
+                    "musica"
+                ],
+                "web": "http://www.radioplanet.com.ar/"
+            },
+            {
+                "id": "entrerios-radio-bethel",
+                "name": "Radio Bethel",
+                "image": "https://static-media.streema.com/media/cache/4e/f9/4ef974aaf0df7ea16f30ae28df75dff6.jpg",
+                "city": "Gualeguaychu",
+                "province": "Entre Ríos",
+                "stream": "http://server.laradio.online:8921/stream/;",
+                "categories": [
+                    "religion"
+                ],
+                "web": "http://www.ebenezergchu.com.ar/radio-bethel/"
+            },
+            {
+                "id": "entrerios-fm-melodia-viale",
+                "name": "FM Melodia Viale",
+                "image": "https://static-media.streema.com/media/cache/b3/f3/b3f33dd6189aec188f349a8163d22e32.jpg",
+                "city": "Viale",
+                "province": "Entre Ríos",
+                "stream": "http://centova2.veemesoft.com.ar:8606/live",
+                "categories": [
+                    "otros"
+                ],
+                "web": "http://www.fmmelodia.com.ar/"
+            },
+            {
+                "id": "entrerios-radio-cidade-105-9",
+                "name": "Radio Cidade 105.9",
+                "image": "https://static-media.streema.com/media/cache/cf/74/cf7456111add4a036ad7aa67d23a1e73.jpg",
+                "city": "Parana",
+                "province": "Entre Ríos",
+                "stream": "http://stm2.streamproarte.com.br:7252/;",
+                "categories": [
+                    "musica"
+                ],
+                "web": "http://www.radiocidadealtoparana.com.br/"
+            },
+            {
+                "id": "entrerios-radio-galena-95-7",
+                "name": "Radio Galena 95.7",
+                "image": "https://static-media.streema.com/media/cache/a6/70/a670bc5a1211afe17365f1d356758d0a.jpg",
+                "city": "San Benito",
+                "province": "Entre Ríos",
+                "stream": "http://sonic.host-live.com:8058/stream",
+                "categories": [
+                    "folklore"
+                ],
+                "web": "https://www.fmgalena957.com/"
+            },
+            {
+                "id": "entrerios-retro-vip",
+                "name": "Retro Vip",
+                "image": "https://static-media.streema.com/media/cache/a8/b7/a8b7d5a6edf8325573a73e7ec4cfd0ae.jpg",
+                "city": "Hasenkamp",
+                "province": "Entre Ríos",
+                "stream": "http://server.laradio.online:8722/stream.mp3",
+                "categories": [
+                    "musica"
+                ],
+                "web": "http://www.retrovip.com.ar/"
+            },
+            {
+                "id": "entrerios-ret-fm",
+                "name": "RET FM",
+                "image": "https://static-media.streema.com/media/cache/16/aa/16aa84c68f549bdb403074517bfba7d8.png",
+                "city": "Colonia Avellaneda",
+                "province": "Entre Ríos",
+                "stream": "http://serverssl.deradios.stream:8182/stream/;",
+                "categories": [
+                    "otros"
+                ],
+                "web": "http://multimediosca.com.ar/"
+            },
+            {
+                "id": "entrerios-radio-alquimia-parana",
+                "name": "Radio Alquimia Paraná",
+                "image": "https://static-media.streema.com/media/cache/e1/d2/e1d21db2f0eae09b1ad5faf01db37403.png",
+                "city": "Paraná",
+                "province": "Entre Ríos",
+                "stream": "http://sonic.host-live.com:8412/stream",
+                "categories": [
+                    "musica"
+                ],
+                "web": "https://alquimiaparana.com.ar/"
+            },
+            {
+                "id": "entrerios-radio-universo",
+                "name": "Radio Universo",
+                "image": "https://static-media.streema.com/media/cache/7b/0a/7b0a53888dcc332bbaf7ed560eae768c.jpg",
+                "city": "Federal",
+                "province": "Entre Ríos",
+                "stream": "http://streaming01.shockmedia.com.ar:8988/stream/;",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://universoradio.esenvivo.com.ar/"
             }
         ]
     }

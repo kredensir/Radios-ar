@@ -1445,6 +1445,92 @@
                     "noticias"
                 ],
                 "web": "https://www.facebook.com/p/Atlantida-FM-935-salta-100063726198654/"
+            },
+            {
+                "id": "salta-stationmix-radio",
+                "name": "StationMix Radio",
+                "image": "https://static-media.streema.com/media/cache/f9/b8/f9b88e4444d61d87b2fb448676e2e022.jpg",
+                "city": "Rosario de Lerma",
+                "province": "Salta",
+                "stream": "https://stream.zeno.fm/x3yrmq9u77zuv",
+                "categories": [
+                    "musica",
+                    "tropical"
+                ],
+                "web": "https://zeno.fm/StationMix-Radio/"
+            },
+            {
+                "id": "salta-fm-del-solar-95-9",
+                "name": "FM Del Solar 95.9",
+                "image": "https://static-media.streema.com/media/cache/44/be/44beda6ddf6fe243dd218f6310347ce4.jpg",
+                "city": "Vaqueros",
+                "province": "Salta",
+                "stream": "https://stream.zeno.fm/ptq2ht6vhs8uv",
+                "categories": [
+                    "musica"
+                ],
+                "web": "https://fmdelsolar.com.ar/"
+            },
+            {
+                "id": "salta-radio-amarilla",
+                "name": "Radio Amarilla",
+                "image": "https://static-media.streema.com/media/cache/09/6e/096e55a1e12332cdbcfa06651955acf7.png",
+                "city": "Salta",
+                "province": "Salta",
+                "stream": "http://stream.radioinfo.ar:8000/stream/;",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://amarilla.radioinfo.ar/"
+            },
+            {
+                "id": "salta-fm-pacifico",
+                "name": "FM Pacífico",
+                "image": "https://static-media.streema.com/media/cache/d7/f3/d7f30b1e784fd2bee29d3c5f3767e3ab.png",
+                "city": "Salta",
+                "province": "Salta",
+                "stream": "http://sc.netradiofm.com:9438/stream/;",
+                "categories": [
+                    "otros"
+                ],
+                "web": "http://pacifico929.com.ar/"
+            },
+            {
+                "id": "salta-radio-morenita-del-valle",
+                "name": "Radio Morenita Del Valle",
+                "image": "https://static-media.streema.com/media/cache/9d/d7/9dd7ee79e663905b02eca05b7cfd591c.jpg",
+                "city": "Hipólito Yrigoyen",
+                "province": "Salta",
+                "stream": "http://server.radiostreaming.com.ar:8410/stream/;",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://morenitadelvalle.argentinastream.com/"
+            },
+            {
+                "id": "salta-sonica-radio",
+                "name": "Sonica Radio",
+                "image": "https://static-media.streema.com/media/cache/d4/37/d43707173ff9c22a6b0395c7b3dea2b5.jpg",
+                "city": "Salta",
+                "province": "Salta",
+                "stream": "http://streaming5.locucionar.com:20120/live",
+                "categories": [
+                    "musica"
+                ],
+                "web": "https://www.sonicaradio.com/"
+            },
+            {
+                "id": "salta-sabelo-salta",
+                "name": "Sabelo Salta",
+                "image": "https://static-media.streema.com/media/cache/27/20/27202146218953fbce73dd9463f498b3.jpg",
+                "city": "Salta",
+                "province": "Salta",
+                "stream": "http://streaming3.locucionar.com:17140/stream/;",
+                "categories": [
+                    "musica",
+                    "tropical"
+                ],
+                "web": "https://sabelosalta.com.ar/"
             }
         ]
     }

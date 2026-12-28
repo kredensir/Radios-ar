@@ -1610,6 +1610,55 @@
                     "musica"
                 ],
                 "web": "https://www.retrohitiguazu.com.ar/"
+            },
+            {
+                "id": "misiones-radio-nueva-vida",
+                "name": "Radio Nueva Vida",
+                "image": "https://static-media.streema.com/media/cache/6b/9b/6b9bc2920ccade5ce80133724df16db1.jpg",
+                "city": "Misiones",
+                "province": "Misiones",
+                "stream": "https://radios.solumedia.com:6292/stream?icy=http/;",
+                "categories": [
+                    "religion"
+                ],
+                "web": "https://radio-nueva-vida.github.io/Radio-Nueva-Vida/"
+            },
+            {
+                "id": "misiones-radio-ciudad-99-1-fm",
+                "name": "Radio Ciudad 99.1 FM",
+                "image": "https://static-media.streema.com/media/cache/7d/20/7d20d7fc0ce5feae1010315df16dcc88.jpg",
+                "city": "Leandro N. Alem",
+                "province": "Misiones",
+                "stream": "http://streaming2.locucionar.com:8529/stream",
+                "categories": [
+                    "folklore",
+                    "musica"
+                ],
+                "web": "http://www.infocentral.com.ar/"
+            },
+            {
+                "id": "misiones-5-estrellas-fm",
+                "name": "5 Estrellas FM",
+                "image": "https://static-media.streema.com/media/cache/96/41/964103a5831e39b7a8c39fc4a793c8a0.png",
+                "city": "Posadas",
+                "province": "Misiones",
+                "stream": "http://radios.streamingdha.com.ar:8006/stream/;",
+                "categories": [
+                    "otros"
+                ],
+                "web": "http://www.radio5estrellas.com.ar/"
+            },
+            {
+                "id": "misiones-fm-universidad",
+                "name": "FM Universidad",
+                "image": "https://static-media.streema.com/media/cache/13/5e/135eea46c0a0f21084410c1c5d422b53.jpg",
+                "city": "Miguel Lanus",
+                "province": "Misiones",
+                "stream": "http://fm.unam.edu.ar:8000/fm",
+                "categories": [
+                    "comunidad"
+                ],
+                "web": "https://transmedia.unam.edu.ar/index.php/radio/fm-universidad-98-7"
             }
         ]
     }
