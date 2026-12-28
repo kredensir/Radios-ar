@@ -187,6 +187,377 @@
                 "categories": [
                     "musica"
                 ]
+            },
+            {
+                "id": "santacruz-la-radio-de-la-gente-lu12-am-680-rio-gallegos",
+                "name": "La Radio de la Gente LU12 AM 680 Rio Gallegos",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-rio-gallegos.webp?v=1791194402",
+                "city": "Río Gallegos",
+                "province": "Santa Cruz",
+                "stream": "https://sa.mp3.icecast.magma.edge-access.net/LOA_LaOpinionAustral",
+                "categories": [
+                    "noticias",
+                    "musica",
+                    "deportes",
+                    "folklore"
+                ],
+                "web": "https://lu12.com.ar/"
+            },
+            {
+                "id": "santacruz-lra-18-radio-nacional-rio-turbio",
+                "name": "LRA 18 Radio Nacional Río Turbio",
+                "image": "https://admin.auto-messenger.ru/storage/city_radio/10689/24188/conversions/NevDI7Lon5YK0sp2aX87ZwjRZr3NXN-metabmFjaW9uYWwtcmlvLXR1cmJpby5qcGc=--lg.webp",
+                "city": "Río Turbio 620 AM,",
+                "province": "Santa Cruz",
+                "stream": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad18",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ],
+                "web": "https://radioarg.net/nacional-rio-turbio"
+            },
+            {
+                "id": "santacruz-fm-tiempo-95-5-mhz",
+                "name": "FM Tiempo 95.5 MHz",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-tiempo.webp?v=1795632134",
+                "city": "Río Turbio",
+                "province": "Santa Cruz",
+                "stream": "https://streaming2.locucionar.com/proxy/fmtiempo?mp=/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ],
+                "web": "http://www.fmtiempo955rt.com.ar/index.html"
+            },
+            {
+                "id": "santacruz-lra-56-radio-nacional-perito-moreno",
+                "name": "LRA 56 Radio Nacional Perito Moreno",
+                "image": "https://admin.auto-messenger.ru/storage/city_radio/10686/24055/conversions/hvJbr2D2ESUp870TR4GdCPa3awtxT6-metabmFjaW9uYWwtcGVyaXRvLW1vcmVuby1hbTg2MC5wbmc=--lg.webp",
+                "city": "Perito Moreno",
+                "province": "Santa Cruz",
+                "stream": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad34",
+                "categories": [
+                    "deportes",
+                    "noticias"
+                ],
+                "web": "https://radioarg.net/nacional-perito-moreno"
+            },
+            {
+                "id": "santacruz-lu23-radio-nacional-calafate",
+                "name": "LU23 Radio Nacional Calafate",
+                "image": "https://admin.auto-messenger.ru/storage/city_radio/10640/57052/conversions/xSpAdc87KIjHIkq4nLAsUV8mv1dYrX-metabmF0aW9uYWxjYWxhZmF0ZS5qcGc=--lg.webp",
+                "city": "El Calafate 88.1 FM -",
+                "province": "Santa Cruz",
+                "stream": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad49",
+                "categories": [
+                    "deportes",
+                    "noticias"
+                ],
+                "web": "https://radioarg.net/nacional-calafate"
+            },
+            {
+                "id": "santacruz-radio-news-fm",
+                "name": "Radio News FM",
+                "image": "https://ui-avatars.com/api/?name=Radio+News+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+                "city": "Río Gallegos",
+                "province": "Santa Cruz",
+                "stream": "https://streaming01.radiosenlinea.com.ar/8418/stream",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "santacruz-fm-el-portal-89-1",
+                "name": "FM El Portal 89.1",
+                "image": "https://streaminglocucionar.com/portal/images/logos/fmelportal965.png",
+                "city": "Río Turbio",
+                "province": "Santa Cruz",
+                "stream": "https://streaming2.locucionar.com/proxy/fmelportal965?mp=/stream",
+                "categories": [
+                    "musica",
+                    "folklore",
+                    "noticias"
+                ],
+                "web": "http://www.fmelportal.com.ar/"
+            },
+            {
+                "id": "santacruz-lra-59-radio-nacional-gobernador-gregores",
+                "name": "LRA 59 Radio Nacional Gobernador Gregores",
+                "image": "https://admin.auto-messenger.ru/storage/city_radio/10685/23783/conversions/lMXCoLhR7yvSDmyJV4P1Ddz8nXggWu-metabmFjaW9uYWwtZ29iZXJuYWRvci1ncmVnb3Jlcy1hbTcyMC5wbmc=--lg.webp",
+                "city": "Gobernador Gregores",
+                "province": "Santa Cruz",
+                "stream": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad59",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ],
+                "web": "https://radioarg.net/nacional-gobernador-gregores"
+            },
+            {
+                "id": "santacruz-radio-actual-93-5",
+                "name": "Radio Actual 93.5",
+                "image": "https://radioarg.net/storage/radios/21464/58108/conversions/rnVZaXqg7I7GPd8AmxwLSaJ3tNLy9r-metacmFkaW8tYWN0dWFsLTkzNS5qcGc=--lg.webp",
+                "city": "Río Gallegos",
+                "province": "Santa Cruz",
+                "stream": "https://stream.zeno.fm/fh68vgu6echvv",
+                "categories": [
+                    "deportes",
+                    "musica",
+                    "noticias"
+                ],
+                "web": "https://radioarg.net/radio-actual-935"
+            },
+            {
+                "id": "santacruz-tiempo-97-5-fm",
+                "name": "Tiempo 97.5 FM",
+                "image": "https://www.tiempofm.com.ar/imagenes/tiempofm/logotiempofm3.png",
+                "city": "Río Gallegos",
+                "province": "Santa Cruz",
+                "stream": "https://sc.host-live.com/8166/stream",
+                "categories": [
+                    "deportes",
+                    "noticias"
+                ],
+                "web": "https://www.tiempofm.com.ar/"
+            },
+            {
+                "id": "santacruz-bravo-victor-fm-96-7",
+                "name": "Bravo Víctor FM 96.7",
+                "image": "https://cdn.radoxo.com/images/argentina/bravo-victor.webp?v=1789173226",
+                "city": "Las Heras",
+                "province": "Santa Cruz",
+                "stream": "https://stream.zeno.fm/mvhzb626ay8uv",
+                "categories": [
+                    "deportes",
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "santacruz-ecos-del-sur",
+                "name": "Ecos del Sur",
+                "image": "https://cdn.radoxo.com/images/argentina/ecos-del-sur.webp?v=1791194402",
+                "city": "Caleta Olivia",
+                "province": "Santa Cruz",
+                "stream": "https://server.radiostreaming.com.ar/8752/stream",
+                "categories": [
+                    "deportes",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "santacruz-fantastico-fm",
+                "name": "Fantástico FM",
+                "image": "https://cdn.radoxo.com/images/argentina/fantastico-radio.webp?v=1795618060",
+                "city": "Río Gallegos",
+                "province": "Santa Cruz",
+                "stream": "https://s2.servicioderadio.com:7251/stream",
+                "categories": [
+                    "musica",
+                    "tropical"
+                ]
+            },
+            {
+                "id": "santacruz-fm-del-sol",
+                "name": "FM Del Sol",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-del-sol.webp?v=1788609601",
+                "city": "El Calafate",
+                "province": "Santa Cruz",
+                "stream": "https://sonicpanel.hostradios.com:7162/;",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "santacruz-fm-educativa-92-3",
+                "name": "FM Educativa 92.3",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-educativa.webp?v=1795636110",
+                "city": "Río Gallegos",
+                "province": "Santa Cruz",
+                "stream": "https://server.laradio.online/proxy/fmeducativa?mp=/stream",
+                "categories": [
+                    "otros"
+                ]
+            },
+            {
+                "id": "santacruz-fm-emocion-94-9",
+                "name": "FM Emoción 94.9",
+                "image": "https://cdn.radoxo.com/images/argentina/emocion-949.webp?v=1791194402",
+                "city": "Las Heras",
+                "province": "Santa Cruz",
+                "stream": "https://streaming1.locucionar.com/proxy/fmemocion949?mp=/stream",
+                "categories": [
+                    "tropical",
+                    "musica"
+                ]
+            },
+            {
+                "id": "santacruz-fm-esperanza",
+                "name": "FM Esperanza",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-esperanza-901-fm.webp?v=1791194402",
+                "city": "Puerto Deseado",
+                "province": "Santa Cruz",
+                "stream": "https://vps-c0159cbc.vps.ovh.ca/2540/;",
+                "categories": [
+                    "religion"
+                ]
+            },
+            {
+                "id": "santacruz-fm-lider-93-5",
+                "name": "FM Líder 93.5",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-fm-lider.webp?v=1791194402",
+                "city": "Puerto Deseado",
+                "province": "Santa Cruz",
+                "stream": "https://a.tunzilla.com/http://server9.veemesoft.com.ar:11752/;",
+                "categories": [
+                    "musica",
+                    "folklore"
+                ]
+            },
+            {
+                "id": "santacruz-fm-pasion-104-5",
+                "name": "FM Pasión 104.5",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-pasion-1045.webp?v=1791194402",
+                "city": "Puerto Deseado",
+                "province": "Santa Cruz",
+                "stream": "https://ssl2.veemesoft.com.ar/33827ab34b2f18b14f44",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "santacruz-fm-popular-98-3",
+                "name": "FM Popular 98.3",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-popular-983.webp?v=1791194402",
+                "city": "Caleta Olivia",
+                "province": "Santa Cruz",
+                "stream": "https://ssl.radiosnethosting.com/index.php?port=9580/;stream.mp3",
+                "categories": [
+                    "tropical",
+                    "musica"
+                ]
+            },
+            {
+                "id": "santacruz-info24-radio",
+                "name": "Info24 Radio",
+                "image": "https://cdn.radoxo.com/images/argentina/info24-radio.webp?v=1791194402",
+                "city": "Río Gallegos",
+                "province": "Santa Cruz",
+                "stream": "https://radio.info24radio.com/listen/info24radio/radio.mp3",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "santacruz-radio-21-caleta-olivia",
+                "name": "Radio 21 Caleta Olivia",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-21-caleta-olivia.webp?v=1797337477",
+                "city": "Caleta Olivia",
+                "province": "Santa Cruz",
+                "stream": "https://live-ar1.cdnrad.com/hls/radio-1761/live.m3u8",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "santacruz-radio-argentina",
+                "name": "Radio Argentina",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-argentina-las-heras.webp?v=1789088625",
+                "city": "Las Heras",
+                "province": "Santa Cruz",
+                "stream": "https://genexservicios.com:8124/;",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "santacruz-radio-bangkok-103-5",
+                "name": "Radio Bangkok 103.5",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-bangkok.webp?v=1791194402",
+                "city": "Río Gallegos",
+                "province": "Santa Cruz",
+                "stream": "https://streaming2.locucionar.com/proxy/bangkok?mp=/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "santacruz-radio-imagen-fm-99-5",
+                "name": "Radio Imagen FM 99.5",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-imagen-fm-995.webp?v=1790607601",
+                "city": "Comandante Luis Piedrabuena",
+                "province": "Santa Cruz",
+                "stream": "https://ssl3.veemesoft.com.ar/0e1868a5f5aa9a4fbc05",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "santacruz-radio-nuevo-dia",
+                "name": "Radio Nuevo Día",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-nuevo-dia.webp?v=1791194402",
+                "city": "Río Gallegos",
+                "province": "Santa Cruz",
+                "stream": "https://streaming01.shockmedia.com.ar:10791/stream",
+                "categories": [
+                    "deportes",
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "santacruz-radio-san-jorge",
+                "name": "Radio San Jorge",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-san-jorge.webp?v=1789085611",
+                "city": "Caleta Olivia",
+                "province": "Santa Cruz",
+                "stream": "https://01.solumedia.com.ar:8846/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "santacruz-radio-vanguardia",
+                "name": "Radio Vanguardia",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-vanguardia.webp?v=1797873933",
+                "city": "Caleta Olivia",
+                "province": "Santa Cruz",
+                "stream": "https://server.laradio.online/proxy/gabriel_prieto?mp=/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "santacruz-soberania-104-1",
+                "name": "Soberania 104.1",
+                "image": "https://cdn.radoxo.com/images/argentina/soberania-1041.webp?v=1790715602",
+                "city": "Las Heras",
+                "province": "Santa Cruz",
+                "stream": "https://a.tunzilla.com/http://server3.veemesoft.com.ar:26493/;",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "santacruz-tuluz-del-sur-argentina",
+                "name": "Tuluz del Sur Argentina",
+                "image": "https://cdn.radoxo.com/images/argentina/tuluz-del-sur-argentina.webp?v=1791194402",
+                "city": "Río Gallegos",
+                "province": "Santa Cruz",
+                "stream": "https://ohradio.cc/9614/;",
+                "categories": [
+                    "musica"
+                ]
             }
         ]
     }

@@ -126,6 +126,300 @@
                     "musica",
                     "comunidad"
                 ]
+            },
+            {
+                "id": "tierradelfuego-fm-amistad-93-5-mhz",
+                "name": "FM Amistad 93.5 Mhz",
+                "image": "https://fmamistad.com.ar/static/custom/logo.png?t=2024-09-16+03%3A01%3A17.879999",
+                "city": "Ushuaia",
+                "province": "Tierra del Fuego",
+                "stream": "https://server.laradio.online/proxy/raul_benitez?mp=/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ],
+                "web": "https://fmamistad.com.ar/"
+            },
+            {
+                "id": "tierradelfuego-lra-24-radio-nacional-rio-grande",
+                "name": "LRA 24 Radio Nacional Río Grande",
+                "image": "https://admin.auto-messenger.ru/storage/city_radio/10612/24061/conversions/82JUuSfAqQNARYAKauM8VOxsaIjs6Z-metabmFjaW9uYWwtcmlvLWdyYW5kZS5qcGc=--lg.webp",
+                "city": "Río Grande 640 AM -",
+                "province": "Tierra del Fuego",
+                "stream": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad24",
+                "categories": [
+                    "noticias"
+                ],
+                "web": "https://radioarg.net/nacional-rio-grande"
+            },
+            {
+                "id": "tierradelfuego-fm-centro-100-7",
+                "name": "FM Centro 100.7",
+                "image": "https://www.radiofmcentro.com/icons/icon-192x192.png",
+                "city": "Ushuaia",
+                "province": "Tierra del Fuego",
+                "stream": "https://tolkien.republicahosting.net:2378/live",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ],
+                "web": "https://www.radiofmcentro.com/"
+            },
+            {
+                "id": "tierradelfuego-lra-10-nacional-ushuaia-e-islas-malvinas",
+                "name": "LRA 10 Nacional Ushuaia e Islas Malvinas",
+                "image": "https://radioarg.net/storage/radios/7779/73049/conversions/aXSgNjsj7szqxEyoUhlLgA5Be0Qvdk-metabmFjaW9uYWwtYW0tODcwLmpwZw==--lg.webp",
+                "city": "Ushuaia 92.1 FM -",
+                "province": "Tierra del Fuego",
+                "stream": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad10",
+                "categories": [
+                    "deportes",
+                    "musica",
+                    "noticias"
+                ],
+                "web": "https://radioarg.net/nacional-ushuaia"
+            },
+            {
+                "id": "tierradelfuego-radio-universidad-93-5",
+                "name": "Radio Universidad 93.5",
+                "image": "https://ui-avatars.com/api/?name=Radio+Universidad+93.5&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+                "city": "Río Grande",
+                "province": "Tierra del Fuego",
+                "stream": "https://streamall.alsolnet.com/latecno",
+                "categories": [
+                    "deportes",
+                    "musica",
+                    "noticias"
+                ],
+                "web": "https://streamall.alsolnet.com/"
+            },
+            {
+                "id": "tierradelfuego-91-1-fm-infinito",
+                "name": "91.1 FM Infinito",
+                "image": "https://cdn.radoxo.com/images/argentina/infinito-radio.webp?v=1791194402",
+                "city": "Río Grande",
+                "province": "Tierra del Fuego",
+                "stream": "https://server.streamcasthd.com:8214/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "tierradelfuego-azul-100-9",
+                "name": "Azul 100.9",
+                "image": "https://cdn.radoxo.com/images/argentina/azul-1009.webp?v=1791194402",
+                "city": "Tolhuin",
+                "province": "Tierra del Fuego",
+                "stream": "https://streaming01.radiosenlinea.com.ar/9418/stream",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "tierradelfuego-djuliosh-radio",
+                "name": "DJuliosh Radio",
+                "image": "https://cdn.radoxo.com/images/argentina/djuliosh-radio.webp?v=1791296500",
+                "city": "Ushuaia",
+                "province": "Tierra del Fuego",
+                "stream": "https://radio.posteaiastudio.com.ar/listen/djuliosh/stream",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "tierradelfuego-espectaculo-fm",
+                "name": "Espectaculo FM",
+                "image": "https://cdn.radoxo.com/images/argentina/espectaculo-fm.webp?v=1791194402",
+                "city": "Ushuaia",
+                "province": "Tierra del Fuego",
+                "stream": "https://emisorasdigitales2.com:8058/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "tierradelfuego-fm-del-pueblo-94-5",
+                "name": "FM del Pueblo 94.5",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-del-pueblo-945.webp?v=1791194402",
+                "city": "Río Grande",
+                "province": "Tierra del Fuego",
+                "stream": "https://streaming2.locucionar.com/proxy/delpueblo955?mp=/stream",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "tierradelfuego-fm-del-sur",
+                "name": "FM del Sur",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-del-sur.webp?v=1791194402",
+                "city": "Ushuaia",
+                "province": "Tierra del Fuego",
+                "stream": "https://a.tunzilla.com/http://az03.streaminghd.net.ar:8020/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "tierradelfuego-fm-la-isla",
+                "name": "FM La Isla",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-la-isla.webp?v=1791194402",
+                "city": "Río Grande",
+                "province": "Tierra del Fuego",
+                "stream": "https://streaming2.locucionar.com/proxy/fmlaisla?mp=/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "tierradelfuego-fm-origen-99-1",
+                "name": "FM Origen 99.1",
+                "image": "https://cdn.radoxo.com/images/argentina/origen-fm-991.webp?v=1791194402",
+                "city": "Río Grande",
+                "province": "Tierra del Fuego",
+                "stream": "https://streaming2.locucionar.com/proxy/origen991?mp=/stream",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "tierradelfuego-fm-rio-grande-102-1",
+                "name": "FM Río Grande 102.1",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-rio-grande-1021-90fa2a.webp?v=1796160229",
+                "city": "Río Grande",
+                "province": "Tierra del Fuego",
+                "stream": "https://streaming7.locucionar.com:26212/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "tierradelfuego-la-97-radio-fueguina",
+                "name": "La 97 Radio Fueguina",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-fueguina.webp?v=1791194402",
+                "city": "Río Grande",
+                "province": "Tierra del Fuego",
+                "stream": "https://streamlky.alsolnet.com/radiofueguina",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "tierradelfuego-mia-tdf-radio-en-linea",
+                "name": "MIA, TDF Radio en Linea",
+                "image": "https://cdn.radoxo.com/images/argentina/mia-tdf-radio-en-linea.webp?v=1797312779",
+                "city": "Río Grande",
+                "province": "Tierra del Fuego",
+                "stream": "https://stream.zeno.fm/qm9esluiml6uv",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "tierradelfuego-radio-blessing",
+                "name": "Radio Blessing",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-blessing.webp?v=1791194402",
+                "city": "Ushuaia",
+                "province": "Tierra del Fuego",
+                "stream": "https://stream.zeno.fm/zzt0tnzrcg8uv",
+                "categories": [
+                    "religion"
+                ]
+            },
+            {
+                "id": "tierradelfuego-radio-fm-artika",
+                "name": "Radio FM Ártika",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-fm-artika.webp?v=1791194402",
+                "city": "Ushuaia",
+                "province": "Tierra del Fuego",
+                "stream": "https://streamconex.com:8046/stream",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "tierradelfuego-radio-manantiales-fm",
+                "name": "Radio Manantiales FM",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-manantiales-fm.webp?v=1791194402",
+                "city": "Ushuaia",
+                "province": "Tierra del Fuego",
+                "stream": "https://sonicpanel.hostradios.com/8042/stream",
+                "categories": [
+                    "religion"
+                ]
+            },
+            {
+                "id": "tierradelfuego-radio-mi-pasion-ushuaia",
+                "name": "Radio Mi Pasión Ushuaia",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-mi-pasion-ushuaia.webp?v=1797348261",
+                "city": "Ushuaia",
+                "province": "Tierra del Fuego",
+                "stream": "https://ohradio.cc:8196/stream",
+                "categories": [
+                    "religion"
+                ]
+            },
+            {
+                "id": "tierradelfuego-radio-monumental",
+                "name": "Radio Monumental",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-monumental.webp?v=1791194402",
+                "city": "Ushuaia",
+                "province": "Tierra del Fuego",
+                "stream": "https://streaming01.shockmedia.com.ar:10729/stream?icy=http",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "tierradelfuego-radio-publica-fueguina",
+                "name": "Radio Pública Fueguina",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-publica-fueguina.webp?v=1791194402",
+                "city": "Ushuaia",
+                "province": "Tierra del Fuego",
+                "stream": "https://streaming6.locucionar.com:24074/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "tierradelfuego-radio-roca-de-paz-fm",
+                "name": "Radio Roca de Paz FM",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-roca-de-paz-fm.webp?v=1791194402",
+                "city": "Ushuaia",
+                "province": "Tierra del Fuego",
+                "stream": "https://server.streamcasthd.com/8412/stream",
+                "categories": [
+                    "religion"
+                ]
+            },
+            {
+                "id": "tierradelfuego-the-cabinn-radio",
+                "name": "The Cabinn Radio",
+                "image": "https://cdn.radoxo.com/images/argentina/the-cabinn-radio.webp?v=1797896735",
+                "city": "Ushuaia",
+                "province": "Tierra del Fuego",
+                "stream": "https://live-ar1.cdnrad.com/listen/thecabinnradio",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "tierradelfuego-yo-argentino-radio",
+                "name": "Yo Argentino Radio",
+                "image": "https://cdn.radoxo.com/images/argentina/yo-argentino-radio.webp?v=1791194402",
+                "city": "Ushuaia",
+                "province": "Tierra del Fuego",
+                "stream": "https://server6.hostradios.com/8386/stream",
+                "categories": [
+                    "musica"
+                ]
             }
         ]
     }

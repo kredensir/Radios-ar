@@ -436,6 +436,808 @@
                     "musica"
                 ],
                 "web": "https://www.bariloche2000.com/radio-seis/"
+            },
+            {
+                "id": "rionegro-fm-bariloche",
+                "name": "FM Bariloche",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-bariloche-891.webp?v=1791194402",
+                "city": "San Carlos de Bariloche",
+                "province": "Río Negro",
+                "stream": "https://streaming1.locucionar.com/proxy/colgados?mp=/stream",
+                "categories": [
+                    "noticias",
+                    "musica",
+                    "folklore"
+                ],
+                "web": "https://fmbariloche.com.ar/"
+            },
+            {
+                "id": "rionegro-lra-57-radio-nacional-el-bolson",
+                "name": "LRA 57 Radio Nacional El Bolsón",
+                "image": "https://admin.auto-messenger.ru/storage/city_radio/10630/23781/conversions/LTaesu06BXMq7ERXiUanrUPOssreXB-metabmFjaW9uYWwtZWwtYm9sc29uLWFtMTE2MC5qcGc=--lg.webp",
+                "city": "El Bolsón 1160 AM -",
+                "province": "Río Negro",
+                "stream": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad57",
+                "categories": [
+                    "deportes",
+                    "noticias"
+                ],
+                "web": "https://radioarg.net/nacional-el-bolson"
+            },
+            {
+                "id": "rionegro-prenicene-radio-icecast",
+                "name": "PreNicene Radio (Icecast)",
+                "image": "https://pre-nicene.org/images/favicon.ico",
+                "city": "Río Negro",
+                "province": "Río Negro",
+                "stream": "https://fra-pioneer01.dedicateware.com:2135/stream",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://pre-nicene.org/PreNicene-Radio.html"
+            },
+            {
+                "id": "rionegro-eclipse-fm-101-5-mhz",
+                "name": "Eclipse FM 101.5 MHz",
+                "image": "https://eclipseradiofm.com.ar/logo.png",
+                "city": "Villa Regina",
+                "province": "Río Negro",
+                "stream": "https://01.solumedia.com.ar:8746/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ],
+                "web": "https://eclipseradiofm.com.ar/"
+            },
+            {
+                "id": "rionegro-emociones-102-5-fm",
+                "name": "Emociones 102.5 FM",
+                "image": "https://radioarg.net/storage/radios/25311/69942/conversions/wc7jVuqDX6f10Va6efhvg55J4NzkO2-metaZW1vY2lvbmVzLTEwMjUtZm0ucG5n--lg.webp",
+                "city": "Río Negro",
+                "province": "Río Negro",
+                "stream": "https://sonicpanel.hostradios.com:7167/",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://radioarg.net/emociones-1025-fm"
+            },
+            {
+                "id": "rionegro-en-vivo-radio-70",
+                "name": "En Vivo Radio 70",
+                "image": "https://radioarg.net/storage/radios/25309/69929/conversions/vZng4yqrP7UDt4uKR85Bx8FVU0F91A-metaZW4tdml2by1yYWRpby03MC5qcGc=--lg.webp",
+                "city": "Río Negro",
+                "province": "Río Negro",
+                "stream": "https://stream.zeno.fm/th2othplrestv",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://radioarg.net/en-vivo-radio-70"
+            },
+            {
+                "id": "rionegro-fm-paraiso-42",
+                "name": "FM Paraíso 42",
+                "image": "https://ui-avatars.com/api/?name=FM+Para%C3%ADso+42&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+                "city": "El Bolsón",
+                "province": "Río Negro",
+                "stream": "https://streaming6.locucionar.com:24140/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "rionegro-lra-2-radio-nacional-viedma",
+                "name": "LRA 2 Radio Nacional Viedma",
+                "image": "https://admin.auto-messenger.ru/storage/city_radio/10691/24250/conversions/rkgKjDVXX5ntxmEsI9hjxCEgUMPzhZ-metabmFjaW9uYWwtdmllZG1hLmpwZw==--lg.webp",
+                "city": "Viedma 93.5 FM -",
+                "province": "Río Negro",
+                "stream": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad2",
+                "categories": [
+                    "deportes",
+                    "noticias"
+                ],
+                "web": "https://radioarg.net/nacional-viedma"
+            },
+            {
+                "id": "rionegro-radio-rivadavia-bariloche-101-3-fm",
+                "name": "Radio Rivadavia Bariloche 101.3 FM",
+                "image": "https://radioarg.net/storage/radios/27338/82488/conversions/xzvf5jEpbzauRtYDrj2Dyj0QBJ75A8-metacml2YWRhdmlhLWJhcmlsb2NoZS5qcGc=--lg.webp",
+                "city": "Río Negro",
+                "province": "Río Negro",
+                "stream": "https://01.solumedia.com.ar:8180/stream?icy=http",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://radioarg.net/rivadavia-bariloche"
+            },
+            {
+                "id": "rionegro-lra-54-radio-nacional-ingeniero-jacobacci",
+                "name": "LRA 54 Radio Nacional Ingeniero Jacobacci",
+                "image": "https://admin.auto-messenger.ru/storage/city_radio/10615/23785/conversions/pS3vlovtsMlXXOT7keawvLTriUD4eW-metabmFjaW9uYWwtaW5nZW5pZXJvLWphY29iYWNjaS1hbTEzNzAuanBn--lg.webp",
+                "city": "Ingeniero Jacobacci 93.5 FM -",
+                "province": "Río Negro",
+                "stream": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad54",
+                "categories": [
+                    "deportes",
+                    "noticias"
+                ],
+                "web": "https://radioarg.net/nacional-ingeniero-jacobacci"
+            },
+            {
+                "id": "rionegro-max-classic-fm-103-9",
+                "name": "Max Classic FM 103.9",
+                "image": "https://radioarg.net/storage/radios/25310/69930/conversions/FGLI9LgALSvHsTUlxaRDf7PNd1VqZe-metabWF4LWNsYXNzaWMtMTAzOS5wbmc=--lg.webp",
+                "city": "Río Negro",
+                "province": "Río Negro",
+                "stream": "https://sonicpanel.hostradios.com:7278/",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://radioarg.net/max-classic-1039"
+            },
+            {
+                "id": "rionegro-radio-arul-online",
+                "name": "Radio Arul Online",
+                "image": "https://scontent.fnqn6-1.fna.fbcdn.net/v/t39.30808-1/618935308_1467305082065599_76087234157153681_n.jpg?stp=c80.80.864.864a_dst-jpg_s200x200_tt6&_nc_cat=103&ccb=1-7&_nc_sid=2d3e12&_nc_ohc=wVJw3kKGhcgQ7kNvwGADSWx&_nc_oc=AdqnoupMAcx1r_-fxNJOkABLCSInJcvNzxMoWaRzZ4NScMC-Wwt3l-y1PEDdk9ZUnkE&_nc_zt=24&_nc_ht=scontent.fnqn6-1.fna&_nc_gid=hR-ZrsMC2ze8sV8qtRR2Bw&oh=00_Af1YqrZjRuqQKmg6PEfaw9iJBG2KchlMxKo44I6j9oJvfg&oe=69F082ED",
+                "city": "Río Negro",
+                "province": "Río Negro",
+                "stream": "https://s11.myradiostream.com/24752/listen.mp3",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://radioarulonline.on-air.fm/"
+            },
+            {
+                "id": "rionegro-radio-del-sol-93-7",
+                "name": "Radio del Sol 93.7",
+                "image": "https://radioarg.net/storage/radios/25307/69924/conversions/WVFVsQIjDPo81pPtF8LMoVi1lTjU78-metaZGVsLXNvbC05MzcuanBn--lg.webp",
+                "city": "Río Negro",
+                "province": "Río Negro",
+                "stream": "https://stream.hego.com.ar/listen/radio_del_sol/radio.mp3",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://radioarg.net/del-sol-937"
+            },
+            {
+                "id": "rionegro-radio-latina-100-9-general-roca",
+                "name": "Radio Latina 100.9 (General Roca)",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-latina-1009.webp?v=1791194402",
+                "city": "General Roca",
+                "province": "Río Negro",
+                "stream": "https://streamingraddios.online/proxy/luradioe?mp=/stream",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "rionegro-am880-sierra-colorada",
+                "name": "AM880 Sierra Colorada",
+                "image": "https://cdn.radoxo.com/images/argentina/am880-sierra-colorada.webp?v=1796991692",
+                "city": "Sierra Colorada",
+                "province": "Río Negro",
+                "stream": "https://sonic.host-live.com/8056/stream",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "rionegro-an-allen",
+                "name": "AN Allen",
+                "image": "https://cdn.radoxo.com/images/argentina/an-allen.webp?v=1790164801",
+                "city": "Allen",
+                "province": "Río Negro",
+                "stream": "https://streaming01.shockmedia.com.ar:10246/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "rionegro-antena-libre",
+                "name": "Antena Libre",
+                "image": "https://cdn.radoxo.com/images/argentina/antena-libre.webp?v=1797885835",
+                "city": "General Roca",
+                "province": "Río Negro",
+                "stream": "https://live-ar1.cdnrad.com/hls/radio-1757/live.m3u8",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "rionegro-cadena-100-sierra-grande",
+                "name": "Cadena 100 Sierra Grande",
+                "image": "https://cdn.radoxo.com/images/argentina/cadena-100-sierra-grande.webp?v=1790776802",
+                "city": "Sierra Grande",
+                "province": "Río Negro",
+                "stream": "https://a.tunzilla.com/http://centova1.veemesoft.com.ar:9366/;",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "rionegro-cadena-integracion",
+                "name": "Cadena Integración",
+                "image": "https://cdn.radoxo.com/images/argentina/cadena-integracion.webp?v=1790866802",
+                "city": "Viedma",
+                "province": "Río Negro",
+                "stream": "https://streaming1.locucionar.com/proxy/cadintegracion?mp=/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "rionegro-cnn-radio-general-roca",
+                "name": "CNN Radio General Roca",
+                "image": "https://cdn.radoxo.com/images/argentina/cnn-radio-general-roca.webp?v=1791194402",
+                "city": "General Roca",
+                "province": "Río Negro",
+                "stream": "https://live.cnnradioneuquen.com:8443/cnn-roca",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "rionegro-demontre-radio",
+                "name": "Demontre Radio",
+                "image": "https://cdn.radoxo.com/images/argentina/demontre-radio.webp?v=1791194402",
+                "city": "General Roca",
+                "province": "Río Negro",
+                "stream": "https://server.streamcasthd.com:8478/stream",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "rionegro-desert-tracks-radio",
+                "name": "Desert Tracks Radio",
+                "image": "https://cdn.radoxo.com/images/argentina/desert-tracks-radio.webp?v=1791349691",
+                "city": "Las Grutas",
+                "province": "Río Negro",
+                "stream": "https://a.tunzilla.com/http://streaming1.locucionar.com:14747/stream",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "rionegro-el-atalaya-radio-evangelica-pentecostal",
+                "name": "EL ATALAYA RADIO EVANGELICA PENTECOSTAL",
+                "image": "https://cdn.radoxo.com/images/argentina/el-atalaya-radio-evangelica-pentecostal.webp?v=1791194402",
+                "city": "Cipolletti",
+                "province": "Río Negro",
+                "stream": "https://server6.hostradios.com/8426/stream",
+                "categories": [
+                    "religion"
+                ]
+            },
+            {
+                "id": "rionegro-el-evangelio-eterno",
+                "name": "El Evangelio Eterno",
+                "image": "https://cdn.radoxo.com/images/argentina/el-evangelio-eterno.webp?v=1789664402",
+                "city": "General Roca",
+                "province": "Río Negro",
+                "stream": "https://elevangelioeterno.com.ar/p/6024/",
+                "categories": [
+                    "religion"
+                ]
+            },
+            {
+                "id": "rionegro-fm-del-lago-92-1",
+                "name": "FM del Lago 92.1",
+                "image": "https://static-media.streema.com/media/cache/d1/2c/d12ce78cd1655e398d54308ff93a73bb.jpg",
+                "city": "San Carlos de Bariloche",
+                "province": "Río Negro",
+                "stream": "https://playerservices.streamtheworld.com/api/livestream-redirect/FM921_56.mp3",
+                "categories": [
+                    "musica"
+                ],
+                "web": "https://ar.cienradios.com/player/del-lago/"
+            },
+            {
+                "id": "rionegro-radio-fm-alas-95-1",
+                "name": "Radio FM Alas 95.1",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-fm-alas-95uno.webp?v=1795600943",
+                "city": "Catriel",
+                "province": "Río Negro",
+                "stream": "https://streaming.radiosenlinea.com.ar/9484/stream",
+                "categories": [
+                    "deportes",
+                    "noticias"
+                ],
+                "web": "http://alasfmcatriel.com.ar/"
+            },
+            {
+                "id": "rionegro-fm-master-105-5-cipolletti",
+                "name": "FM Master 105.5 Cipolletti",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-master-1055-cipolletti.webp?v=1791194402",
+                "city": "Cipolletti",
+                "province": "Río Negro",
+                "stream": "https://argentina.republicahosting.com:2055/live",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ],
+                "web": "https://www.masterrionegro.com/"
+            },
+            {
+                "id": "rionegro-fm-atlantica-98-5",
+                "name": "FM Atlántica 98.5",
+                "image": "https://cdn.radoxo.com/images/argentina/985-fm-atlantica.webp?v=1797017092",
+                "city": "Viedma",
+                "province": "Río Negro",
+                "stream": "https://streaming1.locucionar.com/proxy/fmatlantica?mp=/stream",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "rionegro-fm-cadena-rio-102-9-y-89-1-tucuman",
+                "name": "FM Cadena Río 102.9 y 89.1 Tucumán",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-cadena-rio-1029-y-891-tucuman.webp?v=1796245499",
+                "city": "Río Colorado",
+                "province": "Río Negro",
+                "stream": "https://server3.livecastradio.com:9058/stream",
+                "categories": [
+                    "deportes",
+                    "tropical",
+                    "folklore",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "rionegro-fm-ceferino",
+                "name": "FM Ceferino",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-ceferino.webp?v=1796206450",
+                "city": "Chimpay",
+                "province": "Río Negro",
+                "stream": "https://streaming01.shockmedia.com.ar/9224/stream",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "rionegro-fm-color",
+                "name": "FM Color",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-color.webp?v=1791194402",
+                "city": "General Roca",
+                "province": "Río Negro",
+                "stream": "https://streamingraddios.online/proxy/cozzi?mp=/;",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "rionegro-fm-kaos",
+                "name": "FM Kaos",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-kaos.webp?v=1789074977",
+                "city": "General Roca",
+                "province": "Río Negro",
+                "stream": "https://streaming2.locucionar.com/proxy/estacionzero?mp=/stream",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "rionegro-fm-la-continua",
+                "name": "FM La Continua",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-la-continua.webp?v=1790784001",
+                "city": "El Bolsón",
+                "province": "Río Negro",
+                "stream": "https://stream.zeno.fm/0pxl7wu40xjtv",
+                "categories": [
+                    "otros"
+                ]
+            },
+            {
+                "id": "rionegro-fm-la-rock-a",
+                "name": "FM La Rock-a",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-la-rock-a.webp?v=1796247397",
+                "city": "San Carlos de Bariloche",
+                "province": "Río Negro",
+                "stream": "https://audio.conectarmedia.net/stream/larocka909",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "rionegro-fm-libre-sierra-grande",
+                "name": "FM Libre Sierra Grande",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-libre-sierra-grande.webp?v=1791194402",
+                "city": "Sierra Grande",
+                "province": "Río Negro",
+                "stream": "https://streaming2.locucionar.com/proxy/fmlibre?mp=/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "rionegro-fm-master-99-5-cinco-saltos",
+                "name": "FM Master 99.5 Cinco Saltos",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-master-995-cinco-saltos.webp?v=1797858361",
+                "city": "Cinco Saltos",
+                "province": "Río Negro",
+                "stream": "https://argentina.republicahosting.com:2054/live",
+                "categories": [
+                    "tropical",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "rionegro-fm-oro-latino",
+                "name": "FM Oro Latino",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-oro-latino.webp?v=1796237572",
+                "city": "General Fernández Oro",
+                "province": "Río Negro",
+                "stream": "https://a.tunzilla.com/http://servidor2.hostradios.com:28040/;",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "rionegro-fm-patagonia-andina-93-3",
+                "name": "FM Patagonia Andina 93.3",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-patagonia-andina-933.webp?v=1791194402",
+                "city": "El Bolsón",
+                "province": "Río Negro",
+                "stream": "https://vps-c0159cbc.vps.ovh.ca/4796/;",
+                "categories": [
+                    "folklore",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "rionegro-fm-play",
+                "name": "FM Play",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-play.webp?v=1791194402",
+                "city": "Viedma",
+                "province": "Río Negro",
+                "stream": "https://server6.hostradios.com/8440/stream",
+                "categories": [
+                    "musica",
+                    "tropical"
+                ]
+            },
+            {
+                "id": "rionegro-fm-signos-90-9-mhz",
+                "name": "FM Signos 90.9 MHz",
+                "image": "https://cdn.radoxo.com/images/argentina/signos-fm-909.webp?v=1791194402",
+                "city": "Viedma",
+                "province": "Río Negro",
+                "stream": "https://ohradio.cc/9766/stream",
+                "categories": [
+                    "musica",
+                    "folklore",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "rionegro-fm-urbana-87-9",
+                "name": "FM Urbana 87.9",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-urbana-879.webp?v=1791194402",
+                "city": "Lamarque",
+                "province": "Río Negro",
+                "stream": "https://streaming1.locucionar.com/proxy/fmurbana879?mp=/stream",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "rionegro-frecuencia-urbana-88-3",
+                "name": "Frecuencia Urbana 88.3",
+                "image": "https://cdn.radoxo.com/images/argentina/887-frecuencia-urbana.webp?v=1791194402",
+                "city": "General Roca",
+                "province": "Río Negro",
+                "stream": "https://streaming01.shockmedia.com.ar:10582/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "rionegro-la-carretera",
+                "name": "La Carretera",
+                "image": "https://cdn.radoxo.com/images/argentina/la-carretera.webp?v=1791194402",
+                "city": "Allen",
+                "province": "Río Negro",
+                "stream": "https://streaming3.locucionar.com/proxy/lacarretera740?mp=/stream",
+                "categories": [
+                    "folklore",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "rionegro-la-korneta-92-5",
+                "name": "La Korneta 92.5",
+                "image": "https://cdn.radoxo.com/images/argentina/la-korneta-925.webp?v=1789079837",
+                "city": "Las Grutas",
+                "province": "Río Negro",
+                "stream": "https://enelaire.ar/lakorneta",
+                "categories": [
+                    "folklore",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "rionegro-la-puntual",
+                "name": "La Puntual",
+                "image": "https://cdn.radoxo.com/images/argentina/la-puntual.webp?v=1791194402",
+                "city": "Viedma",
+                "province": "Río Negro",
+                "stream": "https://streaming2.locucionar.com/proxy/lapuntual?mp=/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "rionegro-lu15-radio-viedma",
+                "name": "LU15 Radio Viedma",
+                "image": "https://cdn.radoxo.com/images/argentina/lu15-radio-viedma.webp?v=1790866802",
+                "city": "Viedma",
+                "province": "Río Negro",
+                "stream": "https://a.tunzilla.com/http://streaming.escuchanosonline.com:8236/stream/;",
+                "categories": [
+                    "deportes",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "rionegro-lu19-am690",
+                "name": "LU19 AM690",
+                "image": "https://cdn.radoxo.com/images/argentina/lu-19-am-690.webp?v=1791194402",
+                "city": "Cipolletti",
+                "province": "Río Negro",
+                "stream": "https://sonic.host-live.com/8064/stream",
+                "categories": [
+                    "deportes",
+                    "folklore",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "rionegro-maritima-fm-102-5",
+                "name": "Marítima FM 102.5",
+                "image": "https://cdn.radoxo.com/images/argentina/maritima-fm-1025.webp?v=1790020801",
+                "city": "San Antonio Oeste",
+                "province": "Río Negro",
+                "stream": "https://masservidor.net:7099/stream",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "rionegro-mega-bariloche",
+                "name": "Mega Bariloche",
+                "image": "https://cdn.radoxo.com/images/argentina/pop-bariloche.webp?v=1791194402",
+                "city": "San Carlos de Bariloche",
+                "province": "Río Negro",
+                "stream": "https://radios.streamingdha.com.ar/8066/;",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "rionegro-orfeo-rock-radio",
+                "name": "Orfeo Rock Radio",
+                "image": "https://cdn.radoxo.com/images/argentina/orfeo-rock-radio.webp?v=1791194402",
+                "city": "San Carlos de Bariloche",
+                "province": "Río Negro",
+                "stream": "https://01.solumedia.com.ar:9130/stream",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "rionegro-passion-fm-91-5-mhz",
+                "name": "Passion FM 91.5 Mhz",
+                "image": "https://cdn.radoxo.com/images/argentina/passion-fm-915.webp?v=1789084389",
+                "city": "Cervantes",
+                "province": "Río Negro",
+                "stream": "https://streaming2.locucionar.com/proxy/ladiosadisco?mp=/stream",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "rionegro-radio-biblica-independiente",
+                "name": "Radio Bíblica Independiente",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-biblica-independiente.webp?v=1791194402",
+                "city": "Cipolletti",
+                "province": "Río Negro",
+                "stream": "https://radio01.ferozo.com/proxy/ra01000814?mp=/stream",
+                "categories": [
+                    "religion"
+                ]
+            },
+            {
+                "id": "rionegro-radio-cinco-saltos-informa",
+                "name": "RADIO CINCO Saltos Informa",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-cinco-saltos-informa.webp?v=1791194402",
+                "city": "Cinco Saltos",
+                "province": "Río Negro",
+                "stream": "https://server.streamcasthd.com/8044/stream",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "rionegro-radio-ciudad-94-5",
+                "name": "Radio Ciudad 94.5",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-ciudad-945.webp?v=1797860629",
+                "city": "Cinco Saltos",
+                "province": "Río Negro",
+                "stream": "https://streaming.sispatagonia.com/listen/ciudad945/ciudad945",
+                "categories": [
+                    "deportes",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "rionegro-radio-confluencia",
+                "name": "Radio Confluencia",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-confluencia.webp?v=1788876001",
+                "city": "Cipolletti",
+                "province": "Río Negro",
+                "stream": "https://streaming3.locucionar.com/proxy/radioconfluencia?mp=/stream",
+                "categories": [
+                    "deportes",
+                    "musica"
+                ]
+            },
+            {
+                "id": "rionegro-radio-el-valle",
+                "name": "Radio El Valle",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-el-valle.webp?v=1790895601",
+                "city": "General Roca",
+                "province": "Río Negro",
+                "stream": "https://streamingraddios.online/proxy/valle?mp=/;",
+                "categories": [
+                    "deportes",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "rionegro-radio-encuentro",
+                "name": "Radio Encuentro",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-encuentro.webp?v=1790866802",
+                "city": "Viedma",
+                "province": "Río Negro",
+                "stream": "https://enelaire.ar/encuentro",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "rionegro-radio-estacion-terrena",
+                "name": "Radio Estación Terrena",
+                "image": "https://cdn.radoxo.com/images/argentina/estacion-terrena-fm.webp?v=1791194402",
+                "city": "San Carlos de Bariloche",
+                "province": "Río Negro",
+                "stream": "https://radiohd.net:8046/stream/;",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "rionegro-radio-fm-raices-91-7",
+                "name": "Radio FM Raíces 91.7",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-fm-raices-917.webp?v=1791194402",
+                "city": "Viedma",
+                "province": "Río Negro",
+                "stream": "https://streaming01.shockmedia.com.ar:10359/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "rionegro-radio-libertad-rio-colorado",
+                "name": "Radio Libertad Rio Colorado",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-libertad-rio-colorado.webp?v=1791194402",
+                "city": "Río Colorado",
+                "province": "Río Negro",
+                "stream": "https://icecast.hostingbahia.com.ar:8012/live",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "rionegro-radio-municipal-96-5",
+                "name": "Radio Municipal 96.5",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-municipal-965.webp?v=1791194402",
+                "city": "Luis Beltrán",
+                "province": "Río Negro",
+                "stream": "https://ssl3.veemesoft.com.ar/c9a278070b0440dbd855",
+                "categories": [
+                    "deportes",
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "rionegro-radio-noticias-fm-105-5",
+                "name": "Radio Noticias FM 105.5",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-noticias-fm-1055.webp?v=1791194402",
+                "city": "Viedma",
+                "province": "Río Negro",
+                "stream": "https://server.laradio.online/proxy/mauro_massaccesi?mp=/stream",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "rionegro-radio-puerto-argentino",
+                "name": "Radio Puerto Argentino",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-puerto-argentino.webp?v=1791194402",
+                "city": "Cipolletti",
+                "province": "Río Negro",
+                "stream": "https://server4.hostradios.com/8222/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "rionegro-radio-socioeducativa-prof-leda-caso",
+                "name": "Radio Socioeducativa Prof. Leda Caso",
+                "image": "https://cdn.radoxo.com/images/argentina/ifdc-luis-beltran-radio.webp?v=1789077687",
+                "city": "Luis Beltrán",
+                "province": "Río Negro",
+                "stream": "https://a.tunzilla.com/http://liberaturadio.org:8000/luisbeltran",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "rionegro-radio-sur-fm-chichinales",
+                "name": "Radio Sur FM Chichinales",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-sur-fm-chichinales.webp?v=1791194402",
+                "city": "Chichinales",
+                "province": "Río Negro",
+                "stream": "https://streaming1.locucionar.com/proxy/surfm983?mp=/stream",
+                "categories": [
+                    "folklore"
+                ]
+            },
+            {
+                "id": "rionegro-radio-uno-viedma",
+                "name": "Radio Uno Viedma",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-uno-viedma.webp?v=1790866802",
+                "city": "Viedma",
+                "province": "Río Negro",
+                "stream": "https://server.streamcasthd.com/8212/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "rionegro-show-cdc",
+                "name": "Show CDC",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-show-cdc.webp?v=1790539202",
+                "city": "General Roca",
+                "province": "Río Negro",
+                "stream": "https://stream.zeno.fm/qxwo41t2ixxtv",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "rionegro-voz-radio-103-7",
+                "name": "Voz Radio 103.7",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-con-vos-patagoni.webp?v=1791194402",
+                "city": "San Carlos de Bariloche",
+                "province": "Río Negro",
+                "stream": "https://streaming2.locucionar.com/proxy/radioconvospatagonia?mp=/stream",
+                "categories": [
+                    "noticias"
+                ]
             }
         ]
     }

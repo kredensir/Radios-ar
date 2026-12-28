@@ -710,6 +710,564 @@
                     "tropical"
                 ],
                 "web": "https://ariesfmsalta.com.ar/es/"
+            },
+            {
+                "id": "salta-glam-fm",
+                "name": "GLAM FM",
+                "image": "https://glamfm.com.ar/wp-content/uploads/2024/06/cropped-android-icon-192x192-1-180x180.png",
+                "city": "Salta",
+                "province": "Salta",
+                "stream": "https://streaming2.locucionar.com/proxy/glam963?mp=/stream",
+                "categories": [
+                    "musica"
+                ],
+                "web": "https://www.glamfm.com.ar/main.php"
+            },
+            {
+                "id": "salta-radio-mixer-zone",
+                "name": "Radio Mixer Zone",
+                "image": "https://radioarg.net/storage/radios/7778/9900/conversions/649-lg.webp",
+                "city": "Salta",
+                "province": "Salta",
+                "stream": "https://sonic.streamingchilenos.com:8138/",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://radioarg.net/mixer-zone"
+            },
+            {
+                "id": "salta-fm-anta-96-1",
+                "name": "FM Anta 96.1",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-anta.webp?v=1790632802",
+                "city": "Joaquín V. González",
+                "province": "Salta",
+                "stream": "https://stream.radioinfo.ar/p/8092/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "salta-salta-radio-nacional",
+                "name": "Salta - Radio Nacional",
+                "image": "https://myradioenvivo.ar/public/uploads/radio_img/radio-nacional/list_45.jpg",
+                "city": "Salta 102.7 FM -",
+                "province": "Salta",
+                "stream": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad4",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "salta-cielo-fm",
+                "name": "Cielo FM",
+                "image": "https://cdn.radoxo.com/images/argentina/cielo-fm.webp?v=1791194402",
+                "city": "San Ramón de la Nueva Orán",
+                "province": "Salta",
+                "stream": "https://streaming.escuchanosonline.com:7180/stream",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "salta-en-el-borde-radio-classic",
+                "name": "En El Borde Radio Classic",
+                "image": "https://cdn.radoxo.com/images/argentina/en-el-borde-radio-classic.webp?v=1791194402",
+                "city": "Salta",
+                "province": "Salta",
+                "stream": "https://streaming01.shockmedia.com.ar:9464/stream",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "salta-fm-101-5-sol-del-norte",
+                "name": "FM 101.5 Sol del Norte",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-1015-sol-del-norte.webp?v=1791194402",
+                "city": "Tartagal",
+                "province": "Salta",
+                "stream": "https://streaming2.locucionar.com/proxy/fmsoldelnorte?mp=/stream",
+                "categories": [
+                    "deportes",
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "salta-fm-biblica",
+                "name": "FM Bíblica",
+                "image": "https://cdn.radoxo.com/images/argentina/fmbiblica.webp?v=1790985381",
+                "city": "Salta",
+                "province": "Salta",
+                "stream": "https://fmbiblica.org/stream",
+                "categories": [
+                    "religion"
+                ]
+            },
+            {
+                "id": "salta-fm-catedral",
+                "name": "FM Catedral",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-catedral.webp?v=1791194402",
+                "city": "Salta",
+                "province": "Salta",
+                "stream": "https://stream4.305stream.com:9226/stream",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "salta-fm-ciudad-salta",
+                "name": "FM Ciudad Salta",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-ciudad-salta.webp?v=1797871986",
+                "city": "Salta",
+                "province": "Salta",
+                "stream": "https://streaming01.shockmedia.com.ar:10487/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "salta-fm-esencial-104-9",
+                "name": "FM Esencial 104.9",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-esencial-1049.webp?v=1791194402",
+                "city": "Aguaray",
+                "province": "Salta",
+                "stream": "https://streaming1.locucionar.com/proxy/esencialfm?mp=/stream",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "salta-fm-fantastica-94-3",
+                "name": "FM Fantástica 94.3",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-fantastica.webp?v=1791194402",
+                "city": "San José de Metán",
+                "province": "Salta",
+                "stream": "https://stream.radioinfo.ar/5478/stream/?type=http",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "salta-fm-grafiti",
+                "name": "FM Grafiti",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-grafiti-895.webp?v=1791194402",
+                "city": "Salta",
+                "province": "Salta",
+                "stream": "https://stream.radioinfo.ar/5214/stream/",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "salta-fm-intensidad-97-1",
+                "name": "FM Intensidad 97.1",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-radio-intensidad-971.webp?v=1791194402",
+                "city": "Cafayate",
+                "province": "Salta",
+                "stream": "https://radiosar.com:8152/stream/;",
+                "categories": [
+                    "folklore",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "salta-fm-latidos-107-1",
+                "name": "FM Latidos 107.1",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-latidos-1071.webp?v=1791194402",
+                "city": "Salta",
+                "province": "Salta",
+                "stream": "https://stream.radioinfo.ar/5702/stream/?type=http&nocache=1",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "salta-fm-nativa-101-3",
+                "name": "FM Nativa 101.3",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-nativa.webp?v=1796253625",
+                "city": "Salta",
+                "province": "Salta",
+                "stream": "https://streaming.radiosenlinea.com.ar:10727/;",
+                "categories": [
+                    "folklore",
+                    "musica"
+                ]
+            },
+            {
+                "id": "salta-fm-new",
+                "name": "FM New",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-fm-new.webp?v=1789104673",
+                "city": "Rosario de la Frontera",
+                "province": "Salta",
+                "stream": "https://sc.netradiofm.com/p/8024/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "salta-fm-soberania",
+                "name": "FM Soberanía",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-soberania.webp?v=1791194402",
+                "city": "Salta",
+                "province": "Salta",
+                "stream": "https://streaming.radiosenlinea.com.ar/8900/stream",
+                "categories": [
+                    "deportes",
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "salta-gira-magica-retro-music",
+                "name": "Gira Mágica Retro Music",
+                "image": "https://cdn.radoxo.com/images/argentina/gira-magica-retro-music.webp?v=1791194402",
+                "city": "Salta",
+                "province": "Salta",
+                "stream": "https://a.tunzilla.com/http://51.79.51.128:3101/;stream.nsv",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "salta-infinito-fm",
+                "name": "Infinito FM",
+                "image": "https://cdn.radoxo.com/images/argentina/infinito-fm.webp?v=1797351673",
+                "city": "Salta",
+                "province": "Salta",
+                "stream": "https://sonic.host-live.com/8356/stream;",
+                "categories": [
+                    "deportes",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "salta-la-90-9",
+                "name": "La 90-9",
+                "image": "https://cdn.radoxo.com/images/argentina/la-90-9.webp?v=1791194402",
+                "city": "Salta",
+                "province": "Salta",
+                "stream": "https://streaming01.shockmedia.com.ar:10828/stream",
+                "categories": [
+                    "noticias",
+                    "musica"
+                ]
+            },
+            {
+                "id": "salta-libra-fm",
+                "name": "Libra FM",
+                "image": "https://cdn.radoxo.com/images/argentina/libra-fm.webp?v=1791194402",
+                "city": "Salta",
+                "province": "Salta",
+                "stream": "https://stream.zeno.fm/9rpazkztyd0uv",
+                "categories": [
+                    "tropical",
+                    "musica",
+                    "folklore"
+                ]
+            },
+            {
+                "id": "salta-panamericana",
+                "name": "Panamericana",
+                "image": "https://cdn.radoxo.com/images/argentina/panamericana.webp?v=1790197201",
+                "city": "Embarcación",
+                "province": "Salta",
+                "stream": "https://radio01.ferozo.com/proxy/ra01001080?mp=/stream",
+                "categories": [
+                    "deportes",
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "salta-probando-con-de-todo",
+                "name": "Probando con de Todo",
+                "image": "https://cdn.radoxo.com/images/argentina/probando-con-de-todo.webp?v=1791194402",
+                "city": "Salta",
+                "province": "Salta",
+                "stream": "https://streaming.radiosenlinea.com.ar/8902/stream",
+                "categories": [
+                    "tropical",
+                    "musica"
+                ]
+            },
+            {
+                "id": "salta-radio-10-salta",
+                "name": "Radio 10 Salta",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-10-salta.webp?v=1791194402",
+                "city": "Salta",
+                "province": "Salta",
+                "stream": "https://ohradio.cc:8066/stream",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "salta-radio-balcarce",
+                "name": "Radio Balcarce",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-balcarce.webp?v=1791194402",
+                "city": "Salta",
+                "province": "Salta",
+                "stream": "https://emisora.radiosplay.com.ar/8476/;",
+                "categories": [
+                    "folklore"
+                ]
+            },
+            {
+                "id": "salta-radio-ceibo",
+                "name": "Radio Ceibo",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-ceibo.webp?v=1791194402",
+                "city": "Salta",
+                "province": "Salta",
+                "stream": "https://sc.netradiofm.com/p/8212/stream",
+                "categories": [
+                    "folklore",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "salta-radio-creciente",
+                "name": "Radio Creciente",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-creciente.webp?v=1791194402",
+                "city": "Salta",
+                "province": "Salta",
+                "stream": "https://emisora.radiosplay.com.ar/8168/;",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "salta-radio-dinamo",
+                "name": "Radio Dinamo",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-dinamo.webp?v=1791194402",
+                "city": "Salta",
+                "province": "Salta",
+                "stream": "https://01.solumedia.com.ar:8144/stream?icy=http",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "salta-radio-fleming",
+                "name": "Radio Fleming",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-fleming.webp?v=1791194402",
+                "city": "Salta",
+                "province": "Salta",
+                "stream": "https://ssl.radiosnethosting.com/index.php?port=9910",
+                "categories": [
+                    "deportes",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "salta-radio-libertad-salta",
+                "name": "Radio Libertad Salta",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-libertad-salta.webp?v=1791194402",
+                "city": "Salta",
+                "province": "Salta",
+                "stream": "https://stream.zeno.fm/c5saeu8h7tzuv",
+                "categories": [
+                    "religion"
+                ]
+            },
+            {
+                "id": "salta-radio-lider-salta",
+                "name": "Radio Lider Salta",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-lider-salta.webp?v=1791194402",
+                "city": "Salta",
+                "province": "Salta",
+                "stream": "https://emisora.radiosplay.com.ar/8332/;",
+                "categories": [
+                    "musica",
+                    "tropical"
+                ]
+            },
+            {
+                "id": "salta-radio-mega-star",
+                "name": "Radio Mega Star",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-mega-star.webp?v=1791194402",
+                "city": "Salta",
+                "province": "Salta",
+                "stream": "https://server.laradio.online/proxy/alejandro_vivero?mp=/stream",
+                "categories": [
+                    "tropical"
+                ]
+            },
+            {
+                "id": "salta-radio-nuevo-tiempo",
+                "name": "Radio Nuevo Tiempo",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-nuevo-tiempo.webp?v=1797918823",
+                "city": "Aguaray",
+                "province": "Salta",
+                "stream": "https://streamradio.novotempo.com/CDN-RADIO-ES/smil:radionuevotiempo.smil/playlist.m3u8",
+                "categories": [
+                    "religion"
+                ]
+            },
+            {
+                "id": "salta-radio-pop-salta",
+                "name": "Radio Pop Salta",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-pop-salta.webp?v=1797875684",
+                "city": "Salta",
+                "province": "Salta",
+                "stream": "https://edge03.radiohdvivo.com/saltaonline/pop",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "salta-radio-profesional",
+                "name": "Radio Profesional",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-profesional.webp?v=1791194402",
+                "city": "Salta",
+                "province": "Salta",
+                "stream": "https://vps-c0159cbc.vps.ovh.ca/10006/;",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "salta-radio-sagitario-100-7",
+                "name": "Radio Sagitario 100.7",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-sagitario-1007.webp?v=1791194402",
+                "city": "Las Lajitas",
+                "province": "Salta",
+                "stream": "https://stream.radioinfo.ar/5526/stream/?type=http&nocache=1",
+                "categories": [
+                    "musica",
+                    "folklore"
+                ]
+            },
+            {
+                "id": "salta-radio-san-martin-fm-98-7",
+                "name": "Radio San Martín FM 98.7",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-san-martin.webp?v=1791194402",
+                "city": "Rosario de la Frontera",
+                "province": "Salta",
+                "stream": "https://stream.radioinfo.ar/p/8048/;",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "salta-radio-santa-teresita",
+                "name": "Radio Santa Teresita",
+                "image": "https://cdn.radoxo.com/images/argentina/santa-teresita.webp?v=1791487089",
+                "city": "Salta",
+                "province": "Salta",
+                "stream": "https://a.tunzilla.com/http://streaming.escuchanosonline.com:8240/;",
+                "categories": [
+                    "religion"
+                ]
+            },
+            {
+                "id": "salta-radio-sensaciones",
+                "name": "Radio Sensaciones",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-sensaciones.webp?v=1791307250",
+                "city": "Salta",
+                "province": "Salta",
+                "stream": "https://streaming01.shockmedia.com.ar:8732/stream?icy=http",
+                "categories": [
+                    "folklore",
+                    "musica"
+                ]
+            },
+            {
+                "id": "salta-los-40-salta",
+                "name": "Los 40 Salta",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-salta-tropical-fm.webp?v=1791194402",
+                "city": "Salta",
+                "province": "Salta",
+                "stream": "https://frontend.radiohdvivo.com/los40salta/live",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "salta-radio-universidad-nacional-de-salta",
+                "name": "Radio Universidad Nacional de Salta",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-universidad-salta.webp?v=1791194402",
+                "city": "Salta",
+                "province": "Salta",
+                "stream": "https://server.streamcasthd.com:7127/stream",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "salta-radio-uno-91-1",
+                "name": "Radio Uno 91.1",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-uno-911.webp?v=1789131508",
+                "city": "Joaquín V. González",
+                "province": "Salta",
+                "stream": "https://server7.hostradios.com/8088/stream/",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "salta-rcm88-radio-ciudad",
+                "name": "RCM88 Radio Ciudad",
+                "image": "https://cdn.radoxo.com/images/argentina/rcm-88-radio-ciudad.webp?v=1791194402",
+                "city": "Coronel Moldes",
+                "province": "Salta",
+                "stream": "https://streaming.gostreaming.com.ar:10949/;",
+                "categories": [
+                    "deportes",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "salta-retroradio",
+                "name": "RetroRadio",
+                "image": "https://cdn.radoxo.com/images/argentina/retroradio.webp?v=1795296963",
+                "city": "Salta",
+                "province": "Salta",
+                "stream": "https://srv7.streamingradio.ar:7009/;",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "salta-station-mix-radio",
+                "name": "Station Mix Radio",
+                "image": "https://cdn.radoxo.com/images/argentina/stationmix-radio.webp?v=1791194402",
+                "city": "Rosario de Lerma",
+                "province": "Salta",
+                "stream": "https://stream.zeno.fm/cky0dq9u77zuv",
+                "categories": [
+                    "musica",
+                    "tropical"
+                ]
+            },
+            {
+                "id": "salta-travolution-radio",
+                "name": "Travolution Radio",
+                "image": "https://cdn.radoxo.com/images/argentina/travolution-radio.webp?v=1789136763",
+                "city": "Salta",
+                "province": "Salta",
+                "stream": "https://stream.zeno.fm/ujk9gasozncvv",
+                "categories": [
+                    "folklore"
+                ]
+            },
+            {
+                "id": "salta-vorterix-noa",
+                "name": "Vorterix NOA",
+                "image": "https://cdn.radoxo.com/images/argentina/vorterix-salta.webp?v=1791194402",
+                "city": "Salta",
+                "province": "Salta",
+                "stream": "https://tolkien.republicahosting.net:2438/live",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
             }
         ]
     }

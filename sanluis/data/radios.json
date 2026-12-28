@@ -190,6 +190,476 @@
                 "categories": [
                     "comunidad"
                 ]
+            },
+            {
+                "id": "sanluis-la-red-san-luis-88-3-fm",
+                "name": "La Red San Luis 88.3 FM",
+                "image": "https://admin.auto-messenger.ru/storage/city_radio/15166/16264/conversions/leDNWwczSq3wfa7lXM0ADPCHXZLbvO-metabGEtcmVkLTg4LTMuanBn--lg.webp",
+                "city": "San Luis",
+                "province": "San Luis",
+                "stream": "https://streamconex.com:8056/",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://radioarg.net/la-red-san-luis"
+            },
+            {
+                "id": "sanluis-la-red-villa-mercedes-99-1-fm",
+                "name": "La Red Villa Mercedes 99.1 FM",
+                "image": "https://radioarg.net/storage/radios/27428/83734/conversions/qfsBbDiXU4qApY39kZ61iyk0EFYABI-metabGEtcmVkLXZpbGxhLW1lcmNlZGVzLndlYnA=--lg.webp",
+                "city": "San Luis",
+                "province": "San Luis",
+                "stream": "https://sonic.host-live.com:8032/stream",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://radioarg.net/la-red-villa-mercedes"
+            },
+            {
+                "id": "sanluis-lra-29-radio-nacional-san-luis",
+                "name": "LRA 29 Radio Nacional San Luis",
+                "image": "https://radioarg.net/storage/radios/7779/73049/conversions/aXSgNjsj7szqxEyoUhlLgA5Be0Qvdk-metabmFjaW9uYWwtYW0tODcwLmpwZw==--lg.webp",
+                "city": "San Luis 96.7 FM -",
+                "province": "San Luis",
+                "stream": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad29",
+                "categories": [
+                    "deportes",
+                    "musica",
+                    "folklore",
+                    "noticias"
+                ],
+                "web": "https://radioarg.net/nacional-san-luis"
+            },
+            {
+                "id": "sanluis-radio-digital-san-luis-101-1-fm",
+                "name": "Radio Digital San Luis 101.1 FM",
+                "image": "https://cdn.radoxo.com/images/argentina/digital-san-luis.webp?v=1789696802",
+                "city": "San Luis",
+                "province": "San Luis",
+                "stream": "https://streamconex.com:8062/;",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "sanluis-cadena-lider",
+                "name": "Cadena Líder",
+                "image": "https://cdn.radoxo.com/images/argentina/cadena-lider.webp?v=1791194402",
+                "city": "San Luis",
+                "province": "San Luis",
+                "stream": "https://genexservicios.com:8062/stream",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "sanluis-doctor-rock-fm",
+                "name": "Doctor Rock FM",
+                "image": "https://cdn.radoxo.com/images/argentina/doctor-rock-fm.webp?v=1791194402",
+                "city": "Villa Mercedes",
+                "province": "San Luis",
+                "stream": "https://streaming01.shockmedia.com.ar/9484/stream",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "sanluis-radio-reggae-seleckta",
+                "name": "Radio Reggae Seleckta",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-reggae-seleckta.webp?v=1791194402",
+                "city": "Villa Mercedes",
+                "province": "San Luis",
+                "stream": "https://serverssl.deradios.stream/8278/stream",
+                "categories": [
+                    "musica"
+                ],
+                "web": "https://radioreggaeseleckta.com.ar/"
+            },
+            {
+                "id": "sanluis-f-93-9",
+                "name": "F! 93.9",
+                "image": "https://cdn.radoxo.com/images/argentina/fahrenheit-san-luis.webp?v=1790481601",
+                "city": "San Luis",
+                "province": "San Luis",
+                "stream": "https://01.solumedia.com.ar:7493/stream",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "sanluis-fm-100-3-rq-la-nuestra",
+                "name": "FM 100.3 RQ La Nuestra",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-1003-rq-la-nuestra.webp?v=1791194402",
+                "city": "Villa Mercedes",
+                "province": "San Luis",
+                "stream": "https://sonic.host-live.com:8226/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "sanluis-fm-el-trapiche",
+                "name": "FM El Trapiche",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-el-trapiche.webp?v=1796234742",
+                "city": "El Trapiche",
+                "province": "San Luis",
+                "stream": "https://api.condoristream.com/stream/radioeltrapiche",
+                "categories": [
+                    "tropical",
+                    "deportes",
+                    "folklore",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "sanluis-fm-estacion-de-radio",
+                "name": "FM Estación de Radio",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-estacion-de-radio.webp?v=1790730001",
+                "city": "Villa Mercedes",
+                "province": "San Luis",
+                "stream": "https://stm2.livecastradio.com:28082/;",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "sanluis-fm-latina-103-9",
+                "name": "FM Latina 103.9",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-latina-1039.webp?v=1790730001",
+                "city": "Villa Mercedes",
+                "province": "San Luis",
+                "stream": "https://streaming01.shockmedia.com.ar/9190/stream/",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "sanluis-fm-libertad",
+                "name": "FM Libertad",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-libertad.webp?v=1791194402",
+                "city": "San Luis",
+                "province": "San Luis",
+                "stream": "https://streaming.escuchanosonline.com:7141/stream",
+                "categories": [
+                    "deportes",
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "sanluis-fm-master-100-5",
+                "name": "FM Master 100.5",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-master-1005.webp?v=1789069285",
+                "city": "San Luis",
+                "province": "San Luis",
+                "stream": "https://radios.solumedia.com:6794/stream",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "sanluis-fm-time-107-3",
+                "name": "FM Time 107.3",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-time-1073.webp?v=1789191672",
+                "city": "San Luis",
+                "province": "San Luis",
+                "stream": "https://streaming.gostreaming.com.ar/8130/;",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "sanluis-fm-top-sl-92-3",
+                "name": "FM Top SL 92.3",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-top-sl-923.webp?v=1789072341",
+                "city": "San Luis",
+                "province": "San Luis",
+                "stream": "https://server6.hostradios.com/8140/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "sanluis-frecuencia-sundance-98-7-fm",
+                "name": "Frecuencia Sundance 98.7 FM",
+                "image": "https://cdn.radoxo.com/images/argentina/frecuencia-sundance-987-fm.webp?v=1789588801",
+                "city": "Villa Mercedes",
+                "province": "San Luis",
+                "stream": "https://streaming01.shockmedia.com.ar:10948/stream",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "sanluis-frida-99-1",
+                "name": "Frida 99.1",
+                "image": "https://cdn.radoxo.com/images/argentina/frida-991.webp?v=1791194402",
+                "city": "San Luis",
+                "province": "San Luis",
+                "stream": "https://01.solumedia.com.ar:7066/stream",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "sanluis-heaven-la-musica-buscada",
+                "name": "heaven | La Música Buscada",
+                "image": "https://cdn.radoxo.com/images/argentina/heaven-la-musica-buscada.webp?v=1789758002",
+                "city": "San Luis",
+                "province": "San Luis",
+                "stream": "https://stream.zeno.fm/evwwdk4jdpvvv",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "sanluis-hits-20-radio-online",
+                "name": "Hits 20 Radio Online",
+                "image": "https://cdn.radoxo.com/images/argentina/hits-20-radio-online.webp?v=1796256830",
+                "city": "San Luis",
+                "province": "San Luis",
+                "stream": "https://api.condoristream.com/stream/claudio",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "sanluis-la-100-villa-mercedes",
+                "name": "La 100 Villa Mercedes",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-hot-100.webp?v=1790866802",
+                "city": "Villa Mercedes",
+                "province": "San Luis",
+                "stream": "https://sonicpanel.hostradios.com:7164/;",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "sanluis-lafinur-fm-radio",
+                "name": "Lafinur FM Radio",
+                "image": "https://cdn.radoxo.com/images/argentina/lafinur-fm-radio.webp?v=1790539202",
+                "city": "San Luis",
+                "province": "San Luis",
+                "stream": "https://server4.hostradios.com/8420/stream",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "sanluis-lv15-radio-villa-mercedes",
+                "name": "LV15 Radio Villa Mercedes",
+                "image": "https://cdn.radoxo.com/images/argentina/lv-15-villa-mercedes.webp?v=1795548184",
+                "city": "Villa Mercedes",
+                "province": "San Luis",
+                "stream": "https://server6.hostradios.com/8534/stream",
+                "categories": [
+                    "deportes",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "sanluis-nuestra-fm",
+                "name": "Nuestra FM",
+                "image": "https://cdn.radoxo.com/images/argentina/nuestra-fm.webp?v=1789083518",
+                "city": "San Luis",
+                "province": "San Luis",
+                "stream": "https://stm.livecastradio.com:7192/;",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "sanluis-radio-con-vos-san-luis",
+                "name": "Radio Con Vos San Luis",
+                "image": "https://cdn.radoxo.com/images/argentina/radioconvos-sanluis.webp?v=1791194402",
+                "city": "San Luis",
+                "province": "San Luis",
+                "stream": "https://streaming.gostreaming.com.ar:10967/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "sanluis-radio-cristiandad",
+                "name": "Radio Cristiandad",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-cristiandad.webp?v=1789101528",
+                "city": "San Luis",
+                "province": "San Luis",
+                "stream": "https://stream.zeno.fm/n4estd1v5hhvv",
+                "categories": [
+                    "religion"
+                ]
+            },
+            {
+                "id": "sanluis-radio-dimension-san-luis",
+                "name": "Radio Dimensión San Luis",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-dimension-san-luis.webp?v=1791194402",
+                "city": "San Luis",
+                "province": "San Luis",
+                "stream": "https://streaming.gostreaming.com.ar/8198/;stream.mp3",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "sanluis-radio-g",
+                "name": "Radio G",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-g.webp?v=1791194402",
+                "city": "San Luis",
+                "province": "San Luis",
+                "stream": "https://streaming.escuchanosonline.com:7053/stream",
+                "categories": [
+                    "noticias",
+                    "musica"
+                ]
+            },
+            {
+                "id": "sanluis-radio-libertador-95-9-fm",
+                "name": "Radio Libertador 95.9 FM",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-libertador-959-fm.webp?v=1791115201",
+                "city": "Villa Mercedes",
+                "province": "San Luis",
+                "stream": "https://server7.hostradios.com:7170/;",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "sanluis-radio-marcia",
+                "name": "Radio Marcia",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-marcia.webp?v=1790283601",
+                "city": "San Luis",
+                "province": "San Luis",
+                "stream": "https://stream.zeno.fm/c5fkxwz20a0uv",
+                "categories": [
+                    "folklore"
+                ]
+            },
+            {
+                "id": "sanluis-radio-mercedes-94-9",
+                "name": "Radio Mercedes 94.9",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-mercedes.webp?v=1791194402",
+                "city": "Villa Mercedes",
+                "province": "San Luis",
+                "stream": "https://sonic.host-live.com/8050/stream",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "sanluis-radio-municipal-de-carpinteria",
+                "name": "Radio Municipal de Carpintería",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-municipal-de-carpinteria.webp?v=1797912528",
+                "city": "Carpintería",
+                "province": "San Luis",
+                "stream": "https://audio.conectarmedia.net/stream/fernando",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "sanluis-radio-punta",
+                "name": "Radio Punta",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-la-punta.webp?v=1789047339",
+                "city": "La Punta",
+                "province": "San Luis",
+                "stream": "https://streaming01.shockmedia.com.ar:10923/stream?icy=http",
+                "categories": [
+                    "tropical",
+                    "musica",
+                    "folklore",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "sanluis-radio-siempre-fm",
+                "name": "Radio Siempre FM",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-siempre-fm.webp?v=1791115201",
+                "city": "San Luis",
+                "province": "San Luis",
+                "stream": "https://a.tunzilla.com/http://server.gostreaming.com.ar:8204/;stream.mp3",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "sanluis-radio-total-103-5",
+                "name": "Radio Total 103.5",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-total-1035.webp?v=1797294770",
+                "city": "San Luis",
+                "province": "San Luis",
+                "stream": "https://streaming01.radiosenlinea.com.ar/9572/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "sanluis-radio-rebelde",
+                "name": "Radio Rebelde",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-rebelde.webp?v=1789185236",
+                "city": "San Luis",
+                "province": "San Luis",
+                "stream": "https://frontend.radiohdvivo.com/rebelde1041/live",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "sanluis-sanluis24radio",
+                "name": "SanLuis24Radio",
+                "image": "https://cdn.radoxo.com/images/argentina/sanluis24radio.webp?v=1789135046",
+                "city": "San Luis",
+                "province": "San Luis",
+                "stream": "https://streaming.gostreaming.com.ar:10974/stream",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "sanluis-terra-fm",
+                "name": "Terra FM",
+                "image": "https://cdn.radoxo.com/images/argentina/terra-fm.webp?v=1790262001",
+                "city": "San Luis",
+                "province": "San Luis",
+                "stream": "https://radio02.ferozo.com/proxy/ra02001507?mp=/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "sanluis-tiempo-radio",
+                "name": "Tiempo Radio",
+                "image": "https://cdn.radoxo.com/images/argentina/tiempo-radio-891.webp?v=1790539202",
+                "city": "Villa Mercedes",
+                "province": "San Luis",
+                "stream": "https://stream.zeno.fm/6v6wmf2sivevv",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "sanluis-vorterix-san-luis",
+                "name": "Vorterix San Luis",
+                "image": "https://cdn.radoxo.com/images/argentina/vorterix-san-luis.webp?v=1791194402",
+                "city": "Villa de Merlo",
+                "province": "San Luis",
+                "stream": "https://streamall.alsolnet.com/vorterixaudio",
+                "categories": [
+                    "musica"
+                ]
             }
         ]
     }

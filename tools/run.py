@@ -113,6 +113,39 @@ def _source_rank(source: object) -> int:
     return 7
 
 
+DEFAULT_ZONE = "Otras"
+
+# Fuente primaria -> zona por defecto para candidatas nuevas. Streema se
+# separa en su propio bloque para poder distinguir esas radios de "Otras".
+SOURCE_DEFAULT_ZONES = {
+    "streema": "Otras_2",
+}
+
+
+def _source_default_zone(candidate: dict) -> str:
+    """Devuelve una zona forzada por la fuente primaria, o "" si no aplica."""
+    source = clean_text(candidate.get("source")).lower()
+    if source:
+        for prefix, zone in SOURCE_DEFAULT_ZONES.items():
+            if source.startswith(prefix):
+                return zone
+        return ""
+    raw_sources = candidate.get("sources") or []
+    if not isinstance(raw_sources, list):
+        return ""
+    sources = {
+        clean_text(item).lower()
+        for item in raw_sources
+        if clean_text(item)
+    }
+    if len(sources) == 1:
+        only = next(iter(sources))
+        for prefix, zone in SOURCE_DEFAULT_ZONES.items():
+            if only.startswith(prefix):
+                return zone
+    return ""
+
+
 def _parse_sources(value: str | None) -> list[str] | None:
     if not value:
         return None
@@ -1049,11 +1082,15 @@ def cmd_apply(args: argparse.Namespace) -> int:
 
         zones = get_zones(province_dir)
         if args.zone:
-            zone_name = clean_text(args.zone) or "Otras"
-        elif len(zones) == 1 and clean_text(zones[0].get("zone")):
-            zone_name = clean_text(zones[0].get("zone"))
+            zone_name = clean_text(args.zone) or DEFAULT_ZONE
         else:
-            zone_name = "Otras"
+            source_zone = _source_default_zone(original)
+            if source_zone:
+                zone_name = source_zone
+            elif len(zones) == 1 and clean_text(zones[0].get("zone")):
+                zone_name = clean_text(zones[0].get("zone"))
+            else:
+                zone_name = DEFAULT_ZONE
         zone_obj = next(
             (
                 zone
@@ -1261,7 +1298,10 @@ def _build_parser() -> argparse.ArgumentParser:
     apply_parser.add_argument(
         "--zone",
         default="",
-        help='Zona destino; si se omite, usa la única zona existente o "Otras".',
+        help=(
+            'Zona destino; si se omite, Streema usa "Otras_2" y el resto usa '
+            'la única zona existente o "Otras".'
+        ),
     )
     apply_parser.add_argument(
         "--dry-run",

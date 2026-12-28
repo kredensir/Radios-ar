@@ -540,6 +540,697 @@
                     "musica"
                 ],
                 "web": "https://radio.eduneu.eu/public/colegioamen"
+            },
+            {
+                "id": "neuquen-the-voice-radio",
+                "name": "The Voice Radio",
+                "image": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fserver.streamcasthd.com&size=128",
+                "city": "Neuquén",
+                "province": "Neuquén",
+                "stream": "https://server.streamcasthd.com/8246/stream",
+                "categories": [
+                    "musica"
+                ],
+                "web": "https://server.streamcasthd.com/"
+            },
+            {
+                "id": "neuquen-radio-7-neuquen",
+                "name": "RADIO 7 NEUQUÉN",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-r7-977-fm.webp?v=1791194402",
+                "city": "Neuquén",
+                "province": "Neuquén",
+                "stream": "https://stream.arcast.net:4443/radio7neuquen/ngrp:radio7neuquen_all/playlist.m3u8",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ],
+                "web": "https://www.radio7neuquen.com.ar/"
+            },
+            {
+                "id": "neuquen-radio-factory-nqn-106-3",
+                "name": "Radio Factory Nqn 106.3",
+                "image": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fserver6.hostradios.com&size=128",
+                "city": "Neuquén",
+                "province": "Neuquén",
+                "stream": "https://server6.hostradios.com/8310/stream",
+                "categories": [
+                    "musica"
+                ],
+                "web": "https://server6.hostradios.com/"
+            },
+            {
+                "id": "neuquen-radio-las-palmas",
+                "name": "Radio Las Palmas",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-las-palmas.webp?v=1791194402",
+                "city": "Neuquén",
+                "province": "Neuquén",
+                "stream": "https://sonic.host-live.com:10853/stream?_=1",
+                "categories": [
+                    "musica"
+                ],
+                "web": "http://www.radiolaspalmas.com.ar/"
+            },
+            {
+                "id": "neuquen-estacion-urbana-104-7-fm",
+                "name": "Estación Urbana 104.7 FM",
+                "image": "https://cdn.radoxo.com/images/argentina/estacion-urbana-1047.webp?v=1791194402",
+                "city": "Neuquén",
+                "province": "Neuquén",
+                "stream": "https://streaming2.locucionar.com/proxy/estacionurbana?mp=/stream",
+                "categories": [
+                    "noticias",
+                    "musica"
+                ],
+                "web": "https://streaminglocucionar.com/portal/?p=9365"
+            },
+            {
+                "id": "neuquen-cadena-sur",
+                "name": "Cadena Sur",
+                "image": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fserviciowebdigital.com&size=128",
+                "city": "San Martín de los Andes",
+                "province": "Neuquén",
+                "stream": "https://stream.serviciowebdigital.com/8860/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ],
+                "web": "https://serviciowebdigital.com/"
+            },
+            {
+                "id": "neuquen-fm-del-lago-102-5",
+                "name": "FM del Lago 102.5",
+                "image": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fradiofmdellago.com.ar&size=128",
+                "city": "San Martín de los Andes",
+                "province": "Neuquén",
+                "stream": "https://stream.radiofmdellago.com.ar/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ],
+                "web": "https://radiofmdellago.com.ar/"
+            },
+            {
+                "id": "neuquen-lra-17-radio-nacional-zapala",
+                "name": "LRA 17 Radio Nacional Zapala",
+                "image": "https://admin.auto-messenger.ru/storage/city_radio/10606/24255/conversions/GiN424oQatcpZqNUjgVprSMep4WFrP-metabmFjaW9uYWwtemFwYWxhLnBuZw==--lg.webp",
+                "city": "Zapala 93.9 FM -",
+                "province": "Neuquén",
+                "stream": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad17",
+                "categories": [
+                    "deportes",
+                    "musica",
+                    "noticias"
+                ],
+                "web": "https://radioarg.net/nacional-zapala"
+            },
+            {
+                "id": "neuquen-lra-53-radio-nacional-san-martin-de-los-andes",
+                "name": "LRA 53 Radio Nacional San Martín de los Andes",
+                "image": "https://admin.auto-messenger.ru/storage/city_radio/10607/24212/conversions/Tzr9uzQhTR5qdAuxcl7oqYasBMJicT-metabmFjaW9uYWwtc2FuLW1hcnRpbi1kZS1sb3MtYW5kZXMucG5n--lg.webp",
+                "city": "San Martín de los Andes 92.5 FM -",
+                "province": "Neuquén",
+                "stream": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad53",
+                "categories": [
+                    "deportes",
+                    "noticias"
+                ],
+                "web": "https://radioarg.net/nacional-san-martin-de-los-andes"
+            },
+            {
+                "id": "neuquen-radio-7-de-la-noche-a-la-manana",
+                "name": "Radio 7: De La Noche A La Mañana",
+                "image": "https://www.eduneu.eu/logo_radio_eduneuradio.png",
+                "city": "Neuquén",
+                "province": "Neuquén",
+                "stream": "https://radio.eduneu.eu:8060/radio.mp3",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://radio.eduneu.eu/public/radio7"
+            },
+            {
+                "id": "neuquen-chos-malal-radio-nacional",
+                "name": "Chos Malal - Radio Nacional",
+                "image": "https://myradioenvivo.ar/public/uploads/radio_img/radio-nacional/list_45.jpg",
+                "city": "Chos Malal 92.3 FM -",
+                "province": "Neuquén",
+                "stream": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad103",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "neuquen-albatros-fm",
+                "name": "Albatros FM",
+                "image": "https://cdn.radoxo.com/images/argentina/albatros-fm.webp?v=1791194402",
+                "city": "Zapala",
+                "province": "Neuquén",
+                "stream": "https://fmalbatros.com.ar/p/6012/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "neuquen-cadena-ritmo-101-1-nqn",
+                "name": "Cadena Ritmo 101.1 NQN",
+                "image": "https://cdn.radoxo.com/images/argentina/cadena-ritmo-1011-nqn.webp?v=1797850102",
+                "city": "Neuquén",
+                "province": "Neuquén",
+                "stream": "https://streaming01.shockmedia.com.ar:10467/stream",
+                "categories": [
+                    "tropical",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "neuquen-capital-88-5",
+                "name": "Capital 88.5",
+                "image": "https://cdn.radoxo.com/images/argentina/capital-885.webp?v=1791194402",
+                "city": "Neuquén",
+                "province": "Neuquén",
+                "stream": "https://live.capital885.com.ar/fmcapital/885/playlist.m3u8",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "neuquen-cnn-radio-neuquen",
+                "name": "CNN Radio Neuquén",
+                "image": "https://cdn.radoxo.com/images/argentina/cnn-radio-neuquen.webp?v=1791072002",
+                "city": "Neuquén",
+                "province": "Neuquén",
+                "stream": "https://a.tunzilla.com/http://live.cnnradioneuquen.com:8000/cnn",
+                "categories": [
+                    "deportes",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "neuquen-conecta2-radio",
+                "name": "Conecta2 Radio",
+                "image": "https://cdn.radoxo.com/images/argentina/conecta2.webp?v=1791194402",
+                "city": "Neuquén",
+                "province": "Neuquén",
+                "stream": "https://streaming.criterioonline.com.ar/proxy/conecta2/stream",
+                "categories": [
+                    "religion",
+                    "musica"
+                ]
+            },
+            {
+                "id": "neuquen-epic-radio",
+                "name": "Epic Radio",
+                "image": "https://cdn.radoxo.com/images/argentina/epic-radio.webp?v=1789722002",
+                "city": "Neuquén",
+                "province": "Neuquén",
+                "stream": "https://radiohost.com.ar/8004/stream",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "neuquen-fm-de-la-montana",
+                "name": "FM de la Montaña",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-de-la-montana.webp?v=1791194402",
+                "city": "San Martín de los Andes",
+                "province": "Neuquén",
+                "stream": "https://01.solumedia.com.ar:8824/stream",
+                "categories": [
+                    "deportes",
+                    "noticias"
+                ],
+                "web": "https://fmdelamontana.com.ar/"
+            },
+            {
+                "id": "neuquen-fm-cordillerana-99-5",
+                "name": "FM Cordillerana 99.5",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-cordillerana-995.webp?v=1791194402",
+                "city": "Junín de los Andes",
+                "province": "Neuquén",
+                "stream": "https://ssl.radiosnethosting.com/index.php?port=9696",
+                "categories": [
+                    "folklore",
+                    "deportes",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "neuquen-fm-cosmos-90-1",
+                "name": "FM Cosmos 90.1",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-cosmos.webp?v=1790337601",
+                "city": "Neuquén",
+                "province": "Neuquén",
+                "stream": "https://streaming6.locucionar.com:24076/stream",
+                "categories": [
+                    "noticias",
+                    "musica"
+                ]
+            },
+            {
+                "id": "neuquen-fm-del-sol-98-5",
+                "name": "FM Del Sol 98.5",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-del-sol-985.webp?v=1791194402",
+                "city": "Cutral Có",
+                "province": "Neuquén",
+                "stream": "https://streaming01.shockmedia.com.ar:10284/stream",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "neuquen-fm-estilo-94-7",
+                "name": "FM Estilo 94.7",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-estilo-947-fm.webp?v=1789729202",
+                "city": "Villa La Angostura",
+                "province": "Neuquén",
+                "stream": "https://streaming.escuchanosonline.com:7109/stream",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "neuquen-fm-mix-100-5",
+                "name": "FM MIX 100.5",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-mix-1005.webp?v=1796275568",
+                "city": "Neuquén",
+                "province": "Neuquén",
+                "stream": "https://a.tunzilla.com/http://190.114.137.2:8001/mp3",
+                "categories": [
+                    "folklore"
+                ]
+            },
+            {
+                "id": "neuquen-fm-pocahullo",
+                "name": "FM Pocahullo",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-pocahullo-911.webp?v=1791194402",
+                "city": "San Martín de los Andes",
+                "province": "Neuquén",
+                "stream": "https://server.radiostreaming.com.ar/8454/stream",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "neuquen-fm-urbana",
+                "name": "FM Urbana",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-urbana.webp?v=1790881201",
+                "city": "Zapala",
+                "province": "Neuquén",
+                "stream": "https://server.laradio.online/proxy/oscar_aliaga?mp=/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "neuquen-genesis-fm-94-5",
+                "name": "Génesis FM 94.5",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-genesis-94.webp?v=1790762402",
+                "city": "Buta Ranquil",
+                "province": "Neuquén",
+                "stream": "https://a.tunzilla.com/http://01.solumedia.com.ar:8216/;",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "neuquen-inminente-radio",
+                "name": "Inminente Radio",
+                "image": "https://cdn.radoxo.com/images/argentina/inminente.webp?v=1789617602",
+                "city": "Neuquén",
+                "province": "Neuquén",
+                "stream": "https://miestacion.turadioonline.com.ar:7064/stream",
+                "categories": [
+                    "musica",
+                    "religion"
+                ]
+            },
+            {
+                "id": "neuquen-kasandrxs",
+                "name": "Kasandrxs",
+                "image": "https://cdn.radoxo.com/images/argentina/kasandrxs.webp?v=1789200311",
+                "city": "Neuquén",
+                "province": "Neuquén",
+                "stream": "https://radios.liberaturadio.org/kasandrxs",
+                "categories": [
+                    "otros"
+                ]
+            },
+            {
+                "id": "neuquen-la-105-fm",
+                "name": "La 105 FM",
+                "image": "https://cdn.radoxo.com/images/argentina/la-105-fm.webp?v=1791194402",
+                "city": "Neuquén",
+                "province": "Neuquén",
+                "stream": "https://vivo.solumedia.com:19360/la105fm/la105fm.m3u8",
+                "categories": [
+                    "folklore",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "neuquen-la-coope-89-5",
+                "name": "La Coope 89.5",
+                "image": "https://cdn.radoxo.com/images/argentina/la-coope-895.webp?v=1797351154",
+                "city": "Zapala",
+                "province": "Neuquén",
+                "stream": "https://streaming2.locucionar.com/proxy/lacoope895?mp=/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "neuquen-la-diez-fm",
+                "name": "La Diez FM",
+                "image": "https://cdn.radoxo.com/images/argentina/la-diez-fm.webp?v=1791194402",
+                "city": "Zapala",
+                "province": "Neuquén",
+                "stream": "https://a.tunzilla.com/http://190.108.193.26:8000/;",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "neuquen-la-radio-de-fito-91-3",
+                "name": "La Radio de Fito 91.3",
+                "image": "https://cdn.radoxo.com/images/argentina/somos-musica-913.webp?v=1791194402",
+                "city": "Neuquén",
+                "province": "Neuquén",
+                "stream": "https://server.laradio.online/proxy/dario_salazar?mp=/stream",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "neuquen-la-roca-fm-99-9",
+                "name": "La Roca FM 99.9",
+                "image": "https://cdn.radoxo.com/images/argentina/la-roca-fm-neuquen.webp?v=1791194402",
+                "city": "Neuquén",
+                "province": "Neuquén",
+                "stream": "https://media.nexxisgroup.com.ar:8701/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "neuquen-la-septima-radio-con-vos",
+                "name": "La Séptima Radio con Vos",
+                "image": "https://cdn.radoxo.com/images/argentina/la-septima-radio-con-vos.webp?v=1791194402",
+                "city": "Neuquén",
+                "province": "Neuquén",
+                "stream": "https://laseptimaradio.com.ar/la7ma.mp3",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "neuquen-la-voz-del-desierto",
+                "name": "La Voz del Desierto",
+                "image": "https://cdn.radoxo.com/images/argentina/la-voz-del-disierto.webp?v=1797347031",
+                "city": "Neuquén",
+                "province": "Neuquén",
+                "stream": "https://www.lavozdeldesierto.com.ar/reproductor-lavoz/stream_proxy.php",
+                "categories": [
+                    "religion"
+                ]
+            },
+            {
+                "id": "neuquen-laser-fm-neuquen",
+                "name": "Laser FM Neuquén",
+                "image": "https://cdn.radoxo.com/images/argentina/laser-fm-neuquen.webp?v=1791194402",
+                "city": "Neuquén",
+                "province": "Neuquén",
+                "stream": "https://edge03.radiohdvivo.com/laserfm1079",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "neuquen-latidos-fm-93-5",
+                "name": "Latidos FM 93.5",
+                "image": "https://cdn.radoxo.com/images/argentina/latidos-fm-935.webp?v=1796169574",
+                "city": "Junín de los Andes",
+                "province": "Neuquén",
+                "stream": "https://s3.servicioderadio.com/8498/stream",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "neuquen-lra-43-radio-nacional-neuquen",
+                "name": "LRA 43 Radio Nacional Neuquén",
+                "image": "https://cdn.radoxo.com/images/argentina/lra-43-radio-nacional.webp?v=1791194402",
+                "city": "Neuquén",
+                "province": "Neuquén",
+                "stream": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad73",
+                "categories": [
+                    "deportes",
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "neuquen-radio-cero",
+                "name": "Radio Cero",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-cero.webp?v=1788955201",
+                "city": "San Martín de los Andes",
+                "province": "Neuquén",
+                "stream": "https://streaming1.locucionar.com/proxy/laceroradio?mp=/stream",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "neuquen-radio-divina-providencia",
+                "name": "Radio Divina Providencia",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-divina-providencia.webp?v=1789696802",
+                "city": "Neuquén",
+                "province": "Neuquén",
+                "stream": "https://radios.solumedia.com/6168/stream",
+                "categories": [
+                    "religion"
+                ]
+            },
+            {
+                "id": "neuquen-radio-fm-la-propaladora",
+                "name": "Radio FM la Propaladora",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-fm-la-propaladora.webp?v=1790650802",
+                "city": "Neuquén",
+                "province": "Neuquén",
+                "stream": "https://radiosar.com:10945/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "neuquen-radio-fm-ruca",
+                "name": "Radio FM Ruca",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-fmruca-995.webp?v=1791194402",
+                "city": "Las Lajas",
+                "province": "Neuquén",
+                "stream": "https://server.streamcasthd.com/8294/stream",
+                "categories": [
+                    "folklore",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "neuquen-radio-frontera",
+                "name": "Radio Frontera",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-frontera-neuquen.webp?v=1791194402",
+                "city": "Neuquén",
+                "province": "Neuquén",
+                "stream": "https://streaming01.radiosenlinea.com.ar/8984/stream",
+                "categories": [
+                    "folklore",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "neuquen-radio-gregorio-alvarez",
+                "name": "Radio Gregorio Alvarez",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-gregorio-alvarez.webp?v=1791194402",
+                "city": "Piedra del Águila",
+                "province": "Neuquén",
+                "stream": "https://01.solumedia.com.ar:8342/stream",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "neuquen-radio-hueney",
+                "name": "Radio Hueney",
+                "image": "https://cdn.radoxo.com/images/argentina/hueney-radio.webp?v=1791358078",
+                "city": "Neuquén",
+                "province": "Neuquén",
+                "stream": "https://srv10.streamingradio.ar/8010/stream",
+                "categories": [
+                    "tropical"
+                ]
+            },
+            {
+                "id": "neuquen-radio-lafquen",
+                "name": "Radio Lafquen",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-lafquen.webp?v=1790949601",
+                "city": "Villa La Angostura",
+                "province": "Neuquén",
+                "stream": "https://a.tunzilla.com/http://server2.veemesoft.com.ar:9982/;",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "neuquen-radio-lu5",
+                "name": "Radio LU5",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-lu5.webp?v=1791194402",
+                "city": "Neuquén",
+                "province": "Neuquén",
+                "stream": "https://live.lu5am.com:8443/LU5?type=.mp3",
+                "categories": [
+                    "deportes",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "neuquen-radio-melodia",
+                "name": "Radio Melodía",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-melodia.webp?v=1791361614",
+                "city": "Villa La Angostura",
+                "province": "Neuquén",
+                "stream": "https://stream.zeno.fm/x1ku78o3fckuv",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "neuquen-radio-municipal-pehuenches",
+                "name": "Radio Municipal Pehuenches",
+                "image": "https://cdn.radoxo.com/images/argentina/899-fm-pehuenches.webp?v=1796994321",
+                "city": "Buta Ranquil",
+                "province": "Neuquén",
+                "stream": "https://stream.zeno.fm/gqdapt243hhvv",
+                "categories": [
+                    "folklore"
+                ]
+            },
+            {
+                "id": "neuquen-radio-municipal-sayhueque-88-7",
+                "name": "Radio Municipal Sayhueque 88.7",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-sayhueque.webp?v=1790949601",
+                "city": "Centenario",
+                "province": "Neuquén",
+                "stream": "https://server.laradio.online/proxy/sayhueque887?mp=/stream",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "neuquen-radio-municipal-senillosa",
+                "name": "Radio Municipal Senillosa",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-municipal-939.webp?v=1791194402",
+                "city": "Senillosa",
+                "province": "Neuquén",
+                "stream": "https://radiohost.com.ar/8014/stream",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "neuquen-radio-municipal-villa-pehuenia",
+                "name": "Radio Municipal Villa Pehuenia",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-municipal-villa-pehuenia.webp?v=1797348291",
+                "city": "Villa Pehuenia",
+                "province": "Neuquén",
+                "stream": "https://radio.dscomunicaciones.com.ar:8020/live",
+                "categories": [
+                    "folklore",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "neuquen-radio-pluz",
+                "name": "Radio Pluz",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-pluz.webp?v=1791194402",
+                "city": "Neuquén",
+                "province": "Neuquén",
+                "stream": "https://pluz.com.ar/live.aac",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "neuquen-radio-tuit-92-7",
+                "name": "Radio Tuit 92.7",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-tuit-927.webp?v=1790157602",
+                "city": "Neuquén",
+                "province": "Neuquén",
+                "stream": "https://server.streamcasthd.com/8642/stream",
+                "categories": [
+                    "musica",
+                    "folklore"
+                ]
+            },
+            {
+                "id": "neuquen-radio-universo",
+                "name": "Radio Universo",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-universo-989.webp?v=1790164801",
+                "city": "Cutral Có",
+                "province": "Neuquén",
+                "stream": "https://streaming01.shockmedia.com.ar:10936/stream/;",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "neuquen-radio-volcanica-92-5-fm",
+                "name": "Radio Volcánica 92.5 FM",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-volcanica-925-fm.webp?v=1797858818",
+                "city": "Caviahue-Copahue",
+                "province": "Neuquén",
+                "stream": "https://a.tunzilla.com/http://streaming01.radiosenlinea.com.ar:8064/stream/;",
+                "categories": [
+                    "tropical"
+                ]
+            },
+            {
+                "id": "neuquen-radio-wiki",
+                "name": "Radio Wiki",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-wiki.webp?v=1797935315",
+                "city": "San Martín de los Andes",
+                "province": "Neuquén",
+                "stream": "https://stream.zeno.fm/bums4m4xnwzuv",
+                "categories": [
+                    "otros"
+                ]
+            },
+            {
+                "id": "neuquen-sensation-radio",
+                "name": "Sensation Radio",
+                "image": "https://cdn.radoxo.com/images/argentina/sensation-radio.webp?v=1790539202",
+                "city": "Neuquén",
+                "province": "Neuquén",
+                "stream": "https://a.tunzilla.com/http://radio01.ferozo.com:8976/stream/",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "neuquen-vorterix-neuquen",
+                "name": "Vorterix Neuquén",
+                "image": "https://cdn.radoxo.com/images/argentina/vorterix-neuquen.webp?v=1791194402",
+                "city": "Neuquén",
+                "province": "Neuquén",
+                "stream": "https://server.laradio.online/proxy/rolando_martin?mp=/stream",
+                "categories": [
+                    "musica"
+                ]
             }
         ]
     }

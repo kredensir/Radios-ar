@@ -2347,5 +2347,56 @@
                 ]
             }
         ]
+    },
+    {
+        "zone": "Otras",
+        "items": [
+            {
+                "id": "jujuy-radio-mitre-jujuy-106-3-fm",
+                "name": "Radio Mitre Jujuy 106.3 FM",
+                "image": "https://radioarg.net/storage/radios/27401/83457/conversions/YBnrPE5M9WLailKm0dpfF2GUbJHd32-metabWl0cmUtc2FuLXNhbHZhZG9yLWRlLWp1anV5LndlYnA=--lg.webp",
+                "city": "Jujuy",
+                "province": "Jujuy",
+                "stream": "https://5cd577a3dd8ec.streamlock.net/radiomitre/live_2/playlist.m3u8",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://radioarg.net/mitre-san-salvador-de-jujuy"
+            },
+            {
+                "id": "jujuy-amateur-radio",
+                "name": "Amateur Radio",
+                "image": "https://cdn.radoxo.com/images/argentina/amateur-radio.webp?v=1791194402",
+                "city": "San Salvador de Jujuy",
+                "province": "Jujuy",
+                "stream": "https://stream.zeno.fm/regxsdb0rzzuv",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "jujuy-radio-2",
+                "name": "Radio 2",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-2.webp?v=1790884801",
+                "city": "San Salvador de Jujuy",
+                "province": "Jujuy",
+                "stream": "https://a.tunzilla.com/http://181.177.20.20:8000/radio2",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "jujuy-radio-sonica-jujuy",
+                "name": "Radio Sonica Jujuy",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-sonica-jujuy.webp?v=1791194402",
+                "city": "San Salvador de Jujuy",
+                "province": "Jujuy",
+                "stream": "https://streaming3.locucionar.com/proxy/sonicaprog?mp=/stream",
+                "categories": [
+                    "musica"
+                ]
+            }
+        ]
     }
 ]

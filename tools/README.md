@@ -162,7 +162,7 @@ Inserta candidatas desde un JSON (normalmente `candidates.json`) en el
 | `--only-verified` | activado | Aplica sólo candidatas con verificación OK. |
 | `--include-unverified` | — | Incluye también candidatas con verificación fallida. |
 | `--province` | todas | Limita la aplicación a una provincia. |
-| `--zone` | automático | Zona destino. Si se omite: si el archivo tiene una sola zona, usa esa; si tiene varias, usa `"Otras"`. |
+| `--zone` | automático | Zona destino. Si se omite: las candidatas de Streema van a `"Otras_2"`; el resto usa la única zona existente o `"Otras"`. |
 | `--default-province-dir` | `buenosaires` (argentinas) | Carpeta destino para candidatas sin provincia; si se indica, reemplaza el fallback `buenosaires`. |
 | `--require-image` | desactivado | Omite candidatas sin imagen `https://` válida. |
 | `--require-categories` | desactivado | Exige categoría; si no hay reconocidas se guarda el fallback `otros`. |
@@ -179,6 +179,10 @@ Reglas de aplicación:
   nombre que `discover`.
 - Si una candidata argentina no tiene provincia reconocida, se aplica en
   `buenosaires` (salvo que se pase `--default-province-dir`).
+- Las candidatas cuya fuente primaria es Streema (`source: "streema"`, o
+  `sources` con sólo `streema` si no hay `source`) se agregan por defecto en el
+  bloque `"Otras_2"` en lugar de `"Otras"`, para distinguirlas de las demás.
+  `--zone` explícito tiene prioridad sobre esta regla.
 - `id`: `<carpeta>-<slug-del-nombre>`, con sufijo `-2`, `-3`, … si ya existe.
 - Campos del ítem: `id`, `name`, `image`, `city`, `province`, `stream`,
   `categories` y `web` sólo si es una URL `http(s)://`.

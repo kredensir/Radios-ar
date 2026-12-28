@@ -398,6 +398,438 @@
                 "categories": [
                     "religion"
                 ]
+            },
+            {
+                "id": "chaco-lra-26-radio-nacional-resistencia",
+                "name": "LRA 26 Radio Nacional Resistencia",
+                "image": "https://admin.auto-messenger.ru/storage/city_radio/10647/24057/conversions/QNplJZ2IOYEhQcnIL3yBG3eXLNNLXR-metabmFjaW9uYWwtcmVzaXN0ZW5jaWEuanBn--lg.webp",
+                "city": "Resistencia 620 AM -",
+                "province": "Chaco",
+                "stream": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad26",
+                "categories": [
+                    "noticias"
+                ],
+                "web": "https://radioarg.net/nacional-resistencia"
+            },
+            {
+                "id": "chaco-radio-10-resistencia-fm-92-9",
+                "name": "Radio 10 Resistencia FM 92.9",
+                "image": "https://radioarg.net/storage/radios/8133/10255/conversions/radio-10-lg.webp",
+                "city": "Chaco",
+                "province": "Chaco",
+                "stream": "https://01.solumedia.com.ar:9066/stream",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://radioarg.net/radio-10-resistencia"
+            },
+            {
+                "id": "chaco-radio-mitre-resistencia-90-7-fm",
+                "name": "Radio Mitre Resistencia 90.7 FM",
+                "image": "https://radioarg.net/storage/radios/27403/83459/conversions/KDG12nOPYLFcOiXp4EwfrEeguT5rpt-metabWl0cmUtcmVzaXN0ZW5jaWEtOTA3LndlYnA=--lg.webp",
+                "city": "Chaco",
+                "province": "Chaco",
+                "stream": "https://01.solumedia.com.ar:9068/stream",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://radioarg.net/mitre-resistencia"
+            },
+            {
+                "id": "chaco-radio-top-resistencia",
+                "name": "Radio Top Resistencia",
+                "image": "https://www.radiotopresistencia.com/assets/img/logo-radio-top.png",
+                "city": "Chaco",
+                "province": "Chaco",
+                "stream": "https://live-ar1.cdnrad.com/hls/radio-2075/live.m3u8",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://www.radiotopresistencia.com/"
+            },
+            {
+                "id": "chaco-fm-gualamba-resistencia",
+                "name": "Fm Gualamba Resistencia",
+                "image": "https://fmgualamba.com.ar/07-2026/c0cff559042f1e10fcfd32b0a12539f0.jpg",
+                "city": "Resistencia",
+                "province": "Chaco",
+                "stream": "https://ssl.radiosnethosting.com/?port=9072",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ],
+                "web": "https://www.fmgualamba.com.ar/"
+            },
+            {
+                "id": "chaco-radio-cristiana",
+                "name": "Radio Cristiana",
+                "image": "https://ui-avatars.com/api/?name=Radio+Cristiana&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+                "city": "Resistencia",
+                "province": "Chaco",
+                "stream": "https://cristianafm.com.ar:8006/",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://cristianafm.com.ar/"
+            },
+            {
+                "id": "chaco-radio-croma-87-5-fm-resistencia",
+                "name": "Radio Croma 87.5 FM Resistencia",
+                "image": "https://radioarg.net/storage/radios/27308/82257/conversions/bV9BuWRNqcreY9iL8I5rcPenF6xUam-metacmFkaW8tY3JvbWEucG5n--lg.webp",
+                "city": "Resistencia",
+                "province": "Chaco",
+                "stream": "https://stream.zeno.fm/zmfc8fg22yzuv",
+                "categories": [
+                    "musica"
+                ],
+                "web": "https://radioarg.net/radio-croma"
+            },
+            {
+                "id": "chaco-radio-facundo-quiroga-99-5-fm",
+                "name": "Radio Facundo Quiroga 99.5 FM",
+                "image": "https://radioarg.net/storage/radios/27309/82258/conversions/irzbNeSQPL0KQX1a25ela5djiyOAJj-metaZmFjdW5kby1xdWlyb2dhLTk5NS1mbS5wbmc=--lg.webp",
+                "city": "Resistencia",
+                "province": "Chaco",
+                "stream": "https://01.solumedia.com.ar:9038/stream",
+                "categories": [
+                    "folklore",
+                    "noticias"
+                ],
+                "web": "https://radioarg.net/radio-facundo-quiroga-995-fm"
+            },
+            {
+                "id": "chaco-radio-upcp",
+                "name": "Radio UPCP",
+                "image": "https://radioarg.net/storage/radios/27311/82276/conversions/nd0JMaQWguTdX4DEcYYWPCOm4wMDkH-metacmFkaW8tdXBjcC5wbmc=--lg.webp",
+                "city": "Chaco",
+                "province": "Chaco",
+                "stream": "https://stream.zeno.fm/sdehum3c3v8uv",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://radioarg.net/radio-upcp"
+            },
+            {
+                "id": "chaco-cadena-federal",
+                "name": "Cadena Federal",
+                "image": "https://cdn.radoxo.com/images/argentina/cadena-federal.webp?v=1791194402",
+                "city": "Resistencia",
+                "province": "Chaco",
+                "stream": "https://turadioenvivo.com/proxy/cadenafederal/stream",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "chaco-cadena-jees",
+                "name": "Cadena JEES",
+                "image": "https://cdn.radoxo.com/images/argentina/cadena-jees.webp?v=1790704801",
+                "city": "Presidencia Roque Sáenz Peña",
+                "province": "Chaco",
+                "stream": "https://a.tunzilla.com/http://server.laradio.online:27412/live",
+                "categories": [
+                    "otros"
+                ]
+            },
+            {
+                "id": "chaco-centro-cristiano-de-avivamiento",
+                "name": "Centro Cristiano de Avivamiento",
+                "image": "https://cdn.radoxo.com/images/argentina/centro-cristiano-de-avivamiento.webp?v=1791194402",
+                "city": "Resistencia",
+                "province": "Chaco",
+                "stream": "https://stream.cca.consultoragomez.com/;",
+                "categories": [
+                    "religion"
+                ]
+            },
+            {
+                "id": "chaco-class-fm-91-9",
+                "name": "Class FM 91.9",
+                "image": "https://cdn.radoxo.com/images/argentina/class-fm-919.webp?v=1797012148",
+                "city": "Presidencia Roque Sáenz Peña",
+                "province": "Chaco",
+                "stream": "https://server.radiostreaming.com.ar:7127/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "chaco-datachaco-radio",
+                "name": "DataChaco Radio",
+                "image": "https://cdn.radoxo.com/images/argentina/cerrito-fm.webp?v=1795694738",
+                "city": "Resistencia",
+                "province": "Chaco",
+                "stream": "https://live-ar1.cdnrad.com/hls/datachaco/master.m3u8",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "chaco-fm-norte",
+                "name": "FM Norte",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-norte.webp?v=1795523592",
+                "city": "Juan José Castelli",
+                "province": "Chaco",
+                "stream": "https://streaming2.locucionar.com/proxy/fmnorte?mp=/stream",
+                "categories": [
+                    "folklore",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "chaco-fm-vida-97-9",
+                "name": "FM Vida 97.9",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-vida-979.webp?v=1791194402",
+                "city": "San Bernardo",
+                "province": "Chaco",
+                "stream": "https://emisoras.fmbrother.com/8228/;/",
+                "categories": [
+                    "religion"
+                ]
+            },
+            {
+                "id": "chaco-los-protagonistas-tv-radio-90-3",
+                "name": "Los Protagonistas TV - Radio 90.3",
+                "image": "https://cdn.radoxo.com/images/argentina/los-protagonistas-tv-radio-903.webp?v=1791194402",
+                "city": "Resistencia",
+                "province": "Chaco",
+                "stream": "https://tv.streamcasthd.com:3330/live/losprotagonistastvlive.m3u8",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "chaco-maxima-fm-chaco",
+                "name": "Maxima FM Chaco",
+                "image": "https://cdn.radoxo.com/images/argentina/maxima-fm-chaco.webp?v=1791194402",
+                "city": "General José de San Martín",
+                "province": "Chaco",
+                "stream": "https://server3.livecastradio.com:7372/stream",
+                "categories": [
+                    "tropical",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "chaco-nogaradio-streaming",
+                "name": "Nogaradio Streaming",
+                "image": "https://cdn.radoxo.com/images/argentina/nogaradio-streaming.webp?v=1797889459",
+                "city": "Resistencia",
+                "province": "Chaco",
+                "stream": "https://stream.zeno.fm/bj13fhmfhivvv",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "chaco-pena-nativa-martin-fierro",
+                "name": "Peña Nativa Martin Fierro",
+                "image": "https://cdn.radoxo.com/images/argentina/pena-nativa-martin-fierro.webp?v=1791194402",
+                "city": "Resistencia",
+                "province": "Chaco",
+                "stream": "https://streaming01.radiosenlinea.com.ar/8122/stream",
+                "categories": [
+                    "folklore"
+                ]
+            },
+            {
+                "id": "chaco-portico-fm",
+                "name": "Portico FM",
+                "image": "https://cdn.radoxo.com/images/argentina/portico-fm.webp?v=1795523610",
+                "city": "Juan José Castelli",
+                "province": "Chaco",
+                "stream": "https://srv7.streamingradio.ar:8400/stream/;",
+                "categories": [
+                    "folklore",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "chaco-radio-9-de-julio",
+                "name": "Radio 9 de Julio",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-9-de-julio.webp?v=1791194402",
+                "city": "Tres Isletas",
+                "province": "Chaco",
+                "stream": "https://streaming01.radiosenlinea.com.ar/9622/stream",
+                "categories": [
+                    "folklore",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "chaco-radio-argentina-fm",
+                "name": "Radio Argentina FM",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-argentina-fm.webp?v=1791194402",
+                "city": "Resistencia",
+                "province": "Chaco",
+                "stream": "https://ssl.radiosnethosting.com/index.php?port=9358",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "chaco-radio-de-las-estrellas",
+                "name": "Radio De Las Estrellas",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-de-las-estrellas.webp?v=1797879007",
+                "city": "Resistencia",
+                "province": "Chaco",
+                "stream": "https://server4.hostradios.com/9642/stream",
+                "categories": [
+                    "folklore"
+                ]
+            },
+            {
+                "id": "chaco-radio-l-g-live",
+                "name": "Radio L&G Live",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-lg-live.webp?v=1789160095",
+                "city": "Resistencia",
+                "province": "Chaco",
+                "stream": "https://stream.zeno.fm/207wmgk9rchvv.mp3",
+                "categories": [
+                    "religion"
+                ]
+            },
+            {
+                "id": "chaco-radio-libertad-99-1",
+                "name": "Radio Libertad 99.1",
+                "image": "https://cdn.radoxo.com/images/argentina/libertad-fm.webp?v=1796229335",
+                "city": "Resistencia",
+                "province": "Chaco",
+                "stream": "https://live-ar1.cdnrad.com/hls/radiolibertad/master.m3u8",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "chaco-radio-loly-101-3",
+                "name": "Radio Loly 101.3",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-loly-1013.webp?v=1790683202",
+                "city": "Pampa del Indio",
+                "province": "Chaco",
+                "stream": "https://streaming5.locucionar.com/proxy/loly1013?mp=/stream",
+                "categories": [
+                    "musica",
+                    "tropical"
+                ]
+            },
+            {
+                "id": "chaco-radio-sembradora",
+                "name": "Radio Sembradora",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-sembradora.webp?v=1786490083",
+                "city": "Colonia Benítez",
+                "province": "Chaco",
+                "stream": "https://a.tunzilla.com/http://stream.zeno.fm/vwtau7x7ytzuv",
+                "categories": [
+                    "otros"
+                ]
+            },
+            {
+                "id": "chaco-radio-sintonia-de-amistad",
+                "name": "Radio Sintonia de Amistad",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-sintonia-de-amistad.webp?v=1791194402",
+                "city": "Resistencia",
+                "province": "Chaco",
+                "stream": "https://radio02.ferozo.com/proxy/ra02001286/?mp=/stream",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "chaco-radio-universidad",
+                "name": "Radio Universidad",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-universidad-resistencia.webp?v=1787980289",
+                "city": "Resistencia",
+                "province": "Chaco",
+                "stream": "https://01.solumedia.com.ar:8336/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "chaco-radio-uno-88-5-mhz",
+                "name": "Radio Uno 88.5 Mhz",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-uno-885-mhz.webp?v=1797343074",
+                "city": "Presidencia Roque Sáenz Peña",
+                "province": "Chaco",
+                "stream": "https://az03.streaminghd.net.ar/8002/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "chaco-radio-venus",
+                "name": "Radio Venus",
+                "image": "https://cdn.radoxo.com/images/argentina/venus-fm-resistencia.webp?v=1791194402",
+                "city": "Resistencia",
+                "province": "Chaco",
+                "stream": "https://streaming2.locucionar.com/proxy/radiovenus1039?mp=/stream",
+                "categories": [
+                    "deportes",
+                    "noticias",
+                    "musica"
+                ]
+            },
+            {
+                "id": "chaco-radio-vision-saenz-pena",
+                "name": "Radio Visión Sáenz Peña",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-vision-saenz-pena.webp?v=1791194402",
+                "city": "Presidencia Roque Sáenz Peña",
+                "province": "Chaco",
+                "stream": "https://s30.myradiostream.com/28858/;?type=http",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "chaco-rck-fm-89-5",
+                "name": "RCK FM 89.5",
+                "image": "https://cdn.radoxo.com/images/argentina/rck-fm-895.webp?v=1796216034",
+                "city": "Resistencia",
+                "province": "Chaco",
+                "stream": "https://live-ar1.cdnrad.com/hls/radio-1732/live.m3u8",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "chaco-san-fernando-online",
+                "name": "San Fernando Online",
+                "image": "https://cdn.radoxo.com/images/argentina/san-fernando-online.webp?v=1789168436",
+                "city": "Resistencia",
+                "province": "Chaco",
+                "stream": "https://stream.zeno.fm/nh4m49s6rs8uv",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "chaco-sideral-fm",
+                "name": "Sideral FM",
+                "image": "https://cdn.radoxo.com/images/argentina/sideral-fm.webp?v=1791194402",
+                "city": "General Pinedo",
+                "province": "Chaco",
+                "stream": "https://srvcast.sanchezcolomb.com/listen/sideralfm/sideral",
+                "categories": [
+                    "folklore",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "chaco-tu-radio-fm",
+                "name": "Tu Radio FM",
+                "image": "https://cdn.radoxo.com/images/argentina/tu-radio-resistencia-889-fm.webp?v=1791194402",
+                "city": "Resistencia",
+                "province": "Chaco",
+                "stream": "https://stream.zeno.fm/pt1pap4uwk8uv",
+                "categories": [
+                    "musica",
+                    "tropical"
+                ]
             }
         ]
     }

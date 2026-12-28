@@ -212,6 +212,541 @@
                     "comunidad"
                 ],
                 "web": "https://www.radioq.com.ar/"
+            },
+            {
+                "id": "tucuman-radio-rivadavia-tucuman-97-7",
+                "name": "Radio Rivadavia Tucumán 97.7",
+                "image": "https://radioarg.net/storage/radios/27340/82490/conversions/b0K8g7eqR1Q1vvi2hBl0FaYjIWRKwl-metacml2YWRhdmlhLXR1Y3VtYW4uanBn--lg.webp",
+                "city": "Tucumán",
+                "province": "Tucumán",
+                "stream": "https://streaming.tucumanradio.com.ar:7068/stream",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://radioarg.net/rivadavia-tucuman"
+            },
+            {
+                "id": "tucuman-lv7-radio-tucuman",
+                "name": "LV7 Radio Tucumán",
+                "image": "https://radioarg.net/storage/radios/7986/10108/conversions/lv7-tucuman-am-930-lg.webp",
+                "city": "Tucumán",
+                "province": "Tucumán",
+                "stream": "https://stream.zeno.fm/hjb5if7bemvvv",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://radioarg.net/lv7-tucuman"
+            },
+            {
+                "id": "tucuman-fm-milenium-tucuman",
+                "name": "FM Milenium Tucumán",
+                "image": "https://radioarg.net/storage/radios/27366/83089/conversions/98064D5dF4YM2AArdtps94g2cKi9lr-metaZm0tbWlsZW5pdW0tdHVjdW1hbi5wbmc=--lg.webp",
+                "city": "Tucumán",
+                "province": "Tucumán",
+                "stream": "https://streaming.tucumanradio.com.ar:7067/",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://radioarg.net/fm-milenium-tucuman"
+            },
+            {
+                "id": "tucuman-fmi-tucuman",
+                "name": "FMI TUCUMAN",
+                "image": "https://cdn.radoxo.com/images/argentina/fmi.webp?v=1790618401",
+                "city": "San Miguel de Tucumán",
+                "province": "Tucumán",
+                "stream": "https://ssl.radiosnethosting.com/index.php?port=9808",
+                "categories": [
+                    "deportes",
+                    "musica"
+                ],
+                "web": "https://radiofmi.com.ar/"
+            },
+            {
+                "id": "tucuman-radio-activa-91-3-fm",
+                "name": "Radio Activa 91.3 FM",
+                "image": "https://radioarg.net/storage/radios/8132/10254/conversions/activa-913-fm-lg.webp",
+                "city": "San Miguel de Tucumán",
+                "province": "Tucumán",
+                "stream": "https://streamall.alsolnet.com/radioactivahd",
+                "categories": [
+                    "musica"
+                ],
+                "web": "https://radioarg.net/activa-913-fm"
+            },
+            {
+                "id": "tucuman-americana-fm",
+                "name": "Americana FM",
+                "image": "https://radioarg.net/storage/radios/8078/10200/conversions/americana-fm-lg.webp",
+                "city": "Tucumán",
+                "province": "Tucumán",
+                "stream": "https://stream.zeno.fm/c8g4d755xuhvv",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://radioarg.net/americana-fm"
+            },
+            {
+                "id": "tucuman-radio-universidad-94-7",
+                "name": "Radio Universidad 94.7",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-universidad-tucuman.webp?v=1791194402",
+                "city": "San Miguel de Tucumán",
+                "province": "Tucumán",
+                "stream": "https://radio01.ferozo.com/proxy/ra01001156?mp=/stream;stream.mp3",
+                "categories": [
+                    "comunidad",
+                    "noticias"
+                ],
+                "web": "https://radio.unt.edu.ar/"
+            },
+            {
+                "id": "tucuman-rock-and-pop-tucuman-106-9-fm",
+                "name": "Rock and Pop Tucumán 106.9 FM",
+                "image": "https://radioarg.net/storage/radios/27364/83087/conversions/hW2kTjOj3VVYlSDhvYsbbK6LRwVZ0J-metacm9jay1pLXBvcC10dWN1bWFuLnBuZw==--lg.webp",
+                "city": "Tucumán",
+                "province": "Tucumán",
+                "stream": "https://streaming.tucumanradio.com.ar:7066/stream",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://radioarg.net/rock-i-pop-tucuman"
+            },
+            {
+                "id": "tucuman-fm-sensaciones-95-1",
+                "name": "FM Sensaciones 95.1",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-sensaciones.webp?v=1791194402",
+                "city": "San Miguel de Tucumán",
+                "province": "Tucumán",
+                "stream": "https://chino.republicahosting.com:2318/live",
+                "categories": [
+                    "musica"
+                ],
+                "web": "https://www.fmsensaciones.com.ar/"
+            },
+            {
+                "id": "tucuman-radio-del-plata-tucuman-93-9-fm",
+                "name": "Radio Del Plata Tucumán 93.9 FM",
+                "image": "https://radioarg.net/storage/radios/27363/83086/conversions/hDT0sNAMBu2HpauaJlHCX3RctdKirR-metaZGVsLXBsYXRhLXR1Y3VtYW4tOTM5LWZtLnBuZw==--lg.webp",
+                "city": "Tucumán",
+                "province": "Tucumán",
+                "stream": "https://streaming.tucumanradio.com.ar:7066/",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://radioarg.net/radio-del-plata-tucuman-939-fm"
+            },
+            {
+                "id": "tucuman-radio-famailla",
+                "name": "Radio Famaillá",
+                "image": "https://radioarg.net/storage/radios/8157/10279/conversions/radio-famailla-lg.webp",
+                "city": "San Miguel de Tucumán",
+                "province": "Tucumán",
+                "stream": "https://streaming.tucumanradio.com.ar:7069/",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ],
+                "web": "https://radioarg.net/famailla"
+            },
+            {
+                "id": "tucuman-radio-la-companera",
+                "name": "Radio La Compañera",
+                "image": "https://radioarg.net/storage/radios/7772/9894/conversions/la-companera-1071-lg.webp",
+                "city": "San Miguel de Tucumán",
+                "province": "Tucumán",
+                "stream": "https://tolkien.republicahosting.net:2361/live",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ],
+                "web": "https://radioarg.net/la-companera-1071"
+            },
+            {
+                "id": "tucuman-97-3-radio-uno-la-folk",
+                "name": "97.3 RADIO UNO LA FOLK",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-uno-la-folk.webp?v=1796986906",
+                "city": "San Miguel de Tucumán",
+                "province": "Tucumán",
+                "stream": "https://tus.radios.ar/8028/stream",
+                "categories": [
+                    "noticias",
+                    "folklore"
+                ]
+            },
+            {
+                "id": "tucuman-antena-ocho",
+                "name": "Antena Ocho",
+                "image": "https://cdn.radoxo.com/images/argentina/antena-ocho.webp?v=1791190802",
+                "city": "San Miguel de Tucumán",
+                "province": "Tucumán",
+                "stream": "https://streaming.tucumanradio.com.ar:7037/;",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "tucuman-comunidad-streaming-97-7",
+                "name": "Comunidad Streaming 97.7",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-comunidad-famailla.webp?v=1791194402",
+                "city": "Famaillá",
+                "province": "Tucumán",
+                "stream": "https://streaming3.locucionar.com/proxy/comunidad977?mp=/stream",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "tucuman-conciencia-fm",
+                "name": "Conciencia FM",
+                "image": "https://cdn.radoxo.com/images/argentina/conciencia-fm.webp?v=1797873817",
+                "city": "Los Ralos",
+                "province": "Tucumán",
+                "stream": "https://streaming3.locucionar.com/proxy/concienciafm1049?mp=/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "tucuman-fm-box-tucuman",
+                "name": "FM BOX TUCUMÁN",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-box-tucuman.webp?v=1791194402",
+                "city": "Tafí Viejo",
+                "province": "Tucumán",
+                "stream": "https://emisora.zonasinergia.com:7074/stream/",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "tucuman-fm-dale-104-7",
+                "name": "FM Dale 104.7",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-dale-1047.webp?v=1790607601",
+                "city": "Tafí Viejo",
+                "province": "Tucumán",
+                "stream": "https://sslstream.online/8348/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "tucuman-fm-ecosur",
+                "name": "FM Ecosur",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-ecosur.webp?v=1791194402",
+                "city": "La Cocha",
+                "province": "Tucumán",
+                "stream": "https://streaming.tucumanradio.com.ar:7054/;",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "tucuman-fm-lider-echeverria-107-9",
+                "name": "FM Líder Echeverria 107.9",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-lider-echeverria-1079.webp?v=1797948367",
+                "city": "San Miguel de Tucumán",
+                "province": "Tucumán",
+                "stream": "https://radios.solumedia.com/6672/stream",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "tucuman-fm-salvacion-107-3-tucuman",
+                "name": "FM Salvación 107.3 Tucumán",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-salvacion-1.jpg?v=1791194402",
+                "city": "San Miguel de Tucumán",
+                "province": "Tucumán",
+                "stream": "https://stream1.305stream.com:8104/stream",
+                "categories": [
+                    "religion"
+                ]
+            },
+            {
+                "id": "tucuman-la-750-tucuman",
+                "name": "La 750 Tucumán",
+                "image": "https://cdn.radoxo.com/images/argentina/cnn-radio-san-miguel-de-tucuman.webp?v=1790841601",
+                "city": "San Miguel de Tucumán",
+                "province": "Tucumán",
+                "stream": "https://ssl.radiosnethosting.com/index.php?port=9260",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "tucuman-la-97-1-radio-tucuman",
+                "name": "La 97.1 Radio Tucumán",
+                "image": "https://cdn.radoxo.com/images/argentina/la-971-radio-tucuman.webp?v=1797344404",
+                "city": "San Miguel de Tucumán",
+                "province": "Tucumán",
+                "stream": "https://a.tunzilla.com/http://centova.radiosnethosting.com:8498/stream",
+                "categories": [
+                    "deportes",
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "tucuman-la-pop-99-3",
+                "name": "La Pop 99.3",
+                "image": "https://cdn.radoxo.com/images/argentina/la-pop-993.webp?v=1797339995",
+                "city": "San Miguel de Tucumán",
+                "province": "Tucumán",
+                "stream": "https://server6.hostradios.com/8360/stream",
+                "categories": [
+                    "deportes",
+                    "musica"
+                ]
+            },
+            {
+                "id": "tucuman-los40-san-miguel-de-tucuman",
+                "name": "LOS40 San Miguel de Tucumán",
+                "image": "https://cdn.radoxo.com/images/argentina/los-40-san-miguel-de-tucuman.webp?v=1791194402",
+                "city": "San Miguel de Tucumán",
+                "province": "Tucumán",
+                "stream": "https://streaming01.shockmedia.com.ar:10307/stream",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "tucuman-metroclassics",
+                "name": "MetroClassics",
+                "image": "https://cdn.radoxo.com/images/argentina/metroclassics.webp?v=1791359590",
+                "city": "Concepción",
+                "province": "Tucumán",
+                "stream": "https://serverssl.deradios.stream:7087/;type=mp3",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "tucuman-metrolatina",
+                "name": "MetroLatina",
+                "image": "https://cdn.radoxo.com/images/argentina/metrolatina.webp?v=1791194402",
+                "city": "Concepción",
+                "province": "Tucumán",
+                "stream": "https://serverssl.deradios.stream:7088/;",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "tucuman-metropolitana-93-5",
+                "name": "Metropolitana 93.5",
+                "image": "https://cdn.radoxo.com/images/argentina/metropolitana-fm-935.webp?v=1791194402",
+                "city": "San Miguel de Tucumán",
+                "province": "Tucumán",
+                "stream": "https://srv1.streamingradio.ar/8296/stream",
+                "categories": [
+                    "deportes",
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "tucuman-metropolitana-fm-100-5",
+                "name": "Metropolitana FM 100.5",
+                "image": "https://cdn.radoxo.com/images/argentina/metropolitana-fm-1005.webp?v=1791194402",
+                "city": "San Miguel de Tucumán",
+                "province": "Tucumán",
+                "stream": "https://a.tunzilla.com/http://stream1.tucbbs.com.ar:8000/Metropolitana",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "tucuman-metroradio",
+                "name": "MetroRadio",
+                "image": "https://cdn.radoxo.com/images/argentina/metroradio.webp?v=1791194402",
+                "city": "Concepción",
+                "province": "Tucumán",
+                "stream": "https://serverssl.deradios.stream:7089/;type=mp3",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "tucuman-mia-tucuman-fm",
+                "name": "Mía Tucumán FM",
+                "image": "https://cdn.radoxo.com/images/argentina/mia-tucuman-fm.webp?v=1797334285",
+                "city": "San Miguel de Tucumán",
+                "province": "Tucumán",
+                "stream": "https://streaming1.locucionar.com/proxy/miatucuman?mp=/stream",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "tucuman-radio-10-san-miguel-de-tucuman",
+                "name": "Radio 10 San Miguel de Tucumán",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-10-san-miguel-de-tucuman.webp?v=1791194402",
+                "city": "San Miguel de Tucumán",
+                "province": "Tucumán",
+                "stream": "https://stream.zeno.fm/f36spxr91k8uv",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "tucuman-radio-continental-tucuman",
+                "name": "Radio Continental Tucumán",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-continental-san-miguel-de-tucuman.webp?v=1791194402",
+                "city": "San Miguel de Tucumán",
+                "province": "Tucumán",
+                "stream": "https://ssl.radiosnethosting.com/index.php?port=9698",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "tucuman-radio-ctc",
+                "name": "RADIO CTC",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-ctc.webp?v=1797351927",
+                "city": "San Miguel de Tucumán",
+                "province": "Tucumán",
+                "stream": "https://stream.zeno.fm/km8s7751h0hvv",
+                "categories": [
+                    "tropical",
+                    "musica",
+                    "folklore"
+                ]
+            },
+            {
+                "id": "tucuman-radio-del-parque",
+                "name": "Radio del Parque",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-del-parque.webp?v=1791194402",
+                "city": "San Miguel de Tucumán",
+                "province": "Tucumán",
+                "stream": "https://streaming01.shockmedia.com.ar:10767/stream",
+                "categories": [
+                    "deportes",
+                    "musica",
+                    "folklore",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "tucuman-radio-fm-pais",
+                "name": "Radio FM País",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-fm-pais.webp?v=1795646303",
+                "city": "Aguilares",
+                "province": "Tucumán",
+                "stream": "https://streaming01.shockmedia.com.ar/8408/stream",
+                "categories": [
+                    "otros"
+                ]
+            },
+            {
+                "id": "tucuman-radio-jerusalen-san-miguel-de-tucuman",
+                "name": "Radio Jerusalén San Miguel de Tucumán",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-jerusalen-san-miguel-de-tucuman.webp?v=1791194402",
+                "city": "San Miguel de Tucumán",
+                "province": "Tucumán",
+                "stream": "https://stream5.305stream.com/6094/;",
+                "categories": [
+                    "religion"
+                ]
+            },
+            {
+                "id": "tucuman-radio-la-tucumana-fm",
+                "name": "Radio La Tucumana FM",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-la-tucumana-fm.webp?v=1791194402",
+                "city": "San Miguel de Tucumán",
+                "province": "Tucumán",
+                "stream": "https://sh4.radioonlinehd.com:8583/stream",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "tucuman-radio-libertad-san-miguel-de-tucuman",
+                "name": "Radio Libertad San Miguel de Tucumán",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-libertad-san-miguel-de-tucuman.webp?v=1797933719",
+                "city": "San Miguel de Tucumán",
+                "province": "Tucumán",
+                "stream": "https://streaming.tucumanradio.com.ar:7077/stream",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "tucuman-radio-lv12",
+                "name": "Radio LV12",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-lv12.webp?v=1797310868",
+                "city": "San Miguel de Tucumán 590 AM /",
+                "province": "Tucumán",
+                "stream": "https://stream.radiosnethosting.com:8032/stream",
+                "categories": [
+                    "deportes",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "tucuman-radio-sport-fm",
+                "name": "Radio Sport FM",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-sport-fm.webp?v=1797883241",
+                "city": "San Miguel de Tucumán",
+                "province": "Tucumán",
+                "stream": "https://a.tunzilla.com/http://server5.veemesoft.com.ar:9660/;",
+                "categories": [
+                    "deportes",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "tucuman-radio-sudamericana",
+                "name": "Radio Sudamericana",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-sudamericana.webp?v=1791194402",
+                "city": "Río Seco",
+                "province": "Tucumán",
+                "stream": "https://server4.hostradios.com:7214/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "tucuman-radio-fm-joven",
+                "name": "Radio FM Joven",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-fm-joven.webp?v=1790618401",
+                "city": "San Miguel de Tucumán",
+                "province": "Tucumán",
+                "stream": "https://serverssl.deradios.stream:7042/;",
+                "categories": [
+                    "deportes",
+                    "musica"
+                ]
+            },
+            {
+                "id": "tucuman-rt-88-1",
+                "name": "RT 88.1",
+                "image": "https://cdn.radoxo.com/images/argentina/rt-881.webp?v=1790730001",
+                "city": "San Miguel de Tucumán",
+                "province": "Tucumán",
+                "stream": "https://streaming01.shockmedia.com.ar:10305/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "tucuman-sabelo-fm",
+                "name": "Sabelo FM",
+                "image": "https://cdn.radoxo.com/images/argentina/sabelo-fm.webp?v=1791194402",
+                "city": "San Miguel de Tucumán",
+                "province": "Tucumán",
+                "stream": "https://streaming3.locucionar.com/proxy/sabelo?mp=/stream",
+                "categories": [
+                    "musica",
+                    "tropical",
+                    "noticias"
+                ]
             }
         ]
     }

@@ -296,6 +296,391 @@
                     "musica"
                 ],
                 "web": "https://conpacto.com.ar/lider/"
+            },
+            {
+                "id": "sanjuan-radio-santa-lucia-99-7-fm",
+                "name": "Radio Santa Lucia 99.7 FM",
+                "image": "https://radioarg.net/storage/radios/7741/9863/conversions/radio-santa-lucia-lg.webp",
+                "city": "San Juan",
+                "province": "San Juan",
+                "stream": "https://streaming.radiosenlinea.com.ar:10740/",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://radioarg.net/radio-santa-lucia"
+            },
+            {
+                "id": "sanjuan-radio-colon",
+                "name": "Radio Colon",
+                "image": "https://ui-avatars.com/api/?name=Radio+Colon&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+                "city": "San Juan 106.3 FM -",
+                "province": "San Juan",
+                "stream": "https://host.serviceinfinito.com.ar:7004/",
+                "categories": [
+                    "deportes",
+                    "noticias"
+                ],
+                "web": "https://host.serviceinfinito.com.ar/"
+            },
+            {
+                "id": "sanjuan-radio-la-popu-san-juan",
+                "name": "Radio La Popu San Juan",
+                "image": "https://radioarg.net/storage/radios/7951/10073/conversions/la-popu-fm-lg.webp",
+                "city": "San Juan",
+                "province": "San Juan",
+                "stream": "https://stream.arcast.tv:8443/popusanjuan/popusanjuan.stream/playlist.m3u8",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ],
+                "web": "https://radioarg.net/la-popu-fm-1023"
+            },
+            {
+                "id": "sanjuan-radio-long-play",
+                "name": "Radio Long Play",
+                "image": "https://ui-avatars.com/api/?name=Radio+Long+Play&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+                "city": "San Juan",
+                "province": "San Juan",
+                "stream": "https://ohradio.cc/9352/stream",
+                "categories": [
+                    "musica"
+                ],
+                "web": "https://ohradio.cc/"
+            },
+            {
+                "id": "sanjuan-cristal-100-3",
+                "name": "Cristal 100.3",
+                "image": "https://radioarg.net/storage/radios/8179/10301/conversions/cristal-1003-san-juan-lg.webp",
+                "city": "San Juan",
+                "province": "San Juan",
+                "stream": "https://streaming01.shockmedia.com.ar:10158/stream?icy=http",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://radioarg.net/cristal-1003-san-juan"
+            },
+            {
+                "id": "sanjuan-lra-23-radio-nacional-san-juan",
+                "name": "LRA 23 Radio Nacional San Juan",
+                "image": "https://admin.auto-messenger.ru/storage/city_radio/10805/24202/conversions/1tdgE472eyZ9nNCj6jjfvTGWhxMHI6-metabmFjaW9uYWwtc2FuLWp1YW4ucG5n--lg.webp",
+                "city": "San Juan 910 AM /",
+                "province": "San Juan",
+                "stream": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad23",
+                "categories": [
+                    "deportes",
+                    "noticias"
+                ],
+                "web": "https://radioarg.net/nacional-san-juan"
+            },
+            {
+                "id": "sanjuan-fm-actitud-91-7",
+                "name": "FM Actitud 91.7",
+                "image": "https://radioarg.net/storage/radios/7879/10001/conversions/fm-actitud-917-lg.webp",
+                "city": "San Juan",
+                "province": "San Juan",
+                "stream": "https://streaming.hotmixradio.fr/hotmixradio-dance-128.mp3",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://radioarg.net/fm-actitud"
+            },
+            {
+                "id": "sanjuan-lra-51-radio-nacional-jachal",
+                "name": "LRA 51 Radio Nacional Jáchal",
+                "image": "https://admin.auto-messenger.ru/storage/city_radio/10616/23786/conversions/Ixsd7Fd37xhaJIl6ODm9q02BB9Mkqs-metabmFjaW9uYWwtamFjaGFsLWFtLTExNTAucG5n--lg.webp",
+                "city": "San José de Jáchal 102.1 FM -",
+                "province": "San Juan",
+                "stream": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad102",
+                "categories": [
+                    "deportes",
+                    "musica",
+                    "noticias"
+                ],
+                "web": "https://radioarg.net/nacional-jachal"
+            },
+            {
+                "id": "sanjuan-radio-103-7-fm-horizonte",
+                "name": "RADIO 103.7 FM Horizonte",
+                "image": "https://radioarg.net/storage/radios/24392/83698/conversions/9RvR6VoKtZu0Mhbtm59sB9NxoUOp8A-metacmFkaW8tMTAzcHVudG83LnBuZw==--lg.webp",
+                "city": "San Juan",
+                "province": "San Juan",
+                "stream": "https://radio.arcast.cloud:1060/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ],
+                "web": "https://radioarg.net/con-voz"
+            },
+            {
+                "id": "sanjuan-radio-activa-san-juan-fm-88-7",
+                "name": "Radio Activa San Juan FM 88.7",
+                "image": "https://ui-avatars.com/api/?name=Radio+Activa+San+Juan+FM+88.7&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+                "city": "San Juan",
+                "province": "San Juan",
+                "stream": "https://streaming.radiosenlinea.com.ar/9088/stream",
+                "categories": [
+                    "folklore",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "sanjuan-radio-atomika",
+                "name": "Radio Atómika",
+                "image": "https://radioarg.net/storage/radios/8109/10231/conversions/radio-atomika-1061-fm-lg.webp",
+                "city": "San Juan",
+                "province": "San Juan",
+                "stream": "https://streaming.radiosenlinea.com.ar:10672/",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://radioarg.net/radio-atomika"
+            },
+            {
+                "id": "sanjuan-radio-cadena-vida",
+                "name": "Radio Cadena Vida",
+                "image": "https://radioarg.net/storage/radios/7785/9907/conversions/cadena-vida-lg.webp",
+                "city": "San Juan",
+                "province": "San Juan",
+                "stream": "https://host.serviceinfinito.com.ar:7006/;stream/;stream/1",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://radioarg.net/cadena-vida"
+            },
+            {
+                "id": "sanjuan-107-pop-life",
+                "name": "107 Pop Life",
+                "image": "https://cdn.radoxo.com/images/argentina/107-pop-life.webp?v=1791194402",
+                "city": "San Juan",
+                "province": "San Juan",
+                "stream": "https://a.tunzilla.com/http://streaming1.locucionar.com:14835/stream/;",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "sanjuan-bohemia-fm",
+                "name": "Bohemia FM",
+                "image": "https://cdn.radoxo.com/images/argentina/bohemia-fm.webp?v=1791194402",
+                "city": "San Juan",
+                "province": "San Juan",
+                "stream": "https://streaming.gostreaming.com.ar/8172/;",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "sanjuan-estacion-cero-san-juan",
+                "name": "Estación Cero San Juan",
+                "image": "https://cdn.radoxo.com/images/argentina/estacion-cero-san-juan.webp?v=1791054002",
+                "city": "San Juan",
+                "province": "San Juan",
+                "stream": "https://streaming01.shockmedia.com.ar:10741/stream",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "sanjuan-fm-del-sol-91-9",
+                "name": "FM Del Sol 91.9",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-del-sol-919.webp?v=1791151201",
+                "city": "Villa Krause",
+                "province": "San Juan",
+                "stream": "https://streaming3.locucionar.com/proxy/diariodelsol?mp=/stream",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "sanjuan-la-red-de-medios-san-juan",
+                "name": "La Red de Medios San Juan",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-la-red-clarin.webp?v=1791194402",
+                "city": "San Juan",
+                "province": "San Juan",
+                "stream": "https://streaming.radiosenlinea.com.ar/8072/stream",
+                "categories": [
+                    "deportes",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "sanjuan-la-roca-fm",
+                "name": "La Roca FM",
+                "image": "https://cdn.radoxo.com/images/argentina/la-roca-fm.webp?v=1791194402",
+                "city": "Barreal",
+                "province": "San Juan",
+                "stream": "https://streaming2.locucionar.com/proxy/fmlaroca?mp=/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "sanjuan-mas-mega",
+                "name": "MAS MEGA",
+                "image": "https://cdn.radoxo.com/images/argentina/mas-mega.webp?v=1791194402",
+                "city": "San Juan",
+                "province": "San Juan",
+                "stream": "https://radio.arcast.cloud:1600/stream",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "sanjuan-radio-chimbas-106-1",
+                "name": "Radio Chimbas 106.1",
+                "image": "https://cdn.radoxo.com/images/argentina/chimbas-fm.webp?v=1791194402",
+                "city": "San Juan",
+                "province": "San Juan",
+                "stream": "https://streaming.radiosenlinea.com.ar/8368/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "sanjuan-radio-dj-albardon",
+                "name": "Radio DJ Albardón",
+                "image": "https://cdn.radoxo.com/images/argentina/radiodjalbardon.webp?v=1797718735",
+                "city": "San Juan",
+                "province": "San Juan",
+                "stream": "https://stream.zeno.fm/a9f2nemph48uv",
+                "categories": [
+                    "musica",
+                    "folklore"
+                ]
+            },
+            {
+                "id": "sanjuan-radio-folcloreando",
+                "name": "Radio Folcloreando",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-folcloreando.webp?v=1791194402",
+                "city": "San Juan",
+                "province": "San Juan",
+                "stream": "https://streaming.radiosenlinea.com.ar/9150/stream",
+                "categories": [
+                    "folklore"
+                ]
+            },
+            {
+                "id": "sanjuan-radio-guia",
+                "name": "Radio Guía",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-guia.webp?v=1790190001",
+                "city": "San Juan",
+                "province": "San Juan",
+                "stream": "https://streaming.radiosenlinea.com.ar/8650/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "sanjuan-radio-la-gente",
+                "name": "Radio La Gente",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-la-gente.webp?v=1791194402",
+                "city": "San Juan",
+                "province": "San Juan",
+                "stream": "https://streaming.radiosenlinea.com.ar/8680/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "sanjuan-radio-madre-de-dios-san-juan",
+                "name": "Radio Madre de Dios San Juan",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-madre-de-dios.webp?v=1791194402",
+                "city": "San Juan",
+                "province": "San Juan",
+                "stream": "https://01.solumedia.com.ar:8134/stream",
+                "categories": [
+                    "religion"
+                ]
+            },
+            {
+                "id": "sanjuan-radio-mix-san-juan",
+                "name": "Radio Mix San Juan",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-mix-san-juan.webp?v=1797355948",
+                "city": "San Juan",
+                "province": "San Juan",
+                "stream": "https://az03.streaminghd.net.ar/8192/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "sanjuan-radio-r93",
+                "name": "Radio R93",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-r93.webp?v=1791194402",
+                "city": "San Juan",
+                "province": "San Juan",
+                "stream": "https://streaming.radiosenlinea.com.ar/8518/stream",
+                "categories": [
+                    "deportes",
+                    "musica",
+                    "tropical",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "sanjuan-radio-sky-zonda",
+                "name": "Radio Sky Zonda",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-sky-zonda.webp?v=1790539202",
+                "city": "San Juan",
+                "province": "San Juan",
+                "stream": "https://streaming1.locucionar.com/proxy/radiosky?mp=/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "sanjuan-radio-sports-89-9",
+                "name": "Radio Sports 89.9",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-sports-899.webp?v=1791194402",
+                "city": "San Juan",
+                "province": "San Juan",
+                "stream": "https://streaming.gostreaming.com.ar/8004/;",
+                "categories": [
+                    "deportes",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "sanjuan-radio-total-san-juan",
+                "name": "Radio Total San Juan",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-total-san-juan.webp?v=1790992802",
+                "city": "San Juan",
+                "province": "San Juan",
+                "stream": "https://cdn4.onstream.audio/proxy/radiototal/stream",
+                "categories": [
+                    "deportes",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "sanjuan-radio-universidad",
+                "name": "Radio Universidad",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-universidad-san-juan.webp?v=1791194402",
+                "city": "San Juan",
+                "province": "San Juan",
+                "stream": "https://srs.unsj.edu.ar:8443/stream",
+                "categories": [
+                    "deportes",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "sanjuan-sentimientos-radio",
+                "name": "Sentimientos Radio",
+                "image": "https://cdn.radoxo.com/images/argentina/sentimientos-radio.webp?v=1791194402",
+                "city": "San Juan",
+                "province": "San Juan",
+                "stream": "https://streaming.radiosenlinea.com.ar/8182/;",
+                "categories": [
+                    "musica"
+                ]
             }
         ]
     }

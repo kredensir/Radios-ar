@@ -897,6 +897,2647 @@
                     "musica"
                 ],
                 "web": "https://www.noventaradio.com/"
+            },
+            {
+                "id": "cordoba-el-club-de-la-pluma",
+                "name": "EL CLUB DE LA PLUMA",
+                "image": "https://elclubdelapluma.esenvivo.com.ar/imagenes/logo.jpg",
+                "city": "Villa Carlos Paz",
+                "province": "Córdoba",
+                "stream": "https://streaming01.shockmedia.com.ar:10728/stream",
+                "categories": [
+                    "folklore",
+                    "comunidad",
+                    "noticias"
+                ],
+                "web": "https://elclubdelapluma.wordpress.com/"
+            },
+            {
+                "id": "cordoba-92-5-fm-radio-2000",
+                "name": "92.5 FM Radio 2000",
+                "image": "https://i0.wp.com/radio2000camilo.com.ar/wp-content/uploads/2023/09/Screenshot-2023-09-29-at-14-14-03-Radio2000-92.5Mhz.-CAMILO-ALDAO.png?w=319&ssl=1",
+                "city": "Camilo Aldao",
+                "province": "Córdoba",
+                "stream": "https://server6.hostradios.com/8390/stream",
+                "categories": [
+                    "tropical",
+                    "musica",
+                    "deportes",
+                    "noticias"
+                ],
+                "web": "https://radio2000camilo.com.ar/"
+            },
+            {
+                "id": "cordoba-pobre-johnny",
+                "name": "Pobre Johnny",
+                "image": "https://static.wixstatic.com/media/3e84df_ec590205fae242a7b22feb981c2e1114%7Emv2.png/v1/fill/w_32%2Ch_32%2Clg_1%2Cusm_0.66_1.00_0.01/3e84df_ec590205fae242a7b22feb981c2e1114%7Emv2.png",
+                "city": "Córdoba",
+                "province": "Córdoba",
+                "stream": "https://stream4.suenas.net/pobrejohnny",
+                "categories": [
+                    "musica"
+                ],
+                "web": "https://www.pobrejohnny.com.ar/"
+            },
+            {
+                "id": "cordoba-golandpop",
+                "name": "GOLANDPOP",
+                "image": "https://cdn.radoxo.com/images/argentina/gol-amp-pop.webp?v=1791194402",
+                "city": "Córdoba",
+                "province": "Córdoba",
+                "stream": "https://media.nexxisgroup.com.ar:8441/stream",
+                "categories": [
+                    "deportes"
+                ],
+                "web": "https://golandpop.com/"
+            },
+            {
+                "id": "cordoba-auto-radio",
+                "name": "Auto Radio",
+                "image": "https://ui-avatars.com/api/?name=Auto+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+                "city": "Córdoba",
+                "province": "Córdoba",
+                "stream": "https://stream.zeno.fm/oqboe43uturtv",
+                "categories": [
+                    "deportes",
+                    "tropical",
+                    "musica"
+                ]
+            },
+            {
+                "id": "cordoba-radio-mitre-cordoba",
+                "name": "Radio Mitre Córdoba",
+                "image": "https://radioarg.net/storage/radios/7991/10113/conversions/mitre-cordoba-lg.webp",
+                "city": "Córdoba",
+                "province": "Córdoba",
+                "stream": "https://playerservices.streamtheworld.com/api/livestream-redirect/AM810_56AAC.aac",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://radioarg.net/mitre-cordoba"
+            },
+            {
+                "id": "cordoba-musica-cristiana",
+                "name": "Musica Cristiana",
+                "image": "https://ui-avatars.com/api/?name=Musica+Cristiana&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+                "city": "Córdoba",
+                "province": "Córdoba",
+                "stream": "https://stream.zeno.fm/efy4auvgp9duv",
+                "categories": [
+                    "religion"
+                ]
+            },
+            {
+                "id": "cordoba-ultra-electronic-station",
+                "name": "Ultra electronic Station",
+                "image": "https://ui-avatars.com/api/?name=Ultra+electronic+Station&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+                "city": "Villa Carlos Paz",
+                "province": "Córdoba",
+                "stream": "https://streaming.gostreaming.com.ar/8072/stream",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "cordoba-96-1-shopping-classics",
+                "name": "96.1 Shopping Classics",
+                "image": "https://static.wixstatic.com/media/ec27f9_ea87259ccf5b5bb366eb07444d11ad6a.png/v1/fill/w_224,h_226,al_c,q_85,usm_0.66_1.00_0.01,enc_auto/ec27f9_ea87259ccf5b5bb366eb07444d11ad6a.png",
+                "city": "Córdoba",
+                "province": "Córdoba",
+                "stream": "https://stream4.suenas.net/shoppingclassics",
+                "categories": [
+                    "musica"
+                ],
+                "web": "https://www.radioshopping.com.ar/"
+            },
+            {
+                "id": "cordoba-fm-azul",
+                "name": "FM Azul",
+                "image": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fserver6.hostradios.com&size=128",
+                "city": "Villa Carlos Paz",
+                "province": "Córdoba",
+                "stream": "https://server6.hostradios.com/8272/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ],
+                "web": "https://server6.hostradios.com/"
+            },
+            {
+                "id": "cordoba-fm-triac",
+                "name": "FM Triac",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-triac.webp?v=1791194402",
+                "city": "Hurlingham",
+                "province": "Córdoba",
+                "stream": "https://streamconex.com:8038/stream",
+                "categories": [
+                    "musica"
+                ],
+                "web": "http://fmtriac.com.ar/"
+            },
+            {
+                "id": "cordoba-radio-de-folklore",
+                "name": "Radio de Folklore",
+                "image": "https://radioarg.net/storage/radios/8028/10150/conversions/radio-de-folklore-911-lg.webp",
+                "city": "Córdoba",
+                "province": "Córdoba",
+                "stream": "https://stm17.xcast.com.br:7296/stream",
+                "categories": [
+                    "folklore",
+                    "musica",
+                    "noticias"
+                ],
+                "web": "https://radioarg.net/radio-de-folklore"
+            },
+            {
+                "id": "cordoba-radio-rivadavia-cordoba-93-5-fm",
+                "name": "Radio Rivadavia Córdoba 93.5 FM",
+                "image": "https://radioarg.net/storage/radios/27341/82491/conversions/YVOe7Xc6G4OUefmGgfiAwwcWcVZWV5-metacml2YWRhdmlhLWNvcmRvYmEuanBn--lg.webp",
+                "city": "Córdoba",
+                "province": "Córdoba",
+                "stream": "https://streaming.gostreaming.com.ar:10990/stream",
+                "categories": [
+                    "deportes",
+                    "noticias"
+                ],
+                "web": "https://radioarg.net/rivadavia-cordoba"
+            },
+            {
+                "id": "cordoba-planeta-cuarteto",
+                "name": "Planeta Cuarteto",
+                "image": "https://ui-avatars.com/api/?name=Planeta+Cuarteto&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+                "city": "Córdoba",
+                "province": "Córdoba",
+                "stream": "https://streaming.radiosenlinea.com.ar/8470/stream",
+                "categories": [
+                    "tropical",
+                    "musica"
+                ]
+            },
+            {
+                "id": "cordoba-am-1050-san-francisco",
+                "name": "Am 1050 San Francisco",
+                "image": "https://www.lavozdesanjusto.com.ar/favicon/favicon-32x32.png",
+                "city": "San Francisco",
+                "province": "Córdoba",
+                "stream": "https://vps-2333016-x.dattaweb.com/listen/am_1050_radio_san_francisco/radio.mp3",
+                "categories": [
+                    "deportes",
+                    "musica",
+                    "noticias"
+                ],
+                "web": "https://www.lavozdesanjusto.com.ar/AM1050"
+            },
+            {
+                "id": "cordoba-big-songs-radio",
+                "name": "Big Songs Radio",
+                "image": "https://bigsongs.com.ar/assets/logo.png",
+                "city": "Córdoba",
+                "province": "Córdoba",
+                "stream": "https://stm2.livecastradio.com:25474/stream//",
+                "categories": [
+                    "musica"
+                ],
+                "web": "https://bigsongs.com.ar/"
+            },
+            {
+                "id": "cordoba-cadena-heat",
+                "name": "Cadena Heat",
+                "image": "https://radioarg.net/storage/radios/7884/56014/conversions/fhHozlA7jCArUS80Bsr4Qz9q3p4fm9-metaZm0tY29yZG9iYS1jYWRlbmEtaGVhdC5qcGc=--lg.webp",
+                "city": "Córdoba",
+                "province": "Córdoba",
+                "stream": "https://c3ny1.mediainbox.net/fmcordoba.mp3",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://radioarg.net/fm-cordoba"
+            },
+            {
+                "id": "cordoba-estacion-95-91-5-fm",
+                "name": "Estacion 95 91.5 FM",
+                "image": "https://estacion95.com.ar/img/logo_1702330215.png",
+                "city": "Bell Ville",
+                "province": "Córdoba",
+                "stream": "https://streaming2.locucionar.com/proxy/estacion95?mp=/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ],
+                "web": "https://estacion95.com.ar/index.php"
+            },
+            {
+                "id": "cordoba-factory-radio",
+                "name": "Factory Radio",
+                "image": "https://cloud.factory.com.ar/logo.png",
+                "city": "Marcos Juárez",
+                "province": "Córdoba",
+                "stream": "https://radiopanel.factory.com.ar/listen/factory_radio/radio.mp3",
+                "categories": [
+                    "musica"
+                ],
+                "web": "https://factory.com.ar/"
+            },
+            {
+                "id": "cordoba-good-radio",
+                "name": "Good Radio",
+                "image": "https://cdn.radoxo.com/images/argentina/good-radio.webp?v=1790539202",
+                "city": "Jesús María",
+                "province": "Córdoba",
+                "stream": "https://streaming2.locucionar.com/proxy/goodradio?mp=/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ],
+                "web": "https://www.goodradio.com.ar/"
+            },
+            {
+                "id": "cordoba-horizonte-radio-cordoba",
+                "name": "Horizonte Radio Córdoba",
+                "image": "https://radioarg.net/storage/radios/26564/78660/conversions/vr8wNiS0UqYMcfXm1zewd2BcleYpAV-metaSG9yaXpvbnRlLVJhZGlvLUNvcmRvYmEuanBn--lg.webp",
+                "city": "Córdoba",
+                "province": "Córdoba",
+                "stream": "https://stream.zeno.fm/uotnxsvqdjnvv",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://radioarg.net/horizonte-radio-cordoba"
+            },
+            {
+                "id": "cordoba-punto-a-punto-radio",
+                "name": "Punto a Punto radio",
+                "image": "https://radioarg.net/storage/radios/24738/68238/conversions/kVzHlKxZQUVAwrq7O6YOylNGUAUzZQ-metacHVudG8tYS1wdW50by05MDcucG5n--lg.webp",
+                "city": "Córdoba",
+                "province": "Córdoba",
+                "stream": "https://streaming01.shockmedia.com.ar:10714/stream?icy=http",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://radioarg.net/punto-a-punto-907"
+            },
+            {
+                "id": "cordoba-quality-x",
+                "name": "Quality X",
+                "image": "https://cdn-profiles.tunein.com/s141326/images/logog.jpg?t=164425",
+                "city": "Córdoba",
+                "province": "Córdoba",
+                "stream": "https://stream.qualityradio.com.ar/qualityx",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://x.qualityradio.com.ar/"
+            },
+            {
+                "id": "cordoba-radio-fabro",
+                "name": "Radio Fabro",
+                "image": "https://radiofabro.com/wp-content/uploads/2020/04/rf3.jpg",
+                "city": "Córdoba",
+                "province": "Córdoba",
+                "stream": "https://server4.hostradios.com:8144/stream",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://radiofabro.com/"
+            },
+            {
+                "id": "cordoba-radio-zapping-104-3-henderson-2",
+                "name": "Radio Zapping 104.3 Henderson 2",
+                "image": "https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20241224_075649915.jpg?alt=media&token=f2d89a81-5231-4563-a94a-4715006b47e2",
+                "city": "Córdoba",
+                "province": "Córdoba",
+                "stream": "https://streaming6.locucionar.com:24116/stream",
+                "categories": [
+                    "deportes",
+                    "musica"
+                ],
+                "web": "https://play.google.com/store/apps/details?id=com.locucionar.zapping"
+            },
+            {
+                "id": "cordoba-rock-pop-cordoba-fm-87-9",
+                "name": "Rock & Pop Córdoba FM 87.9",
+                "image": "https://radioarg.net/storage/radios/27368/83091/conversions/xnIfh9zpx5zCGdJeDf2lylFbVgCLnM-metacm9jay1pLXBvcC1jb3Jkb2JhLTg3OS53ZWJw--lg.webp",
+                "city": "Córdoba",
+                "province": "Córdoba",
+                "stream": "https://streaming.gostreaming.com.ar:10985/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ],
+                "web": "https://radioarg.net/rock-i-pop-cordoba"
+            },
+            {
+                "id": "cordoba-activa-fm-93-5",
+                "name": "Activa FM 93.5",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-activa-los-condores.webp?v=1791194402",
+                "city": "Los Cóndores",
+                "province": "Córdoba",
+                "stream": "https://streaming5.locucionar.com/proxy/activafm?mp=/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ],
+                "web": "https://activafmweb.com.ar/"
+            },
+            {
+                "id": "cordoba-espacial-105-1-fm",
+                "name": "ESPACIAL 105.1 FM",
+                "image": "https://static.wixstatic.com/media/1a40ca_9de5c79ad03c4eb1a120e8214f6f00d5~mv2.png/v1/fill/w_600,h_600,al_c,q_85,usm_0.66_1.00_0.01,enc_auto/1a40ca_9de5c79ad03c4eb1a120e8214f6f00d5~mv2.png",
+                "city": "Villa Dolores",
+                "province": "Córdoba",
+                "stream": "https://chino.republicahosting.com:2282/live",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ],
+                "web": "https://fmespacial.wixsite.com/my-site"
+            },
+            {
+                "id": "cordoba-fm-102-3",
+                "name": "FM 102.3",
+                "image": "https://cdn.radoxo.com/images/argentina/mas-que-musica.webp?v=1791194402",
+                "city": "Córdoba",
+                "province": "Córdoba",
+                "stream": "https://radios.solumedia.com:6276/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ],
+                "web": "https://www.cba24n.com.ar/fm102"
+            },
+            {
+                "id": "cordoba-fm-102-9-music-station",
+                "name": "FM 102.9 Music Station",
+                "image": "https://radioarg.net/storage/radios/27626/84685/conversions/iNtNB5cfRtMFvAVEJjuKOiHeEA634Q-metaZm0tMTAyOS1tdXNpYy1zdGF0aW9uLmpwZw==--lg.webp",
+                "city": "Cruz del Eje",
+                "province": "Córdoba",
+                "stream": "https://streaming01.shockmedia.com.ar:10453/stream?icy=http",
+                "categories": [
+                    "musica"
+                ],
+                "web": "https://radioarg.net/fm-1029-music-station"
+            },
+            {
+                "id": "cordoba-fm-95-5-radio-republica",
+                "name": "FM 95.5 RADIO REPUBLICA",
+                "image": "https://www.fmradiorepublica.com.ar/favicon.ico",
+                "city": "Morteros",
+                "province": "Córdoba",
+                "stream": "https://edge-st1-audio.masterhost.com.ar/listen/radio_republica_955/radio.mp3",
+                "categories": [
+                    "deportes",
+                    "musica",
+                    "noticias"
+                ],
+                "web": "https://www.fmradiorepublica.com.ar/"
+            },
+            {
+                "id": "cordoba-fm-del-sol-91-1",
+                "name": "FM del Sol 91.1",
+                "image": "https://fmdelsolonline.com.ar/site/images/logg.png",
+                "city": "Adelia María",
+                "province": "Córdoba",
+                "stream": "https://streaming.gostreaming.com.ar:10877/stream",
+                "categories": [
+                    "deportes",
+                    "musica",
+                    "noticias"
+                ],
+                "web": "https://fmdelsolonline.com.ar/site/index.php"
+            },
+            {
+                "id": "cordoba-fm-express-96-5",
+                "name": "FM Express 96.5",
+                "image": "https://radioarg.net/storage/radios/8068/10190/conversions/fm-express-965-lg.webp",
+                "city": "Villa María",
+                "province": "Córdoba",
+                "stream": "https://streaming.escuchanosonline.com:7381/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ],
+                "web": "https://radioarg.net/fm-express-965"
+            },
+            {
+                "id": "cordoba-fm-premium-classics-98-9",
+                "name": "FM Premium Classics 98.9",
+                "image": "https://radioarg.net/storage/radios/8070/10192/conversions/fm-premium-classics-989-lg.webp",
+                "city": "Tío Pujio",
+                "province": "Córdoba",
+                "stream": "https://stream.zeno.fm/cvvvykmtpg8uv",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ],
+                "web": "https://radioarg.net/fm-premium-classics-989"
+            },
+            {
+                "id": "cordoba-fm-somos-94-9",
+                "name": "FM Somos 94.9",
+                "image": "https://radioarg.net/storage/radios/19422/47081/conversions/OgtFrmCqZ6ssj3lfhGFk0CIVsEyKSz-metac29tb3NmbTk0OS5wbmc=--lg.webp",
+                "city": "Córdoba",
+                "province": "Córdoba",
+                "stream": "https://stm2.livecastradio.com:26289/",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://radioarg.net/fm-somos-949"
+            },
+            {
+                "id": "cordoba-fm-universo-95-7",
+                "name": "FM Universo 95.7",
+                "image": "https://radioarg.net/storage/radios/19425/47084/conversions/HaLkPZqA1S7eaHOfyeg5VOVIUEl4ef-metaOTU3dW5pdmVyc28ucG5n--lg.webp",
+                "city": "San Francisco",
+                "province": "Córdoba",
+                "stream": "https://vps-2333016-x.dattaweb.com/listen/fm_universo_957/radio.mp3",
+                "categories": [
+                    "musica"
+                ],
+                "web": "https://radioarg.net/fm-universo-957"
+            },
+            {
+                "id": "cordoba-jam-radio",
+                "name": "JAM Radio",
+                "image": "https://ui-avatars.com/api/?name=JAM+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+                "city": "Córdoba",
+                "province": "Córdoba",
+                "stream": "https://stream.zeno.fm/n958khk73hhvv",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "cordoba-kuarteto-com",
+                "name": "Kuarteto.com",
+                "image": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fsslstream.online&size=128",
+                "city": "Córdoba",
+                "province": "Córdoba",
+                "stream": "https://sslstream.online/8408/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ],
+                "web": "https://sslstream.online/"
+            },
+            {
+                "id": "cordoba-life-fm-99-5",
+                "name": "Life FM 99.5",
+                "image": "https://radioarg.net/storage/radios/8081/10203/conversions/life-fm-995-lg.webp",
+                "city": "Córdoba",
+                "province": "Córdoba",
+                "stream": "https://https.nvradios.com/radio/9496//radio.mp3",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://radioarg.net/life-fm-995"
+            },
+            {
+                "id": "cordoba-loca-suelta-fm",
+                "name": "Loca Suelta FM",
+                "image": "https://ui-avatars.com/api/?name=Loca+Suelta+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+                "city": "Córdoba",
+                "province": "Córdoba",
+                "stream": "https://stream4.suenas.net/locasuelta",
+                "categories": [
+                    "musica"
+                ],
+                "web": "https://stream4.suenas.net/"
+            },
+            {
+                "id": "cordoba-punto-11-105-7-fm",
+                "name": "Punto 11 105.7 FM",
+                "image": "https://api.raddios.com/api/radios/14968/image/miniaturamovil?2021-01-13%2013:15:56",
+                "city": "Córdoba",
+                "province": "Córdoba",
+                "stream": "https://streaming3.locucionar.com/proxy/punto11?mp=/stream",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://www.raddios.com/14968-radio-online-punto11-fm-1057-alta-gracia-argentina"
+            },
+            {
+                "id": "cordoba-radio-pasion-y-deporte",
+                "name": "Radio Pasión y Deporte",
+                "image": "https://radioarg.net/storage/radios/24654/68053/conversions/hRZ6y5QQB10JgntqL7sLuWKKFDdc9O-metacGFzaW9uLXktZGVwb3J0ZS5qcGc=--lg.webp",
+                "city": "Córdoba",
+                "province": "Córdoba",
+                "stream": "https://stream.zeno.fm/md7f0a118vzuv",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://radioarg.net/pasion-y-deporte"
+            },
+            {
+                "id": "cordoba-lv26-radio-rio-tercero-am-1430",
+                "name": "LV26 Radio Río Tercero AM 1430",
+                "image": "https://radioarg.net/storage/radios/7985/10107/conversions/lv26-am-1430-lg.webp",
+                "city": "Río Tercero",
+                "province": "Córdoba",
+                "stream": "https://streaming.radiosenlinea.com.ar:10381/",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ],
+                "web": "https://radioarg.net/lv26-1430-am"
+            },
+            {
+                "id": "cordoba-mia-fm-104-1-radio",
+                "name": "Mia FM 104.1 Radio",
+                "image": "https://radioarg.net/storage/radios/7831/9953/conversions/mia-lg.webp",
+                "city": "Córdoba",
+                "province": "Córdoba",
+                "stream": "https://playerservices.streamtheworld.com/api/livestream-redirect/FM1041_56AAC.aac",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://radioarg.net/mia"
+            },
+            {
+                "id": "cordoba-quality-90-5-fm-radio",
+                "name": "Quality 90.5 FM radio",
+                "image": "https://radioarg.net/storage/radios/8201/10323/conversions/quality-90.5-fm-lg.webp",
+                "city": "Córdoba",
+                "province": "Córdoba",
+                "stream": "https://streaming01.shockmedia.com.ar:10603/",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://radioarg.net/quality-90-5-fm"
+            },
+            {
+                "id": "cordoba-radio-beat-fm-97-5",
+                "name": "Radio Beat FM 97.5",
+                "image": "https://radioarg.net/storage/radios/8079/10201/conversions/beat-fm-975-lg.webp",
+                "city": "Villa Carlos Paz",
+                "province": "Córdoba",
+                "stream": "https://stm2.livecastradio.com:27902/stream//",
+                "categories": [
+                    "musica"
+                ],
+                "web": "https://radioarg.net/beat-fm-975"
+            },
+            {
+                "id": "cordoba-radio-carlos-paz-103-1",
+                "name": "Radio Carlos Paz 103.1",
+                "image": "https://radioarg.net/storage/radios/8045/10167/conversions/carlos-paz-lg.webp",
+                "city": "Villa Carlos Paz",
+                "province": "Córdoba",
+                "stream": "https://streaming01.shockmedia.com.ar:10588/",
+                "categories": [
+                    "deportes",
+                    "musica",
+                    "noticias"
+                ],
+                "web": "https://radioarg.net/carlos-paz"
+            },
+            {
+                "id": "cordoba-radio-ciudad-103-1",
+                "name": "Radio Ciudad 103.1",
+                "image": "https://radioarg.net/storage/radios/8162/10284/conversions/radio-ciudad-1031-lg.webp",
+                "city": "Córdoba",
+                "province": "Córdoba",
+                "stream": "https://streaming.gostreaming.com.ar:10939/",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://radioarg.net/radio-ciudad-1031"
+            },
+            {
+                "id": "cordoba-radio-ciudad-107-5-fm",
+                "name": "Radio Ciudad 107.5 FM",
+                "image": "https://radioarg.net/storage/radios/8041/10163/conversions/ciudad-1075-fm-lg.webp",
+                "city": "Córdoba",
+                "province": "Córdoba",
+                "stream": "https://radios.solumedia.com:6624/;type=mp3",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://radioarg.net/ciudad-1075-fm"
+            },
+            {
+                "id": "cordoba-radio-espiritu-santo",
+                "name": "Radio Espíritu Santo",
+                "image": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2F01.solumedia.com.ar&size=128",
+                "city": "Córdoba",
+                "province": "Córdoba",
+                "stream": "https://01.solumedia.com.ar:7802/stream",
+                "categories": [
+                    "religion"
+                ],
+                "web": "https://01.solumedia.com.ar/"
+            },
+            {
+                "id": "cordoba-radio-estelar-92-1-fm",
+                "name": "Radio Estelar 92.1 FM",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-estelar-921-fm.webp?v=1797711850",
+                "city": "Río Ceballos",
+                "province": "Córdoba",
+                "stream": "https://radios.solumedia.com:6726/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ],
+                "web": "https://radioestelar.com.ar/"
+            },
+            {
+                "id": "cordoba-radio-mansa",
+                "name": "Radio Mansa",
+                "image": "https://ui-avatars.com/api/?name=Radio+Mansa&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+                "city": "Córdoba",
+                "province": "Córdoba",
+                "stream": "https://stream4.suenas.net/mansa",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ],
+                "web": "https://stream4.suenas.net/"
+            },
+            {
+                "id": "cordoba-radio-vip-98-7-fm",
+                "name": "Radio VIP 98.7 FM",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-vip-987-fm.webp?v=1797531684",
+                "city": "Río Ceballos",
+                "province": "Córdoba",
+                "stream": "https://radios.solumedia.com:6660/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ],
+                "web": "https://radiovip.com.ar/"
+            },
+            {
+                "id": "cordoba-romance",
+                "name": "Romance",
+                "image": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fsonicpanel.hostradios.com&size=128",
+                "city": "Villa María",
+                "province": "Córdoba",
+                "stream": "https://sonicpanel.hostradios.com/8756/stream",
+                "categories": [
+                    "musica"
+                ],
+                "web": "https://sonicpanel.hostradios.com/"
+            },
+            {
+                "id": "cordoba-orfeo-fm",
+                "name": "Orfeo FM",
+                "image": "https://myradioenvivo.ar/public/uploads/radio_img/orfeo-fm/list_45.jpg",
+                "city": "Córdoba",
+                "province": "Córdoba",
+                "stream": "https://streaming.gostreaming.com.ar/8120/;",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "cordoba-radio-continental-cordoba",
+                "name": "Radio Continental Córdoba",
+                "image": "https://myradioenvivo.ar/public/uploads/radio_img/radio-continental-cordoba/list_45.jpg",
+                "city": "Córdoba",
+                "province": "Córdoba",
+                "stream": "https://streaming.gostreaming.com.ar/8100/;",
+                "categories": [
+                    "deportes",
+                    "folklore",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "cordoba-5900-radio",
+                "name": "5900 RADIO",
+                "image": "https://cdn.radoxo.com/images/argentina/5900-radio.webp?v=1791194402",
+                "city": "Villa María",
+                "province": "Córdoba",
+                "stream": "https://stream.desatec.net:7036/stream",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "cordoba-89-7-fm-bandida",
+                "name": "89.7 FM Bandida",
+                "image": "https://cdn.radoxo.com/images/argentina/897-fm-bandida.webp?v=1791194402",
+                "city": "Río Cuarto",
+                "province": "Córdoba",
+                "stream": "https://stream.zeno.fm/876znca9hfhvv",
+                "categories": [
+                    "musica",
+                    "tropical"
+                ]
+            },
+            {
+                "id": "cordoba-97-5-fm-mas",
+                "name": "97.5 FM Más",
+                "image": "https://cdn.radoxo.com/images/argentina/975-fm-mas.webp?v=1791194402",
+                "city": "La Carlota",
+                "province": "Córdoba",
+                "stream": "https://server3.livecastradio.com:7354/;",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "cordoba-97-7-la-senal-fm",
+                "name": "97.7 La Señal FM",
+                "image": "https://cdn.radoxo.com/images/argentina/977-la-senal-fm.webp?v=1791194402",
+                "city": "Santa Rosa de Calamuchita",
+                "province": "Córdoba",
+                "stream": "https://streaming2.locucionar.com/proxy/lasenalfm?mp=/stream",
+                "categories": [
+                    "musica",
+                    "folklore",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "cordoba-austin",
+                "name": "AUSTIN",
+                "image": "https://cdn.radoxo.com/images/argentina/austin.webp?v=1794081712",
+                "city": "Cruz del Eje",
+                "province": "Córdoba",
+                "stream": "https://srv1.streamingradio.ar/8062/stream",
+                "categories": [
+                    "musica",
+                    "tropical"
+                ]
+            },
+            {
+                "id": "cordoba-buena-vista-radio",
+                "name": "Buena Vista Radio",
+                "image": "https://cdn.radoxo.com/images/argentina/buena-vista-radio.webp?v=1790938802",
+                "city": "Río Ceballos",
+                "province": "Córdoba",
+                "stream": "https://a.tunzilla.com/http://radios.solumedia.com:6196/stream",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "cordoba-cadena-calamuchita",
+                "name": "Cadena Calamuchita",
+                "image": "https://cdn.radoxo.com/images/argentina/cadena-calamuchita.webp?v=1791194402",
+                "city": "Santa Rosa de Calamuchita",
+                "province": "Córdoba",
+                "stream": "https://radios.solumedia.com:6370/stream?icy=http",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "cordoba-cadena-centro-fm",
+                "name": "Cadena Centro FM",
+                "image": "https://cdn.radoxo.com/images/argentina/cadena-centro-fm.webp?v=1791194402",
+                "city": "Cruz del Eje",
+                "province": "Córdoba",
+                "stream": "https://streaming3.locucionar.com/proxy/cadenacentrofm?mp=/stream",
+                "categories": [
+                    "deportes",
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "cordoba-cadena-laser",
+                "name": "Cadena Láser",
+                "image": "https://cdn.radoxo.com/images/argentina/cadena-laser.webp?v=1791194402",
+                "city": "Río Tercero",
+                "province": "Córdoba",
+                "stream": "https://radio.cadenalaser.com/listen/laser/radio.mp3",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "cordoba-cadena-melodias-99-1",
+                "name": "Cadena Melodías 99.1",
+                "image": "https://cdn.radoxo.com/images/argentina/cadena-melodias-991.webp?v=1791194402",
+                "city": "Melo",
+                "province": "Córdoba",
+                "stream": "https://server.cadenamelodias.com.ar/proxy/melo/stream",
+                "categories": [
+                    "deportes",
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "cordoba-cadena-ser-argentina",
+                "name": "Cadena Ser Argentina",
+                "image": "https://cdn.radoxo.com/images/argentina/cadena-ser-argentina.webp?v=1791194402",
+                "city": "General Deheza",
+                "province": "Córdoba",
+                "stream": "https://a.tunzilla.com/http://server.laradio.online:8381/live",
+                "categories": [
+                    "deportes",
+                    "noticias",
+                    "musica"
+                ]
+            },
+            {
+                "id": "cordoba-cadena-space-fm",
+                "name": "Cadena Space FM",
+                "image": "https://cdn.radoxo.com/images/argentina/cadena-space.webp?v=1791194402",
+                "city": "Córdoba",
+                "province": "Córdoba",
+                "stream": "https://live.txrx.stream/stream_2",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "cordoba-cero-97-1",
+                "name": "Cero 97.1",
+                "image": "https://cdn.radoxo.com/images/argentina/cero-fm.webp?v=1792590451",
+                "city": "Villa Carlos Paz",
+                "province": "Córdoba",
+                "stream": "https://radio01.ferozo.com/proxy/ra01001235?mp=/stream",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "cordoba-cristal-cordoba-fm",
+                "name": "Cristal Cordoba FM",
+                "image": "https://cdn.radoxo.com/images/argentina/cristal-cordoba-fm.webp?v=1791194402",
+                "city": "Villa Carlos Paz",
+                "province": "Córdoba",
+                "stream": "https://01.solumedia.com.ar:8806/stream",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "cordoba-cuarteto-en-la-web",
+                "name": "Cuarteto en la Web",
+                "image": "https://cdn.radoxo.com/images/argentina/cuarteto-en-la-web.webp?v=1791194402",
+                "city": "Colonia Caroya",
+                "province": "Córdoba",
+                "stream": "https://srv10.streamingradio.ar/8378/stream",
+                "categories": [
+                    "tropical"
+                ]
+            },
+            {
+                "id": "cordoba-cux-producciones",
+                "name": "Cux Producciones",
+                "image": "https://cdn.radoxo.com/images/argentina/cux-producciones.webp?v=1789081732",
+                "city": "Río Cuarto",
+                "province": "Córdoba",
+                "stream": "https://streaming.gostreaming.com.ar/8042/;",
+                "categories": [
+                    "deportes",
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "cordoba-digital-91-9",
+                "name": "Digital 91.9",
+                "image": "https://cdn.radoxo.com/images/argentina/digital-919.webp?v=1791194402",
+                "city": "Río Cuarto",
+                "province": "Córdoba",
+                "stream": "https://radio.arcast.cloud:1260/stream",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "cordoba-entre-nosotros-radio-online",
+                "name": "Entre Nosotros Radio online",
+                "image": "https://cdn.radoxo.com/images/argentina/entre-nosotros-radio-online.webp?v=1791194402",
+                "city": "Córdoba",
+                "province": "Córdoba",
+                "stream": "https://stream.zeno.fm/zken01zetwzuv",
+                "categories": [
+                    "folklore"
+                ]
+            },
+            {
+                "id": "cordoba-estacion-latina-radio",
+                "name": "Estación Latina Radio",
+                "image": "https://cdn.radoxo.com/images/argentina/estacion-latina-radio.webp?v=1797927607",
+                "city": "Córdoba",
+                "province": "Córdoba",
+                "stream": "https://server3.livecastradio.com:7344/;",
+                "categories": [
+                    "tropical"
+                ]
+            },
+            {
+                "id": "cordoba-estacion-popular-101-1",
+                "name": "Estacion Popular 101.1",
+                "image": "https://cdn.radoxo.com/images/argentina/1011-estacion-popular.webp?v=1791194402",
+                "city": "Arroyito",
+                "province": "Córdoba",
+                "stream": "https://streaming.escuchanosonline.com:7298/stream",
+                "categories": [
+                    "folklore"
+                ]
+            },
+            {
+                "id": "cordoba-99-1-repetidora-cadena-3",
+                "name": "99.1 (repetidora Cadena 3)",
+                "image": "https://static-media.streema.com/media/cache/52/7d/527dad4bc1d159e7bf5b0990e8df01f9.jpg",
+                "city": "Cordoba",
+                "province": "Córdoba",
+                "stream": "https://playerservices.streamtheworld.com/api/livestream-redirect/AM700.mp3",
+                "categories": [
+                    "noticias",
+                    "deportes"
+                ],
+                "web": "https://www.cadena3.com/"
+            },
+            {
+                "id": "cordoba-radio-centro-morteros",
+                "name": "Radio Centro Morteros",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-centro-morteros.webp?v=1789056737",
+                "city": "Morteros",
+                "province": "Córdoba",
+                "stream": "https://01.solumedia.com.ar:7237/stream",
+                "categories": [
+                    "folklore",
+                    "noticias"
+                ],
+                "web": "https://www.facebook.com/am1530radiomorteros/"
+            },
+            {
+                "id": "cordoba-radio-marcos-juarez",
+                "name": "Radio Marcos Juárez",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-marcos-juarez.webp?v=1789122926",
+                "city": "Marcos Juárez",
+                "province": "Córdoba",
+                "stream": "https://streaming3.locucionar.com/proxy/radiomarcosjua?mp=/stream",
+                "categories": [
+                    "folklore"
+                ],
+                "web": "http://www.radiomarcosjuarez.com.ar/"
+            },
+            {
+                "id": "cordoba-flashback-radio-el-eco-del-tiempo",
+                "name": "FlashBack Radio - El Eco del Tiempo",
+                "image": "https://cdn.radoxo.com/images/argentina/flashback-radio-el-eco-del-tiempo.webp?v=1789732802",
+                "city": "Capilla del Monte",
+                "province": "Córdoba",
+                "stream": "https://stream.zeno.fm/b4waiz3jkmnvv",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "cordoba-fm-101-3-vida",
+                "name": "FM 101.3 Vida",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-1013-vida.webp?v=1789073161",
+                "city": "Villa María",
+                "province": "Córdoba",
+                "stream": "https://sonicpanel.hostradios.com/8116/stream",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "cordoba-fm-91-1-america-argentina",
+                "name": "FM 91.1 America Argentina",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-911-america-argentina.webp?v=1790344801",
+                "city": "Río Cuarto",
+                "province": "Córdoba",
+                "stream": "https://stream.zeno.fm/jjlflltc94xvv",
+                "categories": [
+                    "tropical"
+                ]
+            },
+            {
+                "id": "cordoba-fm-alcira-gigena",
+                "name": "FM Alcira Gigena",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-alcira-gigena.webp?v=1791194402",
+                "city": "Córdoba",
+                "province": "Córdoba",
+                "stream": "https://streaming.gostreaming.com.ar/8048/;",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "cordoba-fm-alpina-103-3",
+                "name": "FM Alpina 103.3",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-alpina-1033-fm.webp?v=1791194402",
+                "city": "Villa General Belgrano",
+                "province": "Córdoba",
+                "stream": "https://streaming2.locucionar.com/proxy/fmalpina?mp=/stream",
+                "categories": [
+                    "deportes",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "cordoba-fm-arco-iris",
+                "name": "FM Arco Iris",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-arco-iris.webp?v=1790776802",
+                "city": "Santa María de Punilla",
+                "province": "Córdoba",
+                "stream": "https://sonicpanel.hostradios.com/4058/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "cordoba-fm-axioma",
+                "name": "FM Axioma",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-axioma.webp?v=1791194402",
+                "city": "Río Cuarto",
+                "province": "Córdoba",
+                "stream": "https://stream.zeno.fm/dakgztlh2otuv",
+                "categories": [
+                    "otros"
+                ]
+            },
+            {
+                "id": "cordoba-fm-compartir-93-1",
+                "name": "FM Compartir 93.1",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-compartir-931.webp?v=1790125201",
+                "city": "Etruria",
+                "province": "Córdoba",
+                "stream": "https://sonicpanel.hostradios.com/8730/;",
+                "categories": [
+                    "folklore",
+                    "musica"
+                ]
+            },
+            {
+                "id": "cordoba-fm-contacto",
+                "name": "FM ConTacto",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-contacto.webp?v=1791194402",
+                "city": "La Cumbre",
+                "province": "Córdoba",
+                "stream": "https://media.nexxisgroup.com.ar:8171/stream",
+                "categories": [
+                    "folklore",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "cordoba-fm-cristal-devoto",
+                "name": "FM Cristal Devoto",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-cristal-devoto.webp?v=1797310547",
+                "city": "Devoto",
+                "province": "Córdoba",
+                "stream": "https://stm.livecastradio.com:7120/;",
+                "categories": [
+                    "deportes",
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "cordoba-fm-de-la-medialuna",
+                "name": "FM de la Medialuna",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-de-la-medialuna.webp?v=1790539202",
+                "city": "Justiniano Posse",
+                "province": "Córdoba",
+                "stream": "https://a.tunzilla.com/http://server12.veemesoft.com.ar:19460/stream/;",
+                "categories": [
+                    "deportes",
+                    "folklore",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "cordoba-fm-emprender",
+                "name": "FM Emprender",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-emprender.webp?v=1797916214",
+                "city": "Villa Concepción del Tío",
+                "province": "Córdoba",
+                "stream": "https://a.tunzilla.com/http://server3.veemesoft.com.ar:26513/;",
+                "categories": [
+                    "musica",
+                    "folklore",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "cordoba-fm-genesis-106-9",
+                "name": "FM Génesis 106.9",
+                "image": "https://cdn.radoxo.com/images/argentina/1049-fm-genesis.webp?v=1791194402",
+                "city": "Villa Huidobro",
+                "province": "Córdoba",
+                "stream": "https://radiosar.com:9494/stream",
+                "categories": [
+                    "deportes",
+                    "folklore",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "cordoba-fm-identidad",
+                "name": "FM Identidad",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-identidad-las-varillas.webp?v=1797878517",
+                "city": "Las Varillas",
+                "province": "Córdoba",
+                "stream": "https://stream.desatec.net:7245/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "cordoba-fm-la-cumbrecita",
+                "name": "FM La Cumbrecita",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-la-cumbrecita.webp?v=1791194402",
+                "city": "La Cumbrecita",
+                "province": "Córdoba",
+                "stream": "https://radio01.ferozo.com/proxy/ra01000863?mp=/stream",
+                "categories": [
+                    "otros"
+                ]
+            },
+            {
+                "id": "cordoba-fm-la-hechicera",
+                "name": "FM La Hechicera",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-la-hechicera.webp?v=1791194402",
+                "city": "Villa Carlos Paz",
+                "province": "Córdoba",
+                "stream": "https://a.tunzilla.com/http://ohradio.cc:8170/stream/",
+                "categories": [
+                    "tropical"
+                ]
+            },
+            {
+                "id": "cordoba-fm-libertad",
+                "name": "FM Libertad",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-libertad-buchardo.webp?v=1789068663",
+                "city": "Buchardo",
+                "province": "Córdoba",
+                "stream": "https://a.tunzilla.com/http://server9.veemesoft.com.ar:11612/;",
+                "categories": [
+                    "folklore",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "cordoba-fm-morrison-104-3",
+                "name": "FM Morrison 104.3",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-morrison-1043.webp?v=1789069569",
+                "city": "Morrison",
+                "province": "Córdoba",
+                "stream": "https://streaming1.locucionar.com/proxy/infomorrison?mp=/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "cordoba-fm-music",
+                "name": "FM Music",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-music.webp?v=1790125201",
+                "city": "Sampacho",
+                "province": "Córdoba",
+                "stream": "https://streaming01.shockmedia.com.ar:10823/stream?icy=http",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "cordoba-fm-onda-libre",
+                "name": "FM Onda Libre",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-onda-libre.webp?v=1791194402",
+                "city": "San Francisco",
+                "province": "Córdoba",
+                "stream": "https://ssl.radiosnethosting.com/index.php?port=9146",
+                "categories": [
+                    "folklore",
+                    "tropical"
+                ]
+            },
+            {
+                "id": "cordoba-fm-power-argentina",
+                "name": "FM Power Argentina",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-power-1035.webp?v=1790899202",
+                "city": "Río Tercero",
+                "province": "Córdoba",
+                "stream": "https://streaming01.shockmedia.com.ar:10962/stream",
+                "categories": [
+                    "tropical",
+                    "musica"
+                ]
+            },
+            {
+                "id": "cordoba-fm-ranquel",
+                "name": "FM Ranquel",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-ranquel.webp?v=1789092002",
+                "city": "Río Cuarto",
+                "province": "Córdoba",
+                "stream": "https://server6.hostradios.com/8556/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "cordoba-fm-sensaciones-en-el-aire",
+                "name": "FM Sensaciones en El Aire",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-sensaciones-en-el-aire.webp?v=1791194402",
+                "city": "General Cabrera",
+                "province": "Córdoba",
+                "stream": "https://a.tunzilla.com/http://streaming.escuchanosonline.com:8600/stream/",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "cordoba-fm-sierras-chicas",
+                "name": "FM Sierras Chicas",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-sierras-chicas.webp?v=1791194402",
+                "city": "Río Ceballos",
+                "province": "Córdoba",
+                "stream": "https://streaming2.locucionar.com/proxy/radioturismo?mp=/stream",
+                "categories": [
+                    "folklore",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "cordoba-fm-sol-carrilobo",
+                "name": "FM Sol Carrilobo",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-sol-carrilobo.webp?v=1791194402",
+                "city": "Carrilobo",
+                "province": "Córdoba",
+                "stream": "https://streaming.escuchanosonline.com:7392/stream",
+                "categories": [
+                    "deportes",
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "cordoba-fm-sol-rio-tercero",
+                "name": "FM Sol Río Tercero",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-sol-rio-tercero.webp?v=1791194402",
+                "city": "Río Tercero",
+                "province": "Córdoba",
+                "stream": "https://streaming01.shockmedia.com.ar:10856/;",
+                "categories": [
+                    "deportes",
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "cordoba-fm-suenos",
+                "name": "FM Sueños",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-suenos-las-varillas.webp?v=1791194402",
+                "city": "Las Varillas",
+                "province": "Córdoba",
+                "stream": "https://a.tunzilla.com/http://centova1.veemesoft.com.ar:26525/;",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "cordoba-fm-tropilatina-103-9",
+                "name": "FM Tropilatina 103.9",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-tropilatina.webp?v=1789819202",
+                "city": "Laboulaye",
+                "province": "Córdoba",
+                "stream": "https://streaming.escuchanosonline.com:7150/stream",
+                "categories": [
+                    "tropical"
+                ]
+            },
+            {
+                "id": "cordoba-fm-villa-santa-rosa",
+                "name": "FM Villa Santa Rosa",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-villa-santa-rosa.webp?v=1790539202",
+                "city": "Santa Rosa de Río Primero",
+                "province": "Córdoba",
+                "stream": "https://a.tunzilla.com/http://server3.veemesoft.com.ar:26425/;",
+                "categories": [
+                    "musica",
+                    "folklore",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "cordoba-fm-vision-101-9",
+                "name": "FM Visión 101.9",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-vision-1019.webp?v=1791194402",
+                "city": "Córdoba",
+                "province": "Córdoba",
+                "stream": "https://sslstream.online:7106/stream",
+                "categories": [
+                    "musica",
+                    "folklore",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "cordoba-fm-vox-103-3",
+                "name": "FM Vox 103.3",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-vox.webp?v=1797943742",
+                "city": "Ucacha",
+                "province": "Córdoba",
+                "stream": "https://a.tunzilla.com/http://server11.veemesoft.com.ar:9532/;",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "cordoba-golden-fm-107-9",
+                "name": "Golden FM 107.9",
+                "image": "https://cdn.radoxo.com/images/argentina/golden-fm-1079.webp?v=1791194402",
+                "city": "Río Cuarto",
+                "province": "Córdoba",
+                "stream": "https://streaming.radiosenlinea.com.ar/9358/stream/",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "cordoba-gow-106-7",
+                "name": "Gow 106.7",
+                "image": "https://cdn.radoxo.com/images/argentina/gow-1067.webp?v=1791194402",
+                "city": "Córdoba",
+                "province": "Córdoba",
+                "stream": "https://s1.free-shoutcast.com/stream/18186",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "cordoba-icw-plus",
+                "name": "ICW Plus",
+                "image": "https://cdn.radoxo.com/images/argentina/icw-plus.webp?v=1791194402",
+                "city": "Córdoba",
+                "province": "Córdoba",
+                "stream": "https://sonic.cloudstreaming.eu/9980/stream",
+                "categories": [
+                    "folklore",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "cordoba-impacto-cordoba-web",
+                "name": "Impacto Córdoba Web",
+                "image": "https://cdn.radoxo.com/images/argentina/impact-cordoba-web.webp?v=1791194402",
+                "city": "Córdoba",
+                "province": "Córdoba",
+                "stream": "https://sonic.cloudstreaming.eu:10995/stream",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "cordoba-irene-jazz-club",
+                "name": "Irene Jazz Club",
+                "image": "https://cdn.radoxo.com/images/argentina/irene-jazz-club.webp?v=1797354920",
+                "city": "Villa María",
+                "province": "Córdoba",
+                "stream": "https://stream.zeno.fm/dxhyd614zbruv",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "cordoba-japannext-radio",
+                "name": "JapanNext Radio",
+                "image": "https://cdn.radoxo.com/images/argentina/japannext-radio.webp?v=1791194402",
+                "city": "Córdoba",
+                "province": "Córdoba",
+                "stream": "https://a.tunzilla.com/http://perseus.shoutca.st:8803/stream",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "cordoba-jasby-radio",
+                "name": "Jasby Radio",
+                "image": "https://cdn.radoxo.com/images/argentina/jasby-radio.webp?v=1789682401",
+                "city": "Río Cuarto",
+                "province": "Córdoba",
+                "stream": "https://streaming3.locucionar.com/proxy/jasbyradio?mp=/stream",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "cordoba-la-brujula",
+                "name": "La Brújula",
+                "image": "https://cdn.radoxo.com/images/argentina/la-brujula.webp?v=1791194402",
+                "city": "Embalse",
+                "province": "Córdoba",
+                "stream": "https://stm2.livecastradio.com:27521/;",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "cordoba-la-catedral",
+                "name": "La Catedral",
+                "image": "https://cdn.radoxo.com/images/argentina/la-catedral.webp?v=1791194402",
+                "city": "Córdoba",
+                "province": "Córdoba",
+                "stream": "https://stream2.305stream.com:7988/stream",
+                "categories": [
+                    "religion"
+                ]
+            },
+            {
+                "id": "cordoba-la-centro-98-1-mhz",
+                "name": "La Centro 98.1 MHz",
+                "image": "https://cdn.radoxo.com/images/argentina/la-centro-981-mhz.webp?v=1791194402",
+                "city": "Etruria",
+                "province": "Córdoba",
+                "stream": "https://server.laradio.online/proxy/fernando_mellano?mp=/stream",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "cordoba-la-coope-radio",
+                "name": "La Coope Radio",
+                "image": "https://cdn.radoxo.com/images/argentina/la-coope-radio.webp?v=1797868795",
+                "city": "Tío Pujio",
+                "province": "Córdoba",
+                "stream": "https://server7.hostradios.com:8086/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "cordoba-la-gospel-102-9",
+                "name": "La Gospel 102.9",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-gospel-1029mhz.webp?v=1789646402",
+                "city": "Río Cuarto",
+                "province": "Córdoba",
+                "stream": "https://server7.hostradios.com:7108/stream",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "cordoba-la-mega-97-5",
+                "name": "La Mega 97.5",
+                "image": "https://cdn.radoxo.com/images/argentina/la-mega-975.webp?v=1795609058",
+                "city": "Arroyito",
+                "province": "Córdoba",
+                "stream": "https://sonicpanel.hostradios.com/4098/stream",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "cordoba-la-radio-del-centro-del-pais",
+                "name": "La Radio del Centro del País",
+                "image": "https://cdn.radoxo.com/images/argentina/la-radio-del-centro-del-pais.webp?v=1790125201",
+                "city": "Villa María",
+                "province": "Córdoba",
+                "stream": "https://server7.hostradios.com/8050/stream",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "cordoba-la-radio-quilino-100-1",
+                "name": "La Radio Quilino 100.1",
+                "image": "https://cdn.radoxo.com/images/argentina/la-radio-quilino-1001.webp?v=1791194402",
+                "city": "Quilino",
+                "province": "Córdoba",
+                "stream": "https://streaming1.locucionar.com/proxy/frecuencia1001?mp=/stream",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "cordoba-la-sudeste",
+                "name": "La Sudeste",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-sudeste-fm.webp?v=1791194402",
+                "city": "Justiniano Posse",
+                "province": "Córdoba",
+                "stream": "https://sonicpanel.hostradios.com/32046/stream",
+                "categories": [
+                    "deportes",
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "cordoba-la-vieja-escuela-radio",
+                "name": "La Vieja Escuela Radio",
+                "image": "https://cdn.radoxo.com/images/argentina/la-vieja-escuela-radio.webp?v=1791194402",
+                "city": "Córdoba",
+                "province": "Córdoba",
+                "stream": "https://usa14.fastcast4u.com/proxy/delaviejaescuela?mp=/;",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "cordoba-la-voz-de-la-amistad",
+                "name": "La Voz de la Amistad",
+                "image": "https://cdn.radoxo.com/images/argentina/la-voz-de-la-amistad-1071.webp?v=1789080586",
+                "city": "General Cabrera",
+                "province": "Córdoba",
+                "stream": "https://streaming.gostreaming.com.ar/8098/;",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "cordoba-las-rosas-radio",
+                "name": "Las Rosas Radio",
+                "image": "https://cdn.radoxo.com/images/argentina/las-rosas-radio.webp?v=1797872126",
+                "city": "Córdoba",
+                "province": "Córdoba",
+                "stream": "https://a.tunzilla.com/http://streaming01.shockmedia.com.ar:9676/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "cordoba-level-102",
+                "name": "Level 102",
+                "image": "https://cdn.radoxo.com/images/argentina/level-102.webp?v=1791300712",
+                "city": "Villa Dolores",
+                "province": "Córdoba",
+                "stream": "https://streaming01.shockmedia.com.ar:8462/stream",
+                "categories": [
+                    "otros"
+                ]
+            },
+            {
+                "id": "cordoba-liberty-radio-rock-pop",
+                "name": "Liberty Radio Rock & Pop",
+                "image": "https://cdn.radoxo.com/images/argentina/liberty-radio-rock-pop.webp?v=1791194402",
+                "city": "Villa Carlos Paz",
+                "province": "Córdoba",
+                "stream": "https://server.streamcasthd.com:8426/stream",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "cordoba-lo-mas-fm",
+                "name": "Lo Más FM",
+                "image": "https://cdn.radoxo.com/images/argentina/lo-mas-fm.webp?v=1791194402",
+                "city": "Villa Carlos Paz",
+                "province": "Córdoba",
+                "stream": "https://lomasfm.silkon.ar/listen/lomasfm/radio.mp3",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "cordoba-los-40-villa-maria",
+                "name": "Los 40 Villa María",
+                "image": "https://cdn.radoxo.com/images/argentina/los-40-principales-villa-maria.webp?v=1791287441",
+                "city": "Villa María",
+                "province": "Córdoba",
+                "stream": "https://sonicpanel.hostradios.com/8796/stream",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "cordoba-lrt809-elite-fm",
+                "name": "LRT809 Elite FM",
+                "image": "https://cdn.radoxo.com/images/argentina/lrt-809-elite-fm.webp?v=1791194402",
+                "city": "General Cabrera",
+                "province": "Córdoba",
+                "stream": "https://radios.solumedia.com:6314/stream",
+                "categories": [
+                    "musica",
+                    "folklore"
+                ]
+            },
+            {
+                "id": "cordoba-mas-radio",
+                "name": "Más Radio",
+                "image": "https://cdn.radoxo.com/images/argentina/mas-radio.webp?v=1789207201",
+                "city": "Jesús María",
+                "province": "Córdoba",
+                "stream": "https://sonicpanel.hostradios.com/4250/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "cordoba-mestiza-rock",
+                "name": "Mestiza Rock",
+                "image": "https://cdn.radoxo.com/images/argentina/mestiza-rock.webp?v=1791194402",
+                "city": "Río Tercero",
+                "province": "Córdoba",
+                "stream": "https://a.tunzilla.com/http://argentina.republicahosting.com:8091/live",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "cordoba-meta-radio-argentina",
+                "name": "Meta Radio Argentina",
+                "image": "https://cdn.radoxo.com/images/argentina/meta-radio-argentina.webp?v=1791194402",
+                "city": "Córdoba",
+                "province": "Córdoba",
+                "stream": "https://streaming.radiosenlinea.com.ar/8276/stream",
+                "categories": [
+                    "musica",
+                    "folklore"
+                ]
+            },
+            {
+                "id": "cordoba-metropolis",
+                "name": "Metrópolis",
+                "image": "https://cdn.radoxo.com/images/argentina/metropolis.webp?v=1797342475",
+                "city": "Villa María",
+                "province": "Córdoba",
+                "stream": "https://sonicpanel.hostradios.com:10977/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "cordoba-modo-radio",
+                "name": "Modo Radio",
+                "image": "https://cdn.radoxo.com/images/argentina/modo-radio.webp?v=1790686801",
+                "city": "Córdoba",
+                "province": "Córdoba",
+                "stream": "https://streaming01.shockmedia.com.ar:10609/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "cordoba-news-105-cruz-del-eje",
+                "name": "News 105 Cruz del Eje",
+                "image": "https://cdn.radoxo.com/images/argentina/news-105-cruz-del-eje.webp?v=1789390801",
+                "city": "Cruz del Eje",
+                "province": "Córdoba",
+                "stream": "https://server.streamcasthd.com/8124/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "cordoba-nexus-radio",
+                "name": "Nexus Radio",
+                "image": "https://cdn.radoxo.com/images/argentina/nexus-radio.webp?v=1788613201",
+                "city": "Córdoba",
+                "province": "Córdoba",
+                "stream": "https://sslstream.online/8182/;",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "cordoba-no-es-una-radio",
+                "name": "NO es una radio",
+                "image": "https://cdn.radoxo.com/images/argentina/no-es-una-radio.webp?v=1789082981",
+                "city": "Villa María",
+                "province": "Córdoba",
+                "stream": "https://stream.zeno.fm/58fxkp4r3qruv",
+                "categories": [
+                    "musica",
+                    "folklore"
+                ]
+            },
+            {
+                "id": "cordoba-open-fm",
+                "name": "Open FM",
+                "image": "https://cdn.radoxo.com/images/argentina/open-fm.webp?v=1791360111",
+                "city": "Córdoba",
+                "province": "Córdoba",
+                "stream": "https://ohradio.cc:7020/stream",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "cordoba-oriental-fm-107-5",
+                "name": "Oriental FM 107.5",
+                "image": "https://cdn.radoxo.com/images/argentina/gen-1075.webp?v=1791194402",
+                "city": "Córdoba",
+                "province": "Córdoba",
+                "stream": "https://a.tunzilla.com/http://sonic.host-live.com:8250/stream/",
+                "categories": [
+                    "otros"
+                ]
+            },
+            {
+                "id": "cordoba-play-104-3",
+                "name": "Play 104.3",
+                "image": "https://cdn.radoxo.com/images/argentina/play-1043.webp?v=1789700402",
+                "city": "Sampacho",
+                "province": "Córdoba",
+                "stream": "https://streaming.escuchanosonline.com:7115/stream/;",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "cordoba-play-fm",
+                "name": "Play FM",
+                "image": "https://cdn.radoxo.com/images/argentina/play-fm.webp?v=1788252241",
+                "city": "Córdoba",
+                "province": "Córdoba",
+                "stream": "https://ohradio.cc/9672/stream?ver=149155",
+                "categories": [
+                    "deportes",
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "cordoba-radio-10-cordoba",
+                "name": "Radio 10 Córdoba",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-10-cordoba.webp?v=1791375808",
+                "city": "Córdoba",
+                "province": "Córdoba",
+                "stream": "https://streaming01.shockmedia.com.ar:10501/stream",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "cordoba-radio-88-9",
+                "name": "Radio 88.9",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-889.webp?v=1791194402",
+                "city": "Alta Gracia",
+                "province": "Córdoba",
+                "stream": "https://streaming3.locucionar.com/proxy/buenaidea?mp=/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "cordoba-radio-99-1",
+                "name": "Radio 99.1",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-991.webp?v=1789927201",
+                "city": "Bell Ville",
+                "province": "Córdoba",
+                "stream": "https://a.tunzilla.com/http://radio02.ferozo.com:9174/;stream/1",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "cordoba-radio-adelia-maria",
+                "name": "Radio Adelia María",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-adelia-maria.webp?v=1791194402",
+                "city": "Adelia María",
+                "province": "Córdoba",
+                "stream": "https://a.tunzilla.com/http://server1.veemesoft.com.ar:6366/;",
+                "categories": [
+                    "musica",
+                    "folklore",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "cordoba-radio-aguila",
+                "name": "Radio Águila",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-aguila.webp?v=1789088260",
+                "city": "General Deheza",
+                "province": "Córdoba",
+                "stream": "https://streaming.escuchanosonline.com:7126/stream",
+                "categories": [
+                    "deportes",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "cordoba-radio-berrotaran",
+                "name": "Radio Berrotarán",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-berrotaran.webp?v=1797935299",
+                "city": "Berrotarán",
+                "province": "Córdoba",
+                "stream": "https://server3.livecastradio.com:7072/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "cordoba-radio-brava",
+                "name": "Radio Brava",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-brava.webp?v=1791194402",
+                "city": "Río Cuarto",
+                "province": "Córdoba",
+                "stream": "https://server.laradio.online/proxy/mario_colaberardino?mp=/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "cordoba-radio-cadena-alegria",
+                "name": "Radio Cadena Alegría",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-cadena-alegria.webp?v=1791194402",
+                "city": "Córdoba",
+                "province": "Córdoba",
+                "stream": "https://streaming.sonando.online:8070/stream",
+                "categories": [
+                    "tropical",
+                    "deportes"
+                ]
+            },
+            {
+                "id": "cordoba-radio-calamuchita",
+                "name": "Radio Calamuchita",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-calamuchita.webp?v=1791194402",
+                "city": "Santa Rosa de Calamuchita",
+                "province": "Córdoba",
+                "stream": "https://streaming01.shockmedia.com.ar:10717/stream",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "cordoba-radio-capicua",
+                "name": "Radio Capicua",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-capicua.webp?v=1791194402",
+                "city": "Villa María",
+                "province": "Córdoba",
+                "stream": "https://sonicpanel.hostradios.com/8752/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "cordoba-radio-centro-102-7",
+                "name": "Radio Centro 102.7",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-centro-1027.webp?v=1791194402",
+                "city": "Villa Huidobro",
+                "province": "Córdoba",
+                "stream": "https://server7.hostradios.com:7015/;",
+                "categories": [
+                    "musica",
+                    "folklore"
+                ]
+            },
+            {
+                "id": "cordoba-radio-champaqui",
+                "name": "Radio Champaquí",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-champaqui.webp?v=1791194402",
+                "city": "Villa Dolores",
+                "province": "Córdoba",
+                "stream": "https://streaming01.shockmedia.com.ar/8956/stream",
+                "categories": [
+                    "deportes",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "cordoba-radio-chat-cristiano",
+                "name": "Radio Chat Cristiano",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-chat-cristiano.webp?v=1791194402",
+                "city": "Córdoba",
+                "province": "Córdoba",
+                "stream": "https://stream.zenolive.com/e2fgp8rvh9duv",
+                "categories": [
+                    "religion"
+                ]
+            },
+            {
+                "id": "cordoba-radio-city-97-9-fm",
+                "name": "Radio City 97.9 FM",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-city-979-fm.webp?v=1791194402",
+                "city": "Villa Carlos Paz",
+                "province": "Córdoba",
+                "stream": "https://stream.9city.com.ar/radiocity",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "cordoba-radio-ciudad-104-7",
+                "name": "Radio Ciudad 104.7",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-ciudad-1047.webp?v=1790975810",
+                "city": "Río Cuarto",
+                "province": "Córdoba",
+                "stream": "https://streaming.gostreaming.com.ar/8118/;",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "cordoba-radio-ciudad-monte-cristo",
+                "name": "Radio Ciudad Monte Cristo",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-ciudad-monte-cristo.webp?v=1788004015",
+                "city": "Monte Cristo",
+                "province": "Córdoba",
+                "stream": "https://radios.solumedia.com:6624/stream",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "cordoba-radio-concierto",
+                "name": "Radio Concierto",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-concierto.webp?v=1790539202",
+                "city": "Oliva",
+                "province": "Córdoba",
+                "stream": "https://radio01.ferozo.com/proxy/ra01000911?mp=/;",
+                "categories": [
+                    "folklore",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "cordoba-radio-cristiana-alfa",
+                "name": "Radio Cristiana Alfa",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-cristiana-alfa.webp?v=1791307963",
+                "city": "Río Tercero",
+                "province": "Córdoba",
+                "stream": "https://stream.radiocristianaalfa.com.ar/stream",
+                "categories": [
+                    "religion"
+                ]
+            },
+            {
+                "id": "cordoba-radio-curva",
+                "name": "Radio Curva",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-curva.webp?v=1791194402",
+                "city": "Salsipuedes",
+                "province": "Córdoba",
+                "stream": "https://a.tunzilla.com/http://server9.veemesoft.com.ar:11618/;",
+                "categories": [
+                    "folklore"
+                ]
+            },
+            {
+                "id": "cordoba-radio-explosiva-99-5",
+                "name": "Radio Explosiva 99.5",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-explosiva-995.webp?v=1791194402",
+                "city": "Villa Dolores",
+                "province": "Córdoba",
+                "stream": "https://a.tunzilla.com/http://streaming.radiosenlinea.com.ar:8082/stream/;",
+                "categories": [
+                    "deportes",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "cordoba-radio-fm-96-5-power-station",
+                "name": "Radio FM 96.5 Power Station",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-fm-965-power-station.webp?v=1797352165",
+                "city": "Huinca Renancó",
+                "province": "Córdoba",
+                "stream": "https://server4.hostradios.com/8280/stream",
+                "categories": [
+                    "deportes",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "cordoba-radio-fm-mega-99-9-rio-cuarto",
+                "name": "Radio FM Mega 99.9 Rio Cuarto",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-fm-mega-999-rio-cuarto.webp?v=1791194402",
+                "city": "Río Cuarto",
+                "province": "Córdoba",
+                "stream": "https://streaming.escuchanosonline.com:7121/stream",
+                "categories": [
+                    "tropical",
+                    "musica"
+                ]
+            },
+            {
+                "id": "cordoba-radio-grk-cuarteto",
+                "name": "Radio GRK Cuarteto",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-grk-cuarteto.webp?v=1791194402",
+                "city": "Córdoba",
+                "province": "Córdoba",
+                "stream": "https://server.laradio.online/proxy/carlos_lopez?mp=/stream",
+                "categories": [
+                    "tropical"
+                ]
+            },
+            {
+                "id": "cordoba-radio-inedita",
+                "name": "Radio Inédita",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-inedita-1039.webp?v=1791194402",
+                "city": "Córdoba",
+                "province": "Córdoba",
+                "stream": "https://streaming.dainusradio.com:9877/stream",
+                "categories": [
+                    "musica",
+                    "folklore",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "cordoba-radio-jesus-maria",
+                "name": "Radio Jesús María",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-jesus-maria.webp?v=1791194402",
+                "city": "Jesús María",
+                "province": "Córdoba",
+                "stream": "https://srv10.streamingradio.ar:7129/stream",
+                "categories": [
+                    "folklore",
+                    "deportes",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "cordoba-radio-juntos",
+                "name": "Radio Juntos",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-juntos.webp?v=1791194402",
+                "city": "Villa Dolores",
+                "province": "Córdoba",
+                "stream": "https://server.radiostreaming.com.ar/8594/stream",
+                "categories": [
+                    "deportes",
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "cordoba-radio-la-cope",
+                "name": "Radio La Cope",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-cooperativa-963.webp?v=1791194402",
+                "city": "Villa Dolores",
+                "province": "Córdoba",
+                "stream": "https://streaming2.locucionar.com/proxy/multicemdo?mp=/stream",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "cordoba-radio-la-gigante",
+                "name": "Radio La Gigante",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-la-gigante.webp?v=1791194402",
+                "city": "Villa Dolores",
+                "province": "Córdoba",
+                "stream": "https://streaming01.radiosenlinea.com.ar/8172/stream",
+                "categories": [
+                    "tropical"
+                ]
+            },
+            {
+                "id": "cordoba-radio-la-minga",
+                "name": "Radio La Minga",
+                "image": "https://cdn.radoxo.com/images/argentina/la-minga.webp?v=1790683202",
+                "city": "Villa Giardino",
+                "province": "Córdoba",
+                "stream": "https://vps-c0159cbc.vps.ovh.ca/4240/;",
+                "categories": [
+                    "otros"
+                ]
+            },
+            {
+                "id": "cordoba-radio-la-red-rio-cuarto",
+                "name": "Radio La Red Río Cuarto",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-la-red-rio-cuarto.webp?v=1791194402",
+                "city": "Río Cuarto",
+                "province": "Córdoba",
+                "stream": "https://radio01.ferozo.com/proxy/ra01001128?mp=/stream",
+                "categories": [
+                    "deportes",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "cordoba-radio-la-ronda",
+                "name": "Radio La Ronda",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-la-ronda.webp?v=1789121210",
+                "city": "Colonia Caroya",
+                "province": "Córdoba",
+                "stream": "https://server.laradio.online/proxy/david_dandrea?mp=/stream",
+                "categories": [
+                    "deportes",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "cordoba-radio-lola",
+                "name": "Radio LOLA",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-lola.webp?v=1791194402",
+                "city": "Río Cuarto",
+                "province": "Córdoba",
+                "stream": "https://media.cdnvid.com/public/flej0ivmiktm.m3u8",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "cordoba-radio-municipal-de-james-craik",
+                "name": "Radio Municipal de James Craik",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-municipal-1049.webp?v=1791194402",
+                "city": "James Craik",
+                "province": "Córdoba",
+                "stream": "https://sonicpanel.hostradios.com/8738/stream",
+                "categories": [
+                    "deportes",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "cordoba-radio-municipal-de-la-paz",
+                "name": "Radio Municipal de La Paz",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-municipal-de-la-paz.webp?v=1797889040",
+                "city": "La Paz",
+                "province": "Córdoba",
+                "stream": "https://streaming01.radiosenlinea.com.ar:10384/stream",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "cordoba-radio-municipal-monte-cristo-87-9",
+                "name": "Radio Municipal Monte Cristo 87.9",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-municipal-monte-cristo-879.webp?v=1791194402",
+                "city": "Monte Cristo",
+                "province": "Córdoba",
+                "stream": "https://stm2.livecastradio.com:20150/;",
+                "categories": [
+                    "deportes",
+                    "folklore",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "cordoba-radio-musicalisima",
+                "name": "Radio Musicalisima",
+                "image": "https://cdn.radoxo.com/images/argentina/musicalisima.webp?v=1791194402",
+                "city": "Córdoba",
+                "province": "Córdoba",
+                "stream": "https://stream.zeno.fm/qgmu8egy8vzuv",
+                "categories": [
+                    "musica",
+                    "tropical"
+                ]
+            },
+            {
+                "id": "cordoba-radio-nuevos-horizontes",
+                "name": "Radio Nuevos Horizontes",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-nuevos-horizontes.webp?v=1791194402",
+                "city": "Córdoba",
+                "province": "Córdoba",
+                "stream": "https://server7.hostradios.com:7114/stream",
+                "categories": [
+                    "deportes",
+                    "folklore",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "cordoba-radio-oncativo",
+                "name": "Radio Oncativo",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-oncativo.webp?v=1791194402",
+                "city": "Oncativo",
+                "province": "Córdoba",
+                "stream": "https://srv7.streamingradio.ar/8344/;",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "cordoba-radio-pajarito-azul",
+                "name": "Radio Pajarito Azul",
+                "image": "https://cdn.radoxo.com/images/argentina/mhlh-radio.webp?v=1791194402",
+                "city": "San Marcos Sierras",
+                "province": "Córdoba",
+                "stream": "https://server.radiostreaming.com.ar/8120/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "cordoba-radio-pone-la-pava",
+                "name": "Radio Poné La Pava",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-pone-la-pava.webp?v=1791194402",
+                "city": "Córdoba",
+                "province": "Córdoba",
+                "stream": "https://a.tunzilla.com/http://sc.host-live.com:8132/stream",
+                "categories": [
+                    "folklore"
+                ]
+            },
+            {
+                "id": "cordoba-radio-popular",
+                "name": "Radio Popular",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-popular-general-deheza.webp?v=1790902801",
+                "city": "General Deheza",
+                "province": "Córdoba",
+                "stream": "https://a.tunzilla.com/http://streaming.escuchanosonline.com:8486/stream/",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "cordoba-radio-power-104-1",
+                "name": "Radio Power 104.1",
+                "image": "https://cdn.radoxo.com/images/argentina/power-1041-fm.webp?v=1791194402",
+                "city": "Villa Dolores",
+                "province": "Córdoba",
+                "stream": "https://a.tunzilla.com/http://server.laradio.online:9273/stream/;",
+                "categories": [
+                    "deportes",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "cordoba-radio-presencia",
+                "name": "Radio Presencia",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-presencia.webp?v=1788879601",
+                "city": "Córdoba",
+                "province": "Córdoba",
+                "stream": "https://01.solumedia.com.ar:8516/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "cordoba-radio-pulxo-95-1",
+                "name": "Radio Pulxo 95.1",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-pulxo-951.webp?v=1791194402",
+                "city": "Córdoba",
+                "province": "Córdoba",
+                "stream": "https://server7.hostradios.com:8148/stream",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "cordoba-radio-quilpo-fm-100-7",
+                "name": "Radio Quilpo FM 100.7",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-quilpo-fm-1007.webp?v=1791194402",
+                "city": "San Marcos Sierras",
+                "province": "Córdoba",
+                "stream": "https://a.tunzilla.com/http://nvradios.com:9352/radio.mp3",
+                "categories": [
+                    "musica",
+                    "folklore"
+                ]
+            },
+            {
+                "id": "cordoba-radio-recuerdos",
+                "name": "Radio Recuerdos",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-recuerdos.webp?v=1791194402",
+                "city": "Córdoba",
+                "province": "Córdoba",
+                "stream": "https://stream.zeno.fm/tb4t1tdmuzzuv",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "cordoba-radio-regional",
+                "name": "Radio Regional",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-regional.webp?v=1790960401",
+                "city": "Las Varillas",
+                "province": "Córdoba",
+                "stream": "https://radio02.ferozo.com/proxy/ra02001246?mp=/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "cordoba-radio-reymod",
+                "name": "Radio ReyMod",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-reymod.webp?v=1797896915",
+                "city": "Córdoba",
+                "province": "Córdoba",
+                "stream": "https://server.streamcasthd.com/8186/stream",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "cordoba-radio-sampacho",
+                "name": "Radio Sampacho",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-sampacho-971.webp?v=1797949389",
+                "city": "Sampacho",
+                "province": "Córdoba",
+                "stream": "https://streaming5.locucionar.com/proxy/radiosampacho?mp=/stream",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "cordoba-radio-show",
+                "name": "Radio Show",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-show.webp?v=1788109835",
+                "city": "Villa María",
+                "province": "Córdoba",
+                "stream": "https://sonicpanel.hostradios.com/8704/stream",
+                "categories": [
+                    "deportes",
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "cordoba-radio-showsport",
+                "name": "Radio Showsport",
+                "image": "https://cdn.radoxo.com/images/argentina/showsport-la-red.webp?v=1791194402",
+                "city": "Córdoba",
+                "province": "Córdoba",
+                "stream": "https://streaming.gostreaming.com.ar:10929/stream",
+                "categories": [
+                    "deportes",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "cordoba-radio-sintonia-102",
+                "name": "Radio Sintonia 102",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-sintonia-102.webp?v=1791144001",
+                "city": "Monte Maíz",
+                "province": "Córdoba",
+                "stream": "https://stream.radioservice.org/8046/stream",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "cordoba-radio-stylo-villa-dolores",
+                "name": "Radio Stylo Villa Dolores",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-stylo-villa-dolores.webp?v=1791194402",
+                "city": "Villa Dolores",
+                "province": "Córdoba",
+                "stream": "https://streaming1.locucionar.com/proxy/robertocarram?mp=/stream",
+                "categories": [
+                    "folklore",
+                    "noticias",
+                    "musica"
+                ]
+            },
+            {
+                "id": "cordoba-radio-sucesos",
+                "name": "Radio Sucesos",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-sucesos.webp?v=1791194402",
+                "city": "Córdoba 104.7 FM -",
+                "province": "Córdoba",
+                "stream": "https://streaming.dainusradio.com:2341/stream/1/",
+                "categories": [
+                    "deportes",
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "cordoba-radio-sur",
+                "name": "Radio Sur",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-sur.webp?v=1791194402",
+                "city": "Córdoba",
+                "province": "Córdoba",
+                "stream": "https://streaming.dainusradio.com:9848/stream",
+                "categories": [
+                    "musica",
+                    "folklore",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "cordoba-fm-alpa-corral",
+                "name": "FM Alpa Corral",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-alpa-corral.webp?v=1797867219",
+                "city": "Córdoba",
+                "province": "Córdoba",
+                "stream": "https://vps-c0159cbc.vps.ovh.ca/9578/;",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "cordoba-radio-villa-maria",
+                "name": "Radio Villa María",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-villa-maria.webp?v=1790370001",
+                "city": "Villa María 930 AM,",
+                "province": "Córdoba",
+                "stream": "https://server6.hostradios.com/8544/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "cordoba-rc2-radio-leones",
+                "name": "RC2 Radio Leones",
+                "image": "https://cdn.radoxo.com/images/argentina/rc2-fm-leones.webp?v=1789085934",
+                "city": "Leones",
+                "province": "Córdoba",
+                "stream": "https://a.tunzilla.com/http://www.genexservicios.com:8250/;",
+                "categories": [
+                    "folklore"
+                ]
+            },
+            {
+                "id": "cordoba-red-carismatica-multimedia-rcm",
+                "name": "Red Carismática Multimedia (RCM)",
+                "image": "https://cdn.radoxo.com/images/argentina/red-carismatica-multimedia-rcm.webp?v=1791194402",
+                "city": "Córdoba",
+                "province": "Córdoba",
+                "stream": "https://streaming5.locucionar.com/proxy/redcarismatica?mp=/stream",
+                "categories": [
+                    "otros"
+                ]
+            },
+            {
+                "id": "cordoba-red-del-evangelio-en-vivo",
+                "name": "Red Del Evangelio En Vivo",
+                "image": "https://cdn.radoxo.com/images/argentina/red-del-evangelio-en-vivo.webp?v=1790179202",
+                "city": "Córdoba",
+                "province": "Córdoba",
+                "stream": "https://sonicpanel.oficialserver.com:7217/stream",
+                "categories": [
+                    "religion",
+                    "musica"
+                ]
+            },
+            {
+                "id": "cordoba-red-panorama",
+                "name": "Red Panorama",
+                "image": "https://cdn.radoxo.com/images/argentina/red-panorama.webp?v=1789151070",
+                "city": "Marcos Juárez",
+                "province": "Córdoba",
+                "stream": "https://sonicpanel.hostradios.com/8706/stream",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "cordoba-rh1-radio-integracion",
+                "name": "RH1 Radio Integración",
+                "image": "https://cdn.radoxo.com/images/argentina/rh1-radio-integracion.webp?v=1791194402",
+                "city": "Hernando",
+                "province": "Córdoba",
+                "stream": "https://server.streamcasthd.com/8122/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "cordoba-rockandrolla",
+                "name": "Rockandrolla",
+                "image": "https://cdn.radoxo.com/images/argentina/rockandrolla.webp?v=1791194402",
+                "city": "Villa María",
+                "province": "Córdoba",
+                "stream": "https://rock.urbanacordoba.com.ar/;",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "cordoba-rockargento",
+                "name": "RockArgentO",
+                "image": "https://cdn.radoxo.com/images/argentina/rockargento.webp?v=1791194402",
+                "city": "Río Cuarto",
+                "province": "Córdoba",
+                "stream": "https://stream.zeno.fm/59nxz9b1pa0uv",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "cordoba-skorpio-fm-102-5",
+                "name": "Skorpio FM 102.5",
+                "image": "https://cdn.radoxo.com/images/argentina/skorpio-fm-1025.webp?v=1791136802",
+                "city": "Vicuña Mackenna",
+                "province": "Córdoba",
+                "stream": "https://radios.streamingdha.com.ar/8052/;",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "cordoba-soho-fm",
+                "name": "Soho FM",
+                "image": "https://cdn.radoxo.com/images/argentina/soho-fm.webp?v=1791194402",
+                "city": "Villa Carlos Paz",
+                "province": "Córdoba",
+                "stream": "https://01.solumedia.com.ar:8350/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "cordoba-sosteniendo-utopias",
+                "name": "Sosteniendo Utopías",
+                "image": "https://cdn.radoxo.com/images/argentina/sosteniendo-utopias.webp?v=1791194402",
+                "city": "Córdoba",
+                "province": "Córdoba",
+                "stream": "https://01.solumedia.com.ar:8898/stream",
+                "categories": [
+                    "folklore"
+                ]
+            },
+            {
+                "id": "cordoba-sunder-fm",
+                "name": "Sunder FM",
+                "image": "https://cdn.radoxo.com/images/argentina/sunder-radio-fm.webp?v=1788562801",
+                "city": "Cruz Alta",
+                "province": "Córdoba",
+                "stream": "https://streaming01.shockmedia.com.ar/9108/stream",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "cordoba-suquia-plus",
+                "name": "Suquía Plus",
+                "image": "https://cdn.radoxo.com/images/argentina/suquia-plus.webp?v=1791194402",
+                "city": "Córdoba",
+                "province": "Córdoba",
+                "stream": "https://streaming01.shockmedia.com.ar/9910/;",
+                "categories": [
+                    "deportes",
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "cordoba-todas-las-voces",
+                "name": "Todas las Voces",
+                "image": "https://cdn.radoxo.com/images/argentina/todas-las-voces.webp?v=1791194402",
+                "city": "Villa Carlos Paz",
+                "province": "Córdoba",
+                "stream": "https://radio02.ferozo.com/proxy/ra02001506?mp=/stream",
+                "categories": [
+                    "folklore"
+                ]
+            },
+            {
+                "id": "cordoba-viejo-verde-radio",
+                "name": "Viejo Verde Radio",
+                "image": "https://cdn.radoxo.com/images/argentina/viejo-verde-radio.webp?v=1797940174",
+                "city": "Córdoba",
+                "province": "Córdoba",
+                "stream": "https://stm2.livecastradio.com:20072/stream;/",
+                "categories": [
+                    "musica",
+                    "folklore"
+                ]
+            },
+            {
+                "id": "cordoba-xanaes-classic",
+                "name": "Xanaes Classic",
+                "image": "https://cdn.radoxo.com/images/argentina/xanaes-classic.webp?v=1791194402",
+                "city": "Arroyito",
+                "province": "Córdoba",
+                "stream": "https://streaming.escuchanosonline.com:7297/stream",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "cordoba-zeta-fm-101-5",
+                "name": "Zeta FM 101.5",
+                "image": "https://cdn.radoxo.com/images/argentina/zeta-fm-1015.webp?v=1789783201",
+                "city": "Río Cuarto",
+                "province": "Córdoba",
+                "stream": "https://streaming.radiosenlinea.com.ar/8178/stream",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "cordoba-zonica",
+                "name": "ZONICA",
+                "image": "https://cdn.radoxo.com/images/argentina/zonica.webp?v=1789242854",
+                "city": "Arroyito",
+                "province": "Córdoba",
+                "stream": "https://stream.zeno.fm/qox3uv1nmvbtv",
+                "categories": [
+                    "religion"
+                ]
+            },
+            {
+                "id": "cordoba-gamba-fm-rio-cuarto",
+                "name": "Gamba FM Río Cuarto",
+                "image": "https://cdn.radoxo.com/images/argentina/gamba-fm-rio-cuarto.webp?v=1790535601",
+                "city": "Río Cuarto",
+                "province": "Córdoba",
+                "stream": "https://server.laradio.online/proxy/diego_bussi?mp=/stream",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "cordoba-radio-urbana-96-3-fm",
+                "name": "Radio Urbana 96.3 FM",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-urbana-963.webp?v=1790125201",
+                "city": "Morteros",
+                "province": "Córdoba",
+                "stream": "https://online.coopmorteros.coop/radiourbana/canal01.m3u8",
+                "categories": [
+                    "noticias"
+                ]
             }
         ]
     }
