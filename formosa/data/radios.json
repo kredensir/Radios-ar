@@ -16,6 +16,19 @@
                 ]
             },
             {
+                "id": "formosa-clan-fm-online",
+                "name": "Clan FM Online",
+                "web": "http://www.radioclanfm.com/",
+                "image": "https://static.mytuner.mobi/media/tvos_radios/986/radio-clan-fm.c749e938.jpg",
+                "city": "Ciudad de Formosa",
+                "province": "Formosa",
+                "stream": "https://stream-179.zeno.fm/7krtygmrvy8uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiI3a3J0eWdtcnZ5OHV2IiwiaG9zdCI6InN0cmVhbS0xNzkuemVuby5mbSIsInJ0dGwiOjUsImp0aSI6IjJRUGNrNDhuVHo2WEN3dWxqdTJfNUEiLCJpYXQiOjE3NzYyOTE0MzYsImV4cCI6MTc3NjI5MTQ5Nn0.g9ATsTxfk6DBov3lYwItVMjLEtbbFNVQlRhh0FIyx9w",
+                "categories": [
+                    "deportes",
+                    "noticias"
+                ]
+            },
+            {
                 "id": "formosa-fernando-907",
                 "name": "Fernando FM 90.7",
                 "web": "http://www.radiofernando.com.ar/",
@@ -64,37 +77,12 @@
                     "musica",
                     "noticias"
                 ]
-            },
-            {
-                "id": "formosa-clan-fm-online",
-                "name": "Clan FM Online",
-                "web": "http://www.radioclanfm.com/",
-                "image": "https://static.mytuner.mobi/media/tvos_radios/986/radio-clan-fm.c749e938.jpg",
-                "city": "Ciudad de Formosa",
-                "province": "Formosa",
-                "stream": "https://stream-179.zeno.fm/7krtygmrvy8uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiI3a3J0eWdtcnZ5OHV2IiwiaG9zdCI6InN0cmVhbS0xNzkuemVuby5mbSIsInJ0dGwiOjUsImp0aSI6IjJRUGNrNDhuVHo2WEN3dWxqdTJfNUEiLCJpYXQiOjE3NzYyOTE0MzYsImV4cCI6MTc3NjI5MTQ5Nn0.g9ATsTxfk6DBov3lYwItVMjLEtbbFNVQlRhh0FIyx9w",
-                "categories": [
-                    "deportes",
-                    "noticias"
-                ]
             }
         ]
     },
     {
         "zone": "Pilcomayo y Extremo Oeste",
         "items": [
-            {
-                "id": "formosa-fiesta-clorinda-online",
-                "name": "Fiesta Clorinda Online",
-                "web": "http://radiofiestaclorinda.tk/",
-                "image": "https://static.mytuner.mobi/media/tvos_radios/627/radio-fiesta-clorinda.2c428e5f.png",
-                "city": "Clorinda",
-                "province": "Formosa",
-                "stream": "https://stream.zeno.fm/u6r9821rp2zuv",
-                "categories": [
-                    "musica"
-                ]
-            },
             {
                 "id": "formosa-Formosa-88.1",
                 "name": "Radio Formosa FM 88.1",
@@ -109,15 +97,28 @@
                 ]
             },
             {
-                "id": "formosa-Fiesta-Clorinda-Online",
-                "name": "Fiesta Clorinda Online",
-                "image": "https://static.mytuner.mobi/media/tvos_radios/627/radio-fiesta-clorinda.9dab6ea2.jpg",
-                "web": "radiofiesta.enhd.ar/",
-                "city": "Clorinda",
+                "id": "formosa-La-Ganga-FM-91.7",
+                "name": "La Ganga FM 91.7",
+                "image": "https://static.mytuner.mobi/media/tvos_radios/691/la-ganga-fm-917.e235528b.jpg",
+                "web": "https://www.lagangafm.tk/",
+                "city": "Ciudad de Formosa",
                 "province": "Formosa",
-                "stream": "https://radiohd.net:8126/stream",
+                "stream": "https://server6.hostradios.com/8374/stream",
                 "categories": [
+                    "comunidad",
                     "musica"
+                ]
+            },
+            {
+                "id": "formosa-La-Voz-Digital-Online",
+                "name": "La Voz Digital Online",
+                "image": "https://static.mytuner.mobi/media/tvos_radios/862/la-voz-digital.56e67961.jpg",
+                "web": "www.radiolavoz.com.ar/",
+                "city": "Ciudad de Formosa",
+                "province": "Formosa",
+                "stream": "https://streaming01.shockmedia.com.ar:10884/stream?icy=http",
+                "categories": [
+                    "comunidad"
                 ]
             },
             {
@@ -133,13 +134,25 @@
                 ]
             },
             {
-                "id": "formosa-La-Voz-Digital-Online",
-                "name": "La Voz Digital Online",
-                "image": "https://static.mytuner.mobi/media/tvos_radios/862/la-voz-digital.56e67961.jpg",
-                "web": "www.radiolavoz.com.ar/",
+                "id": "formosa-Radio-Exa-FM-977",
+                "name": "Radio Exa FM 97.7",
+                "image": "https://player-radio-backend.inovanex.com/images/RADIO%20EXA%2097.70_1753901398760.webp",
+                "web": "https://www.radioexaformosa.com/",
                 "city": "Ciudad de Formosa",
                 "province": "Formosa",
-                "stream": "https://streaming01.shockmedia.com.ar:10884/stream?icy=http",
+                "stream": "https://cdn.instream.audio:9750/stream",
+                "categories": [
+                    "comunidad"
+                ]
+            },
+            {
+                "id": "formosa-Radio-Taní-Online",
+                "name": "Radio Taní Online",
+                "image": "https://imagenes.nvradios.com/images/rkmmW.png",
+                "web": "https://tani-radio.blogspot.com/",
+                "city": "Ciudad de Formosa",
+                "province": "Formosa",
+                "stream": "https://autodj.nvradios.com/radio/8360/radio.mp3",
                 "categories": [
                     "comunidad"
                 ]
@@ -158,6 +171,30 @@
                 ]
             },
             {
+                "id": "formosa-fiesta-clorinda-online",
+                "name": "Fiesta Clorinda Online",
+                "web": "http://radiofiestaclorinda.tk/",
+                "image": "https://static.mytuner.mobi/media/tvos_radios/627/radio-fiesta-clorinda.2c428e5f.png",
+                "city": "Clorinda",
+                "province": "Formosa",
+                "stream": "https://stream.zeno.fm/u6r9821rp2zuv",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "formosa-Fiesta-Clorinda-Online",
+                "name": "Fiesta Clorinda Online",
+                "image": "https://static.mytuner.mobi/media/tvos_radios/627/radio-fiesta-clorinda.9dab6ea2.jpg",
+                "web": "radiofiesta.enhd.ar/",
+                "city": "Clorinda",
+                "province": "Formosa",
+                "stream": "https://radiohd.net:8126/stream",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
                 "id": "formosa-FM-Clorinda-93.1",
                 "name": "FM Clorinda 93.1",
                 "image": "https://static.mytuner.mobi/media/tvos_radios/434/fm-clorinda-931.6adf4662.png",
@@ -168,6 +205,18 @@
                 "categories": [
                     "comunidad",
                     "noticias"
+                ]
+            },
+            {
+                "id": "formosa-Fm-la-Torre-983",
+                "name": "Fm la Torre FM 98.3",
+                "image": "https://static.mytuner.mobi/media/tvos_radios/016/fm-la-torre983.bafd90de.png",
+                "web": "https://fmlatorreelcolorado983.blogspot.com/",
+                "city": "El Colorado",
+                "province": "Formosa",
+                "stream": "http://stream-174.zeno.fm/thtrveenduhvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ0aHRydmVlbmR1aHZ2IiwiaG9zdCI6InN0cmVhbS0xNzQuemVuby5mbSIsInJ0dGwiOjUsImp0aSI6IkRhWUhFQllvU2Itb1duZHRDNHk3ekEiLCJpYXQiOjE3NzcyOTk0NDcsImV4cCI6MTc3NzI5OTUwN30.GCTNK9SbcQRAqpRt8Qtj3ACPoae5FoJz0E_HPGN2XCY",
+                "categories": [
+                    "comunidad"
                 ]
             },
             {
@@ -194,55 +243,6 @@
                 "categories": [
                     "musica"
                 ]
-            },
-            {
-                "id": "formosa-Fm-la-Torre-983",
-                "name": "Fm la Torre FM 98.3",
-                "image": "https://static.mytuner.mobi/media/tvos_radios/016/fm-la-torre983.bafd90de.png",
-                "web": "https://fmlatorreelcolorado983.blogspot.com/",
-                "city": "El Colorado",
-                "province": "Formosa",
-                "stream": "http://stream-174.zeno.fm/thtrveenduhvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ0aHRydmVlbmR1aHZ2IiwiaG9zdCI6InN0cmVhbS0xNzQuemVuby5mbSIsInJ0dGwiOjUsImp0aSI6IkRhWUhFQllvU2Itb1duZHRDNHk3ekEiLCJpYXQiOjE3NzcyOTk0NDcsImV4cCI6MTc3NzI5OTUwN30.GCTNK9SbcQRAqpRt8Qtj3ACPoae5FoJz0E_HPGN2XCY",
-                "categories": [
-                    "comunidad"
-                ]
-            },
-            {
-                "id": "formosa-La-Ganga-FM-91.7",
-                "name": "La Ganga FM 91.7",
-                "image": "https://static.mytuner.mobi/media/tvos_radios/691/la-ganga-fm-917.e235528b.jpg",
-                "web": "https://www.lagangafm.tk/",
-                "city": "Ciudad de Formosa",
-                "province": "Formosa",
-                "stream": "https://server6.hostradios.com/8374/stream",
-                "categories": [
-                    "comunidad",
-                    "musica"
-                ]
-            },
-            {
-                "id": "formosa-Radio-Taní-Online",
-                "name": "Radio Taní Online",
-                "image": "https://imagenes.nvradios.com/images/rkmmW.png",
-                "web": "https://tani-radio.blogspot.com/",
-                "city": "Ciudad de Formosa",
-                "province": "Formosa",
-                "stream": "https://autodj.nvradios.com/radio/8360/radio.mp3",
-                "categories": [
-                    "comunidad"
-                ]
-            },
-            {
-                "id": "formosa-Radio-Exa-FM-977",
-                "name": "Radio Exa FM 97.7",
-                "image": "https://player-radio-backend.inovanex.com/images/RADIO%20EXA%2097.70_1753901398760.webp",
-                "web": "https://www.radioexaformosa.com/",
-                "city": "Ciudad de Formosa",
-                "province": "Formosa",
-                "stream": "https://cdn.instream.audio:9750/stream",
-                "categories": [
-                    "comunidad"
-                ]
             }
         ]
     },
@@ -250,41 +250,14 @@
         "zone": "Otras",
         "items": [
             {
-                "id": "formosa-radio-del-sol-formosa",
-                "name": "Radio Del Sol Formosa",
-                "image": "https://radioarg.net/storage/radios/8186/10308/conversions/del-sol-formosa-lg.webp",
-                "city": "Formosa",
+                "id": "formosa-erm",
+                "name": "ERM",
+                "image": "https://cdn.radoxo.com/images/argentina/erm.webp?v=1791194402",
+                "city": "El Colorado",
                 "province": "Formosa",
-                "stream": "https://stmvideo7.livecastv.com/rds959/rds959/playlist.m3u8",
+                "stream": "https://stream.zeno.fm/j1roordcrgdvv",
                 "categories": [
-                    "otros"
-                ],
-                "web": "https://radioarg.net/del-sol-formosa"
-            },
-            {
-                "id": "formosa-radio-parque",
-                "name": "Radio Parque",
-                "image": "https://ui-avatars.com/api/?name=Radio+Parque&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
-                "city": "Formosa",
-                "province": "Formosa",
-                "stream": "https://ssl.radiosnethosting.com/index.php?port=8114",
-                "categories": [
-                    "musica",
-                    "folklore",
-                    "noticias"
-                ],
-                "web": "https://ssl.radiosnethosting.com/"
-            },
-            {
-                "id": "formosa-las-lomitas-radio-nacional",
-                "name": "Las Lomitas - Radio Nacional",
-                "image": "https://myradioenvivo.ar/public/uploads/radio_img/radio-nacional/list_45.jpg",
-                "city": "Las Lomitas 93.5 FM -",
-                "province": "Formosa",
-                "stream": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad20",
-                "categories": [
-                    "deportes",
-                    "noticias"
+                    "musica"
                 ]
             },
             {
@@ -312,17 +285,6 @@
                 ]
             },
             {
-                "id": "formosa-erm",
-                "name": "ERM",
-                "image": "https://cdn.radoxo.com/images/argentina/erm.webp?v=1791194402",
-                "city": "El Colorado",
-                "province": "Formosa",
-                "stream": "https://stream.zeno.fm/j1roordcrgdvv",
-                "categories": [
-                    "musica"
-                ]
-            },
-            {
                 "id": "formosa-fm-104-5-la-radio",
                 "name": "FM 104.5 La Radio",
                 "image": "https://cdn.radoxo.com/images/argentina/fm-1045-la-radio.webp?v=1791194402",
@@ -346,6 +308,18 @@
                 ]
             },
             {
+                "id": "formosa-fm-la-nueva-98-1",
+                "name": "FM La Nueva 98.1",
+                "image": "https://cdn.radoxo.com/images/argentina/la-nueva.webp?v=1791194402",
+                "city": "Formosa",
+                "province": "Formosa",
+                "stream": "https://streaming2.locucionar.com/proxy/lanueva?mp=/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
                 "id": "formosa-la-100-formosa",
                 "name": "La 100 Formosa",
                 "image": "https://cdn.radoxo.com/images/argentina/la-100-formosa.webp?v=1796237001",
@@ -353,19 +327,6 @@
                 "province": "Formosa",
                 "stream": "https://live-ar1.cdnrad.com/hls/radio-1779/live.m3u8",
                 "categories": [
-                    "musica",
-                    "noticias"
-                ]
-            },
-            {
-                "id": "formosa-fm-dimension-88-5",
-                "name": "FM Dimensión 88.5",
-                "image": "https://cdn.radoxo.com/images/argentina/fm-dimension-885.webp?v=1797875987",
-                "city": "Laguna Naineck",
-                "province": "Formosa",
-                "stream": "https://radiohd.net/3508/stream",
-                "categories": [
-                    "deportes",
                     "musica",
                     "noticias"
                 ]
@@ -393,6 +354,18 @@
                     "musica",
                     "folklore"
                 ]
+            },
+            {
+                "id": "formosa-radio-del-sol-formosa",
+                "name": "Radio Del Sol Formosa",
+                "image": "https://radioarg.net/storage/radios/8186/10308/conversions/del-sol-formosa-lg.webp",
+                "city": "Formosa",
+                "province": "Formosa",
+                "stream": "https://stmvideo7.livecastv.com/rds959/rds959/playlist.m3u8",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://radioarg.net/del-sol-formosa"
             },
             {
                 "id": "formosa-radio-latinoamericana-digital",
@@ -441,6 +414,20 @@
                 ]
             },
             {
+                "id": "formosa-radio-parque",
+                "name": "Radio Parque",
+                "image": "https://ui-avatars.com/api/?name=Radio+Parque&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+                "city": "Formosa",
+                "province": "Formosa",
+                "stream": "https://ssl.radiosnethosting.com/index.php?port=8114",
+                "categories": [
+                    "musica",
+                    "folklore",
+                    "noticias"
+                ],
+                "web": "https://ssl.radiosnethosting.com/"
+            },
+            {
                 "id": "formosa-radio-uno-formosa",
                 "name": "Radio Uno Formosa",
                 "image": "https://cdn.radoxo.com/images/argentina/radio-uno-formosa.webp?v=1794767557",
@@ -474,6 +461,31 @@
                 ]
             },
             {
+                "id": "formosa-lra-8-radio-nacional-formosa",
+                "name": "LRA 8 Radio Nacional Formosa",
+                "image": "https://radioarg.net/storage/radios/7779/73049/conversions/aXSgNjsj7szqxEyoUhlLgA5Be0Qvdk-metabmFjaW9uYWwtYW0tODcwLmpwZw==--lg.webp",
+                "city": "Formosa 94.1 FM,",
+                "province": "Formosa",
+                "stream": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad8",
+                "categories": [
+                    "noticias"
+                ],
+                "web": "https://radioarg.net/nacional-formosa"
+            },
+            {
+                "id": "formosa-fm-dimension-88-5",
+                "name": "FM Dimensión 88.5",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-dimension-885.webp?v=1797875987",
+                "city": "Laguna Naineck",
+                "province": "Formosa",
+                "stream": "https://radiohd.net/3508/stream",
+                "categories": [
+                    "deportes",
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
                 "id": "formosa-show-musical-de-alberto-beto-sanchez",
                 "name": "Show Musical De Alberto Beto Sánchez",
                 "image": "https://cdn.radoxo.com/images/argentina/show-musical-de-alberto-beto-sanchez.webp?v=1791194402",
@@ -497,26 +509,14 @@
                 ]
             },
             {
-                "id": "formosa-lra-8-radio-nacional-formosa",
-                "name": "LRA 8 Radio Nacional Formosa",
-                "image": "https://radioarg.net/storage/radios/7779/73049/conversions/aXSgNjsj7szqxEyoUhlLgA5Be0Qvdk-metabmFjaW9uYWwtYW0tODcwLmpwZw==--lg.webp",
-                "city": "Formosa 94.1 FM,",
+                "id": "formosa-las-lomitas-radio-nacional",
+                "name": "Las Lomitas - Radio Nacional",
+                "image": "https://myradioenvivo.ar/public/uploads/radio_img/radio-nacional/list_45.jpg",
+                "city": "Las Lomitas 93.5 FM -",
                 "province": "Formosa",
-                "stream": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad8",
+                "stream": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad20",
                 "categories": [
-                    "noticias"
-                ],
-                "web": "https://radioarg.net/nacional-formosa"
-            },
-            {
-                "id": "formosa-fm-la-nueva-98-1",
-                "name": "FM La Nueva 98.1",
-                "image": "https://cdn.radoxo.com/images/argentina/la-nueva.webp?v=1791194402",
-                "city": "Formosa",
-                "province": "Formosa",
-                "stream": "https://streaming2.locucionar.com/proxy/lanueva?mp=/stream",
-                "categories": [
-                    "musica",
+                    "deportes",
                     "noticias"
                 ]
             }
@@ -525,19 +525,6 @@
     {
         "zone": "Otras_2",
         "items": [
-            {
-                "id": "formosa-radio-gauchito-gil-fm-104-9",
-                "name": "Radio Gauchito Gil FM 104.9",
-                "image": "https://static-media.streema.com/media/cache/40/62/406234183cf0deb34f5a43499b9672f4.jpg",
-                "city": "Ibarreta",
-                "province": "Formosa",
-                "stream": "https://ohradio.cc:9432/stream/;",
-                "categories": [
-                    "folklore",
-                    "musica"
-                ],
-                "web": "https://radiotv.ar/gauchitogilibarreta"
-            },
             {
                 "id": "formosa-radio-libertad-98-5",
                 "name": "Radio Libertad 98.5",
@@ -574,6 +561,19 @@
                     "deportes"
                 ],
                 "web": "http://www.radionacional.com.ar/"
+            },
+            {
+                "id": "formosa-radio-gauchito-gil-fm-104-9",
+                "name": "Radio Gauchito Gil FM 104.9",
+                "image": "https://static-media.streema.com/media/cache/40/62/406234183cf0deb34f5a43499b9672f4.jpg",
+                "city": "Ibarreta",
+                "province": "Formosa",
+                "stream": "https://ohradio.cc:9432/stream/;",
+                "categories": [
+                    "folklore",
+                    "musica"
+                ],
+                "web": "https://radiotv.ar/gauchitogilibarreta"
             }
         ]
     }
