@@ -1161,5 +1161,21 @@
                 "web": "http://los40.com.ar/"
             }
         ]
+    },
+    {
+        "zone": "Otras",
+        "items": [
+            {
+                "id": "chubut-fm-capital-rawson",
+                "name": "FM Capital Rawson",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-capital-935.webp?v=1791194402",
+                "city": "Rawson",
+                "province": "Chubut",
+                "stream": "https://radios.solumedia.com:6092/stream/;",
+                "categories": [
+                    "noticias"
+                ]
+            }
+        ]
     }
 ]

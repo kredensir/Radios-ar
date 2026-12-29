@@ -643,5 +643,23 @@
                 "web": "https://zeno.fm/radio/la-primera-fm-965/"
             }
         ]
+    },
+    {
+        "zone": "Otras",
+        "items": [
+            {
+                "id": "larioja-orion-fm-chepes",
+                "name": "Orion FM Chepes",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-orion-chepes.webp?v=1791194402",
+                "city": "Chepes",
+                "province": "La Rioja",
+                "stream": "https://server4.hostradios.com:9624/stream",
+                "categories": [
+                    "tropical",
+                    "folklore",
+                    "noticias"
+                ]
+            }
+        ]
     }
 ]

@@ -995,5 +995,35 @@
                 "web": "https://milmg.com/"
             }
         ]
+    },
+    {
+        "zone": "Otras",
+        "items": [
+            {
+                "id": "chaco-fm-sapucai",
+                "name": "FM Sapucai",
+                "image": "https://ui-avatars.com/api/?name=FM+Sapucai&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+                "city": "Resistencia",
+                "province": "Chaco",
+                "stream": "https://ssl.radiosnethosting.com/index.php?port=9122",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ],
+                "web": "https://ssl.radiosnethosting.com/"
+            },
+            {
+                "id": "chaco-deep3-radio",
+                "name": "Deep3 Radio",
+                "image": "https://cdn.radoxo.com/images/argentina/deep3-radio.webp?v=1790539202",
+                "city": "Resistencia",
+                "province": "Chaco",
+                "stream": "https://radios.solumedia.com/6036/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            }
+        ]
     }
 ]

@@ -1576,6 +1576,51 @@
                     "otros"
                 ],
                 "web": "http://www.chajarialdia.com.ar/"
+            },
+            {
+                "id": "entrerios-animal-fm",
+                "name": "Animal FM",
+                "image": "https://cdn.radoxo.com/images/argentina/animal-fm.webp?v=1797882247",
+                "city": "Concepción del Uruguay",
+                "province": "Entre Ríos",
+                "stream": "https://stream.animalfm.com.ar/animalfm",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "entrerios-planet-fm",
+                "name": "Planet FM",
+                "image": "https://cdn.radoxo.com/images/argentina/planet-fm.webp?v=1791097202",
+                "city": "Paraná",
+                "province": "Entre Ríos",
+                "stream": "https://cs1.xcast.com.br/8884/8884/playlist.m3u8",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "entrerios-radio-integral-macia",
+                "name": "Radio Integral Maciá",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-integral-macia.webp?v=1797948890",
+                "city": "Maciá",
+                "province": "Entre Ríos",
+                "stream": "https://server7.hostradios.com:7072/stream",
+                "categories": [
+                    "folklore",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "entrerios-radio-municipal-villaguay",
+                "name": "Radio Municipal Villaguay",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-municipal-villaguay.webp?v=1791194402",
+                "city": "Villaguay",
+                "province": "Entre Ríos",
+                "stream": "https://streaming7.locucionar.com:26150/stream",
+                "categories": [
+                    "noticias"
+                ]
             }
         ]
     },

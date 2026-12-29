@@ -747,6 +747,30 @@
                     "tropical",
                     "noticias"
                 ]
+            },
+            {
+                "id": "tucuman-nacional-tucuman-mercedes-sosa",
+                "name": "Nacional Tucumán Mercedes Sosa",
+                "image": "https://myradioenvivo.ar/public/uploads/radio_img/radio-nacional/list_45.jpg",
+                "city": "San Miguel de Tucumán 98.7 FM -",
+                "province": "Tucumán",
+                "stream": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad15",
+                "categories": [
+                    "deportes",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "tucuman-radio-el-palomar",
+                "name": "Radio El Palomar",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-el-palomar.webp?v=1791194402",
+                "city": "San Miguel de Tucumán",
+                "province": "Tucumán",
+                "stream": "https://az03.streaminghd.net.ar:8232/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
             }
         ]
     },
