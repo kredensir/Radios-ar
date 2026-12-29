@@ -1285,14 +1285,14 @@
             {
                 "id": "buenosaires-aspen-mar-del-plata-89-3",
                 "name": "Aspen Mar del Plata 89.3",
+                "web": "https://radioarg.net/aspen-mar-del-plata-893",
                 "image": "https://radioarg.net/storage/radios/27596/84630/conversions/nX7DEIEjnDKuWQe2ZC4GyZjw0uaQkB-metaYXNwZW4tbWFyLWRlbC1wbGF0YS5qcGc=--lg.webp",
                 "city": "Buenos Aires",
                 "province": "Buenos Aires",
                 "stream": "https://streaming.escuchanosonline.com:7320/stream",
                 "categories": [
-                    "otros"
-                ],
-                "web": "https://radioarg.net/aspen-mar-del-plata-893"
+                    "musica"
+                ]
             },
             {
                 "id": "buenosaires-la-popu-92-3",
@@ -1744,14 +1744,14 @@
             {
                 "id": "buenosaires-aspen80s",
                 "name": "Aspen80s",
+                "web": "https://streamthe.world/",
                 "image": "https://ui-avatars.com/api/?name=Aspen80s&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
                 "city": "Buenos Aires",
                 "province": "Buenos Aires",
                 "stream": "https://live.streamthe.world/aspen80s",
                 "categories": [
-                    "otros"
-                ],
-                "web": "https://streamthe.world/"
+                    "musica"
+                ]
             },
             {
                 "id": "buenosaires-fm-cielo",
@@ -4933,7 +4933,7 @@
                 "province": "Buenos Aires",
                 "stream": "https://playerservices.streamtheworld.com/api/livestream-redirect/80INTERNACIONAL_PYTAAC.aac",
                 "categories": [
-                    "otros"
+                    "musica"
                 ]
             },
             {
