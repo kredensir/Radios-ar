@@ -557,6 +557,18 @@
                     "folklore",
                     "musica"
                 ]
+            },
+            {
+                "id": "jujuy-fm-azul-95-5tilcara",
+                "name": "Fm Azul 95.5Tilcara",
+                "web": "https://radioazultilcara.com.ar/",
+                "image": "https://static-media.streema.com/media/cache/38/20/38205d6f387a352b6877475b11e02220.jpg",
+                "city": "Tilcara",
+                "province": "Jujuy",
+                "stream": "https://sslstream.online/8264/;",
+                "categories": [
+                    "tropical"
+                ]
             }
         ]
     },
@@ -2345,6 +2357,30 @@
                     "comunidad",
                     "folklore"
                 ]
+            },
+            {
+                "id": "jujuy-matias-fm",
+                "name": "Matias.FM",
+                "web": "https://matiasfmonline.rfstreaming.com/",
+                "image": "https://static-media.streema.com/media/cache/46/23/4623cf8e02c5334de27f4dafcefae7bf.jpg",
+                "city": "San Pedro",
+                "province": "Jujuy",
+                "stream": "https://streaming.rf.com.ar/listen/matiasfmonline/radio.mp3",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "jujuy-radio-hacha-y-tiza",
+                "name": "Radio Hacha y Tiza",
+                "web": "https://www.facebook.com/RadioHachayTiza",
+                "image": "https://static-media.streema.com/media/cache/63/5b/635bf303fe0e2f822e2b71c54cf52125.jpg",
+                "city": "San Pedro",
+                "province": "Jujuy",
+                "stream": "https://radio.r24.com.ar:8000/rht",
+                "categories": [
+                    "noticias"
+                ]
             }
         ]
     },
@@ -2437,42 +2473,6 @@
                     "musica"
                 ],
                 "web": "http://www.radiorecuerdosjujuy.com/"
-            },
-            {
-                "id": "jujuy-fm-azul-95-5tilcara",
-                "name": "Fm Azul 95.5Tilcara",
-                "image": "https://static-media.streema.com/media/cache/38/20/38205d6f387a352b6877475b11e02220.jpg",
-                "city": "Tilcara",
-                "province": "Jujuy",
-                "stream": "https://sslstream.online/8264/;",
-                "categories": [
-                    "tropical"
-                ],
-                "web": "https://radioazultilcara.com.ar/"
-            },
-            {
-                "id": "jujuy-matias-fm",
-                "name": "Matias.FM",
-                "image": "https://static-media.streema.com/media/cache/46/23/4623cf8e02c5334de27f4dafcefae7bf.jpg",
-                "city": "San Pedro",
-                "province": "Jujuy",
-                "stream": "https://streaming.rf.com.ar/listen/matiasfmonline/radio.mp3",
-                "categories": [
-                    "musica"
-                ],
-                "web": "https://matiasfmonline.rfstreaming.com/"
-            },
-            {
-                "id": "jujuy-radio-hacha-y-tiza",
-                "name": "Radio Hacha y Tiza",
-                "image": "https://static-media.streema.com/media/cache/63/5b/635bf303fe0e2f822e2b71c54cf52125.jpg",
-                "city": "San Pedro",
-                "province": "Jujuy",
-                "stream": "https://radio.r24.com.ar:8000/rht",
-                "categories": [
-                    "noticias"
-                ],
-                "web": "https://www.facebook.com/RadioHachayTiza"
             },
             {
                 "id": "jujuy-radio-nacional-argentina",
