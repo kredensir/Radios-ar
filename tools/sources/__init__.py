@@ -16,6 +16,7 @@ DEFAULT_SOURCES = [
     "generic_html",
     "radoxo",
     "streema",
+    "zeno",
     "radios_argentinas",
 ]
 

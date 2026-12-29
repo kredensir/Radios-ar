@@ -58,6 +58,12 @@ SOFTWARE.
   pausa entre requests, para descubrir nombres, streams, logos, géneros y
   ubicación. Los datos, logos y marcas pertenecen a Streema y a sus
   respectivos titulares; se atenderán pedidos de corrección o eliminación.
+- **Zeno.fm** (<https://zeno.fm/radio/countries/Argentina/>): directorio
+  público de radios; se consultan sólo el listado HTML por país y las páginas
+  públicas de estación, de forma secuencial y con pausa entre requests, para
+  descubrir nombres, streams, logos y géneros. Los datos, logos y marcas
+  pertenecen a Zeno.fm y a sus respectivos titulares; se atenderán pedidos de
+  corrección o eliminación.
 
 Las emisoras, sus streams y sus logos son propiedad de sus respectivos dueños;
 este repositorio sólo mantiene un índice de referencia.

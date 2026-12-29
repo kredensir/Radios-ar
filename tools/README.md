@@ -17,7 +17,7 @@ La única fuente con dependencias opcionales es `radios_argentinas`
 | `tools/verify.py` | Verificación de streams: HTTP, content-type, playlists `.pls`/`.m3u`, HLS e ICY. |
 | `tools/net.py` | HTTP con `urllib` y workaround `prefer_ipv4()` para Windows. |
 | `tools/sources.json` | Configuración de fuentes. |
-| `tools/sources/` | Parsers de cada fuente (`radio_browser`, `gist_tsv`, `myradioenvivo`, `generic_html`, `radoxo`, `streema`, `radios_argentinas`). |
+| `tools/sources/` | Parsers de cada fuente (`radio_browser`, `gist_tsv`, `myradioenvivo`, `generic_html`, `radoxo`, `streema`, `zeno`, `radios_argentinas`). |
 | `tools/THIRD_PARTY_NOTICES.md` | Atribución a `camammoli/radio` (MIT) y fuentes de datos. |
 
 ## Flujo recomendado
@@ -62,7 +62,7 @@ verifica los streams.
 |---|---|---|
 | `--out-dir` | `candidates` | Escribe `candidates.json` y `report.md`. |
 | `--max-candidates` | `200` | Máximo de candidatas a verificar; `0` = sin límite. |
-| `--sources` | todas las habilitadas | Lista separada por coma: `radio_browser,gist_tsv,myradioenvivo,generic_html,radoxo,streema,radios_argentinas`. |
+| `--sources` | todas las habilitadas | Lista separada por coma: `radio_browser,gist_tsv,myradioenvivo,generic_html,radoxo,streema,zeno,radios_argentinas`. |
 | `--config` | `tools/sources.json` | Ruta alternativa de configuración. |
 | `--workers` | `16` | Hilos de verificación. |
 | `--timeout` | `6` | Timeout por stream en segundos. |
@@ -74,7 +74,7 @@ Detalles:
 
 - **Fusión por URL de stream** (`stream_key` normaliza esquema, host, puerto
   por defecto, query y `/`/`;` finales). Prioridad:
-  `radio_browser > gist_tsv > myradioenvivo > generic_html > radoxo > streema > radios_argentinas`.
+  `radio_browser > gist_tsv > myradioenvivo > generic_html > radoxo > streema > zeno > radios_argentinas`.
   Se conserva la candidata de mayor prioridad y se completan huecos (imagen,
   provincia, ciudad, web, categorías, fuentes) con las demás.
 - **Categoría provisional**: si después de fusionar todas las fuentes una
@@ -210,6 +210,7 @@ Reglas de aplicación:
   "generic_html": { "enabled": true, "timeout": 20, "sites": [] },
   "radoxo": { "enabled": true, "base_url": "https://radoxo.com/argentina", "provinces": [], "max_pages": 0, "delay": 1.0, "timeout": 25 },
   "streema": { "enabled": false, "base_url": "https://streema.com/radios/country/Argentina", "provinces": [], "max_pages": 0, "max_stations": 200, "skip_known": true, "delay": 1.0, "timeout": 25 },
+  "zeno": { "enabled": true, "base_url": "https://zeno.fm/radio/countries/Argentina/", "country": "Argentina", "max_stations": 0, "skip_known": true, "delay": 1.0, "timeout": 25 },
   "radios_argentinas": { "enabled": false, "limit_radios": 50, "limit_provinces": 0, "max_pages": 20, "timeout": 40, "settle_delay": 2.0, "concurrency": 2, "headless": true }
 }
 ```
@@ -328,6 +329,30 @@ los runners (mientras que desde una conexión local el mismo request devuelve
 el workflow para no generar requests bloqueados ni errores en cada corrida. Si
 falla el listado país, la fuente aborta sin recorrer los estados/provincias.
 
+### `zeno`
+
+Directorio público [Zeno.fm](https://zeno.fm/radio/countries/Argentina/). Se
+consulta el listado HTML por país (payload Nuxt renderizado en servidor) y,
+para cada estación, su página pública para obtener el stream. Todo es
+secuencial y con una pausa (`delay`, por defecto 1 s) entre requests; no se
+usan `/api/` (deshabilitado por `robots.txt`) ni otras rutas bloqueadas.
+
+De la página de estación se toman nombre, stream (`streamURL`), logo
+(`images.zeno.fm`), género (mapeado a las categorías de Argento) y país; se
+descartan las estaciones destacadas de otros países que Zeno incluye en el
+listado. Zeno no informa provincia ni ciudad, por lo que esas candidatas
+quedan con `province_dir: ""` y reciben el fallback `buenosaires` al
+fusionar/aplicar (salvo `--default-province-dir`). El campo `web` queda vacío.
+Con `skip_known` (`true` por defecto) se omiten estaciones cuyo nombre ya existe
+en el catálogo (comparación global, porque no hay provincia).
+
+Limitación: el HTML del listado sólo incluye las primeras 25 estaciones; el
+resto se carga desde `/api/stations/`, bloqueado por `robots.txt`. Por eso la
+fuente sólo descubre esas estaciones por corrida sin infracciones de robots.
+Claves de configuración: `base_url`, `country` (nombre esperado en la página de
+estación; por defecto `Argentina`), `max_stations` (`0` = sin límite),
+`skip_known`, `delay` y `timeout`.
+
 ### `radios_argentinas` (opcional, Playwright)
 
 `radios-argentinas.org` cifra los streams en el HTML (`radio-streams-json`),
@@ -389,6 +414,10 @@ el resto de las categorías.
 - Los metadatos de Radio-Browser (nombres, `state`, favicons) pueden ser
   imprecisos; la limpieza de nombres es heurística y el PR se revisa antes de
   mergear.
+- `zeno` sólo puede recorrer por HTML las primeras 25 estaciones del listado
+  país; la paginación restante depende de `/api/`, deshabilitado por
+  `robots.txt`. Además no informa provincia/ciudad, por lo que sus candidatas
+  usan el fallback `buenosaires`.
 - Sin `--require-image` las candidatas sin logo quedan con `image: ""` y la
   app muestra su placeholder. Las radios sin géneros reconocidos se guardan con
   `categories: ["otros"]` para recategorizarlas manualmente, por lo que

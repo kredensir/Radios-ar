@@ -108,9 +108,11 @@ def _source_rank(source: object) -> int:
         return 4
     if name.startswith("streema"):
         return 5
-    if name.startswith("radios-argentinas"):
+    if name.startswith("zeno"):
         return 6
-    return 7
+    if name.startswith("radios-argentinas"):
+        return 7
+    return 8
 
 
 DEFAULT_ZONE = "Otras"
@@ -170,8 +172,8 @@ def _merge_candidates(raw_candidates: list[dict]) -> list[dict]:
     """Fusiona candidatas que comparten URL de stream.
 
     Gana la fuente de mayor prioridad (Radio-Browser > gist > myradioenvivo >
-    generic_html > radoxo > streema > radios_argentinas) y se completan los
-    huecos con el resto.
+    generic_html > radoxo > streema > zeno > radios_argentinas) y se
+    completan los huecos con el resto.
     """
     ordered = sorted(
         enumerate(raw_candidates),

@@ -39,6 +39,15 @@
     "delay": 1.0,
     "timeout": 25
   },
+  "zeno": {
+    "enabled": true,
+    "base_url": "https://zeno.fm/radio/countries/Argentina/",
+    "country": "Argentina",
+    "max_stations": 0,
+    "skip_known": true,
+    "delay": 1.0,
+    "timeout": 25
+  },
   "radios_argentinas": {
     "enabled": false,
     "limit_radios": 50,
