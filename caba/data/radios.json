@@ -4851,6 +4851,39 @@
                 "categories": [
                     "musica"
                 ]
+            },
+            {
+                "id": "caba-el-sr-bivachi",
+                "name": "EL SR BIVACHI",
+                "image": "https://cdn.radoxo.com/images/argentina/el-sr-bivachi.webp?v=1788714001",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://server.laradio.online/proxy/carlos_bivachi?mp=/stream",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "caba-fm-riachuelo-100-9",
+                "name": "FM Riachuelo 100.9",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-riachuelo-1009.webp?v=1791194402",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://server.streamcasthd.com:7079/stream",
+                "categories": [
+                    "otros"
+                ]
+            },
+            {
+                "id": "caba-fm-soldati",
+                "name": "FM Soldati",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-soldati.webp?v=1791194402",
+                "city": "CABA",
+                "province": "Buenos Aires",
+                "stream": "https://streaming.escuchanosonline.com:7018/stream",
+                "categories": [
+                    "noticias"
+                ]
             }
         ]
     }

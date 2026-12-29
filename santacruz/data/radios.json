@@ -627,5 +627,21 @@
                 "web": "https://lasheras24.com.ar/"
             }
         ]
+    },
+    {
+        "zone": "Otras",
+        "items": [
+            {
+                "id": "santacruz-fm-municipio-87-9",
+                "name": "FM Municipio 87.9",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-municipio-879.webp?v=1797872530",
+                "city": "Caleta Olivia",
+                "province": "Santa Cruz",
+                "stream": "https://radios.solumedia.com:6574/stream",
+                "categories": [
+                    "noticias"
+                ]
+            }
+        ]
     }
 ]

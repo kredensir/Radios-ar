@@ -3538,6 +3538,18 @@
                 "categories": [
                     "noticias"
                 ]
+            },
+            {
+                "id": "cordoba-local-paravachasca-fm",
+                "name": "Local Paravachasca FM",
+                "image": "https://cdn.radoxo.com/images/argentina/local-paravachasca-fm.webp?v=1790362802",
+                "city": "Anisacate",
+                "province": "Córdoba",
+                "stream": "https://sonicpanel.hostradios.com/8254/stream",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
             }
         ]
     },

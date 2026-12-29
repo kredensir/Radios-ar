@@ -1229,6 +1229,77 @@
                 "categories": [
                     "otros"
                 ]
+            },
+            {
+                "id": "misiones-daga-radio-digital",
+                "name": "Daga Radio Digital",
+                "image": "https://cdn.radoxo.com/images/argentina/daga-radio-digital.webp?v=1791194402",
+                "city": "Eldorado",
+                "province": "Misiones",
+                "stream": "https://a.tunzilla.com/http://sonic1.veemesoft.com.ar:8066/stream",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "misiones-del-lago-play",
+                "name": "Del Lago Play",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-del-lago-951.webp?v=1789671602",
+                "city": "Candelaria",
+                "province": "Misiones",
+                "stream": "https://iptv.ixfo.com.ar:30443/radio/DelLagoPlay951/playlist.m3u8",
+                "categories": [
+                    "musica",
+                    "deportes",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "misiones-fm-el-gauchito",
+                "name": "FM El Gauchito",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-el-gauchito.webp?v=1791194402",
+                "city": "Eldorado",
+                "province": "Misiones",
+                "stream": "https://stream.zeno.fm/7yrm7ev2es8uv",
+                "categories": [
+                    "tropical",
+                    "musica"
+                ]
+            },
+            {
+                "id": "misiones-lra-19-radio-nacional",
+                "name": "LRA 19 Radio Nacional",
+                "image": "https://cdn.radoxo.com/images/argentina/lra-19-radio-nacional.webp?v=1797877335",
+                "city": "Puerto Iguazú 99.1 FM -",
+                "province": "Misiones",
+                "stream": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad19",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "misiones-radio-lt4",
+                "name": "Radio LT4",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-lt4.webp?v=1791194402",
+                "city": "Posadas",
+                "province": "Misiones",
+                "stream": "https://turadioenvivo.com/proxy/lt4digital/stream",
+                "categories": [
+                    "deportes",
+                    "folklore",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "misiones-radio-sol-iguazu",
+                "name": "Radio Sol Iguazú",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-sol-iguazu.webp?v=1791194402",
+                "city": "Puerto Iguazú",
+                "province": "Misiones",
+                "stream": "https://streaming3.locucionar.com/proxy/soliguazu921?mp=/stream",
+                "categories": [
+                    "musica"
+                ]
             }
         ]
     },

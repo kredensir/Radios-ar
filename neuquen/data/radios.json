@@ -1468,5 +1468,22 @@
                 "web": "https://www.radiofmruca.com.ar/"
             }
         ]
+    },
+    {
+        "zone": "Otras",
+        "items": [
+            {
+                "id": "neuquen-radio-la-invencible-quitapenas",
+                "name": "Radio La Invencible Quitapenas",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-la-invencible-quitapenas.webp?v=1795619070",
+                "city": "Barrancas",
+                "province": "Neuquén",
+                "stream": "https://videostream.shockmedia.com.ar/hls/fmquitapenas/fmquitapenas.m3u8",
+                "categories": [
+                    "folklore",
+                    "noticias"
+                ]
+            }
+        ]
     }
 ]
