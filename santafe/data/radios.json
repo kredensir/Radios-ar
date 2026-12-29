@@ -3124,6 +3124,42 @@
                 "categories": [
                     "musica"
                 ]
+            },
+            {
+                "id": "santafe-maxima-fm-102-7",
+                "name": "Maxima FM 102.7",
+                "image": "https://cdn.radoxo.com/images/argentina/maxima-fm-1027.webp?v=1791194402",
+                "city": "Venado Tuerto",
+                "province": "Santa Fe",
+                "stream": "https://streaming.escuchanosonline.com:7222/stream",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "santafe-radio-cooperativa-mugueta",
+                "name": "Radio Cooperativa Mugueta",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-cooperativa-mugueta.webp?v=1789794002",
+                "city": "Santa Fe",
+                "province": "Santa Fe",
+                "stream": "https://01.solumedia.com.ar:8836/stream",
+                "categories": [
+                    "deportes",
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "santafe-radio-patria",
+                "name": "Radio Patria",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-patria.webp?v=1791194402",
+                "city": "Santa Fe",
+                "province": "Santa Fe",
+                "stream": "https://01.solumedia.com.ar:8024/stream",
+                "categories": [
+                    "folklore",
+                    "noticias"
+                ]
             }
         ]
     },

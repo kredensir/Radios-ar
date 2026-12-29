@@ -414,6 +414,31 @@
                     "musica",
                     "noticias"
                 ]
+            },
+            {
+                "id": "catamarca-acuario-fm",
+                "name": "Acuario FM",
+                "image": "https://cdn.radoxo.com/images/argentina/acuario-fm.webp?v=1797886420",
+                "city": "Tinogasta",
+                "province": "Catamarca",
+                "stream": "https://streaming1.locucionar.com/proxy/acuariofm?mp=/stream",
+                "categories": [
+                    "deportes",
+                    "musica",
+                    "folklore",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "catamarca-studio-16-tinogasta",
+                "name": "Studio 16 Tinogasta",
+                "image": "https://cdn.radoxo.com/images/argentina/studio-16-radio.webp?v=1790539202",
+                "city": "Tinogasta",
+                "province": "Catamarca",
+                "stream": "https://server4.hostradios.com:7144/stream/;",
+                "categories": [
+                    "noticias"
+                ]
             }
         ]
     },

@@ -681,6 +681,17 @@
                 "categories": [
                     "musica"
                 ]
+            },
+            {
+                "id": "sanjuan-bajo-el-alero-radio-folclorica",
+                "name": "Bajo el Alero - Radio Folclórica",
+                "image": "https://cdn.radoxo.com/images/argentina/bajo-el-alero-radio-folclorica.webp?v=1797343496",
+                "city": "San Juan",
+                "province": "San Juan",
+                "stream": "https://az03.streaminghd.net.ar:7035/stream",
+                "categories": [
+                    "folklore"
+                ]
             }
         ]
     },

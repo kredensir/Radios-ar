@@ -1689,6 +1689,30 @@
                 "categories": [
                     "religion"
                 ]
+            },
+            {
+                "id": "mendoza-fm-estilo",
+                "name": "FM Estilo",
+                "image": "https://cdn.radoxo.com/images/argentina/estilo-malargue.webp?v=1797018494",
+                "city": "Malargüe",
+                "province": "Mendoza",
+                "stream": "https://streaming01.shockmedia.com.ar:10285/stream?icy=http",
+                "categories": [
+                    "tropical",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "mendoza-radio-hits-fiesta-98-7",
+                "name": "Radio Hits Fiesta 98.7",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-hits-tunuyan-987.webp?v=1790996402",
+                "city": "Tunuyán",
+                "province": "Mendoza",
+                "stream": "https://playerservices.streamtheworld.com/api/livestream-redirect/CPRHFTUPUNGATOAAC.aac",
+                "categories": [
+                    "musica",
+                    "tropical"
+                ]
             }
         ]
     },

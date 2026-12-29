@@ -1268,6 +1268,78 @@
                     "musica",
                     "noticias"
                 ]
+            },
+            {
+                "id": "salta-lra-25-radio-nacional-tartagal",
+                "name": "LRA 25 Radio Nacional Tartagal",
+                "image": "https://admin.auto-messenger.ru/storage/city_radio/10610/24242/conversions/5MGjJx6BbR5PlL85397OP4ufaunVE7-metabmFjaW9uYWwtdGFydGFnYWwuanBn--lg.webp",
+                "city": "Tartagal 540 AM,",
+                "province": "Salta",
+                "stream": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad72",
+                "categories": [
+                    "deportes",
+                    "noticias"
+                ],
+                "web": "https://radioarg.net/nacional-tartagal"
+            },
+            {
+                "id": "salta-diario-de-tartagal",
+                "name": "Diario de Tartagal",
+                "image": "https://cdn.radoxo.com/images/argentina/diario-de-tartagal.webp?v=1796239917",
+                "city": "Tartagal",
+                "province": "Salta",
+                "stream": "https://stream.arcast.ar/diariodetartagalvideo/diariodetartagalvideo/playlist.m3u8",
+                "categories": [
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "salta-fantastico-macondo",
+                "name": "Fantástico Macondo",
+                "image": "https://cdn.radoxo.com/images/argentina/fantastico-macondo-fm.webp?v=1791194402",
+                "city": "Salta",
+                "province": "Salta",
+                "stream": "https://a.tunzilla.com/http://01.solumedia.com.ar:9014/stream?icy=http",
+                "categories": [
+                    "tropical",
+                    "folklore"
+                ]
+            },
+            {
+                "id": "salta-fm-voces",
+                "name": "FM Voces",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-voces.webp?v=1791194402",
+                "city": "Salta",
+                "province": "Salta",
+                "stream": "https://streaming01.shockmedia.com.ar:10331/stream",
+                "categories": [
+                    "musica"
+                ]
+            },
+            {
+                "id": "salta-lup-radio-94-7",
+                "name": "LUP Radio 94.7",
+                "image": "https://cdn.radoxo.com/images/argentina/cnn-radio-salta.webp?v=1796848377",
+                "city": "Salta",
+                "province": "Salta",
+                "stream": "https://streaming.radiosenlinea.com.ar:10585/stream",
+                "categories": [
+                    "deportes",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "salta-radio-ciudad-100-9",
+                "name": "Radio Ciudad 100.9",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-ciudad-metan.webp?v=1791194402",
+                "city": "San José de Metán",
+                "province": "Salta",
+                "stream": "https://streaming5.locucionar.com/proxy/radiociudad1009?mp=/stream",
+                "categories": [
+                    "deportes",
+                    "noticias"
+                ]
             }
         ]
     },

@@ -1259,5 +1259,22 @@
                 "web": "https://fmla5.biszo.com/"
             }
         ]
+    },
+    {
+        "zone": "Otras",
+        "items": [
+            {
+                "id": "corrientes-asicoe-105-9-bella-viste-ctes",
+                "name": "AsiCoE 105.9 Bella Viste Ctes",
+                "image": "https://i.imgur.com/IPl6onx.png",
+                "city": "Corrientes",
+                "province": "Corrientes",
+                "stream": "https://radiosar.com:10893/stream",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://radioasicoe.esenvivo.com/"
+            }
+        ]
     }
 ]

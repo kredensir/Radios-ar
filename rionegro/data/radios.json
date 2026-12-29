@@ -1238,6 +1238,17 @@
                 "categories": [
                     "noticias"
                 ]
+            },
+            {
+                "id": "rionegro-la-99",
+                "name": "La 99",
+                "image": "https://cdn.radoxo.com/images/argentina/la-99.webp?v=1789079361",
+                "city": "Río Colorado",
+                "province": "Río Negro",
+                "stream": "https://streaming2.locucionar.com/proxy/la99radio?mp=/stream",
+                "categories": [
+                    "noticias"
+                ]
             }
         ]
     },
