@@ -1340,6 +1340,20 @@
                     "deportes",
                     "noticias"
                 ]
+            },
+            {
+                "id": "salta-cadena-maxima",
+                "name": "Cadena Máxima",
+                "image": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2F01.solumedia.com.ar&size=128",
+                "city": "Salta",
+                "province": "Salta",
+                "stream": "https://01.solumedia.com.ar:8374/",
+                "categories": [
+                    "folklore",
+                    "musica",
+                    "noticias"
+                ],
+                "web": "https://01.solumedia.com.ar/"
             }
         ]
     },

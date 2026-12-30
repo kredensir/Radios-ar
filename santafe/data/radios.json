@@ -3160,6 +3160,17 @@
                     "folklore",
                     "noticias"
                 ]
+            },
+            {
+                "id": "santafe-eclipse-fm-93-7",
+                "name": "Eclipse FM 93.7",
+                "image": "https://cdn.radoxo.com/images/argentina/hits-fm.webp?v=1790535601",
+                "city": "Cañada de Gómez",
+                "province": "Santa Fe",
+                "stream": "https://https.nvradios.com/radio/9372/radio.mp3",
+                "categories": [
+                    "musica"
+                ]
             }
         ]
     },
