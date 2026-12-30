@@ -10220,6 +10220,78 @@
                 "categories": [
                     "otros"
                 ]
+            },
+            {
+                "id": "buenosaires-radio-estudio-97-pehuajo",
+                "name": "Radio Estudio 97 ½ - Pehuajó",
+                "image": "https://streaming.escuchanosonline.com:7224/stream",
+                "city": "Pehuajó",
+                "province": "Buenos Aires",
+                "stream": "https://streaming.escuchanosonline.com:7224/stream",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://streaming.escuchanosonline.com:7224/stream"
+            },
+            {
+                "id": "buenosaires-lt-4-multimedios-670-am",
+                "name": "LT 4 Multimedios 670 AM",
+                "image": "https://ui-avatars.com/api/?name=LT+4+Multimedios+670+AM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+                "city": "Buenos Aires",
+                "province": "Buenos Aires",
+                "stream": "https://turadioenvivo.com/proxy/lt4digital//stream",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://turadioenvivo.com/"
+            },
+            {
+                "id": "buenosaires-fm-oeste",
+                "name": "FM Oeste",
+                "image": "https://cdn.radoxo.com/images/argentina/fm-oeste.webp?v=1789664402",
+                "city": "Haedo",
+                "province": "Buenos Aires",
+                "stream": "https://streaming3.locucionar.com/proxy/fmoeste1069?mp=/stream",
+                "categories": [
+                    "deportes",
+                    "musica",
+                    "noticias"
+                ]
+            },
+            {
+                "id": "buenosaires-radio-satelite-fm-90-7-mhz",
+                "name": "Radio Satélite FM 90.7 MHz",
+                "image": "https://cdn.radoxo.com/images/argentina/radio-satelite-fm-907.webp?v=1790604002",
+                "city": "San Pedro",
+                "province": "Buenos Aires",
+                "stream": "https://laradiodelaciudad.com.ar/escuchar.php",
+                "categories": [
+                    "noticias"
+                ]
+            },
+            {
+                "id": "buenosaires-disney-channel-argentina",
+                "name": "Disney Channel argentina",
+                "image": "https://logos.fandom.com/es/wiki/Archivo:Disney_Channel_LA_2025_Screen_Bug.png",
+                "city": "Buenos Aires",
+                "province": "Buenos Aires",
+                "stream": "http://190.61.42.218:9000/play/a05y",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://www.disneylatino.com/tv"
+            },
+            {
+                "id": "buenosaires-disney-junior-argentina",
+                "name": "Disney Junior Argentina",
+                "image": "https://static.wikia.nocookie.net/logopedia/images/4/48/DisneyJr3Dver.png/revision/latest?cb=20240601030018",
+                "city": "Buenos Aires",
+                "province": "Buenos Aires",
+                "stream": "http://181.78.79.131:8000/play/a0p7",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://www.disneylatino.com/tv"
             }
         ]
     },
