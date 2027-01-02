@@ -1,7 +1,7 @@
 # Radios-ar
 
 Catálogo en JSON, vía jsDelivr
-(`https://cdn.jsdelivr.net/gh/kredensir/Radios-ar/<provincia>/data/radios.json`
+(`https://cdn.jsdelivr.net/gh/kredensir/Radios-ar-logos/<provincia>/data/radios.json`
 
 ## Estructura
 
