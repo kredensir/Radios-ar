@@ -827,6 +827,18 @@
                     "musica"
                 ],
                 "web": "https://streampanel.online/radio/nexus-radio"
+            },
+            {
+                "id": "lapampa-la-99",
+                "name": "La 99",
+                "image": "https://static-media.streema.com/media/cache/47/d0/47d005c0060b79e0289b7d454dd42eec.jpg",
+                "city": "Rio Colorado",
+                "province": "La Pampa",
+                "stream": "https://streaming2.locucionar.com/proxy/la99radio?mp=/stream/;",
+                "categories": [
+                    "noticias"
+                ],
+                "web": "https://www.la99.com.ar/"
             }
         ]
     }

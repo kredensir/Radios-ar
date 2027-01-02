@@ -1990,6 +1990,44 @@
                     "otros"
                 ],
                 "web": "https://universoradio.esenvivo.com.ar/"
+            },
+            {
+                "id": "entrerios-los-40-parana",
+                "name": "Los 40 Paraná",
+                "image": "https://static-media.streema.com/media/cache/7f/33/7f3394bd31c1aca45f8d2da3db097eaf.png",
+                "city": "Paraná",
+                "province": "Entre Ríos",
+                "stream": "https://edge03.radiohdvivo.com/los40",
+                "categories": [
+                    "musica",
+                    "tropical"
+                ],
+                "web": "https://los40.com.ar/"
+            },
+            {
+                "id": "entrerios-fm-municipal-villa-del-rosario-entre-rios",
+                "name": "FM Municipal Villa del Rosario , Entre Rios",
+                "image": "https://static-media.streema.com/media/cache/1f/92/1f92e198bb7ac988eef87b7bbbbf5d4b.jpg",
+                "city": "Villa del Rosario",
+                "province": "Entre Ríos",
+                "stream": "http://streaming5.locucionar.com/proxy/villadelrosariofm?mp=/stream",
+                "categories": [
+                    "comunidad",
+                    "noticias"
+                ],
+                "web": "http://www.villadelrosariofm.com.ar/"
+            },
+            {
+                "id": "entrerios-fm-sonido-de-esperanza",
+                "name": "FM Sonido de Esperanza",
+                "image": "https://static-media.streema.com/media/cache/a5/dd/a5dd0dccc01f8147ce09cd22fcaf2916.png",
+                "city": "Bovril",
+                "province": "Entre Ríos",
+                "stream": "http://streaming01.radiosenlinea.com.ar:8790/stream/;",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://www.fmsonidodeesperanza.com.ar/"
             }
         ]
     }

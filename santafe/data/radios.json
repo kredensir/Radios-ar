@@ -4071,6 +4071,42 @@
                     "musica"
                 ],
                 "web": "http://www.fmvilla.nvradios.com/"
+            },
+            {
+                "id": "santafe-fm-record-87-9",
+                "name": "FM Récord 87.9",
+                "image": "https://static-media.streema.com/media/cache/e1/d9/e1d9153526838cbb2147ad6bcfa61195.png",
+                "city": "Santo Tomé",
+                "province": "Santa Fe",
+                "stream": "https://server6.hostradios.com:7149/stream/;",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://record897.com.ar/"
+            },
+            {
+                "id": "santafe-latidos-80-90",
+                "name": "LATIDOS 80/90",
+                "image": "https://static-media.streema.com/media/cache/9c/c3/9cc33d3814e30fde325c2fb00be970c8.jpg",
+                "city": "Esperanza",
+                "province": "Santa Fe",
+                "stream": "https://stream.zeno.fm/qoxmfycvaftvv",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://latidos-online.blogspot.com/"
+            },
+            {
+                "id": "santafe-estacion-del-centro-fm-95-7-mhz",
+                "name": "Estación del Centro FM 95.7 MHz",
+                "image": "https://static-media.streema.com/media/cache/61/ab/61abb9bc89df3d296d705f3c3dbb303e.jpg",
+                "city": "Gálvez",
+                "province": "Santa Fe",
+                "stream": "http://streaming01.shockmedia.com.ar:9142/stream/;",
+                "categories": [
+                    "musica"
+                ],
+                "web": "https://fm957online.com.ar/"
             }
         ]
     }

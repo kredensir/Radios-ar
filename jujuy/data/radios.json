@@ -2510,6 +2510,45 @@
                     "musica"
                 ],
                 "web": "http://www.radiorecuerdosjujuy.com/"
+            },
+            {
+                "id": "jujuy-ego-fm",
+                "name": "EGO FM",
+                "image": "https://static-media.streema.com/media/cache/ad/01/ad0141439305af65fbbd3624a18b85ce.png",
+                "city": "San Salvador de Jujuy",
+                "province": "Jujuy",
+                "stream": "https://s2.servicioderadio.com/8350/stream/;",
+                "categories": [
+                    "musica",
+                    "tropical"
+                ],
+                "web": "https://www.radioego.com.ar/"
+            },
+            {
+                "id": "jujuy-radio-municipal-humahuaca",
+                "name": "Radio Municipal Humahuaca",
+                "image": "https://static-media.streema.com/media/cache/1f/2d/1f2dcca5608858ee195560ff0d4c38fb.jpg",
+                "city": "Humahuaca",
+                "province": "Jujuy",
+                "stream": "http://server.streamcasthd.com:8280/stream/;",
+                "categories": [
+                    "folklore",
+                    "noticias",
+                    "musica"
+                ],
+                "web": "https://radiomunicipalhumahuaca.net.ar/"
+            },
+            {
+                "id": "jujuy-life-fm-humahuaca",
+                "name": "LIFE FM Humahuaca",
+                "image": "https://static-media.streema.com/media/cache/90/15/901549c73d15c36ed493832f960f8f42.jpg",
+                "city": "Humahuaca",
+                "province": "Jujuy",
+                "stream": "http://server3.veemesoft.com.ar:12588/stream/;",
+                "categories": [
+                    "religion"
+                ],
+                "web": "http://www.liferadio.com.ar/"
             }
         ]
     }

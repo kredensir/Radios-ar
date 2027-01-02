@@ -543,6 +543,18 @@
                     "noticias"
                 ],
                 "web": "https://studio16tinogasta.com.ar/"
+            },
+            {
+                "id": "catamarca-radio-patria",
+                "name": "Radio Patria",
+                "image": "https://static-media.streema.com/media/cache/57/2f/572f738f5e3f0ffe73fb6b4c6f880644.jpg",
+                "city": "Recreo",
+                "province": "Catamarca",
+                "stream": "https://01.solumedia.com.ar:8024/stream",
+                "categories": [
+                    "folklore"
+                ],
+                "web": "http://www.lri716radiopatria.com.ar/"
             }
         ]
     }

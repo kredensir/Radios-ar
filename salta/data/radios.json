@@ -1617,6 +1617,30 @@
                     "tropical"
                 ],
                 "web": "https://sabelosalta.com.ar/"
+            },
+            {
+                "id": "salta-radio-nacional-argentina",
+                "name": "Radio Nacional Argentina",
+                "image": "https://static-media.streema.com/media/cache/c1/a7/c1a7b02a4597ef511d0e8edc98f45ca0.png",
+                "city": "Tartagal",
+                "province": "Salta",
+                "stream": "http://sa.mp3.icecast.magma.edge-access.net:7200/sc_rad72",
+                "categories": [
+                    "otros"
+                ],
+                "web": "http://www.radionacional.com.ar/"
+            },
+            {
+                "id": "salta-fm-todos",
+                "name": "FM Todos",
+                "image": "https://static-media.streema.com/media/cache/4f/21/4f219d41441eb26a4f8dc0f3c3bb45aa.png",
+                "city": "Salta",
+                "province": "Salta",
+                "stream": "http://streaming01.shockmedia.com.ar:9710/stream/;",
+                "categories": [
+                    "noticias"
+                ],
+                "web": "https://fmtodos.esenvivo.com.ar/"
             }
         ]
     }

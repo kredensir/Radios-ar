@@ -12681,6 +12681,93 @@
                     "musica"
                 ],
                 "web": "https://miradionube.com"
+            },
+            {
+                "id": "buenosaires-radio-after-105-1-fm",
+                "name": "Radio After 105.1 FM",
+                "image": "https://static-media.streema.com/media/cache/9f/4c/9f4ce5c4d0bf6cdbf6baad09215be9c4.jpg",
+                "city": "Pergamino",
+                "province": "Buenos Aires",
+                "stream": "https://frontend.radiohdvivo.com/afterrock/live",
+                "categories": [
+                    "musica"
+                ],
+                "web": "https://www.afterpergamino.com.ar/after1051/"
+            },
+            {
+                "id": "buenosaires-radio-company-online",
+                "name": "Radio Company Online",
+                "image": "https://static-media.streema.com/media/cache/e8/a4/e8a478d99dc0ab33e77b1bf4fbf5fc42.jpg",
+                "city": "Colón",
+                "province": "Buenos Aires",
+                "stream": "https://stream.zeno.fm/nbq4thqhwa0uv",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://radiocompany.com.ar/"
+            },
+            {
+                "id": "buenosaires-boliche-total",
+                "name": "Boliche Total",
+                "image": "https://static-media.streema.com/media/cache/57/79/577996eb5aad16ba75642a071d4f9689.png",
+                "city": "Buenos Aires",
+                "province": "Buenos Aires",
+                "stream": "https://stream.zeno.fm/wnectir6maxvv",
+                "categories": [
+                    "musica",
+                    "tropical"
+                ],
+                "web": "https://zeno.fm/radio/bolichetotal/"
+            },
+            {
+                "id": "buenosaires-power-on-the-rock",
+                "name": "Power on the Rock",
+                "image": "https://static-media.streema.com/media/cache/34/70/3470013248fd746da76d86a4e59e91d2.png",
+                "city": "Buenos Aires",
+                "province": "Buenos Aires",
+                "stream": "https://stream.zeno.fm/1zhm4adqsp8uv",
+                "categories": [
+                    "musica"
+                ],
+                "web": "https://www.powerontherock.com.ar/"
+            },
+            {
+                "id": "buenosaires-infolaprida",
+                "name": "Infolaprida",
+                "image": "https://static-media.streema.com/media/cache/c0/40/c040e10522216596f75aef3cbda42bfc.png",
+                "city": "Laprida",
+                "province": "Buenos Aires",
+                "stream": "https://streaming2.mundoradio.com.ar/8364/stream/;",
+                "categories": [
+                    "noticias",
+                    "musica"
+                ],
+                "web": "https://infolaprida.com/"
+            },
+            {
+                "id": "buenosaires-cadena-cool-dolores",
+                "name": "Cadena Cool Dolores",
+                "image": "https://static-media.streema.com/media/cache/2c/df/2cdfc751dbb3eb1211e1c1fb5dedeb6f.png",
+                "city": "Dolores",
+                "province": "Buenos Aires",
+                "stream": "http://radios.solumedia.com:9094/stream/;",
+                "categories": [
+                    "noticias",
+                    "musica"
+                ],
+                "web": "https://cadenacool.ar/"
+            },
+            {
+                "id": "buenosaires-radio-capital-argentina",
+                "name": "Radio Capital Argentina",
+                "image": "https://static-media.streema.com/media/cache/0e/cf/0ecf042b5f992b57dc36c7cdac450373.jpg",
+                "city": "Buenos Aires",
+                "province": "Buenos Aires",
+                "stream": "http://streaming01.shockmedia.com.ar:8076/stream/;",
+                "categories": [
+                    "musica"
+                ],
+                "web": "http://radiocapital.com.ar/"
             }
         ]
     }

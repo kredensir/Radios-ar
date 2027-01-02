@@ -4372,6 +4372,43 @@
                     "otros"
                 ],
                 "web": "https://rpmhitsradio.blogspot.com/"
+            },
+            {
+                "id": "cordoba-radio-arte",
+                "name": "Radio Arte",
+                "image": "https://static-media.streema.com/media/cache/37/54/37547619227366e540ff293b69a18af3.png",
+                "city": "Cordoba",
+                "province": "Córdoba",
+                "stream": "https://stream.zeno.fm/8w9z500pvzzuv",
+                "categories": [
+                    "musica"
+                ],
+                "web": "https://radioartearg.blogspot.com/"
+            },
+            {
+                "id": "cordoba-radio-polarys",
+                "name": "Radio Polarys",
+                "image": "https://static-media.streema.com/media/cache/b7/da/b7da578b7893cfc255cda955d4bc997e.png",
+                "city": "Ballesteros",
+                "province": "Córdoba",
+                "stream": "http://sonic.host-live.com:8134/stream",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://polarys.com.ar/"
+            },
+            {
+                "id": "cordoba-radio-del-oeste",
+                "name": "Radio Del Oeste",
+                "image": "https://static-media.streema.com/media/cache/36/d3/36d34a1046394c5952dff42e8253f34d.png",
+                "city": "Villa Cura Brochero",
+                "province": "Córdoba",
+                "stream": "http://stm16.xcast.com.br:8890/;",
+                "categories": [
+                    "folklore",
+                    "noticias"
+                ],
+                "web": "http://www.radiodeloeste.com.ar/"
             }
         ]
     }

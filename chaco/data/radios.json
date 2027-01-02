@@ -993,6 +993,18 @@
                     "otros"
                 ],
                 "web": "https://milmg.com/"
+            },
+            {
+                "id": "chaco-fm-sos-96-1",
+                "name": "FM SOS 96.1",
+                "image": "https://static-media.streema.com/media/cache/bf/3f/bf3fa903915ba428d8073cbfe1daa2cb.jpg",
+                "city": "Barranqueras",
+                "province": "Chaco",
+                "stream": "http://streaming2.locucionar.com:10568/stream/;",
+                "categories": [
+                    "otros"
+                ],
+                "web": "https://fm961.es.tl/"
             }
         ]
     },

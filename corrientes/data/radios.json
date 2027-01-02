@@ -1257,6 +1257,19 @@
                     "otros"
                 ],
                 "web": "https://fmla5.biszo.com/"
+            },
+            {
+                "id": "corrientes-radio-victoria-102-7",
+                "name": "Radio Victoria 102.7",
+                "image": "https://static-media.streema.com/media/cache/81/4c/814cbb71ab77798c739198b21eab3e9e.jpg",
+                "city": "Gobernador Virasoro",
+                "province": "Corrientes",
+                "stream": "http://server12.veemesoft.com.ar:19450/;",
+                "categories": [
+                    "noticias",
+                    "musica"
+                ],
+                "web": "http://www.radiovictoria1027.com.ar/"
             }
         ]
     },

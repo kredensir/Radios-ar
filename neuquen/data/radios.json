@@ -1466,6 +1466,18 @@
                     "tropical"
                 ],
                 "web": "https://www.radiofmruca.com.ar/"
+            },
+            {
+                "id": "neuquen-radio-nacional-argentina",
+                "name": "Radio Nacional Argentina",
+                "image": "https://static-media.streema.com/media/cache/e0/37/e037e949473e6b90b9dfd54eade9db3c.png",
+                "city": "Chos Malal",
+                "province": "Neuquén",
+                "stream": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad1",
+                "categories": [
+                    "noticias"
+                ],
+                "web": "http://www.radionacional.com.ar/"
             }
         ]
     },
